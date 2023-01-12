@@ -1,1 +1,134 @@
 @import "/styles/variables.scss";
+
+.culture-background {
+  background-color:#020816;
+}
+
+.culture-card {
+  position: relative;
+  max-width: 100%;
+  width: auto;
+  height: auto;
+  border-color: transparent;
+  border: none;
+  background-color:#020816;
+  padding: 86px 159px;
+}
+
+//header
+
+.culture-header {
+  font-weight: 700;
+  font-size: 44px;
+  line-height: 50px;
+  
+  align-items: center;
+  letter-spacing: 0.001em;
+  
+  color: #FFFFFF;
+}
+
+.banner-img {
+  min-width: 100%;
+  height: auto;
+  position: relative;
+  border-color: transparent;
+  
+}
+
+.banner {
+  position: relative;
+  max-width: 100%;
+  width: auto;
+  height: auto;
+  border-color: transparent;
+  border: none;
+}
+
+.banner-overlay {
+  position: absolute;
+  top: 50%;
+  left: 10%;
+  width: 35%;
+}
+
+.banner-text {
+  top: 10%;
+  left: 10%;
+  font-style: normal;
+  align-items: center;
+  letter-spacing: 0.1px;
+  color: $white;
+}
+
+.banner-title {
+  font-weight: 700;
+  font-size: 64px;
+  line-height: 76px;
+}
+
+.banner-description {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 19px;
+}
+
+.start-here-button {
+  background-color: transparent;
+  border: none;
+  padding: 0;
+}
+
+.start-here-button:hover {
+  background-color: transparent;
+  border: none;
+}
+
+.start-here-button:focus {
+  background-color: transparent;
+  border: none;
+  box-shadow: none;
+  outline: none;
+}
+
+//mission
+
+.mission-body {
+  position: relative;
+  width: 64%;
+  max-width: 64%;
+  height: 10%;
+  object-fit: none;
+  margin: auto;
+}
+
+.mission-text {
+  position: absolute;
+  width: 70%;
+  left: 5%;
+  top: 10%;
+
+  font-style: normal;
+  align-items: left;
+  letter-spacing: 0.1px;
+  line-height: 30px;
+  font-weight: 510;
+  font-size: 20px;
+  color: $white;
+}
+
+.mission-image-location {
+  position: absolute;
+  top: 55%;
+  left: 78%;
+}
+
+.mission-image {
+  position: relative;
+  width: auto;
+  height: auto;
+  object-fit: none;
+  
+}
+
+
