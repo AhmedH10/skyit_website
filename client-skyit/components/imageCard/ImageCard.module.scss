@@ -1,1 +1,92 @@
 @import "/styles/variables.scss";
+
+.pioneer-bg {
+    background-color: #2E5193;
+    min-width: 100%;
+    min-height: 100%;
+}
+
+.orion-bg {
+    background-color: #281158;
+    min-width: 100%;
+    min-height: 100%;
+}
+
+.orionduo-bg {
+    background-color: #2E5193;
+    min-width: 100%;
+    min-height: 100%;
+}
+
+.airline-bg{
+    background: url("../../public/assets/star-bg.png");
+    min-width: 100%;
+    min-height: 200%;
+    
+}
+
+.home-cards {
+    padding: 0% 10% 10% 10%;
+    position: relative;
+   
+}
+
+.left {
+    border-color: transparent;
+    background-color: transparent;
+    color: $white;
+    margin-top: 8%;
+}
+
+.title-text {
+    font-size: 300%;
+    font-weight: 700;
+    margin-top: -5%;
+}
+
+.small-title {
+    font-size: 150%;
+    font-weight: 500;
+    margin-top: 15%;
+}
+
+
+.text {
+    font-size: medium;
+}
+
+.button {
+    background: url("../../public/assets/button-bg.png");
+    color: black;
+    font-weight: 700;
+    font-size: small;
+}
+
+.right {
+    border-color: transparent;
+    background-color: transparent;
+    align-items: center;
+}
+
+.img-pioneer {
+    margin-top: 8%;
+    margin-right: 20%;
+    height: 70%;
+    width: 70%;
+}
+
+.img-orion {
+    margin-top: 30%;
+}
+
+.img-orionduo {
+    height: 70%;
+    width: 70%;
+    margin-top: 15%;   
+}
+
+.img-airline {
+    height: 55%;
+    width: 55%;
+    margin-top: 30%;
+}
