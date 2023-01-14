@@ -1,7 +1,7 @@
 @import "/styles/variables.scss";
 
 .culture-background {
-  background-color:#020816;
+  background-color: #020816;
 }
 
 .culture-card {
@@ -11,8 +11,8 @@
   height: auto;
   border-color: transparent;
   border: none;
-  background-color:#020816;
-  padding: 86px 159px;
+  background-color: #020816;
+  padding: 9.17vh 8.28vw;
 }
 
 //header
@@ -21,11 +21,11 @@
   font-weight: 700;
   font-size: 44px;
   line-height: 50px;
-  
+
   align-items: center;
   letter-spacing: 0.001em;
-  
-  color: #FFFFFF;
+
+  color: #ffffff;
 }
 
 .banner-img {
@@ -33,7 +33,6 @@
   height: auto;
   position: relative;
   border-color: transparent;
-  
 }
 
 .banner {
@@ -128,7 +127,41 @@
   width: auto;
   height: auto;
   object-fit: none;
-  
 }
 
+//values
 
+.values-image {
+  margin: auto;
+  width: auto;
+  height: auto;
+  object-fit: none;
+}
+
+.values-text {
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 19px;
+  letter-spacing: 0.1px;
+  padding: 2.13vh 0vw;
+  color: $white;
+}
+
+.values-value {
+  margin: auto;
+  font-size: 30px;
+  line-height: 30px;
+  align-items: center;
+  letter-spacing: 0.001em;
+  padding: 2vh 0vw;
+  color: $white;
+}
+.values-value-description {
+  font-size: 18px;
+  line-height: 19px;
+  align-items: center;
+  text-align: center;
+  letter-spacing: 0.1px;
+  color: $white;
+}

@@ -20,7 +20,6 @@ const MissionCard: FC<Props> = ({ textBox, image, title, text }) => {
             alt="text-box"
             src={textBox}
           ></Image>
-          
           <div className={styles["mission-image-location"]}>
             <Image
               alt="robot-image"
