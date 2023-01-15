@@ -13,7 +13,7 @@ interface ValuesProps {
 const ValuesCardValues: FC<ValuesProps> = ({ image, value, text }) => {
   return (
     <>
-      <Card className={styles["culture-background"]}>
+      <Card className={styles["invisible-background"]}>
         <Image alt="values-image" src={image} className={styles["values-image"]}></Image>
         <h1 className={styles["values-value"]}>{value}</h1>
         <p className={styles["values-value-description"]}>{text}</p>

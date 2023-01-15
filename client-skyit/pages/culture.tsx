@@ -1,5 +1,6 @@
 import type { NextPage } from "next";
 import Head from "next/head";
+import { Card } from "react-bootstrap";
 import Banner from "../components/imageCard/banner/Banner";
 import BannerImage from "../public/assets/culture-banner-image.png";
 import BannerShape from "../public/assets/culture-banner-shape.png";
@@ -10,6 +11,15 @@ import ValuesCard from "../components/imageCard/ValuesCard";
 import ValuesImage1 from "../public/assets/culture-values-image1.png";
 import ValuesImage2 from "../public/assets/culture-values-image2.png";
 import ValuesImage3 from "../public/assets/culture-values-image3.png";
+import MeetTheTeamCard from "../components/imageCard/MeetTheTeamCard";
+import TeamImage1 from "../public/assets/culture-team-image1.png";
+import TeamImage2 from "../public/assets/culture-team-image2.png";
+import TeamImage3 from "../public/assets/culture-team-image3.png";
+import TeamImage4 from "../public/assets/culture-team-image4.png";
+import TeamImage5 from "../public/assets/culture-team-image5.png";
+import TeamImage6 from "../public/assets/culture-team-image6.png";
+import TeamImage7 from "../public/assets/culture-team-image7.png";
+import TeamImage8 from "../public/assets/culture-team-image8.png";
 import styles from "../components/imageCard/imageCard.module.scss";
 
 const CultureBanner = {
@@ -40,6 +50,27 @@ const CultureValuesCard = {
   text3: "To revolutionize the fleet management industry by promoting innovation and providing creative solutions"
 };
 
+const CultureMeetTheTeamCard = {
+  title: "Meet The Team!",
+  //background: MeetTheTeamBackground,
+  image1: TeamImage1,
+  text1: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas.",
+  image2: TeamImage2,
+  text2: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas.",
+  image3: TeamImage3,
+  text3: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas.",
+  image4: TeamImage4,
+  text4: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas.",
+  image5: TeamImage5,
+  text5: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas.",
+  image6: TeamImage6,
+  text6: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas.",
+  image7: TeamImage7,
+  text7: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas.",
+  image8: TeamImage8,
+  text8: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas."
+}
+
 const Culture: NextPage = () => {
   return (
     <>
@@ -51,8 +82,10 @@ const Culture: NextPage = () => {
       <div className={styles["culture-background"]}>
         <Banner {...CultureBanner} />
         <MissionCard {...CultureMissionCard} />
-        <ValuesCard {...CultureValuesCard} />
-        <p>CULTURE PAGE</p>
+        <Card className={styles["culture-stars-background"]}>
+          <ValuesCard {...CultureValuesCard} />
+          <MeetTheTeamCard {...CultureMeetTheTeamCard} />
+        </Card>
       </div>
     </>
   );
