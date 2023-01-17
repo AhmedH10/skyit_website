@@ -7,6 +7,7 @@ import Image from "next/image";
 import Button from "react-bootstrap/Button";
 import StartHere from "../../../public/assets/culture-start-here-button.png";
 import Link from "next/link";
+import { relative } from "path";
 
 interface Props {
   background: any;
@@ -19,13 +20,10 @@ const Banner: FC<Props> = ({ background, shape, title, text }) => {
   return (
     <>
       <Card className={styles["banner"]}>
-        <Image
-          alt="banner-image"
-          src={background}
-          className={styles["banner-img"]}
-        ></Image>
         <div className={styles["banner-overlay"]}>
-          <Image alt="banner-shape" src={shape}></Image>
+          <div className={styles["banner-image"]}>
+            <Image alt="banner-shape" src={shape}></Image>
+          </div>
           <Card.ImgOverlay className={styles["banner-text"]}>
             <Card.Title className={styles["banner-title"]}>{title}</Card.Title>
             <Card.Text className={styles["banner-description"]}>

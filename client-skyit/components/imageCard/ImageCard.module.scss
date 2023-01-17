@@ -42,32 +42,31 @@
   color: #ffffff;
 }
 
-.banner-img {
-  min-width: 100%;
-  height: auto;
-  position: relative;
-  border-color: transparent;
-}
+//banner
 
 .banner {
   position: relative;
-  max-width: 100%;
+  min-width: 100%;
+  min-height: 75vh;
   width: auto;
   height: auto;
+  background: url(../../public/assets/culture-banner-image.png);
+  background-size: 100% 100%;
   border-color: transparent;
   border: none;
 }
 
 .banner-overlay {
-  position: absolute;
-  top: 50%;
+  padding: 20% 0 10% 0;
+  position: relative;
   left: 10%;
-  width: 35%;
+  width: 80%;
 }
 
 .banner-text {
-  top: 10%;
-  left: 10%;
+  position: relative;
+  left: 5%;
+  width: max(40%, 320px);
   font-style: normal;
   align-items: center;
   letter-spacing: 0.1px;
@@ -104,23 +103,38 @@
   outline: none;
 }
 
+.banner-image {
+  position: absolute;
+  top: 40%
+  
+}
+
 //mission
 
 .mission-body {
   position: relative;
-  width: 64%;
-  max-width: 64%;
-  height: 10%;
-  object-fit: none;
+  width: 65%;
+  max-width: 65%;
+  height: auto;
   margin: auto;
+  background: url(../../public/assets/culture-mission-textbox.png);
+  background-size: 100% 100%;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  border-color: transparent;
+}
+
+.mission-text-position {
+  position: relative;
+  width: 80%;
+  left: 5%;
+  margin: 5vh 1vw;
+  background-color: transparent;
+  border-color: transparent;
 }
 
 .mission-text {
-  position: absolute;
-  width: 70%;
-  left: 5%;
-  top: 10%;
-
   font-style: normal;
   align-items: left;
   letter-spacing: 0.1px;
@@ -130,14 +144,23 @@
   color: $white;
 }
 
-.mission-image-location {
-  position: absolute;
-  top: 55%;
-  left: 78%;
+.mission-image-position {
+  display: inline-block;
+  position: relative;
+  width: 20%;
+  height: auto;
+  background-color: transparent;
+  border-color: transparent;
 }
 
 .mission-image {
+  display: inline-block;
   position: relative;
+
+  top: 100%;
+  left: 100%;
+  transform: translate(-100%, -100%);
+
   width: auto;
   height: auto;
   object-fit: none;
