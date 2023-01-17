@@ -13,10 +13,12 @@ const Footer = () => {
           <Row>
             <Col>
               <Row className={styles["footer-section-1"]}>
-                {/* <a href="">Careers</a> */}
-                {/* <a href="">Privacy Policy</a> */}
+                {/* Check for working link */}
                 <Link href={"/careers"}>Careers</Link>
-                <Link href={"/careers"}>Privacy Policy</Link>
+                {/* Waiting for PDF asset for privacy policy */}
+                <a href="#" target="_blank">
+                  Privacy Policy
+                </a>
               </Row>
               <Row className={styles["footer-section-2"]}>
                 <p>Find us on:</p>
@@ -46,32 +48,26 @@ const Footer = () => {
               </Row>
               <Row>
                 <div className={styles["gbcs-section"]}>
-                  <a href="https://www.gbcsgroup.com/">
+                  <a href="https://www.gbcsgroup.com/" target="_blank">
                     <img
-                      src="../assets/gbcs-logo-tmp.png"
+                      src="../assets/gbcs-logo.png"
                       alt=""
                       width="57"
                       height="80"
                     />
                   </a>
-
-                  {/* <p style={{ lineHeight: 9, padding: 20 }}>
-                    A Proud Subsidiary of GBCS Group Ltd.
-                  </p> */}
                   <p>A Proud Subsidiary of GBCS Group Ltd.</p>
                 </div>
               </Row>
             </Col>
             <Col md={5} className={styles["skyit-section"]}>
               <a href="https://skyit.services/">
-                <img src="../assets/skyit-logo.png" alt="" />
+                <img src="../assets/skyit-logo-vector.png" alt="" />
               </a>
-
               <p>
-                Pioneering aviation technology<br></br> of the future
+                Pioneering aviation technology<br></br>of the future
               </p>
             </Col>
-            {/* Creating spacing for the background clip */}
             <Col sm={3}></Col>
           </Row>
         </div>
