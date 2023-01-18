@@ -25,9 +25,12 @@
   background: url(../../public/assets/culture-stars.png);
   background-position: bottom;
   background-repeat: no-repeat;
+  background-size: 100vw auto;
   width: auto;
   height: auto;
   min-width: 100%;
+
+  padding: 0;
 }
 
 //header
