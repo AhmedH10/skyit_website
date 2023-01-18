@@ -1,1 +1,224 @@
 @import "/styles/variables.scss";
+
+.culture-background {
+  background-color: #020816;
+}
+
+.culture-card {
+  position: relative;
+  max-width: 100%;
+  width: auto;
+  height: auto;
+  border-color: transparent;
+  border: none;
+  background-color: transparent;
+  padding: 4.5vh 8.28vw;
+}
+
+.invisible-background {
+  background-color: transparent;
+  border-color: transparent;
+  padding: 5vh 0 0 0;
+}
+
+.culture-stars-background {
+  background: url(../../public/assets/culture-stars.png);
+  width: auto;
+  height: auto;
+  min-width: 100%;
+  vertical-align: bottom;
+}
+
+//header
+
+.culture-header {
+  font-weight: 700;
+  font-size: 44px;
+  line-height: 50px;
+
+  align-items: center;
+  letter-spacing: 0.001em;
+
+  color: #ffffff;
+}
+
+//banner
+
+.banner {
+  position: relative;
+  min-width: 100%;
+  min-height: 75vh;
+  width: auto;
+  height: auto;
+  background: url(../../public/assets/culture-banner-image.png);
+  background-size: 100% 100%;
+  border-color: transparent;
+  border: none;
+}
+
+.banner-overlay {
+  padding: 20% 0 10% 0;
+  position: relative;
+  left: 10%;
+  width: 80%;
+}
+
+.banner-text {
+  position: relative;
+  left: 5%;
+  width: max(40%, 320px);
+  font-style: normal;
+  align-items: center;
+  letter-spacing: 0.1px;
+  color: $white;
+}
+
+.banner-title {
+  font-weight: 700;
+  font-size: 64px;
+  line-height: 76px;
+}
+
+.banner-description {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 19px;
+}
+
+.start-here-button {
+  background-color: transparent;
+  border: none;
+  padding: 0;
+}
+
+.start-here-button:hover {
+  background-color: transparent;
+  border: none;
+}
+
+.start-here-button:focus {
+  background-color: transparent;
+  border: none;
+  box-shadow: none;
+  outline: none;
+}
+
+.banner-image {
+  position: absolute;
+  top: 40%
+  
+}
+
+//mission
+
+.mission-body {
+  position: relative;
+  width: 65%;
+  max-width: 65%;
+  height: auto;
+  margin: auto;
+  background: url(../../public/assets/culture-mission-textbox.png);
+  background-size: 100% 100%;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  border-color: transparent;
+}
+
+.mission-text-position {
+  position: relative;
+  width: 80%;
+  left: 5%;
+  margin: 5vh 1vw;
+  background-color: transparent;
+  border-color: transparent;
+}
+
+.mission-text {
+  font-style: normal;
+  align-items: left;
+  letter-spacing: 0.1px;
+  line-height: 30px;
+  font-weight: 510;
+  font-size: 20px;
+  color: $white;
+}
+
+.mission-image-position {
+  display: inline-block;
+  position: relative;
+  width: 20%;
+  height: auto;
+  background-color: transparent;
+  border-color: transparent;
+}
+
+.mission-image {
+  display: inline-block;
+  position: relative;
+
+  top: 100%;
+  left: 100%;
+  transform: translate(-100%, -100%);
+
+  width: auto;
+  height: auto;
+  object-fit: none;
+}
+
+//values
+
+.values-image {
+  margin: auto;
+  width: auto;
+  height: auto;
+  object-fit: none;
+}
+
+.values-text {
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 19px;
+  letter-spacing: 0.1px;
+  padding: 2.13vh 0 0 0;
+  color: $white;
+}
+
+.values-value {
+  margin: auto;
+  font-size: 30px;
+  line-height: 30px;
+  align-items: center;
+  letter-spacing: 0.001em;
+  padding: 2vh 0vw;
+  color: $white;
+}
+.values-value-description {
+  font-size: 18px;
+  line-height: 19px;
+  align-items: center;
+  text-align: center;
+  letter-spacing: 0.1px;
+  color: $white;
+}
+
+//team
+
+.team-image {
+  margin: auto;
+  width: auto;
+  height: auto;
+  object-fit: none;
+}
+
+.team-text {
+  font-size: 18px;
+  line-height: 19px;
+  align-items: center;
+  text-align: left;
+  letter-spacing: 0.1px;
+  font-weight: 500;
+  color: $white;
+  padding: 2.13vh 5vw;
+}
