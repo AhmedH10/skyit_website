@@ -20,6 +20,7 @@ import TeamImage5 from "../public/assets/culture-team-image5.png";
 import TeamImage6 from "../public/assets/culture-team-image6.png";
 import TeamImage7 from "../public/assets/culture-team-image7.png";
 import TeamImage8 from "../public/assets/culture-team-image8.png";
+import Footer from "../components/shared/footer/Footer"
 import styles from "../components/imageCard/imageCard.module.scss";
 
 const CultureBanner = {
@@ -85,6 +86,7 @@ const Culture: NextPage = () => {
         <Card className={styles["culture-stars-background"]}>
           <ValuesCard {...CultureValuesCard} />
           <MeetTheTeamCard {...CultureMeetTheTeamCard} />
+          <Footer />
         </Card>
       </div>
     </>
