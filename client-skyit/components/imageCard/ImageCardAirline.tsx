@@ -28,10 +28,10 @@ const AirlineCard: React.FC<Props> = ({
                             <Card.Text className={styles['text']}>
                                 {text}  
                             </Card.Text>
-                            <Card.Text className={styles['button']}>
-                                {buttontext}
-                            </Card.Text>
-                                
+                            <Image 
+                                alt="image"
+                                src={ buttontext }
+                            />  
                         </Card.Body>
                     </Card>
                     <Card className={styles['right']}>

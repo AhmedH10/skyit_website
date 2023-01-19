@@ -11,6 +11,7 @@ interface Props {
     text: any;
     buttontext: any;
     image: any;
+    imageB: any;
 }
 
 const PioneerCard: React.FC<Props> = ({
@@ -20,6 +21,7 @@ const PioneerCard: React.FC<Props> = ({
     text,
     buttontext,
     image,
+    imageB,
 }) => {
     return (
         <div className={styles['pioneer-bg']}>
@@ -38,10 +40,10 @@ const PioneerCard: React.FC<Props> = ({
                             <Card.Text className={styles['text']}>
                                 {text}  
                             </Card.Text>
-                            <Card.Text className={styles['button']}>
-                                {buttontext}
-                            </Card.Text>
-                                
+                            <Image 
+                                alt="image"
+                                src={ buttontext }
+                            />   
                         </Card.Body>
                     </Card>
                     <Card className={styles['right']}>
@@ -51,6 +53,12 @@ const PioneerCard: React.FC<Props> = ({
                             src={ image }
                             />
                         </div>
+                        {/* <div className={styles['img-flight-line']}>
+                            <Image 
+                            alt="image"
+                            src={ imageB }
+                            />
+                        </div> */}
                     </Card>
                 </CardGroup>
         </div>

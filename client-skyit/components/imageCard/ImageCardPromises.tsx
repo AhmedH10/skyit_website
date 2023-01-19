@@ -1,60 +1,77 @@
-import styles from "../imageCard/ImageCard.module.scss";
-import Card from 'react-bootstrap/Card';
-import CardGroup from 'react-bootstrap/CardGroup';
+import { FC } from "react";
+import { Card } from "react-bootstrap";
+import { CardGroup } from "react-bootstrap";
+import styles from "./ImageCard.module.scss";
 import Image from "next/image";
-import Button from 'react-bootstrap/Button';
 
-interface Props {
-    titleA: any;
-    titleB: any;
-    titleC: any;
-    text: any;
-    buttontext: any;
-    image: any;
+interface ValuesProps {
+  image: any;
+  value: string;
+  text: string;
 }
 
-const PioneerCard: React.FC<Props> = ({
-    titleA,
-    titleB,
-    titleC,
-    text,
-    buttontext,
-    image,
-}) => {
-    return (
-        <div className={styles['pioneer-bg']}>
-            <CardGroup className={styles['pioneer-card']}>
-                    <Card className={styles['left']}>
-                        <Card.Body>
-                            <Card.Text className={styles['title-text']}>
-                                {titleA}  
-                            </Card.Text>
-                            <Card.Text className={styles['title-text']}>
-                                {titleB}  
-                            </Card.Text>
-                            <Card.Text className={styles['title-text']}>
-                                {titleC}  
-                            </Card.Text>
-                            <Card.Text className={styles['text']}>
-                                {text}  
-                            </Card.Text>
-                            <Button className={styles['about-us-button']}>
-                                {buttontext}
-                            </Button>
-                                
-                        </Card.Body>
-                    </Card>
-                    <Card className={styles['right']}>
-                        <div className={styles['img-pioneer']}>
-                            <Image 
-                            alt="image"
-                            src={ image }
-                            />
-                        </div>
-                    </Card>
-                </CardGroup>
-        </div>
-    );
+const ValuesCardValues: FC<ValuesProps> = ({ image, value, text }) => {
+  return (
+    <>
+      <Card className={styles["invisible-background"]}>
+        <Image alt="values-image" src={image} className={styles["promises-image"]}></Image>
+        <h1 className={styles["promises-heading"]}>{value}</h1>
+        <p className={styles["promises-description"]}>{text}</p>
+      </Card>
+    </>
+  );
 };
 
-export default PioneerCard;
+interface Props {
+  title: string;
+  image1: any;
+  value1: string;
+  text1: string;
+  image2: any;
+  value2: string;
+  text2: string;
+  image3: any;
+  value3: string;
+  text3: string;
+}
+
+const ValuesCard: FC<Props> = ({
+  title,
+  image1,
+  value1,
+  text1,
+  image2,
+  value2,
+  text2,
+  image3,
+  value3,
+  text3,
+}) => {
+  return (
+    <>
+
+        <div className={styles['promises-bg']}>
+            <CardGroup className={styles['home-cards']}>
+                    <Card className={styles['left']}>
+                        <Card.Body>
+                            <Card.Text className={styles['title-text']}>{title}</Card.Text>
+                        </Card.Body>
+                    </Card>
+                </CardGroup>
+            <CardGroup className={styles['promises-card']}>
+                    <ValuesCardValues
+                        {...{ image: image1, value: value1, text: text1 }}
+                    />
+                    <ValuesCardValues
+                        {...{ image: image2, value: value2, text: text2 }}
+                    />
+                    <ValuesCardValues
+                        {...{ image: image3, value: value3, text: text3 }}
+                    />
+            </CardGroup>
+        </div>
+    </>
+  );
+};
+
+export default ValuesCard;
