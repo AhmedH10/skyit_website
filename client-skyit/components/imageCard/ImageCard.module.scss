@@ -19,6 +19,7 @@
   background-color: transparent;
   border-color: transparent;
   padding: 5vh 0 0 0;
+  min-width: 300px;
 }
 
 .culture-stars-background {
@@ -26,8 +27,6 @@
   background-position: bottom;
   background-repeat: no-repeat;
   background-size: 100vw auto;
-  width: auto;
-  height: auto;
   min-width: 100%;
 
   padding: 0;
@@ -51,7 +50,7 @@
 .banner {
   position: relative;
   min-width: 100%;
-  min-height: 75vh;
+  min-height: 100vh;
   width: auto;
   height: auto;
   background: url(../../public/assets/culture-banner-image.png);
@@ -62,20 +61,29 @@
 }
 
 .banner-overlay {
-  padding: 20% 0 10% 0;
+  top: 40vh;
+  left: 10vw;
   position: relative;
-  left: 10%;
-  width: 80%;
+  background: url(../../public/assets/culture-banner-shape.png);
+  background-repeat: no-repeat;
+  background-size: contain;
+  width: min(70vw, 500px);
+  height: 321px;
 }
 
 .banner-text {
   position: relative;
-  left: 5%;
-  width: max(40%, 320px);
+  left: 5vw;
+  top: 15%;
   font-style: normal;
   align-items: center;
   letter-spacing: 0.1px;
   color: $white;
+}
+
+.banner-image {
+  position: absolute;
+  top: 40%;
 }
 
 .banner-title {
@@ -88,6 +96,7 @@
   font-weight: 400;
   font-size: 16px;
   line-height: 19px;
+  padding: 1vh 0;
 }
 
 .start-here-button {
@@ -108,26 +117,21 @@
   outline: none;
 }
 
-.banner-image {
-  position: absolute;
-  top: 40%;
-}
+
 
 //mission
 
 .mission-body {
   position: relative;
   width: 65%;
-  max-width: 65%;
   height: auto;
   margin: auto;
-  background: url(../../public/assets/culture-mission-textbox.png);
-  background-repeat: no-repeat;
-  background-size: 100% 100%;
   display: flex;
   flex-direction: row;
   flex-wrap: nowrap;
-  border-color: transparent;
+  background-color: #2E333E;
+  border-radius: 80px;
+  box-shadow: inset 44.6333px -44.6333px 44.6333px rgba(165, 165, 165, 0.1), inset -44.6333px 44.6333px 44.6333px rgba(255, 255, 255, 0.1);
 }
 
 .mission-text-position {
@@ -196,7 +200,7 @@
   line-height: 30px;
   align-items: center;
   letter-spacing: 0.001em;
-  padding: 2vh 0vw;
+  padding: 2vh 0;
   color: $white;
 }
 .values-value-description {
@@ -206,6 +210,7 @@
   text-align: center;
   letter-spacing: 0.1px;
   color: $white;
+  padding: 0 4vw;
 }
 
 //team

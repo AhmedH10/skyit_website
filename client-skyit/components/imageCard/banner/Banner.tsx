@@ -21,10 +21,7 @@ const Banner: FC<Props> = ({ background, shape, title, text }) => {
     <>
       <Card className={styles["banner"]}>
         <div className={styles["banner-overlay"]}>
-          <div className={styles["banner-image"]}>
-            <Image alt="banner-shape" src={shape}></Image>
-          </div>
-          <Card.ImgOverlay className={styles["banner-text"]}>
+          <div className={styles["banner-text"]}>
             <Card.Title className={styles["banner-title"]}>{title}</Card.Title>
             <Card.Text className={styles["banner-description"]}>
               {text}
@@ -34,7 +31,7 @@ const Banner: FC<Props> = ({ background, shape, title, text }) => {
                 <Image alt="start-here-button" src={StartHere}></Image>
               </Button>
             </Link>
-          </Card.ImgOverlay>
+          </div>
         </div>
       </Card>
     </>
