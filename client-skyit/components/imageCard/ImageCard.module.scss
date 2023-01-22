@@ -28,7 +28,6 @@
   background-repeat: no-repeat;
   background-size: 100vw auto;
   min-width: 100%;
-
   padding: 0;
 }
 
@@ -38,10 +37,8 @@
   font-weight: 700;
   font-size: 44px;
   line-height: 50px;
-
   align-items: center;
   letter-spacing: 0.001em;
-
   color: #ffffff;
 }
 
@@ -50,9 +47,8 @@
 .banner {
   position: relative;
   min-width: 100%;
-  min-height: 100vh;
   width: auto;
-  height: auto;
+  height: max(700px, 50vw);
   background: url(../../public/assets/culture-banner-image.png);
   background-repeat: no-repeat;
   background-size: 100% 100%;
@@ -61,7 +57,7 @@
 }
 
 .banner-overlay {
-  top: 40vh;
+  top: 20vw;
   left: 10vw;
   position: relative;
   background: url(../../public/assets/culture-banner-shape.png);
@@ -123,24 +119,12 @@
 
 .mission-body {
   position: relative;
-  width: 65%;
+  width: max(65%, 300px);
   height: auto;
   margin: auto;
-  //display: flex;
-  //flex-direction: row;
-  //flex-wrap: nowrap;
   background-color: #2E333E;
   border-radius: 80px;
   box-shadow: inset 44.6333px -44.6333px 44.6333px rgba(165, 165, 165, 0.1), inset -44.6333px 44.6333px 44.6333px rgba(255, 255, 255, 0.1);
-}
-
-.mission-text-position {
-  position: relative;
-  width: 70%;
-  left: 5%;
-  margin: 5vh 1vw;
-  background-color: transparent;
-  border-color: transparent;
 }
 
 .mission-text {
@@ -151,31 +135,15 @@
   font-weight: 510;
   font-size: 20px;
   color: $white;
-}
-
-.mission-image-position {
-  //display: inline-block;
-  position: relative;
-  margin-left: 80%;
-  height: auto;
-  width: 30%;
-  background-color: transparent;
-  border-color: transparent;
-  
+  margin: 5vh 1vw 5vh 3vw;
 }
 
 .mission-image {
-  //display: inline-block;
   position: relative;
-  bottom: 20vh;
-  margin-bottom: -20vh;
-  //top: 100%;
-  //left: 100%;
-  //transform: translate(-100%, -100%);
-
-  width: auto;
+  width: 155px;
   height: auto;
   object-fit: none;
+  margin: auto;
 }
 
 //values
