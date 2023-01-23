@@ -23,7 +23,7 @@
 }
 
 .culture-stars-background {
-  background: url(../../public/assets/culture-stars.png);
+  background: url(../../public/assets/stars.svg);
   background-position: bottom;
   background-repeat: no-repeat;
   background-size: 100vw auto;
@@ -48,7 +48,7 @@
   position: relative;
   min-width: 100%;
   width: auto;
-  height: max(700px, 50vw);
+  height: max(600px, 50vw);
   background: url(../../public/assets/culture-banner-image.png);
   background-repeat: no-repeat;
   background-size: 100% 100%;
