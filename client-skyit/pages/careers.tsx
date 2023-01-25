@@ -1,7 +1,10 @@
 import type { NextPage } from "next";
 import React, { useState } from 'react';
 import Head from "next/head";
-import CareerCard from "../components/CareerCard.tsx";
+//import CareerCard from "../components/CareerCard.tsx";
+import OnePosition from "../components/OnePosition.tsx";
+import TwoPosition from "../components/TwoPosition.tsx";
+import ThreePosition from "../components/ThreePosition.tsx";
 import styles from "../components/imageCard/ImageCard.module.scss";
 import OriPic from "../public/assets/Ori-Badran.png";
 import MoonPic from "../public/assets/moon.png";
@@ -197,9 +200,14 @@ const Careers: NextPage = () => {
 			{/*Open Positions: */}
 			<div className={styles.OpenPositions}>
 				<h3 className={styles.PositionsTitle}>Open Positions:</h3>
+				{/*
 				<CareerCard info={IT} area={"IT Positions"} />
 				<CareerCard info={Graphic} area={"Graphic Design"} />
-				<CareerCard info={Admin} area={"Administrative"} />				
+				<CareerCard info={Admin} area={"Administrative"} />	
+				*/}
+				<ThreePosition info={IT} area={"IT Positions"} />
+				<TwoPosition info={Graphic} area={"Graphic Design"} />
+				<OnePosition info={Admin} area={"Administrative"} />	
 			</div>
 		</body>
 	</>
