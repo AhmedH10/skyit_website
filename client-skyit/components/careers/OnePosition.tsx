@@ -1,5 +1,5 @@
-import RightArrowPic from "../public/assets/right-arrow.png";
-import styles from "../components/imageCard/ImageCard.module.scss";
+import RightArrowPic from "../../public/assets/right-arrow.png";
+import styles from "../imageCard/ImageCard.module.scss";
 import Image from 'next/image';
 import Link from "next/link";
 import Card from 'react-bootstrap/Card';
@@ -8,7 +8,12 @@ import React, { useState } from 'react';
 import Button from 'react-bootstrap/Button';
 import Modal from 'react-bootstrap/Modal';
 
-const OnePosition = ({info, area}) => {
+interface Props {
+	area: string,
+	info: any
+}
+
+const OnePosition: React.FC<Props> = ({info, area}) => {
 	const handleClose = () => setLgShow(false);
     const [lgShow, setLgShow] = useState(false);
 	return(

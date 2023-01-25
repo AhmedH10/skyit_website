@@ -1,5 +1,5 @@
-import RightArrowPic from "../public/assets/right-arrow.png";
-import styles from "../components/imageCard/ImageCard.module.scss";
+import RightArrowPic from "../../public/assets/right-arrow.png";
+import styles from "../imageCard/ImageCard.module.scss";
 import Image from 'next/image';
 import Link from "next/link";
 import Card from 'react-bootstrap/Card';
@@ -8,7 +8,12 @@ import React, { useState } from 'react';
 import Button from 'react-bootstrap/Button';
 import Modal from 'react-bootstrap/Modal';
 
-const ThreePosition = ({info, area}) => {
+interface Props {
+	area: string,
+	info: any
+}
+
+const ThreePosition: React.FC<Props> = ({info, area}) => {
 	const handleCloseA = () => setLgShowA(false);
 	const handleCloseB = () => setLgShowB(false);
 	const handleCloseC = () => setLgShowC(false);

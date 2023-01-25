@@ -3,7 +3,7 @@
 .CareersPage {
 	background: #020816;
 	color: #FFFFFF;
-	font-family: Verdana;
+	font-family: Arial;
 	
 	overflow-x: hidden;
 	/*
@@ -102,6 +102,10 @@
   z-index: 2;
 }
 
+.join-now-button {
+
+}
+
 .JoinContentDescript {
 	z-index: 1;
 	height: auto;
@@ -131,6 +135,14 @@
 			line-height: 19px;
 			z-index: 4;
 		}
+	}
+	
+	.blob {
+		left: -50px;
+	}
+	
+	.vector {
+		transform: scale(0.95);
 	}
 }
 
