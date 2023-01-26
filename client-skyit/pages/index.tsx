@@ -1,5 +1,6 @@
 import type { NextPage } from 'next';
 import Head from 'next/head';
+
 import PioneersCard from '../components/imageCard/ImageCardPioneer';
 import PromisesCard from '../components/imageCard/ImageCardPromises';
 import OrionCard from '../components/imageCard/ImageCardOrion';
@@ -16,6 +17,7 @@ import flightpathImg from '../public/assets/flight-path.png'
 import Promise1 from '../public/assets/img-promise1.png'
 import Promise2 from '../public/assets/img-promise2.png'
 import Promise3 from '../public/assets/img-promise3.png'
+import { url } from 'inspector';
 
 
 const CardOneProps = {
@@ -80,6 +82,7 @@ const Home: NextPage = () => {
       <OrionDuoCard {...CardThreeProps} />
       <AirlineCard {...CardFourProps} />
     </>
+    
   )
 }
 

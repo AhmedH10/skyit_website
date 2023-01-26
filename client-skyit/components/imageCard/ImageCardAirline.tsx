@@ -3,6 +3,7 @@ import Card from 'react-bootstrap/Card';
 import CardGroup from 'react-bootstrap/CardGroup';
 import Image from "next/image";
 import Button from 'react-bootstrap/Button';
+import Footer from "../shared/footer/Footer";
 
 interface Props {
     title: any;
@@ -17,7 +18,7 @@ const AirlineCard: React.FC<Props> = ({
     buttontext,
     image,
 }) => {
-    return (
+    return (    
         <div className={styles['airline-bg']}>
             <CardGroup className={styles['home-cards']}>
                     <Card className={styles['left']}>
@@ -43,6 +44,7 @@ const AirlineCard: React.FC<Props> = ({
                         </div>
                     </Card>
                 </CardGroup>
+                <Footer/>
         </div>
     );
 };
