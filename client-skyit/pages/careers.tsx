@@ -5,6 +5,7 @@ import styles from "../components/imageCard/ImageCard.module.scss";
 import JoinFamily from "../components/careers/JoinFamily.tsx";
 import WorkWithUs from "../components/careers/WorkWithUs.tsx";
 import OpenPositions from "../components/careers/OpenPositions.tsx";
+import StarsCareer from "../components/careers/StarsCareer.tsx";
 
 const Careers: NextPage = () => {
 	return (
@@ -18,6 +19,7 @@ const Careers: NextPage = () => {
 			<WorkWithUs />
 			<JoinFamily />
 			<OpenPositions />
+			<StarsCareer />
 		</body>
 	</>
 	);
