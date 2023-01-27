@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import styles from "../imageCard/ImageCard.module.scss";
+import styles from "./Careers.module.scss";
 import Image from 'next/image';
 import Stars from "../../public/assets/stars-career-page.svg";
 

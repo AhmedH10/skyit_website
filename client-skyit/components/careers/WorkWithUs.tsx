@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import JoinNowBtn from "../../public/assets/SkyIT Button_Variant.png";
-import styles from "../imageCard/ImageCard.module.scss";
+import styles from "./Careers.module.scss";
 import Image from 'next/image';
 
 

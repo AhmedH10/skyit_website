@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import OnePosition from "./OnePosition.tsx";
 import TwoPosition from "./TwoPosition.tsx";
 import ThreePosition from "./ThreePosition.tsx";
-import styles from "../imageCard/ImageCard.module.scss";
+import styles from "./Careers.module.scss";
 
 const ITProps = [
 	{

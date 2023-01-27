@@ -1,7 +1,7 @@
 import type { NextPage } from "next";
 import React, { useState } from 'react';
 import Head from "next/head";
-import styles from "../components/imageCard/ImageCard.module.scss";
+import styles from "./Careers.module.scss";
 import JoinFamily from "../components/careers/JoinFamily.tsx";
 import WorkWithUs from "../components/careers/WorkWithUs.tsx";
 import OpenPositions from "../components/careers/OpenPositions.tsx";
@@ -23,6 +23,7 @@ const Careers: NextPage = () => {
 			<OpenPositions />
 		</body>
 		<StarsCareer />
+		<Footer />
 	</>
 	);
 };

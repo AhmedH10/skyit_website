@@ -1,5 +1,5 @@
 import RightArrowPic from "../../public/assets/right-arrow.png";
-import styles from "../imageCard/ImageCard.module.scss";
+import styles from "./Careers.module.scss";
 import Image from 'next/image';
 import Link from "next/link";
 import Card from 'react-bootstrap/Card';
