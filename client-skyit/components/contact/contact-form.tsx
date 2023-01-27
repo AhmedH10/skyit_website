@@ -1,9 +1,7 @@
-import Contact from "../../pages/contact-us";
+import React from "react";
 import styles from "../contact/Contact.module.scss";
 import { Button, Col, Container, Form, Row } from "react-bootstrap";
 import { FaYoutube, FaInstagram, FaLinkedin } from "react-icons/fa";
-import React from "react";
-
 import Footer from "../shared/footer/Footer";
 
 const ContactForm = () => {

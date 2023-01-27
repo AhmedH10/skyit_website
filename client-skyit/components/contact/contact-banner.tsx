@@ -1,13 +1,13 @@
-import { Button, Col, Container, Form, Row } from "react-bootstrap";
-import Contact from "../../pages/contact-us";
-import styles from "../contact/Contact.module.scss";
-import background from "/assets/contact-banner.jpg";
 import React from "react";
+import styles from "../contact/Contact.module.scss";
+import { Button, Container } from "react-bootstrap";
+import Navigation from "../../components/shared/nav/Navigation";
 
 const ContactBanner = () => {
   return (
     <>
       <Container className={styles["contact-banner"]}>
+        <Navigation />
         <div className={styles["contact-banner-content"]}>
           <h1>It All Starts Here!</h1>
           <p>
