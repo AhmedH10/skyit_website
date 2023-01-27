@@ -4,8 +4,8 @@
 	background: #020816;
 	color: #FFFFFF;
 	font-family: Arial;
-	
 	overflow-x: hidden;
+	position: relative;
 	/*
 	* {
 	  outline: 1px solid red;
@@ -556,4 +556,11 @@
 	.contact {
 		margin: 0 5px;
 	}
+}
+
+.stars-career {
+	width: 100vw;
+	height: 1935.76px;
+	position: absolute;
+	bottom: 0;
 }
