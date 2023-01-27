@@ -1,6 +1,70 @@
 import type { NextPage } from 'next';
 import Head from 'next/head';
 
+import PioneersCard from '../components/imageCard/ImageCardPioneer';
+import PromisesCard from '../components/imageCard/ImageCardPromises';
+import OrionCard from '../components/imageCard/ImageCardOrion';
+import OrionDuoCard from '../components/imageCard/ImageCardOrionDuo';
+import AirlineCard from '../components/imageCard/ImageCardAirline';
+import airtrafficImage from '../public/assets/airtraffic.png';
+import orionImage from '../public/assets/img-orion.png'
+import orionDuoImage from '../public/assets/img-orionduo.png'
+import airlineImage from '../public/assets/img-airline.png'
+import aboutUsButton from '../public/assets/about-us-button.png'
+import visitOrionButton from '../public/assets/visit-orion-button.png'
+import learnMoreButton from '../public/assets/learn-more-button.png'
+import flightpathImg from '../public/assets/flight-path.png'
+import Promise1 from '../public/assets/img-promise1.png'
+import Promise2 from '../public/assets/img-promise2.png'
+import Promise3 from '../public/assets/img-promise3.png'
+import { url } from 'inspector';
+
+
+const CardOneProps = {
+    titleA: "Pioneering",
+    titleB: "Aviation Technology",
+    titleC: "of the Future",
+    text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu pellentesque viverra gravida.",
+    buttontext: aboutUsButton,
+    image: airtrafficImage,
+    imageB: flightpathImg,
+}
+
+const CardTwoProps = {
+  servicesTitle: "Our Services",
+  title: "Orion",
+  text: "SkyIT specializes in providing support for aviation businesses by offering Software Web Services. Our solutions help businesses maximize their asset utilization and reduce overall costs. See latest news about our current exciting project.",
+  buttontext: visitOrionButton,
+  image: orionImage,
+}
+
+const CardThreeProps = {
+  title: "Orion Duo",
+  text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu pellentesque viverra gravida.",
+  buttontext: learnMoreButton,
+  image: orionDuoImage,
+}
+
+const CardFourProps = {
+  title: "Airline Services",
+  text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu pellentesque viverra gravida.",
+  buttontext: learnMoreButton,
+  image: airlineImage,
+}
+
+const CardFiveProps = {
+  title: "Our Promises",
+  image1: Promise1,
+  value1: "Reliable",
+  text1: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas.",
+  image2: Promise2,
+  value2: "Innovation",
+  text2: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas.",
+  image3: Promise3,
+  value3: "Technology",
+  text3: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas.",
+}
+
 const Home: NextPage = () => {
   return (
     <>
@@ -12,7 +76,13 @@ const Home: NextPage = () => {
         />
         <link rel="icon" href="/favicon.ico" />
       </Head>
+      <PioneersCard {...CardOneProps} />
+      <PromisesCard {...CardFiveProps} />
+      <OrionCard {...CardTwoProps} />
+      <OrionDuoCard {...CardThreeProps} />
+      <AirlineCard {...CardFourProps} />
     </>
+    
   )
 }
 
