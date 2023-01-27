@@ -1,1 +1,140 @@
 @import "/styles/variables.scss";
+
+.pioneer-bg {
+    background: linear-gradient(180deg, #FDFEFF 4.69%, #2E5193 58.85%, #00255C 100%);
+    min-width: 100%;
+    min-height: 100%;
+}
+.img-flight-line {
+    position: absolute;
+    left: 0%;
+    right: 0%;
+    top: 58%;
+    bottom: 0%;
+    
+    height: 200%;
+    width: 200%;
+}
+
+.promises-bg {
+    background-color: #000B33;
+    min-width: 100%;
+    min-height: 100%;
+}
+
+.promises-card {
+    max-width: 100%;
+    width: auto;
+    height: auto;
+    border-color: transparent;
+    border: none;
+    background-color: transparent;
+    padding: 4.5vh 8.28vw;
+    margin-top: -10%
+  }
+  
+  .promises-heading {
+    margin: auto;
+    font-size: 30px;
+    line-height: 30px;
+    align-items: center;
+    letter-spacing: 0.001em;
+    padding: 2vh 0vw;
+    color: $white;
+  }
+  .promises-description {
+    font-size: 15px;
+    max-width: 80%;
+    margin-left: 10%;
+    text-align: center;
+    color: $white;
+  }
+  .promises-image {
+    margin: auto;
+    width: auto;
+    height: auto;
+    object-fit: none;
+  }
+
+  .invisible-background {
+    background-color: transparent;
+    border-color: transparent;
+    padding: 5vh 0 0 0;
+  }
+
+.orion-bg {
+    background-color: #281158;
+    min-width: 100%;
+    min-height: 100%;
+}
+
+.orionduo-bg {
+    background-color: #2E5193;
+    min-width: 100%;
+    min-height: 100%;
+}
+
+.airline-bg{
+  background: url(../../public/assets/stars-bg.svg);
+  min-height: 100%;
+  min-width: 100%;
+  margin-top: -1%;
+}
+
+.home-cards {
+    padding: 0% 10% 10% 10%;
+    position: relative;
+}
+
+.left {
+    border-color: transparent;
+    background-color: transparent;
+    color: $white;
+    margin-top: 8%;
+}
+
+.title-text {
+    font-size: 300%;
+    font-weight: 700;
+    margin-top: -5%;
+}
+
+.small-title {
+    font-size: 150%;
+    font-weight: 500;
+    margin-top: 15%;
+}
+
+
+.text {
+    font-size: medium;
+}
+
+.right {
+    border-color: transparent;
+    background-color: transparent;
+    align-items: center;
+}
+
+.img-pioneer {
+    margin-top: 8%;
+    margin-right: 20%;
+    height: 70%;
+    width: 70%;
+}
+
+.img-orion {
+    margin-top: 30%;
+}
+
+.img-orionduo {
+    height: 70%;
+    width: 70%;
+    margin-top: 15%;   
+}
+
+.img-airline {
+    height: 55%;
+    width: 55%;
+    margin-top: 30%;
+}
