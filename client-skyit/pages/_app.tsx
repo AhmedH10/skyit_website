@@ -8,7 +8,6 @@ import Footer from "../components/shared/footer/Footer";
 function MyApp({ Component, pageProps }: AppProps) {
   return (
     <>
-      <Navigation />
       <Component {...pageProps} />
     </>
   );

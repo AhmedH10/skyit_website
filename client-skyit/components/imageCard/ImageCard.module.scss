@@ -48,7 +48,7 @@
   position: relative;
   min-width: 100%;
   width: auto;
-  height: max(600px, 60vw);
+  height: max(650px, 60vw);
   background: url(../../public/assets/culture-banner-image.png);
   background-repeat: no-repeat;
   background-size: 100% 100%;
@@ -57,7 +57,7 @@
 }
 
 .banner-overlay {
-  top: 25vw;
+  top: 20vw;
   left: 10vw;
   position: relative;
   background: url(../../public/assets/culture-banner-shape.png);

@@ -1,7 +1,7 @@
 import type { NextPage } from "next";
 import Head from "next/head";
 import { Card } from "react-bootstrap";
-import Banner from "../components/imageCard/banner/Banner";
+import Banner from "../components/imageCard/Banner";
 import BannerImage from "../public/assets/culture-banner-image.png";
 import BannerShape from "../public/assets/culture-banner-shape.png";
 import MissionCard from "../components/imageCard/MissionCard";
