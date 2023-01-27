@@ -13,11 +13,7 @@
     "bootstrap": "^5.2.0",
     "framer-motion": "^7.2.1",
     "next": "^12.2.5",
-<<<<<<< HEAD
-    "react": "18.2.0",
-=======
     "react": "^18.2.0",
->>>>>>> 2b46d721a7cca40206ad5dc5d35b05bf8577dcc9
     "react-bootstrap": "^2.5.0",
     "react-dom": "18.2.0",
     "react-icons": "^4.7.1",
