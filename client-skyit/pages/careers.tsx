@@ -6,6 +6,8 @@ import JoinFamily from "../components/careers/JoinFamily.tsx";
 import WorkWithUs from "../components/careers/WorkWithUs.tsx";
 import OpenPositions from "../components/careers/OpenPositions.tsx";
 import StarsCareer from "../components/careers/StarsCareer.tsx";
+import Footer from "../components/shared/footer/Footer.tsx";
+
 
 const Careers: NextPage = () => {
 	return (
@@ -19,8 +21,8 @@ const Careers: NextPage = () => {
 			<WorkWithUs />
 			<JoinFamily />
 			<OpenPositions />
-			<StarsCareer />
 		</body>
+		<StarsCareer />
 	</>
 	);
 };
