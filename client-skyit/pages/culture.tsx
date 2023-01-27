@@ -5,7 +5,6 @@ import Banner from "../components/imageCard/banner/Banner";
 import BannerImage from "../public/assets/culture-banner-image.png";
 import BannerShape from "../public/assets/culture-banner-shape.png";
 import MissionCard from "../components/imageCard/MissionCard";
-import MissionTextbox from "../public/assets/culture-mission-textbox.png";
 import MissionRobotImage from "../public/assets/culture-mission-robot-image.png";
 import ValuesCard from "../components/imageCard/ValuesCard";
 import ValuesImage1 from "../public/assets/culture-values-image1.png";
@@ -31,7 +30,6 @@ const CultureBanner = {
 };
 
 const CultureMissionCard = {
-  textBox: MissionTextbox,
   image: MissionRobotImage,
   title: "Our Mission",
   text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam eu turpis molestie, dictum est a, mattis tellus. Sed dignissim, metus nec fringilla accumsan, risus sem sollicitudin lacus, ut interdum tellus elit sed risus. Maecenas eget condimentum velit, sit amet feugiat lectus. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Praesent auctor purus luctus enim egestas, ac scelerisque ante pulvinar. Donec ut rhoncus ex. Suspendisse ac rhoncus nisl, eu tempor urna. Curabitur vel bibendum lorem. Morbi convallis convallis diam sit amet lacinia. Aliquam in elementum tellus.",
@@ -53,7 +51,6 @@ const CultureValuesCard = {
 
 const CultureMeetTheTeamCard = {
   title: "Meet The Team!",
-  //background: MeetTheTeamBackground,
   image1: TeamImage1,
   text1: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas.",
   image2: TeamImage2,

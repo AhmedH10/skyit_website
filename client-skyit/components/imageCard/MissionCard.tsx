@@ -6,13 +6,12 @@ import Col from "react-bootstrap/Col";
 import Image from "next/image";
 
 interface Props {
-  textBox: any;
   image: any;
   title: string;
   text: string;
 }
 
-const MissionCard: FC<Props> = ({ textBox, image, title, text }) => {
+const MissionCard: FC<Props> = ({ image, title, text }) => {
   return (
     <>
       <Card className={styles["culture-card"]}>
