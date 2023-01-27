@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import styles from "../imageCard/ImageCard.module.scss";
+import styles from "./Careers.module.scss";
 import OriPic from "../../public/assets/Ori-Badran.png";
 import MoonPic from "../../public/assets/moon.png";
 import Image from 'next/image';
