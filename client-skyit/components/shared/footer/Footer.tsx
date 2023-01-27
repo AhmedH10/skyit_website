@@ -48,7 +48,7 @@ const Footer = () => {
               </Row>
               <Row>
                 <div className={styles["gbcs-section"]}>
-                  <a href="https://www.gbcsgroup.com/" target="_blank">
+                  <a href="https://www.gbcsgroup.com/" rel="noreferrer" target="_blank">
                     <img
                       src="../assets/gbcs-logo.png"
                       alt=""
