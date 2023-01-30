@@ -7,6 +7,7 @@ import WorkWithUs from "../components/careers/WorkWithUs.tsx";
 import OpenPositions from "../components/careers/OpenPositions.tsx";
 import StarsCareer from "../components/careers/StarsCareer.tsx";
 import Footer from "../components/shared/footer/Footer.tsx";
+import Navigation from "../components/shared/nav/Navigation";
 
 const Careers: NextPage = () => {
 	return (
@@ -17,12 +18,13 @@ const Careers: NextPage = () => {
 			<link rel="icon" href="/favicon.ico" />
 		</Head>
 		<div className={styles.CareersPage}>
+			<Navigation />
 			<WorkWithUs />
 			<JoinFamily />
 			<OpenPositions />
+			<StarsCareer />
+			<Footer />
 		</div>
-		<StarsCareer />
-		<Footer />
 	</>
 	);
 };

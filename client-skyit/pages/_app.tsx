@@ -8,7 +8,6 @@ import Navigation from "../components/shared/nav/Navigation";
 function MyApp({ Component, pageProps }: AppProps) {
   return (
     <>
-      <Navigation />
       <Component {...pageProps} />
     </>
   );
