@@ -18,7 +18,6 @@ const Careers: NextPage = () => {
 			<link rel="icon" href="/favicon.ico" />
 		</Head>
 		<div className={styles.CareersPage}>
-			<Navigation />
 			<WorkWithUs />
 			<JoinFamily />
 			<OpenPositions />
