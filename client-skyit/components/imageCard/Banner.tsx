@@ -7,7 +7,7 @@ import Image from "next/image";
 import Button from "react-bootstrap/Button";
 import StartHere from "../../public/assets/culture-start-here-button.png";
 import Link from "next/link";
-import Navigation from "../shared/nav/Navigation";
+import Navigation from "../shared/nav/Navigation_v2";
 import { relative } from "path";
 
 interface Props {
