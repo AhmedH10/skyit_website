@@ -1,9 +1,13 @@
 @import "/styles/variables.scss";
 
 .pioneer-bg {
-    background: linear-gradient(180deg, #FDFEFF 4.69%, #2E5193 58.85%, #00255C 100%);
+    //background: linear-gradient(180deg, #FDFEFF 4.69%, #2E5193 58.85%, #00255C 100%);
+    background: linear-gradient(180deg, #FDFEFF 0.69%, #2E5193 45%, #00255C 95%);
     min-width: 100%;
     min-height: 100%;
+    margin-top: -5%;
+    padding-top: 8%;
+
 }
 .img-flight-line {
     position: absolute;
@@ -30,7 +34,9 @@
     border: none;
     background-color: transparent;
     padding: 4.5vh 8.28vw;
-    margin-top: -10%
+    margin-top: -10%;
+    padding-bottom: 8%;
+    
   }
   
   .promises-heading {
@@ -69,7 +75,7 @@
 }
 
 .orionduo-bg {
-    background-color: #2E5193;
+    background-color: #022C5A;
     min-width: 100%;
     min-height: 100%;
 }
@@ -79,6 +85,8 @@
   min-height: 100%;
   min-width: 100%;
   margin-top: -1%;
+  //padding-bottom: 30%;
+  position: absolute;
 }
 
 .home-cards {
@@ -119,8 +127,8 @@
 .img-pioneer {
     margin-top: 8%;
     margin-right: 20%;
-    height: 70%;
-    width: 70%;
+    height: 80%;
+    width: 80%;
 }
 
 .img-orion {
@@ -134,7 +142,32 @@
 }
 
 .img-airline {
-    height: 55%;
-    width: 55%;
+    height: 70%;
+    width: 70%;
     margin-top: 30%;
+}
+
+
+@media screen and (max-width:600px) {
+    .pioneer-bg {
+        //background: linear-gradient(180deg, #FDFEFF 4.69%, #2E5193 58.85%, #00255C 100%);
+        background: linear-gradient(180deg, #FDFEFF 0.69%, #2E5193 45%, #00255C 95%);
+        min-width: 100%;
+        min-height: 100%;
+        margin-top: -5%;
+        padding-top: 8%;
+    
+    }
+    .home-cards{
+        padding: 10%;
+    }
+    
+    .img-airline{
+        height: 75%;
+        width: 75%;
+        margin-top: 20%;
+        margin-right: 10%;
+    }
+
+    
 }

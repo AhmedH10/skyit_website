@@ -8,9 +8,8 @@ import Navigation_v2 from '../components/shared/nav/Navigation_v2';
 function MyApp({ Component, pageProps }: AppProps) {
   return (
     <>
-      {/* <Navigation />   */}
-      <Navigation_v2 />
-      <Component {...pageProps} />;
+      <Navigation />
+      <Component {...pageProps} />
     </>
   );
 }
