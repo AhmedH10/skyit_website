@@ -5,7 +5,7 @@ import Card from "react-bootstrap/Card";
 import styles from "./ImageCard.module.scss";
 import Image from "next/image";
 import Button from "react-bootstrap/Button";
-import StartButton from "../../public/assets/learn-more-button.png";
+import StartButton from "../../public/assets/start_here.png";
 import Link from "next/link";
 import Navigation from "../shared/nav/Navigation";
 import { relative } from "path";

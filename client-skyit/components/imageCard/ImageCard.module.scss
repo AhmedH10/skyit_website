@@ -139,8 +139,8 @@
     margin-top: 30%;
 }
 //Services
-.culture-background {
-    background-color: #020816;
+.services-background {
+    background-color: $dark;
   }
   
   .culture-card {
@@ -226,7 +226,7 @@
     font-size: 30px;
   }
   
-  .bannerSevices-desc {
+  .bannerSevices-description {
    width:70%;
     font-weight: 400;
     font-size: max(.83vw, 14px);
@@ -250,7 +250,34 @@
     box-shadow: none;
     outline: none;
   }
+  // counsulting
+  .counsult-bg {
+    background-color:$dark;
+    min-width: 100%;
+    min-height: 100%;
+}
+.counsulting-cards {
+    padding-left:10%;
+    padding-right:10%;
+    position: relative;
+}
+.left-consult {
+    border-color: transparent;
+    background-color: transparent;
+    color: $white;
+    padding-top:8%;
   
+}
+.right-consult {
+    border-color: transparent;
+    background-color: transparent;
+    align-items: center;
+
+}
+.img-orion {
+    margin-top: 0px;
+}
+
   
   
   
