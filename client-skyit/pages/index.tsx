@@ -17,7 +17,6 @@ import flightpathImg from '../public/assets/flight-path.png'
 import Promise1 from '../public/assets/img-promise1.png'
 import Promise2 from '../public/assets/img-promise2.png'
 import Promise3 from '../public/assets/img-promise3.png'
-import { url } from 'inspector';
 
 
 const CardOneProps = {
