@@ -369,6 +369,30 @@
         margin-right: 10%;
     }
 
+    .promises-heading {
+        margin: auto;
+        font-size: 40px;
+        line-height: 30px;
+        align-items: center;
+        letter-spacing: 0.001em;
+        padding: 2vh 0vw;
+        color: $white;
+      }
+      .promises-description {
+        font-size: 25px;
+        max-width: 80%;
+        margin-left: 10%;
+        text-align: center;
+        color: $white;
+      }
+      .text {
+        font-size: larger;
+    }
+    .small-title {
+        font-size: 170%;
+        font-weight: 500;
+        margin-top: 15%;
+    }
     
 }
 
