@@ -1,5 +1,6 @@
 import type { NextPage } from "next";
 import Head from "next/head";
+import { Card } from "react-bootstrap";
 import styles from "../components/imageCard/imageCard.module.scss";
 import CounsultingCard from "../components/imageCard/ImageCardCounsulting";
 import BannerServices from "../components/imageCard/BannerServices";
@@ -8,6 +9,13 @@ import CardImage from "../public/assets/consulting_services.png";
 import learnMoreButton from '../public/assets/learn-more-button.png'
 import counsultingImage from '../public/assets/triangle.png';
 import Footer from "../components/shared/footer/Footer";
+import Work1 from '../public/assets/WESTJET.png'
+import Work2 from '../public/assets/SCHLUMB.png'
+import Work3 from '../public/assets/ATCO.png'
+import Work4 from '../public/assets/FEDNAV.png'
+import Work5 from '../public/assets/FMT.png'
+import WorkedCard from '../components/imageCard/ImageCardWorked';
+
 const ServicesBanner = {
     backgroundImage:BackgroundImage,
     cardImage:CardImage,
@@ -21,6 +29,16 @@ const ServicesBanner = {
     buttontext: learnMoreButton,
     image: counsultingImage,
   }
+  const CardThreeProps = {
+    title: "Who We Worked With",
+    image1: Work1,
+    image2: Work2,
+    image3: Work3,
+    image4:Work4,
+    image5:Work5
+    
+  }
+  
   
 const Services: NextPage = () => {
 return (
@@ -33,12 +51,15 @@ return (
 
     <div className={styles["services-background"]}>
     <BannerServices {...ServicesBanner} />
-      
+    <CounsultingCard {...CardTwoProps} />
+    <CounsultingCard {...CardTwoProps} />
+    <CounsultingCard {...CardTwoProps} />
+    <Card className={styles["servicesStars"]}>
+    <WorkedCard {...CardThreeProps} />
+    <Footer/>
+    </Card>
     </div>
-    <CounsultingCard {...CardTwoProps} />
-    <CounsultingCard {...CardTwoProps} />
-    <CounsultingCard {...CardTwoProps} />
-    <Footer />
+
 </>
 );
 };

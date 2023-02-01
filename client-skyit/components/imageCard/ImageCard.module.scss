@@ -274,10 +274,50 @@
     align-items: center;
 
 }
-.img-orion {
+.img-consult {
     margin-top: 0px;
 }
-
+.servicesStars{
+    background: url(../../public/assets/stars.svg);
+    background-position: bottom;
+    background-repeat: no-repeat;
+    background-size: max(100vw, 1920px) auto;
+    min-width: 100%;
+    padding: 0;
+    background-color: $dark;
+  }
+// Worked
+.work-card {
+    position: relative;
+    max-width: 100%;
+    width: auto;
+    height: auto;
+    border-color: transparent;
+    border: none;
+    background-color: transparent;
+    padding: 4.5vh 8.28vw;
+  }
+  
+  .workbackground {
+    background-color: transparent;
+    border-color: transparent;
+    padding: 5vh 0 0 0;
+  }
+  
+  .work-header {
+    font-weight: 700;
+    font-size: 44px;
+    line-height: 50px;
+    align-items: center;
+    letter-spacing: 0.001em;
+    color: #ffffff;
+  }
+  .workImage {
+    margin: auto;
+    width: auto;
+    height: auto;
+    object-fit: none;
+  }
   
   
   
