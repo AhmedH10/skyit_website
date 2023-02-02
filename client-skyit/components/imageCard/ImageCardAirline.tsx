@@ -44,8 +44,11 @@ const AirlineCard: React.FC<Props> = ({
                         </div>
                     </Card>
                 </CardGroup>
-                <Footer/>
+                {/* <Footer/> */}
+                <div className={styles['home-footer']}><Footer/></div>
         </div>
+        
+        
     );
 };
 
