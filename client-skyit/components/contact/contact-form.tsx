@@ -58,7 +58,6 @@ const ContactForm = () => {
               </Form>
             </Col>
             <Col className={styles["contact-info"]}>
-              {/* <div className={styles["contact-testing2"]}> */}
               <Row>
                 <h3>Address:</h3>
                 <p>
@@ -108,7 +107,6 @@ const ContactForm = () => {
             </Col>
           </Row>
         </Container>
-
         <Footer />
       </div>
     </>
