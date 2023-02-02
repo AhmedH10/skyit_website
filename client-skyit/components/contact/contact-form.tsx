@@ -12,7 +12,11 @@ const ContactForm = () => {
           <h2>Get in touch with us!</h2>
           <Row>
             <Col lg="9">
-              <Form>
+              <Form
+                action="mailto:htran@skyit.services?subject=Contact Us"
+                method="post"
+                encType="text/plain"
+              >
                 <Col md={11}>
                   <Form.Group className="mb-3">
                     <Form.Label>Your Name</Form.Label>
@@ -20,6 +24,7 @@ const ContactForm = () => {
                       name="name"
                       type="text"
                       placeholder="Enter Name"
+                      required
                     />
                   </Form.Group>
                 </Col>
@@ -30,6 +35,7 @@ const ContactForm = () => {
                       name="mail"
                       type="email"
                       placeholder="Enter e-mail address"
+                      required
                     />
                   </Form.Group>
                 </Col>
@@ -72,11 +78,11 @@ const ContactForm = () => {
               </Row>
               <Row>
                 <h3>Email:</h3>
-                <p>admin@gbcsgroup.com</p>
+                <p>admin@skyit.services</p>
               </Row>
               <Row>
                 <h3>Phone:</h3>
-                <p>000-000-0000</p>
+                <p>+1 (415) 941-6001</p>
               </Row>
               <Row>
                 <h3>Find us on:</h3>
