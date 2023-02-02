@@ -3,6 +3,7 @@ import Card from 'react-bootstrap/Card';
 import CardGroup from 'react-bootstrap/CardGroup';
 import Image from "next/image";
 import Button from 'react-bootstrap/Button';
+import Navigation from "../shared/nav/Navigation_v2";
 
 interface Props {
     titleA: any;
@@ -25,6 +26,7 @@ const PioneerCard: React.FC<Props> = ({
 }) => {
     return (
         <div className={styles['pioneer-bg']}>
+            <Navigation/>
             <CardGroup className={styles['home-cards']}>
                     <Card className={styles['left']}>
                         <Card.Body>
