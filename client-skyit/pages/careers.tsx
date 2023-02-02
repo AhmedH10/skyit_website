@@ -8,6 +8,7 @@ import OpenPositions from "../components/careers/OpenPositions.tsx";
 import StarsCareer from "../components/careers/StarsCareer.tsx";
 import Footer from "../components/shared/footer/Footer.tsx";
 import Navigation from "../components/shared/nav/Navigation";
+import Navigation_v2 from '../components/shared/nav/Navigation_v2';
 
 const Careers: NextPage = () => {
 	return (
@@ -18,6 +19,9 @@ const Careers: NextPage = () => {
 			<link rel="icon" href="/favicon.ico" />
 		</Head>
 		<div className={styles.CareersPage}>
+			<div className={styles['pos-absolute']}>
+				<Navigation_v2 />
+			</div>
 			<WorkWithUs />
 			<JoinFamily />
 			<OpenPositions />

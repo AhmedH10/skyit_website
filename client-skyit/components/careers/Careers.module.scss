@@ -13,6 +13,11 @@
 	*/
 }
 
+.pos-absolute {
+	position: absolute;
+	width: 100%;
+}
+
 .JoinFamily {
 	/* Window Frame 14" */
 	height: 982px;
@@ -63,45 +68,6 @@
 	z-index: 1;
 }
 
-.ClippedButton {
-	/* SkyIT Button_Variant */
-
-	width: 176px;
-	height: 38px;
-	color: #000000;
-	border-radius: 7px;
-	position: relative;
-	overflow: hidden;
-	padding: 20px;
-	text-align: center;
-	background: rgba(255, 255, 255, 0.0);
-	z-index: 3;
-
-
-	/* Inside auto layout */
-	flex: none;
-	order: 2;
-	flex-grow: 0;
-	
-	p {
-		position: relative;
-		z-index: 4;
-		right: 30px;
-		bottom: 10px;
-	}
-}
-
-.ClippedButton:after {
-  content: '';
-  position: absolute;
-  width: 1100%; height: 1100%;
-  top: 22px; right: -495%;
-  background: rgba(255,255,255,1);
-  transform-origin: 54% 0;
-  transform: rotate(25deg);
-  z-index: 2;
-}
-
 .join-now-button {
 
 }
@@ -123,18 +89,6 @@
 	.JoinContentDescript {
 		width: 350px;
 		height: auto;
-	}
-	
-	.ClippedButton {
-		p {
-			right: 140px;
-			bottom: 10px;
-			font-style: normal;
-			font-weight: 400;
-			font-size: 16px;
-			line-height: 19px;
-			z-index: 4;
-		}
 	}
 	
 	.blob {
@@ -182,6 +136,9 @@
 .OpenPositions {
 	padding-left: 30px;
 	padding-bottom: 250px;
+	z-index: 2;
+	position: relative;
+	background: transparent;
 }
 
 .WorkWithUs {
@@ -214,6 +171,7 @@
 .OriImage {
 	grid-area: "Ori";
 	position: relative;
+	/*transform: rotate(-10.48deg);*/
 }
 
 .WorkWithEle {
@@ -245,35 +203,54 @@
 	.WorkWithUs {
 		display: block;
 		margin-bottom: 250px;
-		width: 95vw;
+		width: 100%;
+		padding: 5px;
 	}
 	
 	.WhyWork {
-		width: 50vw;
+		width: 60vw;
+		display: block;
+		margin: 0 auto;
+		
+		h3 {
+			position: relative;
+			margin: 0 auto;
+			z-index: 6;
+		}
+		
+		p {
+			position: relative;
+			z-index: 6;
+		}
 	}
 	
 	.MoonStyle {
 		height: 388.38px;
 	    width: 500px;
+		left: 2%;
+		transform: translate(-2%, 0);
 	}
 	
 	.WorkWithEle {
-		margin: 150px auto;
+		margin: 0 auto;
 		position: static;
 		height: auto;
-		width: 80vw;
+		width: 100%;
 		
+		/*
 		p {
-			width: 300px;
+			width: 500px;
 			height: auto;
 		}
+		*/
 	}
 	
 	.OriImage {
 		margin: 0 auto;
-		top: 150px;
 		display: block;
 		max-width: 100%;
+		position: static;
+		text-align: center;
 	}	
 }
 
@@ -284,6 +261,7 @@
 		padding: 0;
 		left: 0;
 		right: 0;
+		margin-bottom: 0px;
 	}
 	
 	.WorkWithUs {
@@ -312,7 +290,6 @@
 		margin-left: auto;
 		margin-right: auto;
 		position: static;
-		
 		p {
 			width: 100%;
 			height: auto;
@@ -321,10 +298,11 @@
 	
 	.MoonStyle {
 		right: 0px;
+		padding: 0px;
 		margin: 0 auto;
 		height: auto;
 		width: 100%;
-		position: static;
+		top: -20px;
 	}
 }
 
@@ -486,7 +464,8 @@
 }
 
 .btn-about{
-    background: linear-gradient(149.27deg, #DEBF1A 7.29%, #F2E28A 42.76%, #CDB016 67.39%, #EDDA75 94.05%);
+    /*background: linear-gradient(149.27deg, #DEBF1A 7.29%, #F2E28A 42.76%, #CDB016 67.39%, #EDDA75 94.05%);*/
+	background: linear-gradient(149.27deg, #B1B1B1 7.29%, #E5E5E5 42.76%, #B1B1B1 67.39%, #E5E5E5 94.05%);
     border-radius: 1px;
     color: $black;
     font-style: normal;
@@ -507,7 +486,8 @@
 }
 
 .job-modal {
-    background-color: $darkBackground;
+    /*background-color: $darkBackground;*/
+	background: #020816;
     color: $white;
     min-width: 100%;
 }
@@ -559,8 +539,10 @@
 }
 
 .stars-career {
-	width: 100vw;
+	width: 100%;
+	min-width: 950px;
 	height: 1935.76px;
 	position: absolute;
 	bottom: 0;
+	z-index: 1;
 }

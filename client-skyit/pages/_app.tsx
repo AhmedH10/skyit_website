@@ -9,8 +9,8 @@ function MyApp({ Component, pageProps }: AppProps) {
   return (
     <>
       {/* <Navigation />   */}
-      <Navigation_v2 />
-      <Component {...pageProps} />;
+	  {/* <Navigation_v2 /> */}
+      <Component {...pageProps} />
     </>
   );
 }
