@@ -1,1 +1,83 @@
 @import "/styles/variables.scss";
+button.navbar-toggler{
+    border-radius: 1px;
+    border-color: transparent;
+    text-align: center;
+    padding: 0%;
+    width: 55px;
+    height: 60px; 
+    background-image: url("../../../public/assets/SKYITMenu Button_Base.png");
+    background-position: center;   
+    background-repeat: no-repeat;
+    float: right;
+    margin-top: 1%;   
+}
+
+.nav{
+    padding: 0%;
+    background-color: transparent;
+    z-index: 1;
+}
+
+.top-nav{
+    background-color: transparent;
+    padding: 2% 8% 2% 7% !important;
+}
+
+.navbar-nav {
+    margin-top: 15%;
+    justify-content: end;
+    flex-grow: 1;
+    min-width: 100%;
+    position: absolute;
+}
+
+.nav-link {
+    font-size: 1.5rem;
+    text-align: center;
+    margin-right: 10%;
+    font-weight: 700;
+    letter-spacing: 0.001em;
+    line-height: 200%;
+    color: $white;
+    display: block;
+    min-width: 100%;
+}
+
+.menu{
+    // background: linear-gradient(180deg, #494949 0%, #000000 100%);   
+    border-left: 250px solid transparent !important;
+    border-bottom: 100vh solid #000B33 !important;
+    // background-position: center;
+    min-width: 40% !important;
+    
+}
+
+.skyIT-brand {
+    max-width: 187px;
+    max-height: auto;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.btn-close{
+    background-image: url("../../../public/assets/Close_Button.png");
+    width: 55px;
+    height: 50px;
+    position: absolute;
+    right: 10px;
+    top: 10px;
+}
+
+@media screen and (max-width: 879px) {
+    .gbcs-brand{
+        max-width: 50px;
+    }
+}
+
+
+.btn-style {
+    margin-top: -80px;
+    margin-left: 110px;
+    display: block; 
+}
