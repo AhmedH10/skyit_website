@@ -148,6 +148,188 @@
     margin-top: 30%;
 }
 
+//Services
+.services-background {
+    background-color: $dark;
+  }
+  
+  .culture-card {
+    position: relative;
+    max-width: 100%;
+    width: auto;
+    height: auto;
+    border-color: transparent;
+    border: none;
+    background-color: transparent;
+    padding: 4.5vh 8.28vw;
+  }
+  
+  .invisible-background {
+    background-color: transparent;
+    border-color: transparent;
+    padding: 5vh 0 0 0;
+    //min-width: 300px;
+  }
+  
+  .culture-stars-background {
+    background: url(../../public/assets/stars.svg);
+    background-position: bottom;
+    background-repeat: no-repeat;
+    background-size: max(100vw, 1920px) auto;
+    min-width: 100%;
+    padding: 0;
+  }
+  
+  //header
+  
+  .culture-header {
+    font-weight: 700;
+    font-size: 44px;
+    line-height: 50px;
+    align-items: center;
+    letter-spacing: 0.001em;
+    color: #ffffff;
+  }
+  
+  //banner
+  
+  .bannerServices {
+    position: relative;
+    min-width: 100%;
+    width: auto;
+    height: max(650px, 60vw);
+    background: url(../../public/assets/sust-counter.jpg);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    border-color: transparent;
+    border: none;
+  }
+  
+  .overlayServices {
+    top: 18vw;
+    left: 12vw;
+    position: relative;
+    background: url(../../public/assets/consulting_services.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    width: 584px;
+    height: 488px;
+  }
+  
+  .bannerServices-text {
+    position: relative;
+    left: 5vw;
+    top: 15%;
+    font-style: normal;
+    align-items: center;
+    letter-spacing: 0.1px;
+    color: $white;
+  }
+  
+  .banner-image {
+    position: absolute;
+    top: 40%;
+  }
+  
+  .bannerServices-title {
+    font-weight: 800;
+    font-size: 30px;
+  }
+  
+  .bannerSevices-description {
+   width:70%;
+    font-weight: 400;
+    font-size: max(.83vw, 14px);
+    padding: 1vh 0;
+  }
+  
+  .start-button {
+    background-color: transparent;
+    border: none;
+    padding: 0;
+  }
+  
+  .start-button:hover {
+    background-color: transparent;
+    border: none;
+  }
+  
+  .start-button:focus {
+    background-color: transparent;
+    border: none;
+    box-shadow: none;
+    outline: none;
+  }
+  // counsulting
+  .counsult-bg {
+    background-color: #020816;
+    min-width: 100%;
+    min-height: 100%;
+}
+.counsulting-cards {
+    padding-left:10%;
+    padding-right:10%;
+    position: relative;
+    max-height:500px;
+}
+.left-consult {
+    border-color: transparent;
+    background-color: transparent;
+    color: $white;
+    padding-top:8%;
+  
+}
+.right-consult {
+    border-color: transparent;
+    background-color: transparent;
+    align-items: center;
+
+}
+.img-consult {
+    margin-top: 0px;
+}
+.servicesStars{
+    background: url(../../public/assets/stars.svg);
+    background-position: bottom;
+    background-repeat: no-repeat;
+    //background-size: max(100vw, 1920px) auto;
+    min-width: 100%;
+    padding: 0;
+    background-color: #020816;
+  }
+// Worked
+.work-card {
+    position: relative;
+    max-width: 100%;
+    width: auto;
+    height: auto;
+    border-color: transparent;
+    border: none;
+    background-color: transparent;
+    padding: 4.5vh 8.28vw;
+  }
+  
+  .workbackground {
+    background-color: transparent;
+    border-color: transparent;
+    padding: 5vh 0 0 0;
+  }
+  
+  .work-header {
+    font-weight: 700;
+    font-size: 44px;
+    line-height: 50px;
+    align-items: center;
+    letter-spacing: 0.001em;
+    color: #ffffff;
+  }
+  .workImage {
+    margin: auto;
+    width: auto;
+    height: auto;
+    object-fit: none;
+  }
+  
 
 .culture-background {
   background-color: #020816;
