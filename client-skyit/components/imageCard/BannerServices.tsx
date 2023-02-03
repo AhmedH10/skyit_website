@@ -7,7 +7,7 @@ import Image from "next/image";
 import Button from "react-bootstrap/Button";
 import StartButton from "../../public/assets/start_here.png";
 import Link from "next/link";
-import Navigation from "../shared/nav/Navigation";
+import Navigation from "../shared/nav/Navigation_v2";
 import { relative } from "path";
 
 interface Props {
@@ -26,6 +26,7 @@ const BannerServices: FC<Props> = ({
   return (
     <>
       <Card className={styles["bannerServices"]}>
+        <Navigation/>
         <div className={styles["overlayServices"]}>
           <div className={styles["bannerServices-text"]}>
             <Card.Title className={styles["bannerServices-title"]}>{title}</Card.Title>
