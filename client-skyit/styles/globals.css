@@ -15,6 +15,25 @@ a {
   box-sizing: border-box;
 }
 
+.home-container{
+  background-repeat: no-repeat;
+  background-image: url(../public/assets/Dotted-line.png);
+  min-height: 100vh;
+  max-width: 100%;
+}
+
+.dotted-line-container{
+  width: 100%;
+  height: auto;
+  overflow-x: hidden;
+  position: relative;
+}
+
+.dotted-line{
+  position: absolute;
+  top: 65vh;
+}
+
 /* @media (prefers-color-scheme: dark) {
   html {
     color-scheme: dark;

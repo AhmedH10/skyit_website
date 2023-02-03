@@ -13,7 +13,6 @@ import airlineImage from '../public/assets/img-airline.png'
 import aboutUsButton from '../public/assets/about-us-button.png'
 import visitOrionButton from '../public/assets/visit-orion-button.png'
 import learnMoreButton from '../public/assets/learn-more-button.png'
-import flightpathImg from '../public/assets/flight-path.png'
 import Promise1 from '../public/assets/img-promise1.png'
 import Promise2 from '../public/assets/img-promise2.png'
 import Promise3 from '../public/assets/img-promise3.png'
@@ -26,7 +25,6 @@ const CardOneProps = {
     text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu pellentesque viverra gravida.",
     buttontext: aboutUsButton,
     image: airtrafficImage,
-    imageB: flightpathImg,
 }
 
 const CardTwoProps = {
@@ -75,11 +73,17 @@ const Home: NextPage = () => {
         />
         <link rel="icon" href="/favicon.ico" />
       </Head>
-      <PioneersCard {...CardOneProps} />
-      <PromisesCard {...CardFiveProps} />
-      <OrionCard {...CardTwoProps} />
-      <OrionDuoCard {...CardThreeProps} />
-      <AirlineCard {...CardFourProps} />
+      <div className='home-container'>
+        <div className='dotted-line-container'>
+          <img src='assets/Dotted-line.png' alt='dotted-line' className='dotted-line'/>
+        
+          <PioneersCard {...CardOneProps} />
+          <PromisesCard {...CardFiveProps} />
+          <OrionCard {...CardTwoProps} />
+          <OrionDuoCard {...CardThreeProps} />
+          <AirlineCard {...CardFourProps} />
+        </div>
+      </div>
     </>
     
   )
