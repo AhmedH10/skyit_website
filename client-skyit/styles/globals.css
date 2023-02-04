@@ -16,8 +16,6 @@ a {
 }
 
 .home-container{
-  background-repeat: no-repeat;
-  background-image: url(../public/assets/Dotted-line.png);
   min-height: 100vh;
   max-width: 100%;
 }
@@ -25,7 +23,8 @@ a {
 .dotted-line-container{
   width: 100%;
   height: auto;
-  overflow-x: hidden;
+  overflow-x: hidden; 
+  /* overflow: hidden; */
   position: relative;
 }
 
