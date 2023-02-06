@@ -9,7 +9,7 @@ import Button from "react-bootstrap/Button";
 
 
 
-import StartHere from "../../public/assets/culture-start-here-button.png";
+import StartHere from "../../public/assets/start-here-blue-button.png";
 import Link from "next/link";
 import Navigation from "../shared/nav/Navigation_v2";
 
