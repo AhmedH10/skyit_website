@@ -3,7 +3,7 @@ import Head from "next/head";
 import { Card } from "react-bootstrap";
 import styles from "../components/imageCard/imageCard.module.scss";
 import CounsultingCard from "../components/imageCard/ImageCardCounsulting";
-import BannerServices from "../components/imageCard/BannerServices";
+import Banner from "../components/shared/banner/Banner";
 import BackgroundImage from "../public/assets/sust-counter.jpg";
 import CardImage from "../public/assets/consulting_services.png";
 import learnMoreButton from '../public/assets/learn-more-button.png'
@@ -17,8 +17,8 @@ import Work5 from '../public/assets/FMT.png'
 import WorkedCard from '../components/imageCard/ImageCardWorked';
 
 const ServicesBanner = {
-    backgroundImage:BackgroundImage,
-    cardImage:CardImage,
+    background:BackgroundImage,
+    shape:CardImage,
     title: "Airline and Aerospace Services",
     text: "Here at the Global Business Consulting Services Group, we offer .... Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean nulla donec in mauris maecenas at. Faucibus mattis orci, senectus dictum."
 
@@ -50,7 +50,7 @@ return (
     </Head>
 
     <div className={styles["services-background"]}>
-    <BannerServices {...ServicesBanner} />
+    <Banner {...ServicesBanner} />
     <CounsultingCard {...CardTwoProps} />
     <CounsultingCard {...CardTwoProps} />
     <CounsultingCard {...CardTwoProps} />

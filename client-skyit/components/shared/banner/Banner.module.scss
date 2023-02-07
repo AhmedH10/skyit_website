@@ -1,5 +1,9 @@
 @import "/styles/variables.scss";
 
+.nav {
+  z-index: 1;
+}
+
 .banner {
   position: relative;
   border: none;
@@ -14,7 +18,7 @@
   position: absolute;
   top: 500px;
   left: 10vw;
-  width: 700px;
+  width: 800px;
   min-width: 375px;
 }
 
@@ -54,7 +58,7 @@
   outline: none;
 }
 
-@media screen and (max-width: 800px) {
+@media screen and (max-width: 900px) {
   .banner {
     .background-wrapper {
       min-height: 600px;
@@ -63,7 +67,7 @@
 
   .banner-overlay {
     position: absolute;
-    top: 20vw;
+    top: 200px;
     left: 10vw;
     width: 90vw;
     min-width: 375px;

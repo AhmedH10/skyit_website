@@ -6,6 +6,7 @@ import styles from "./Banner.module.scss";
 import Image from "next/image";
 import Button from "react-bootstrap/Button";
 import StartHere from "../../../public/assets/culture-start-here-button.png";
+import Navigation from "../nav/Navigation_v2"
 
 interface Props {
   background: any;
@@ -18,6 +19,9 @@ const Banner: FC<Props> = ({ background, shape, title, text }) => {
   return (
     <>
       <Card className={styles["banner"]}>
+      <div className={styles["nav"]}>
+      <Navigation />
+      </div>
         <div className={styles["background-wrapper"]}>
           <Image alt="banner-background" src={background} layout="fill"></Image>
         </div>
