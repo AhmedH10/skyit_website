@@ -6,11 +6,12 @@
 	font-family: Arial;
 	overflow-x: hidden;
 	position: relative;
-	/*
+    /*
 	* {
 	  outline: 1px solid red;
 	}
 	*/
+
 }
 
 .pos-absolute {
@@ -23,6 +24,9 @@
 	height: 982px;
 	color: white;
 	background: url("../../public/assets/Window Frame 14_.png") #000000;
+	background-repeat: no-repeat;
+	background-clip: border-box;
+	background-size: cover;
 }
 
 .blob {
@@ -505,6 +509,23 @@
     .posit-left {
         max-width: 40%;
     }
+	
+	.contact {
+		max-width: 100%;
+		height: auto;
+		margin: 0% 5px 0% 5px;		
+	}
+		
+	.form {
+		min-width: 100%;
+		padding-left: 0;
+	}
+	
+	.data {
+		min-width: 100%;
+		padding-left: 15px;
+		padding-top: 0;
+	}
 
 
 }
@@ -539,10 +560,10 @@
 }
 
 .stars-career {
-	width: 100%;
+	width: 100vw;
 	min-width: 950px;
 	height: 1935.76px;
 	position: absolute;
-	bottom: 0;
-	z-index: 1;
+	bottom: 0;	
+	z-index: 0;
 }

@@ -109,8 +109,8 @@ const TwoPosition: React.FC<Props> = ({info, area}) => {
 				</Modal.Body>
 				<Modal.Footer>
 					<div className={styles['b-center']}>
-						<p>Send your resume to hr@gbcsgroup.com</p>
-						<Button variant="" href="mailto:hr@gbcsgroup.com?subject=Job Application" className={styles['btn-about']}>Apply Now</Button>
+						<p>Send your resume to admin@skyit.services</p>
+						<Button variant="" href="mailto:admin@skyit.services?subject=Job Application" className={styles['btn-about']}>Apply Now</Button>
 					</div>
 				</Modal.Footer>
 			</Modal>
@@ -162,8 +162,8 @@ const TwoPosition: React.FC<Props> = ({info, area}) => {
 				</Modal.Body>
 				<Modal.Footer>
 					<div className={styles['b-center']}>
-						<p>Send your resume to hr@gbcsgroup.com</p>
-						<Button variant="" href="mailto:hr@gbcsgroup.com?subject=Job Application" className={styles['btn-about']}>Apply Now</Button>
+						<p>Send your resume to admin@skyit.services</p>
+						<Button variant="" href="mailto:admin@skyit.services?subject=Job Application" className={styles['btn-about']}>Apply Now</Button>
 					</div>
 				</Modal.Footer>
 			</Modal>
