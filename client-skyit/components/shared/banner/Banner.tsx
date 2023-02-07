@@ -5,7 +5,6 @@ import Card from "react-bootstrap/Card";
 import styles from "./Banner.module.scss";
 import Image from "next/image";
 import Button from "react-bootstrap/Button";
-import StartHere from "../../../public/assets/start-here-blue-button.png";
 import Navigation from "../nav/Navigation_v2";
 
 
@@ -14,9 +13,10 @@ interface Props {
   shape: any;
   title: string;
   text: string;
+  button: any;
 }
 
-const Banner: FC<Props> = ({ background, shape, title, text }) => {
+const Banner: FC<Props> = ({ background, shape, title, text, button }) => {
   return (
     <>
       <Card className={styles["banner"]}>
@@ -34,7 +34,7 @@ const Banner: FC<Props> = ({ background, shape, title, text }) => {
               {text}
             </Card.Text>
             <Button className={styles["start-here-button"]}>
-              <Image alt="start-here-button" src={StartHere}></Image>
+              <Image alt="start-here-button" src={button}></Image>
             </Button>
           </Card.ImgOverlay>
         </div>

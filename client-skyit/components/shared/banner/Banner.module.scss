@@ -27,7 +27,7 @@
   left: min(5vw, 100px);
   font-style: normal;
   align-items: center;
-  color: $white;
+  
 }
 
 .banner-title {
@@ -38,6 +38,24 @@
 .banner-description {
   font-weight: 400;
   font-size: 16px;
+}
+
+.start-here-button {
+  background-color: transparent;
+  border: none;
+  padding: 0;
+}
+
+.start-here-button:hover {
+  background-color: transparent;
+  border: none;
+}
+
+.start-here-button:focus {
+  background-color: transparent;
+  border: none;
+  box-shadow: none;
+  outline: none;
 }
 
 .start-here-button {

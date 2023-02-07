@@ -12,6 +12,7 @@ import Navigation_v2 from '../components/shared/nav/Navigation_v2';
 import JoinNowBtn from "../../public/assets/SkyIT Button_Variant.png";
 import BannerBackground from "../public/assets/careers-banner-background.png";
 import BannerShape from "../public/assets/careers-banner-shape.svg";
+import BannerButton from "../public/assets/start_here.png";
 import Image from 'next/image';
 import Banner from "../components/shared/banner/Banner"
 
@@ -19,7 +20,8 @@ const BannerContent = {
 	background:BannerBackground,
 	shape:BannerShape,
 	title: "Join the Family!",
-	text: "Here at the Global Business Consulting Services Group, we offer .... Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean nulla donec in mauris maecenas at. Faucibus mattis orci, senectus dictum."
+	text: "Here at the Global Business Consulting Services Group, we offer .... Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean nulla donec in mauris maecenas at. Faucibus mattis orci, senectus dictum.",
+	button: BannerButton
 };
 
 
@@ -35,7 +37,9 @@ const Careers: NextPage = () => {
 			<div className={styles['pos-absolute']}>
 				<Navigation_v2 />
 			</div>
+			<div style={{color: "#FFFFFF"}}>
 			<Banner {...BannerContent} />
+			</div>
 			<JoinFamily />
 			<OpenPositions />
 			<StarsCareer />

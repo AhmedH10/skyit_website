@@ -6,6 +6,7 @@ import CounsultingCard from "../components/imageCard/ImageCardCounsulting";
 import Banner from "../components/shared/banner/Banner";
 import BackgroundImage from "../public/assets/sust-counter.jpg";
 import CardImage from "../public/assets/consulting_services.png";
+import BannerButton from "../public/assets/start_here.png";
 import learnMoreButton from '../public/assets/learn-more-button.png'
 import counsultingImage from '../public/assets/triangle.png';
 import Footer from "../components/shared/footer/Footer";
@@ -20,8 +21,8 @@ const ServicesBanner = {
     background:BackgroundImage,
     shape:CardImage,
     title: "Airline and Aerospace Services",
-    text: "Here at the Global Business Consulting Services Group, we offer .... Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean nulla donec in mauris maecenas at. Faucibus mattis orci, senectus dictum."
-
+    text: "Here at the Global Business Consulting Services Group, we offer .... Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean nulla donec in mauris maecenas at. Faucibus mattis orci, senectus dictum.",
+    button: BannerButton
   };
   const CardTwoProps = {
     title: "Consulting",
@@ -50,7 +51,9 @@ return (
     </Head>
 
     <div className={styles["services-background"]}>
+    <div style={{color: "#FFFFFF"}}>
     <Banner {...ServicesBanner} />
+    </div>
     <CounsultingCard {...CardTwoProps} />
     <CounsultingCard {...CardTwoProps} />
     <CounsultingCard {...CardTwoProps} />

@@ -4,6 +4,7 @@ import { Card } from "react-bootstrap";
 import Banner from "../components/shared/banner/Banner";
 import BannerImage from "../public/assets/culture-banner-image.png";
 import BannerShape from "../public/assets/culture-banner-shape.png";
+import BannerButton from "../public/assets/start-here-blue-button.png";
 import MissionCard from "../components/imageCard/MissionCard";
 import MissionRobotImage from "../public/assets/culture-mission-robot-image.png";
 import ValuesCard from "../components/imageCard/ValuesCard";
@@ -27,6 +28,7 @@ const CultureBanner = {
   shape: BannerShape,
   title: "Our Culture",
   text: "Here at the Global Business Consulting Services Group, we offer .... Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean nulla donec in mauris maecenas at. Faucibus mattis orci, senectus dictum.",
+  button: BannerButton
 };
 
 const CultureMissionCard = {
@@ -78,7 +80,9 @@ const Culture: NextPage = () => {
         <link rel="icon" href="/favicon.ico" />
       </Head>
       <div className={styles["culture-background"]}>
-        <Banner {...CultureBanner} />
+        <div style={{color: "#FFFFFF"}}>
+          <Banner {...CultureBanner} />
+        </div>
         <MissionCard {...CultureMissionCard} />
         <Card className={styles["culture-stars-background"]}>
           <ValuesCard {...CultureValuesCard} />
