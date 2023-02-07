@@ -29,6 +29,7 @@ a {
 }
 
 .dotted-line{
+  display: none;
   position: absolute;
   top: 65vh;
 }
