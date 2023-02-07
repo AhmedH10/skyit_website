@@ -392,54 +392,54 @@
 
 //banner
 
-.banner {
-  position: relative;
-  min-width: 100%;
-  width: auto;
-  height: max(650px, 60vw);
-  background: url(../../public/assets/culture-banner-image.png);
-  background-repeat: no-repeat;
-  background-size: 100% 100%;
-  border-color: transparent;
-  border: none;
-}
+// .banner {
+//   position: relative;
+//   min-width: 100%;
+//   width: auto;
+//   height: max(650px, 60vw);
+//   background: url(../../public/assets/culture-banner-image.png);
+//   background-repeat: no-repeat;
+//   background-size: 100% 100%;
+//   border-color: transparent;
+//   border: none;
+// }
 
-.banner-overlay {
-  top: 20vw;
-  left: 10vw;
-  position: relative;
-  background: url(../../public/assets/culture-banner-shape.png);
-  background-repeat: no-repeat;
-  background-size: contain;
-  width: min(80vw, 500px);
-  height: 321px;
-}
+// .banner-overlay {
+//   top: 20vw;
+//   left: 10vw;
+//   position: relative;
+//   background: url(../../public/assets/culture-banner-shape.png);
+//   background-repeat: no-repeat;
+//   background-size: contain;
+//   width: min(80vw, 500px);
+//   height: 321px;
+// }
 
-.banner-text {
-  position: relative;
-  left: 5vw;
-  top: 15%;
-  font-style: normal;
-  align-items: center;
-  letter-spacing: 0.1px;
-  color: $white;
-}
+// .banner-text {
+//   position: relative;
+//   left: 5vw;
+//   top: 15%;
+//   font-style: normal;
+//   align-items: center;
+//   letter-spacing: 0.1px;
+//   color: $white;
+// }
 
-.banner-image {
-  position: absolute;
-  top: 40%;
-}
+// .banner-image {
+//   position: absolute;
+//   top: 40%;
+// }
 
-.banner-title {
-  font-weight: 700;
-  font-size: max(3.33vw, 40px);
-}
+// .banner-title {
+//   font-weight: 700;
+//   font-size: max(3.33vw, 40px);
+// }
 
-.banner-description {
-  font-weight: 400;
-  font-size: max(.83vw, 14px);
-  padding: 1vh 0;
-}
+// .banner-description {
+//   font-weight: 400;
+//   font-size: max(.83vw, 14px);
+//   padding: 1vh 0;
+// }
 
 .start-here-button {
   background-color: transparent;
