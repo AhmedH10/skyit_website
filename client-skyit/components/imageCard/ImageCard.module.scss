@@ -1,5 +1,18 @@
 @import "/styles/variables.scss";
 
+.h1 {
+    font-size: 300%;
+    font-weight: 700;
+    color: $white;
+}
+
+.h2 {
+    font-size: 150%;
+    font-weight: 500;
+    color: $white;
+}
+
+
 .pioneer-bg {
     background: linear-gradient(180deg, #FDFEFF 4.69%, #2E5193 58.85%, #00255C 100%);
     //background: linear-gradient(180deg, #FDFEFF 0.69%, #2E5193 45%, #00255C 95%);
