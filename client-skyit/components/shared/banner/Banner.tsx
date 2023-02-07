@@ -5,8 +5,9 @@ import Card from "react-bootstrap/Card";
 import styles from "./Banner.module.scss";
 import Image from "next/image";
 import Button from "react-bootstrap/Button";
-import StartHere from "../../../public/assets/culture-start-here-button.png";
+import StartHere from "../../../public/assets/start-here-blue-button.png";
 import Navigation from "../nav/Navigation_v2";
+
 
 interface Props {
   background: any;
