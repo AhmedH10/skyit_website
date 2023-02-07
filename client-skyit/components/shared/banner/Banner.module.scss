@@ -1,18 +1,5 @@
 @import "/styles/variables.scss";
 
-//header
-
-.culture-header {
-  font-weight: 700;
-  font-size: 44px;
-  line-height: 50px;
-
-  align-items: center;
-  letter-spacing: 0.001em;
-
-  color: #ffffff;
-}
-
 .banner {
   position: relative;
   border: none;
@@ -33,7 +20,7 @@
 
 .banner-text {
   top: 10%;
-  left: 5vw;
+  left: min(5vw, 100px);
   font-style: normal;
   align-items: center;
   color: $white;
