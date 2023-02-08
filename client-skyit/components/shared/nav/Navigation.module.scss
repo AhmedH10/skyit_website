@@ -8,6 +8,7 @@ button.navbar-toggler{
     height: 60px; 
     background-image: url("../../../public/assets/SKYITMenu Button_Base.png");
     background-position: center;   
+    background-repeat: no-repeat;
     float: right;
     margin-top: 1%;   
 }
@@ -29,6 +30,7 @@ button.navbar-toggler{
     flex-grow: 1;
     min-width: 100%;
     position: absolute;
+    right: -10%;
 }
 
 .nav-link {
@@ -48,7 +50,9 @@ button.navbar-toggler{
     border-left: 250px solid transparent !important;
     border-bottom: 100vh solid #000B33 !important;
     // background-position: center;
-    min-width: 40% !important;
+    min-width: 50% !important;
+    // min-width: fit-content;
+    white-space: nowrap;
     
 }
 
@@ -79,4 +83,73 @@ button.navbar-toggler{
     margin-top: -80px;
     margin-left: 110px;
     display: block; 
+}
+
+@media screen and (max-width:600px) {  
+    .menu{
+        background: #000B33; 
+        // border-left: 250px solid #000B33 !important;
+        // border-bottom: 100vh solid #000B33 !important;
+        // width: 100% !important;
+        min-width: 60%;
+    }
+
+    .navbar-nav {
+        margin-top: 15%;
+        justify-content: end;
+        flex-grow: 1;
+        min-width: 100%;
+        right: 40%;
+        white-space: nowrap;
+    }
+
+    .nav-link {
+        font-size: 1.7rem;
+        text-align: center;
+        font-weight: 700;
+        letter-spacing: 0.001em;
+        line-height: 200%;
+        color: $white;
+        display: block;
+        min-width: 100%;
+    }
+}
+
+@media screen and (min-width:1200px) {  
+    .menu{  
+        border-left: 250px solid transparent !important;
+        border-bottom: 100vh solid #000B33 !important;
+        min-width: 50% !important;
+        white-space: nowrap;
+    }
+
+    .navbar-nav {
+        margin-top: 15%;
+        justify-content: end;
+        flex-grow: 1;
+        min-width: 100%;
+        position: absolute;
+        right: -10%;
+    }
+    
+    .nav-link {
+        font-size: 2.5rem;
+        text-align: center;
+        margin-right: 10%;
+        font-weight: 700;
+        letter-spacing: 0.001em;
+        line-height: 200%;
+        color: $white;
+        display: block;
+        min-width: 100%;
+    }
+}
+
+@media screen and (min-width:1800px) {  
+    .menu{  
+        border-left: 250px solid transparent !important;
+        border-bottom: 100vh solid #000B33 !important;
+        min-width: 40% !important;
+        white-space: nowrap;
+    }
 }
