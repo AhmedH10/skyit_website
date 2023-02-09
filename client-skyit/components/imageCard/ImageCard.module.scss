@@ -150,7 +150,7 @@
 
 //Services
 .services-background {
-    background-color: $dark;
+    background-color:$navBlack ;
   }
   
   .culture-card {
@@ -199,6 +199,7 @@
     width: auto;
     height: max(650px, 60vw);
     background: url(../../public/assets/sust-counter.jpg);
+    background-color: $navBlack;
     background-repeat: no-repeat;
     background-size: 100% 100%;
     border-color: transparent;
@@ -269,8 +270,8 @@
 .counsulting-cards {
     padding-left:10%;
     padding-right:10%;
-    position: relative;
-    max-height:500px;
+//    position: relative;
+   max-height:500px;
 }
 .left-consult {
     border-color: transparent;
@@ -532,8 +533,18 @@
   color: $white;
   padding: 2.13vh 5vw;
 }
-
-
+@media screen and (max-width:992px){
+  .bannerServices-text {
+    left: 9vw;
+  
+  }
+}
+@media screen and (max-width:768px){
+  .counsulting-cards {
+    max-height:800px;
+ } 
+ 
+}
 @media screen and (max-width:600px) {
     .pioneer-bg {
         //background: linear-gradient(180deg, #FDFEFF 4.69%, #2E5193 58.85%, #00255C 100%);
@@ -579,6 +590,6 @@
         font-weight: 500;
         margin-top: 15%;
     }
-    
+  
 }
 
