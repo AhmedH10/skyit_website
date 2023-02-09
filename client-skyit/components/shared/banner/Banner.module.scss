@@ -9,14 +9,15 @@
   border: none;
 
   .background-wrapper {
-    min-height: 1000px;
+    min-height: 800px;
+    max-height: 900px;
     min-width: 100%;
   }
 }
 
 .banner-overlay {
   position: absolute;
-  top: 500px;
+  top: 400px;
   left: 10vw;
   width: 800px;
   min-width: 375px;
@@ -107,6 +108,6 @@
 
   .banner-text {
     left: 10vw;
-    top: -25px;
+    //top: -25px;
   }
 }
