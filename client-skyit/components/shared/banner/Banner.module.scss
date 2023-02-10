@@ -1,0 +1,113 @@
+@import "/styles/variables.scss";
+
+.nav {
+  z-index: 1;
+}
+
+.banner {
+  position: relative;
+  border: none;
+
+  .background-wrapper {
+    min-height: 800px;
+    max-height: 900px;
+    min-width: 100%;
+  }
+}
+
+.banner-overlay {
+  position: absolute;
+  top: 400px;
+  left: 10vw;
+  width: 800px;
+  min-width: 375px;
+}
+
+.banner-text {
+  top: 10%;
+  left: min(5vw, 100px);
+  font-style: normal;
+  align-items: center;
+  
+}
+
+.banner-title {
+  font-weight: 700;
+  font-size: 64px;
+}
+
+.banner-description {
+  font-weight: 400;
+  font-size: 16px;
+}
+
+.start-here-button {
+  background-color: transparent;
+  border: none;
+  padding: 0;
+}
+
+.start-here-button:hover {
+  background-color: transparent;
+  border: none;
+}
+
+.start-here-button:focus {
+  background-color: transparent;
+  border: none;
+  box-shadow: none;
+  outline: none;
+}
+
+.start-here-button {
+  background-color: transparent;
+  border: none;
+  padding: 0;
+}
+
+.start-here-button:hover {
+  background-color: transparent;
+  border: none;
+}
+
+.start-here-button:focus {
+  background-color: transparent;
+  border: none;
+  box-shadow: none;
+  outline: none;
+}
+
+@media screen and (max-width: 900px) {
+  .banner {
+    .background-wrapper {
+      min-height: 600px;
+    }
+  }
+
+  .banner-overlay {
+    position: absolute;
+    top: 200px;
+    left: 10vw;
+    width: 90vw;
+    min-width: 375px;
+  }
+
+  .banner-overlay {
+    left: 3vw;
+  }
+
+  .banner-title {
+    font-weight: 700;
+    font-size: 48px;
+  }
+  
+  .banner-description {
+    font-weight: 400;
+    font-size: 16px;
+  }
+
+  .banner-text {
+    left: 10vw;
+    //top: -25px;
+  }
+}
