@@ -182,14 +182,14 @@
   
   //header
   
-  .culture-header {
-    font-weight: 700;
-    font-size: 44px;
-    line-height: 50px;
-    align-items: center;
-    letter-spacing: 0.001em;
-    color: #ffffff;
-  }
+  // .culture-header {
+  //   font-weight: 700;
+  //   font-size: 44px;
+  //   line-height: 50px;
+  //   align-items: center;
+  //   letter-spacing: 0.001em;
+  //   color: #ffffff;
+  // }
   
   //banner
   
@@ -365,14 +365,14 @@
 
 //header
 
-.culture-header {
-  font-weight: 700;
-  font-size: 44px;
-  line-height: 50px;
-  align-items: center;
-  letter-spacing: 0.001em;
-  color: #ffffff;
-}
+// .culture-header {
+//   font-weight: 700;
+//   font-size: 44px;
+//   line-height: 50px;
+//   align-items: center;
+//   letter-spacing: 0.001em;
+//   color: #ffffff;
+// }
 
 //banner
 
@@ -458,13 +458,8 @@
 }
 
 .mission-text {
-  font-style: normal;
   align-items: left;
-  letter-spacing: 0.1px;
-  line-height: 30px;
   font-weight: 510;
-  font-size: 20px;
-  color: $white;
   margin: 5vh 1vw 5vh 3vw;
 }
 
@@ -486,31 +481,19 @@
 }
 
 .values-text {
-  font-style: normal;
-  font-weight: 400;
-  font-size: 16px;
-  line-height: 19px;
-  letter-spacing: 0.1px;
   padding: 2.13vh 0 0 0;
-  color: $white;
 }
 
 .values-value {
   margin: auto;
-  font-size: 30px;
-  line-height: 30px;
+  // font-size: 30px;
+  // line-height: 30px;
   align-items: center;
-  letter-spacing: 0.001em;
   padding: 2vh 0;
-  color: $white;
 }
 .values-value-description {
-  font-size: 18px;
-  line-height: 19px;
   align-items: center;
   text-align: center;
-  letter-spacing: 0.1px;
-  color: $white;
   padding: 0 4vw;
 }
 
@@ -524,14 +507,9 @@
 }
 
 .team-text {
-  font-size: 18px;
-  line-height: 19px;
   align-items: center;
-  text-align: left;
-  letter-spacing: 0.1px;
-  font-weight: 500;
-  color: $white;
-  padding: 2.13vh 5vw;
+  text-align: center;
+  padding: 2.13vh 3vw;
 }
 @media screen and (max-width:992px){
   .bannerServices-text {

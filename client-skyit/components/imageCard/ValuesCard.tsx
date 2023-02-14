@@ -21,7 +21,7 @@ const ValuesCardValues: FC<ValuesProps> = ({ image, value, text }) => {
           src={image}
           className={styles["values-image"]}
         ></Image>
-        <h1 className={styles["values-value"]}>{value}</h1>
+        <h3 className={styles["values-value"]}>{value}</h3>
         <p className={styles["values-value-description"]}>{text}</p>
       </Card>
     </>
@@ -58,7 +58,7 @@ const ValuesCard: FC<Props> = ({
   return (
     <>
       <Card className={styles["culture-card"]}>
-        <h1 className={styles["culture-header"]}>{title}</h1>
+        <h2>{title}</h2>
         <p className={styles["values-text"]}>{description}</p>
         <Row>
           <Col xl={4}>

@@ -6,19 +6,25 @@ body {
     Ubuntu, Cantarell, Fira Sans, Droid Sans, Helvetica Neue, sans-serif;
 }
 
-.h1 {
+h1 {
   font-size: 300%;
   font-weight: 700;
   color: #FFFFFF;
 }
 
-.h2 {
+h2 {
+  font-size: 300%;
+  font-weight: 500;
+  color: #FFFFFF;
+}
+
+h3 {
   font-size: 150%;
   font-weight: 500;
   color: #FFFFFF;
 }
 
-.p {
+p {
   font-size: 18px;
   color: #FFFFFF;
 }

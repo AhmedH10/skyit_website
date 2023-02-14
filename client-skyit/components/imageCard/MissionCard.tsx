@@ -15,7 +15,7 @@ const MissionCard: FC<Props> = ({ image, title, text }) => {
   return (
     <>
       <Card className={styles["culture-card"]}>
-        <h1 className={styles["culture-header"]}>{title}</h1>;
+        <h2>{title}</h2>;
         <Card className={styles["mission-body"]}>
           <Row>
             <Col xxl={10}>
