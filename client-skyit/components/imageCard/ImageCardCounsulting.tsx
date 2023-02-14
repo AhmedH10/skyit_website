@@ -3,7 +3,8 @@ import Card from 'react-bootstrap/Card';
 import CardGroup from 'react-bootstrap/CardGroup';
 import Image from "next/image";
 import Button from 'react-bootstrap/Button';
-
+import Row from "react-bootstrap/Row";
+import Col from "react-bootstrap/Col";
 interface Props {
     title: any;
     text: any;
@@ -20,7 +21,9 @@ const CounsultingCard: React.FC<Props> = ({
     return (
         <div className={styles['counsult-bg']}>
             <CardGroup className={styles['counsulting-cards']}>
-                    <Card className={styles['left-consult']}>
+            <Row>
+        <Col sm={12} md={6}>
+        <Card className={styles['left-consult']}>
                         <Card.Body>
                             <Card.Text className={styles['small-title']}>
                                 {title}  
@@ -35,6 +38,8 @@ const CounsultingCard: React.FC<Props> = ({
                                 
                         </Card.Body>
                     </Card>
+                    </Col>
+                    <Col sm={12} md={6}>
                     <Card className={styles['right-consult']}>
                         <div className={styles['img-consult']}>
                             <Image 
@@ -43,6 +48,9 @@ const CounsultingCard: React.FC<Props> = ({
                             />
                         </div>
                     </Card>
+                    </Col>
+        </Row>
+                  
                 </CardGroup>
         </div>
     );
