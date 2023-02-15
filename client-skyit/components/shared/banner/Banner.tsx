@@ -5,8 +5,8 @@ import Card from "react-bootstrap/Card";
 import styles from "./Banner.module.scss";
 import Image from "next/image";
 import Button from "react-bootstrap/Button";
+import Link from "next/link";
 import Navigation from "../nav/Navigation_v2";
-
 
 interface Props {
   background: any;
@@ -30,12 +30,12 @@ const Banner: FC<Props> = ({ background, shape, title, text, button }) => {
           <Image alt="banner-shape" src={shape}></Image>
           <Card.ImgOverlay className={styles["banner-text"]}>
             <Card.Title className={styles["banner-title"]}>{title}</Card.Title>
-            <Card.Text className={styles["banner-description"]}>
-              {text}
-            </Card.Text>
-            <Button className={styles["start-here-button"]}>
-              <Image alt="start-here-button" src={button}></Image>
-            </Button>
+            <h5 className={styles["banner-description"]}>{text}</h5>
+            <Link href="/contact-us">
+              <Button className={styles["start-here-button"]}>
+                <Image alt="start-here-button" src={button}></Image>
+              </Button>
+            </Link>
           </Card.ImgOverlay>
         </div>
       </Card>

@@ -45,11 +45,16 @@
   min-width: 100%;
   padding: 5em 0em 35em 4em;
   h2 {
+    color: $black;
     font-size: 40px;
     font-weight: bold;
   }
   h3 {
     font-size: 18px;
+    color: $black;
+  }
+  p {
+    color: $black;
   }
   button {
     background-image: url(/assets/SkyIT_Button_Submit.png);
