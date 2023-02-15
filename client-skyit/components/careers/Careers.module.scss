@@ -5,12 +5,14 @@
 	color: #FFFFFF;
 	//font-family: Arial;
 	overflow-x: hidden;
+	overflow-y: hidden;
 	position: relative;
-	/*
+    /*
 	* {
 	  outline: 1px solid red;
 	}
 	*/
+
 }
 
 .pos-absolute {
@@ -19,10 +21,10 @@
 }
 
 .JoinFamily {
-	/* Window Frame 14" */
 	height: 982px;
 	color: white;
 	//background: url("../../public/assets/Window Frame 14_.png") #000000;
+
 }
 
 .blob {
@@ -32,6 +34,7 @@
 	left: -90px;
 	height: auto;
 	width: 100%;
+	outline: none;
 }
 
 .vector {
@@ -153,7 +156,7 @@
 	grid-template-columns: 60% 40%;
 	grid-template-areas: 
 		"WorkWithUs Ori";
-	justify-content: center;
+	justify-content: stretch;
 		
 	
 	
@@ -171,29 +174,39 @@
 .OriImage {
 	grid-area: "Ori";
 	position: relative;
-	/*transform: rotate(-10.48deg);*/
+	align-self: center;
+	bottom: 70px;
 }
 
 .WorkWithEle {
-	width: 550px;
-	height: 172px;
 	padding: 0px;
 	grid-area: "WorkWithUs";
 	position: relative;
-	bottom: 30px;
-	left: 50px;
+	align-self: center;
 }
 
 .WhyWork {
 	position: relative;
-	bottom: 190px;
+	width: 550px;
+	height: 172px;
+	margin: 0 auto;
 }
+
+
+.WhyWork::before {
+	content: url(../../public/assets/moon.png);
+	position: absolute;
+	z-index: 1;
+	right: 240px;
+	bottom: -10px;
+	margin: 0px;
+}
+
 
 .MoonStyle {
 	position: relative;
 	z-index: 1;
-	right: 190px;
-	padding: 0px;
+	left: 70px;
 	margin: 0px;
 	height: 388.38px;
 	width: 500px;
@@ -201,15 +214,19 @@
 
 @media (max-width: 950px){
 	.WorkWithUs {
-		display: block;
-		margin-bottom: 250px;
-		width: 100%;
+		display: grid;
+		grid-template-rows: 50%;
+		grid-template-columns: 100%;
+		grid-template-areas: 
+			"WorkWithUs" 
+			"Ori";
+		margin-top: 200px;
+		margin-bottom: 50px;
 		padding: 5px;
 	}
 	
 	.WhyWork {
-		width: 60vw;
-		display: block;
+		width: 450px;
 		margin: 0 auto;
 		
 		h3 {
@@ -224,25 +241,26 @@
 		}
 	}
 	
+	.WhyWork::before {
+		content: url(../../public/assets/moon.png);
+		position: absolute;
+		z-index: 1;
+		right: 150px;
+		bottom: -5px;
+		margin: 0px;
+	}
+	
+	/*
 	.MoonStyle {
 		height: 388.38px;
 	    width: 500px;
 		left: 2%;
 		transform: translate(-2%, 0);
-	}
+	*/
 	
 	.WorkWithEle {
-		margin: 0 auto;
-		position: static;
 		height: auto;
 		width: 100%;
-		
-		/*
-		p {
-			width: 500px;
-			height: auto;
-		}
-		*/
 	}
 	
 	.OriImage {
@@ -251,6 +269,8 @@
 		max-width: 100%;
 		position: static;
 		text-align: center;
+		align-self: center;
+		bottom: 0;
 	}	
 }
 
@@ -486,7 +506,6 @@
 }
 
 .job-modal {
-    /*background-color: $darkBackground;*/
 	background: #020816;
     color: $white;
     min-width: 100%;
@@ -505,6 +524,23 @@
     .posit-left {
         max-width: 40%;
     }
+	
+	.contact {
+		max-width: 100%;
+		height: auto;
+		margin: 0% 5px 0% 5px;		
+	}
+		
+	.form {
+		min-width: 100%;
+		padding-left: 0;
+	}
+	
+	.data {
+		min-width: 100%;
+		padding-left: 15px;
+		padding-top: 0;
+	}
 
 
 }
@@ -539,10 +575,10 @@
 }
 
 .stars-career {
-	width: 100%;
+	width: 100vw;
 	min-width: 950px;
 	height: 1935.76px;
 	position: absolute;
-	bottom: 0;
-	z-index: 1;
+	bottom: 0;	
+	z-index: 0;
 }
