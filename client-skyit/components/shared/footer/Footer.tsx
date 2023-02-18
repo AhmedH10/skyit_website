@@ -11,8 +11,8 @@ const Footer = () => {
       <Container className={styles["footer-container"]}>
         <div className={styles["footer-content"]}>
           <Row>
-            <Col>
-              <Row className={styles["footer-section-1"]}>
+            <Col sm="3" className={styles["colored-section"]}>
+              <Row className={styles["footer-links"]}>
                 {/* Check for working link */}
                 <Link href={"/careers"}>Careers</Link>
                 {/* Waiting for PDF asset for privacy policy */}
@@ -20,9 +20,9 @@ const Footer = () => {
                   Privacy Policy
                 </a>
               </Row>
-              <Row className={styles["footer-section-2"]}>
+              <Row className={styles["footer-socials"]}>
                 <p>Find us on:</p>
-                <div className={styles["footer-socials"]}>
+                <div className={styles["footer-social-links"]}>
                   <a
                     href="https://www.instagram.com/gbcsgroupcanada/?hl=en"
                     target="_blank"
@@ -48,7 +48,11 @@ const Footer = () => {
               </Row>
               <Row>
                 <div className={styles["gbcs-section"]}>
-                  <a href="https://www.gbcsgroup.com/" rel="noreferrer" target="_blank">
+                  <a
+                    href="https://www.gbcsgroup.com/"
+                    rel="noreferrer"
+                    target="_blank"
+                  >
                     <img
                       src="../assets/gbcs-logo.png"
                       alt=""
@@ -60,7 +64,7 @@ const Footer = () => {
                 </div>
               </Row>
             </Col>
-            <Col md={5} className={styles["skyit-section"]}>
+            <Col md="4" className={styles["skyit-section"]}>
               <a href="https://skyit.services/">
                 <img src="../assets/skyit-logo-vector.png" alt="" />
               </a>
@@ -68,7 +72,7 @@ const Footer = () => {
                 Pioneering aviation technology<br></br>of the future
               </p>
             </Col>
-            <Col sm={3}></Col>
+            <Col md={1}></Col>
           </Row>
         </div>
       </Container>

@@ -3,8 +3,11 @@
 .footer-container {
   max-width: 100%;
   min-width: 100%;
-  background-color: #000b33;
-  clip-path: polygon(0 0, 65% 0%, 65.5% 0.5%, 67% 4%, 100% 100%, 0 100%);
+  //background-color: #000b33;
+  background-image: url(../../../public/assets/SkyIT-Footer.png);
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  padding-top: 2em;
   font-size: 18px;
 }
 .footer-content {
@@ -14,8 +17,9 @@
     color: #f5f9fc;
   }
 }
-.footer-section-1 {
+.footer-links {
   margin-bottom: 1.5em;
+  white-space: nowrap;
   a {
     text-decoration: none;
     font-weight: bold;
@@ -23,24 +27,25 @@
   }
 }
 
-.footer-section-2 {
+.footer-socials {
   p {
     padding-left: 1em;
     margin-bottom: 0;
   }
 }
 
-.footer-socials {
+.footer-social-links {
   display: inline;
   font-size: 1.8em;
   line-height: 99%;
-  a {
+  a:nth-child(-n + 2) {
     padding-right: 0.7em;
   }
+  // min-width: 250px;
 }
 
 .gbcs-section {
-  margin-top: 6.5em;
+  margin-top: 4.5em;
   // display: flex;
   // flex-direction: row;
   font-size: 12px;
@@ -57,18 +62,31 @@
     font-style: italic;
   }
   img {
-    width: 280px;
+    width: 240px;
     padding-bottom: 0.5em;
   }
   white-space: nowrap;
 }
 
+@media (max-width: 1000px) {
+  .footer-container {
+    background-size: 160% 100%;
+  }
+}
+
 @media (max-width: 765px) {
+  .gbcs-section {
+    font-size: 12px;
+  }
   .skyit-section {
-    margin-top: 2em;
+    margin-bottom: 0;
     img {
       height: auto;
-      width: 250px;
+      width: 150px;
+    }
+    p {
+      font-size: 12px;
+      margin-bottom: 0;
     }
     white-space: normal;
   }
