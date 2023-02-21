@@ -13,18 +13,9 @@ interface Props {
 	info: any
 }
 
-const OnePosition: React.FC<Props> = ({info, area}) => {
-	 
-	const [lgShow, setLgShow] = useState(false);	  
+const OnePosition: React.FC<Props> = ({info, area}) => {	 
+	const [lgShow, setLgShow] = useState(false);
 	const handleClose = () => setLgShow(false);
-	
-	useEffect(() => {
-		const body = document.querySelector("body");
-		body.style.overflow = lgShow ? 'hidden' : 'auto';
-		body.style.scroll = lgShow ? "no" : "yes";
-	 }, [lgShow]);
-	 
-    
 	return(
 		<>
         <CardGroup className={styles['positions-subtempl']}>
@@ -36,9 +27,8 @@ const OnePosition: React.FC<Props> = ({info, area}) => {
 							<Card.Text className="mb-1"> { info[0].Location } </Card.Text>
 							<Card.Title as="h4" className="mb-3">{ info[0].JobTitle } </Card.Title>
 							<div>
-								<Card.Subtitle style={{"float": "left"}}> { info[0].JobType } </Card.Subtitle>
-								
-								<Card.Link  style={{"float": "right"}} onClick={() => setLgShow(true)}>
+								<Card.Subtitle style={{"float": "left"}}> { info[0].JobType } </Card.Subtitle>								
+								<Card.Link style={{"float": "right"}} onClick={() => setLgShow(true)}>
 									<Image 
 									width={30}
 									height={15}
