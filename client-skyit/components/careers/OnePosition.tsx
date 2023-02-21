@@ -4,7 +4,7 @@ import Image from 'next/image';
 import Link from "next/link";
 import Card from 'react-bootstrap/Card';
 import CardGroup from 'react-bootstrap/CardGroup';
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import Button from 'react-bootstrap/Button';
 import Modal from 'react-bootstrap/Modal';
 
@@ -14,8 +14,17 @@ interface Props {
 }
 
 const OnePosition: React.FC<Props> = ({info, area}) => {
+	 
+	const [lgShow, setLgShow] = useState(false);	  
 	const handleClose = () => setLgShow(false);
-    const [lgShow, setLgShow] = useState(false);
+	
+	useEffect(() => {
+		const body = document.querySelector("body");
+		body.style.overflow = lgShow ? 'hidden' : 'auto';
+		body.style.scroll = lgShow ? "no" : "yes";
+	 }, [lgShow]);
+	 
+    
 	return(
 		<>
         <CardGroup className={styles['positions-subtempl']}>
@@ -28,7 +37,8 @@ const OnePosition: React.FC<Props> = ({info, area}) => {
 							<Card.Title as="h4" className="mb-3">{ info[0].JobTitle } </Card.Title>
 							<div>
 								<Card.Subtitle style={{"float": "left"}}> { info[0].JobType } </Card.Subtitle>
-								<Card.Link href="#" style={{"float": "right"}} onClick={() => setLgShow(true)}>
+								
+								<Card.Link  style={{"float": "right"}} onClick={() => setLgShow(true)}>
 									<Image 
 									width={30}
 									height={15}
