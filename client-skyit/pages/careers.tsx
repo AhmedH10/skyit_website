@@ -43,7 +43,9 @@ const Careers: NextPage = () => {
 			<JoinFamily />
 			<OpenPositions />
 			<StarsCareer />
-			<Footer />
+			<div className={styles['footer-in-front']}>
+				<Footer />
+			</div>
 		</div>
 	</>
 	);
