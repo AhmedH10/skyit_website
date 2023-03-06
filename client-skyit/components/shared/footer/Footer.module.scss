@@ -1,80 +1,11 @@
 @import "/styles/variables.scss";
-
-.footer-container {
-  max-width: 100%;
-  min-width: 100%;
-  //background-color: #000b33;
-  background-image: url(../../../public/assets/SkyIT-Footer2.png);
-  background-repeat: no-repeat;
-  background-size: 100% 100%;
-  padding-top: 1.2em;
-  font-size: 18px;
+.grid-skyit {
+  grid-area: skyit;
+  margin: 0 0 0 30%;
 }
-.footer-content {
-  color: #f5f9fc;
-  padding: 2em;
-  a {
-    color: #f5f9fc;
-  }
-}
-.footer-links {
-  margin-bottom: 0.8em;
-  white-space: nowrap;
-  a {
-    text-decoration: none;
-    font-weight: bold;
-    padding-bottom: 0.3em;
-  }
-}
-
-.footer-socials {
-  p {
-    // padding-left: 1em;
-    margin-bottom: 0;
-  }
-}
-
-.footer-social-links {
-  // background-color: orange;
-  display: inline;
-  font-size: 1.8em;
-  line-height: 99%;
-  a:nth-child(-n + 2) {
-    padding-right: 0.7em;
-  }
-  // min-width: 250px;
-}
-
-.gbcs-section {
-  margin-top: 2.5em;
-  // display: flex;
-  // flex-direction: row;
-  font-size: 12px;
-  white-space: nowrap;
-  img {
-    padding-bottom: 0.5em;
-  }
-}
-
-.skyit-section {
-  margin: auto;
-  p {
-    font-size: 20px;
-    font-style: italic;
-  }
-  img {
-    width: 240px;
-    padding-bottom: 0.5em;
-  }
-  white-space: nowrap;
-}
-
-//Grid Experiement
 .grid-links {
   grid-area: links;
-  // display: block;
-  margin: 0 auto;
-  // flex-direction: column;
+  margin: auto auto;
   white-space: nowrap;
   a {
     text-decoration: none;
@@ -85,9 +16,10 @@
 .grid-socials {
   grid-area: socials;
   display: inline;
-  margin: 0 auto;
+  margin: auto auto;
   font-size: 1.8em;
   line-height: 99%;
+  white-space: nowrap;
   p {
     margin: 0;
   }
@@ -95,33 +27,29 @@
     padding-right: 0.7em;
   }
 }
-.grid-skyit {
-  grid-area: skyit;
-  margin: 0 auto;
-  padding-bottom: 1em;
-}
 .grid-gbcs {
   grid-area: gbcs;
-  margin: 0 auto;
+  margin: auto auto;
+
   p {
     font-size: 15px;
+  }
+  br {
+    display: none;
   }
 }
 
 .footer-grid {
   display: grid;
-  // justify-content: center;
-  // text-align: center;
-  max-width: 1500px;
   grid-template-areas:
     "skyit skyit skyit"
     "skyit skyit skyit"
     "links socials gbcs";
 
-  background-image: url(../../../public/assets/SkyIT-Footer2.png);
+  background-image: url(../../../public/assets/SkyIT-Footer.png);
   background-repeat: no-repeat;
   background-size: 101.5% 100%;
-  padding-top: 3em;
+  padding-top: 2em;
 
   a {
     color: white;
@@ -129,53 +57,49 @@
 }
 
 @media (max-width: 1000px) {
-  .footer-container {
-    // background-size: 160% 100%;
-    background-image: url(../../../public/assets/SkyIT-Footer-Mobile.png);
-    // background-size: 100% 100%;
-  }
-  .footer-grid {
-    background-image: url(../../../public/assets/SkyIT-Footer-Mobile.png);
+  .grid-skyit {
+    margin: 0 0 0 20%;
   }
 }
 
 @media (max-width: 765px) {
+  .footer-grid {
+    background-image: url(../../../public/assets/SkyIT-Footer2.png);
+    background-size: 120% 100%;
+  }
+  .grid-gbcs {
+    br {
+      display: inline;
+    }
+  }
+}
+@media (max-width: 650px) {
   .footer-grid {
     grid-template-areas:
       "skyit skyit skyit"
       "links gbcs gbcs"
       "socials gbcs gbcs";
   }
+  .grid-skyit {
+    img {
+      width: 190px;
+    }
+    p {
+      font-size: 12px;
+    }
+    margin: 0 0 0 15%;
+  }
   .grid-links {
-    margin: 0 0 10% 20%;
+    margin: 0 0 10% 35%;
   }
   .grid-socials {
-    margin: 0 0 10% 20%;
+    margin: 0 0 15% 35%;
   }
   .grid-gbcs {
+    margin: 0.8em 0 0 35%;
     p {
       font-size: 12px;
       margin-top: 0.5em;
     }
   }
-  // .gbcs-section {
-  //   p {
-  //     font-size: 12px;
-  //   }
-  // }
-  // .skyit-section {
-  //   margin-bottom: 0;
-  //   img {
-  //     height: auto;
-  //     width: 150px;
-  //   }
-  //   p {
-  //     font-size: 12px;
-  //     margin-bottom: 0;
-  //   }
-  //   white-space: normal;
-  // }
-
-  // .grid-gbcs {
-  // }
 }
