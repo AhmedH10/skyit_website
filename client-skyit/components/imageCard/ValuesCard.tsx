@@ -1,6 +1,8 @@
 import { FC } from "react";
 import { Card } from "react-bootstrap";
 import { CardGroup } from "react-bootstrap";
+import Row from "react-bootstrap/Row";
+import Col from "react-bootstrap/Col";
 import styles from "./ImageCard.module.scss";
 import Image from "next/image";
 
@@ -14,8 +16,12 @@ const ValuesCardValues: FC<ValuesProps> = ({ image, value, text }) => {
   return (
     <>
       <Card className={styles["invisible-background"]}>
-        <Image alt="values-image" src={image} className={styles["values-image"]}></Image>
-        <h1 className={styles["values-value"]}>{value}</h1>
+        <Image
+          alt="values-image"
+          src={image}
+          className={styles["values-image"]}
+        ></Image>
+        <h3 className={styles["values-value"]}>{value}</h3>
         <p className={styles["values-value-description"]}>{text}</p>
       </Card>
     </>
@@ -52,19 +58,25 @@ const ValuesCard: FC<Props> = ({
   return (
     <>
       <Card className={styles["culture-card"]}>
-        <h1 className={styles["culture-header"]}>{title}</h1>
+        <h2>{title}</h2>
         <p className={styles["values-text"]}>{description}</p>
-        <CardGroup>
-          <ValuesCardValues
-            {...{ image: image1, value: value1, text: text1 }}
-          />
-          <ValuesCardValues
-            {...{ image: image2, value: value2, text: text2 }}
-          />
-          <ValuesCardValues
-            {...{ image: image3, value: value3, text: text3 }}
-          />
-        </CardGroup>
+        <Row>
+          <Col xl={4}>
+            <ValuesCardValues
+              {...{ image: image1, value: value1, text: text1 }}
+            />
+          </Col>
+          <Col xl={4}>
+            <ValuesCardValues
+              {...{ image: image2, value: value2, text: text2 }}
+            />
+          </Col>
+          <Col xl={4}>
+            <ValuesCardValues
+              {...{ image: image3, value: value3, text: text3 }}
+            />
+          </Col>
+        </Row>
       </Card>
     </>
   );

@@ -1,0 +1,78 @@
+@import "/styles/variables.scss";
+
+.stars-background {
+  background-color: #dadada;
+  background-image: url(../../public/assets/stars.svg);
+  background-repeat: no-repeat;
+  background-position: bottom;
+  background-size: 100% auto;
+
+  h2 {
+    color: black;
+    padding: 3em 0 0 2.5em;
+  }
+}
+
+.contact-form {
+  grid-area: form;
+  font-size: 20px;
+  font-weight: 500;
+  button {
+    background-image: url(/assets/SkyIT_Button_Submit.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-color: transparent;
+    font-size: 15px;
+    height: 1.9em;
+    width: 8.8em;
+    border: none;
+    border-radius: 0;
+    margin: 2em 0;
+  }
+  button:hover {
+    background-color: transparent;
+  }
+}
+.contact-info {
+  grid-area: contact;
+  margin: 0 auto;
+
+  .contact-socials {
+    display: flex;
+    text-decoration: none;
+    a {
+      color: black;
+      font-size: 1.8em;
+      margin-right: 0.3em;
+    }
+  }
+}
+.contact-grid {
+  display: grid;
+  grid-template-areas: "form form form form form contact";
+  margin: 1em 1em 25em 5em;
+  h3,
+  p {
+    color: black;
+  }
+}
+
+@media (max-width: 990px) {
+  .stars-background {
+    h2 {
+      padding-left: 1.2em;
+    }
+  }
+  .contact-grid {
+    grid-template-areas:
+      "form"
+      "contact";
+    margin: 2em 2em 25em 2em;
+  }
+  .contact-info {
+    margin: 0;
+  }
+}
+
+// @media (max-width: 765px) {
+// }
