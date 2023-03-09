@@ -149,7 +149,6 @@ const OpenPositions = () => {
 				<MarketingPositions info={SalesProps} area={"Sales/Marketing"} />
 				<DesignPositions info={GraphicProps} area={"Graphic Design"} />
 				<AdministrativePositions info={AdminProps} area={"Administrative"} />*/}
-				<
 			</div>
 		</>
 	);
