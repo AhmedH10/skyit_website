@@ -31,19 +31,25 @@ const TwoPosition: React.FC<Props> = ({info, area}) => {
 	
 	//takes in the index and uses it to determine which modal to hide/show
 	const handleClose = (i) => {
-		setLgShow((arr) => {
-			arrNew = [...arr];
-			arrNew[i] = false;
-			return arrNew;
-		});
+		(
+			let target = i;
+			setLgShow((arr) => {
+				arrNew = [...arr];
+				arrNew[target] = false;
+				return arrNew;
+			});
+		)(i)
 	};	
 	
 	const handleOpen = (i) => {
-		setLgShow((arr) => {
-			arrNew = [...arr];
-			arr[i] = true;
-			return arrNew;
-		});
+		(
+			let target = i;
+			setLgShow((arr) => {
+				arrNew = [...arr];
+				arr[target] = true;
+				return arrNew;
+			});
+		)(i)
 	};	
 	
 	return(
