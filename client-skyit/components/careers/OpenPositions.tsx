@@ -3,10 +3,12 @@ import React, { useState } from 'react';
 import EngineeringPositions from "./EngineeringPositions.tsx";
 import MarketingPositions from "./MarketingPositions.tsx";
 import DesignPositions from "./DesignPositions.tsx";
+import JobCardModal from "./JobCardModal.tsx";
 import AdministrativePositions from "./AdministrativePositions.tsx";
 import styles from "./Careers.module.scss";
 
 //TODO: make a skeleton card of what the popup and job card 
+//TODO: ask shahab about locations/remote for the jobs on skyit
 
 /*
 Engineering
@@ -22,12 +24,12 @@ Sales/Marketing
 /*
 	{
 		JobTitle: string,
-		ActionQuestion: string,
 		Descript1: string,
 		SupportList: list,
 		Descript2: string,
 		DayInLife: [],
 		WhatWeLook: []
+		Note: string
 	}
 */
 
@@ -64,8 +66,6 @@ const ITProps = [
 			"Can work efficiently independently or with team under strict deadlines",
 			"Excellent communication, collaborative, problem-solving, presentation, and organizational skills"
 		],
-		Italics: "You are a key player in our company as you help us accomplish and expand our mission to impact the Fleet Industry in not only Canada but all over the world!",
-		Bold: "For YOU, even Space is NOT the limit!",
 		JobType: "Full-time",
 		Salary: " $20.00 – $40.00/hour",
 		Note: "We require a minimum of 30 hours per week commitment!"
@@ -75,18 +75,31 @@ const ITProps = [
 const AdminProps = [
 	{
 		JobTitle: "Administrative Assistant",
-		Descript: "ARE YOU PASSIONATE ABOUT YOUR WORKSPACE? \n Whether you are an organizational-pro or looking to complement a stellar career we are ready for YOU! \n SkyIT is a modern tech company that aims to make digital transformations in the Aviation Fleet Industry by providing our partners and clients clean technologies to manage assets, measure and reduce carbon emissions, and streamline operations through Machine Learning and Artificial Intelligence. \n As part of our Administration team you will be providing support to our day-to-day tasks by offering/implementing efficient processes – productivity and organizing our business to run smoothly. \n  To support your success we will be providing you with: \nComprehensive Training \nFlexible work schedule – remote work! \nEncouraging and Creative team \nCommitment to your development and growth \nThe culture you will be a part of at SkyIT is unmatched. We embrace diverse, skilled, and talented team members like yourself who take pride in delivering excellent results.",
-		DayInLife: "Manage daily administrative tasks – emails, meeting set up, calls, organizing, etc. \nCreate and/or modify documents as requested \nCollect information for weekly/monthly/quarterly reporting \nCoordinate Human Resources activity and maintenance of job posting, resume filtering, interview assistance, onboarding/offboarding and any other relevant documentation \nDetermine and establish efficient Administrative & HR processes \nProvide support to all members of the team when needed"
+		Descript1: "ARE YOU PASSIONATE ABOUT YOUR WORKSPACE? Whether you are an organizational-pro or looking to complement a stellar career we are ready for YOU! \nSkyIT is a modern tech company that aims to make digital transformations in the Aviation Fleet Industry by providing our partners and clients clean technologies to manage assets, measure and reduce carbon emissions, and streamline operations through Machine Learning and Artificial Intelligence. \nAs part of our Administration team you will be providing support to our day-to-day tasks by offering/implementing efficient processes – productivity and organizing our business to run smoothly.\nTo support your success we will be providing you with:",
+		SupportList: [
+			"Comprehensive Training",
+			"Flexible work schedule – remote work!",
+			"Encouraging and Creative team",
+			"Commitment to your development and growth"
+		],
+		Descript2: "The culture you will be a part of at SkyIT is unmatched. We embrace diverse, skilled, and talented team members like yourself who take pride in delivering excellent results.",
+		DayInLife: [
+			"Manage daily administrative tasks – emails, meeting set up, calls, organizing, etc.",
+			"Create and/or modify documents as requested",
+			"Collect information for weekly/monthly/quarterly reporting",
+			"Coordinate Human Resources activity and maintenance of job posting, resume filtering, interview assistance, onboarding/offboarding and any other relevant documentation",
+			"Determine and establish efficient Administrative & HR processes",
+			"Provide support to all members of the team when needed"
+		],
 		WhatWeLook: [
 			"Comfortable in a fast paced, creative and strategic environment",
 			"Excellent communication, interpersonal, problem-solving, presentation, and organizational skills",
 			"Can work efficiently independently or with team under strict deadlines",
 			"Experience in work creation, management, and collaborative hubs such as: Slack, Monday, Google Workspace.",
 		],
-		DescriptCont: "You are a key player in our company as you help us accomplish and expand our mission to impact the Fleet Industry in not only Canada but all over the world!",
-	    Bold: "For YOU, even Space is NOT the limit!",
 		JobType: "Part-time",
-		Salary: "$15.00 – $22.00 per/hour"		
+		Salary: "$15.00 – $22.00 per/hour",
+		Note: ""
 	}
 ];
 
@@ -97,8 +110,7 @@ const GraphicProps = [
 const SalesProps = [
 	{
 		JobTitle: "Software Sales Representative",
-		ActionQuestion: "ARE YOU PASSIONATE ABOUT SALES?",
-		Descript1: "We are looking for the ultimate sales-pro who can share our passion for innovation and creative solutions that impact the Fleet Industry. If you are looking to make a life-changing move, we are ready for YOU! \nSkyIT is a modern tech company that aims to make digital transformations in the Aviation Fleet Industry by providing our partners and clients clean technologies to manage assets, measure and reduce carbon emissions, and streamline operations through Machine Learning and Artificial Intelligence. \nAs a Sales Representative, you will be building everlasting relationships with potential clients, creating compelling business proposals, and offering meaningful support to your accounts while managing a full sales cycle. \nTo support your success we will be providing you with: ",
+		Descript1: "ARE YOU PASSIONATE ABOUT SALES? \n We are looking for the ultimate sales-pro who can share our passion for innovation and creative solutions that impact the Fleet Industry. If you are looking to make a life-changing move, we are ready for YOU! \nSkyIT is a modern tech company that aims to make digital transformations in the Aviation Fleet Industry by providing our partners and clients clean technologies to manage assets, measure and reduce carbon emissions, and streamline operations through Machine Learning and Artificial Intelligence. \nAs a Sales Representative, you will be building everlasting relationships with potential clients, creating compelling business proposals, and offering meaningful support to your accounts while managing a full sales cycle. \nTo support your success we will be providing you with: ",
 		SupportList: [
 			"Comprehensive Sales Training",
 			"Flexible work schedule – remote work!",
@@ -121,7 +133,8 @@ const SalesProps = [
 			"Able to participate in trade shows, conferences and networking events to establish strategic partnership and identify new sales opportunities"
 		],
 		JobType: "Full-time",
-		Salary: "$20.00 – $40.00/hour + Commission"
+		Salary: "$20.00 – $40.00/hour + Commission",
+		Note: ""
 	},
 ];
 
@@ -131,10 +144,12 @@ const OpenPositions = () => {
 		<>
 			<div className={styles.OpenPositions}>
 				<h3 className={styles.PositionsTitle}>Open Positions:</h3>
-				<EngineeringPositions info={ITProps} area={"Engineering"} />
+				<JobCardModal info{SalesProps} area{"Sales/Marketing"} />
+				{/*<EngineeringPositions info={ITProps} area={"Engineering"} />
 				<MarketingPositions info={SalesProps} area={"Sales/Marketing"} />
 				<DesignPositions info={GraphicProps} area={"Graphic Design"} />
-				<AdministrativePositions info={AdminProps} area={"Administrative"} />
+				<AdministrativePositions info={AdminProps} area={"Administrative"} />*/}
+				<
 			</div>
 		</>
 	);

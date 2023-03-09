@@ -13,7 +13,7 @@ interface Props {
 	info: any
 }
 
-const TwoPosition: React.FC<Props> = ({info, area}) => {
+const JobCardModal: React.FC<Props> = ({info, area}) => {
 	/*
 	const handleCloseA = () => setLgShowA(false);
     const [lgShowA, setLgShowA] = useState(false);
@@ -177,4 +177,4 @@ const TwoPosition: React.FC<Props> = ({info, area}) => {
 	);
 }
 
-export default TwoPosition;
+export default JobCardModal;
