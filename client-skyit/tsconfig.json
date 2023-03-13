@@ -93,6 +93,7 @@
       "esnext"
     ],
     "allowJs": true,
+    "moduleResolution": "node",
     "noEmit": true,
     "incremental": true,
     "resolveJsonModule": true,
