@@ -10,7 +10,7 @@ const StarsCareer = () => {
 				<Image 
 				src={Stars}
 				layout="fill"
-				objectfit="contain"
+				objectFit="contain"
 				/>
 			</div>
 		</>

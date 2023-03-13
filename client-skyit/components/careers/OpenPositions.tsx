@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
 
-import OnePosition from "./OnePosition.tsx";
-import TwoPosition from "./TwoPosition.tsx";
-import ThreePosition from "./ThreePosition.tsx";
+import OnePosition from "./OnePosition";
+import TwoPosition from "./TwoPosition";
+import ThreePosition from "./ThreePosition";
 import styles from "./Careers.module.scss";
 
 
