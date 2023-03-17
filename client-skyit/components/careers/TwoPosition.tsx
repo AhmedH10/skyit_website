@@ -30,7 +30,7 @@ const TwoPosition: React.FC<Props> = ({info, area}) => {
 							<Card.Title as="h4" className="mb-3">{ info[0].JobTitle } </Card.Title>
 							<div>
 								<Card.Subtitle style={{"float": "left"}}> { info[0].JobType } </Card.Subtitle>
-								<Card.Link href="#" style={{"float": "right"}} onClick={() => setLgShowA(true)}>
+								<Card.Link style={{"float": "right"}} onClick={() => setLgShowA(true)}>
 									<Image 
 									width={30}
 									height={15}
@@ -47,7 +47,7 @@ const TwoPosition: React.FC<Props> = ({info, area}) => {
 							<Card.Title as="h4" className="mb-3">{ info[1].JobTitle } </Card.Title>
 							<div>
 								<Card.Subtitle style={{"float": "left"}}> { info[1].JobType } </Card.Subtitle>
-								<Card.Link href="#" style={{"float": "right"}} onClick={() => setLgShowB(true)}>
+								<Card.Link style={{"float": "right"}} onClick={() => setLgShowB(true)}>
 									<Image 
 									width={30}
 									height={15}
@@ -109,8 +109,8 @@ const TwoPosition: React.FC<Props> = ({info, area}) => {
 				</Modal.Body>
 				<Modal.Footer>
 					<div className={styles['b-center']}>
-						<p>Send your resume to hr@gbcsgroup.com</p>
-						<Button variant="" href="mailto:hr@gbcsgroup.com?subject=Job Application" className={styles['btn-about']}>Apply Now</Button>
+						<p>Send your resume to admin@skyit.services</p>
+						<Button variant="" href="mailto:admin@skyit.services?subject=Job Application" className={styles['btn-about']}>Apply Now</Button>
 					</div>
 				</Modal.Footer>
 			</Modal>
@@ -162,8 +162,8 @@ const TwoPosition: React.FC<Props> = ({info, area}) => {
 				</Modal.Body>
 				<Modal.Footer>
 					<div className={styles['b-center']}>
-						<p>Send your resume to hr@gbcsgroup.com</p>
-						<Button variant="" href="mailto:hr@gbcsgroup.com?subject=Job Application" className={styles['btn-about']}>Apply Now</Button>
+						<p>Send your resume to admin@skyit.services</p>
+						<Button variant="" href="mailto:admin@skyit.services?subject=Job Application" className={styles['btn-about']}>Apply Now</Button>
 					</div>
 				</Modal.Footer>
 			</Modal>

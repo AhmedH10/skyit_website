@@ -40,6 +40,7 @@ const Navigation_v2 = () => {
                             <Nav.Link className={styles['nav-link']} href="/">Home</Nav.Link>
                             <Nav.Link className={styles['nav-link']} href="/culture">Our Culture</Nav.Link>
                             <Nav.Link className={styles['nav-link']} href="/services">Airline Services</Nav.Link>
+                            <Nav.Link className={styles['nav-link']} href="/careers">Careers</Nav.Link>
                             <Nav.Link className={styles['nav-link']} href="/contact-us">Contact Us</Nav.Link>
                             </Nav>
                             </Offcanvas.Body> 

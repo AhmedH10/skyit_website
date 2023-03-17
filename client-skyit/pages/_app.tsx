@@ -6,7 +6,6 @@ import "../styles/variables.scss";
 function MyApp({ Component, pageProps }: AppProps) {
   return (
     <>
-
       {/* <Navigation />   */}
 	  {/* <Navigation_v2 /> */}
 

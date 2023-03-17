@@ -8,6 +8,7 @@ const StarsCareer = () => {
 		<>
 			<div className={styles['stars-career']}>
 				<Image 
+				alt="stars-background"
 				src={Stars}
 				layout="fill"
 				objectFit="contain"

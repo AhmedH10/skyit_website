@@ -9,12 +9,14 @@ const JoinFamily = () => {
 		<>
 			<div className={styles.WorkWithUs}>
 				<div className={styles.WorkWithEle}>
+					{/*
 					<div className={styles.MoonStyle}>
 						<Image
 						  src={MoonPic}
 						  alt="moon"
 						/>
 					</div>
+					*/}
 					<div className={styles.WhyWork}>
 						<h3>Why Work With Us</h3>
 						<p>

@@ -68,7 +68,7 @@ const MeetTheTeamCard: FC<Props> = ({
   return (
     <>
       <Card className={styles["culture-card"]}>
-        <h1 className={styles["culture-header"]}>{title}</h1>
+        <h2>{title}</h2>
         <Row>
           <Col xxl={3} md={6}>
             <TeamMemberCard {...{ image: image1, text: text1 }} />
