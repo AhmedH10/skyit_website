@@ -38,6 +38,25 @@ a {
   box-sizing: border-box;
 }
 
+.home-container{
+  min-height: 100vh;
+  max-width: 100%;
+}
+
+.dotted-line-container{
+  width: 100%;
+  height: auto;
+  overflow-x: hidden; 
+  /* overflow: hidden; */
+  position: relative;
+}
+
+.dotted-line{
+  display: none;
+  position: absolute;
+  top: 65vh;
+}
+
 /* @media (prefers-color-scheme: dark) {
   html {
     color-scheme: dark;
