@@ -4,7 +4,7 @@ import { Button, Form } from "react-bootstrap";
 import { FaYoutube, FaInstagram, FaLinkedin } from "react-icons/fa";
 import Footer from "../shared/footer/Footer";
 import Image from "next/image";
-import SubmitButton from "../../public/assets/SkyIT_Button_Submit.png"
+import SubmitButton from "../../public/assets/Submit-Button.svg"
 
 const ContactForm = () => {
   return (
