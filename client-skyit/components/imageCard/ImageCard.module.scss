@@ -266,7 +266,7 @@
   }
   // counsulting
   .counsult-bg {
-    background-color: #020816;
+    background-color: $navBlack;
     min-width: 100%;
     min-height: 100%;
 }
@@ -299,7 +299,7 @@
     //background-size: max(100vw, 1920px) auto;
     min-width: 100%;
     padding: 0;
-    background-color: #020816;
+    background-color: $navBlack;
   }
 // Worked
 .work-card {
@@ -325,7 +325,7 @@
     line-height: 50px;
     align-items: center;
     letter-spacing: 0.001em;
-    color: #ffffff;
+    color: $white;
   }
   .workImage {
     margin: auto;
@@ -336,7 +336,7 @@
   
 
 .culture-background {
-  background-color: #020816;
+  background-color: $navBlack;
 }
 
 .culture-card {
