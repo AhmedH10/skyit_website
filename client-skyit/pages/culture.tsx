@@ -4,7 +4,7 @@ import { Card } from "react-bootstrap";
 import Banner from "../components/shared/banner/Banner";
 import BannerImage from "../public/assets/culture-banner-image.png";
 import BannerShape from "../public/assets/culture-banner-shape.png";
-import BannerButton from "../public/assets/start-here-blue-button.png";
+import BannerButton from "../public/assets/Button-V1.svg";
 import MissionCard from "../components/imageCard/MissionCard";
 import MissionRobotImage from "../public/assets/culture-mission-robot-image.png";
 import ValuesCard from "../components/imageCard/ValuesCard";

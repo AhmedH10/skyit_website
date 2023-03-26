@@ -12,7 +12,7 @@ import Navigation_v2 from '../components/shared/nav/Navigation_v2';
 import JoinNowBtn from "../../public/assets/SkyIT Button_Variant.png";
 import BannerBackground from "../public/assets/careers-banner-background.png";
 import BannerShape from "../public/assets/careers-banner-shape.svg";
-import BannerButton from "../public/assets/start_here.png";
+import BannerButton from "../public/assets/Button-V2.svg";
 import Image from 'next/image';
 import Banner from "../components/shared/banner/Banner"
 
