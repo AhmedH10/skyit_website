@@ -147,25 +147,25 @@ const JobCardModal: React.FC<Props> = ({info, area}) => {
 											</ul>
 										</Card.Body>
 									</Card.Body>
-								</Card>
-								<Card className={styles['data']}> 
 									<Card.Body>
 										<Card.Title className="mb-3">Key Details</Card.Title>
 										<Card.Text className={styles['']}> Job Type: { ele.JobType } </Card.Text>
 										<Card.Text className={styles['']}> Salary: { ele.Salary } </Card.Text>
 										<Card.Text className={styles['']}> Location: "TODO" </Card.Text>
 									</Card.Body>
+									<Card.Body>
+										<Card.Text>You are a key player in our company as you help us accomplish and expand our mission to impact the Fleet Industry in not only Canada but all over the world!</Card.Text>
+										<Card.Text>For YOU, even Space is NOT the limit!</Card.Text>
+										{
+											ele.Note.length! ? <Card.Text>{ele.Note}</Card.Text> : null
+										}
+									</Card.Body>
 								</Card>
 							</CardGroup>
 						</Modal.Body>
 						<Modal.Footer>
 							<div className={styles['b-center']}>
-								<p>You are a key player in our company as you help us accomplish and expand our mission to impact the Fleet Industry in not only Canada but all over the world!</p>
-								<p>For YOU, even Space is NOT the limit!</p>
 								<p>If you have what it takes to make a difference send your resume to admin@skyit.services</p>
-								{
-									ele.Note.length! ? <p>{ele.Note}</p> : null
-								}
 								{/*<p>Send your resume to admin@skyit.services</p>*/}
 								<Button variant="" href="mailto:admin@skyit.services?subject=Job Application" className={styles['btn-about']}>Apply Now</Button>
 							</div>
