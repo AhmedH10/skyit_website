@@ -111,9 +111,10 @@ const JobCardModal: React.FC<Props> = ({info, area}) => {
 									<Card.Body>
 										<Card.Body>
 											<Card.Title className={styles['']}>Job Description:</Card.Title>
-											<Card.Text className={styles['']}> { ele.Descript1 } </Card.Text>
+											<Card.Text className={styles['']}> { ele.Descript } </Card.Text>
 										</Card.Body>
 										<Card.Body>
+											<Card.Text>To support your success we will be providing you with:</Card.Text>
 											<ul className={styles['job-card-list']}>
 												{
 													ele.SupportList.map((item, i) =>{
@@ -123,7 +124,7 @@ const JobCardModal: React.FC<Props> = ({info, area}) => {
 											</ul>
 										</Card.Body>
 										<Card.Body>
-											<Card.Text className={styles['']}> { ele.Descript2 } </Card.Text>
+											<Card.Text className={styles['']}> The culture you will be a part of at SkyIT is unmatched. We embrace diverse, skilled, and talented team members like yourself who take pride in delivering excellent results. </Card.Text>
 										</Card.Body>
 										<Card.Body>
 											<Card.Title className={styles['']}>Day in the life:</Card.Title>
