@@ -157,7 +157,12 @@ const JobCardModal: React.FC<Props> = ({info, area}) => {
 										<Card.Text>You are a key player in our company as you help us accomplish and expand our mission to impact the Fleet Industry in not only Canada but all over the world!</Card.Text>
 										<Card.Text>For YOU, even Space is NOT the limit!</Card.Text>
 										{
-											ele.Note.length! ? <Card.Text>{ele.Note}</Card.Text> : null
+											ele.Note.length! ? 
+											<>
+												<Card.Text>Note: </Card.Text>
+												<Card.Text>{ele.Note}</Card.Text>
+											</>
+											 : null
 										}
 									</Card.Body>
 								</Card>
