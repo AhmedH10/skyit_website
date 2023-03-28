@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
-import EngineeringPositions from "./EngineeringPositions.tsx";
-import MarketingPositions from "./MarketingPositions.tsx";
-import DesignPositions from "./DesignPositions.tsx";
+// import EngineeringPositions from "./EngineeringPositions.tsx";
+// import MarketingPositions from "./MarketingPositions.tsx";
+// import DesignPositions from "./DesignPositions.tsx";
 import JobCardModal from "./JobCardModal.tsx";
 import AdministrativePositions from "./AdministrativePositions.tsx";
 import styles from "./Careers.module.scss";
@@ -521,11 +521,10 @@ const OpenPositions = () => {
 		<>
 			<div className={styles.OpenPositions}>
 				<h3 className={styles.PositionsTitle}>Open Positions:</h3>
-				<JobCardModal info{SalesProps} area{"Sales/Marketing"} />
-				{/*<EngineeringPositions info={ITProps} area={"Engineering"} />
-				<MarketingPositions info={SalesProps} area={"Sales/Marketing"} />
-				<DesignPositions info={GraphicProps} area={"Graphic Design"} />
-				<AdministrativePositions info={AdminProps} area={"Administrative"} />*/}
+				<JobCardModal info={ITProps} area={"Engineering"} />
+				<JobCardModal info={SalesProps} area={"Sales/Marketing"} />
+				<JobCardModal info={GraphicProps} area={"Graphic Design"} />
+				<JobCardModal info={AdminProps} area={"Administrative"} />
 			</div>
 		</>
 	);

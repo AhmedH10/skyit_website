@@ -31,25 +31,25 @@ const JobCardModal: React.FC<Props> = ({info, area}) => {
 	
 	//takes in the index and uses it to determine which modal to hide/show
 	const handleClose = (i) => {
-		(
+		return () => {
 			let target = i;
 			setLgShow((arr) => {
-				arrNew = [...arr];
+				let arrNew = [...arr];
 				arrNew[target] = false;
 				return arrNew;
-			});
-		)(i)
+				})
+			}
 	};	
 	
 	const handleOpen = (i) => {
-		(
+		return () => {
 			let target = i;
 			setLgShow((arr) => {
-				arrNew = [...arr];
-				arr[target] = true;
+				let arrNew = [...arr];
+				arrNew[target] = true;
 				return arrNew;
-			});
-		)(i)
+				})
+			}
 	};	
 	
 	return(
