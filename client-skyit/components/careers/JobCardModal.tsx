@@ -57,7 +57,7 @@ const JobCardModal: React.FC<Props> = ({info, area}) => {
         <CardGroup className={styles['positions-subtempl']}>
 			<Card className={styles['posit-right']}>
 				<Card className={styles['posit-area']}>
-				<Card.Header as="h4" className={styles['pos-are']}> { area } </Card.Header>
+				<Card.Header as="h4" className={styles['pos-are']}> { `${area} (${info.length})` } </Card.Header>
 					{
 						info.map((ele, i) => {
 							return(
