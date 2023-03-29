@@ -63,7 +63,7 @@ const JobCardModal: React.FC<Props> = ({info, area}) => {
 							return(
 								<Card className={styles['posit-job']}>
 								<Card.Body>
-									<Card.Text className="mb-1"> { "TODO get location" } </Card.Text>
+									<Card.Text className={`mb-1 ${styles['black-text']}`}> { ele.Location } </Card.Text>
 									<Card.Title as="h4" className="mb-3">{ ele.JobTitle } </Card.Title>
 									<div>
 										<Card.Subtitle style={{"float": "left"}}> { ele.JobType } </Card.Subtitle>
@@ -151,7 +151,7 @@ const JobCardModal: React.FC<Props> = ({info, area}) => {
 										<Card.Title className="mb-3">Key Details</Card.Title>
 										<Card.Text className={styles['']}> Job Type: { ele.JobType } </Card.Text>
 										<Card.Text className={styles['']}> Salary: { ele.Salary } </Card.Text>
-										<Card.Text className={styles['']}> Location: "TODO" </Card.Text>
+										<Card.Text className={styles['']}> Location: { ele.Location } </Card.Text>
 									</Card.Body>
 									<Card.Body>
 										<Card.Text>You are a key player in our company as you help us accomplish and expand our mission to impact the Fleet Industry in not only Canada but all over the world!</Card.Text>

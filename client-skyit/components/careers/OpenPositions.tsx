@@ -1,9 +1,5 @@
 import React, { useState } from 'react';
-// import EngineeringPositions from "./EngineeringPositions.tsx";
-// import MarketingPositions from "./MarketingPositions.tsx";
-// import DesignPositions from "./DesignPositions.tsx";
 import JobCardModal from "./JobCardModal.tsx";
-import AdministrativePositions from "./AdministrativePositions.tsx";
 import styles from "./Careers.module.scss";
 
 /*
@@ -15,6 +11,7 @@ import styles from "./Careers.module.scss";
 		WhatWeLook: [],
 		JobType: string,
 		Salary: string,
+		Location: string,
 		Note: string
 	}
 */
@@ -53,6 +50,7 @@ const ITProps = [
 		],
 		JobType: "Full-time",
 		Salary: "$20.00 – $40.00/hour",
+		Location: "Calgary/Remote",
 		Note: "We require a minimum of 30 hours per week commitment!"
 	},
 	{
@@ -85,6 +83,7 @@ const ITProps = [
 		],
 		JobType: "Part-time",
 		Salary: "$18.00-$30.00/hour",
+		Location: "Calgary/Remote",
 		Note: ""
 	},
 	{
@@ -112,6 +111,7 @@ const ITProps = [
 		],
 		JobType: "Part-time",
 		Salary: "$16.00-$30.00/hour",
+		Location: "Calgary/Remote",
 		Note: ""
 	},
 	{
@@ -142,6 +142,7 @@ const ITProps = [
 		],
 		JobType: "Part-time",
 		Salary: "$18.00-$30.00/hour",
+		Location: "Calgary/Remote",
 		Note: ""
 	},
 	{
@@ -170,6 +171,7 @@ const ITProps = [
 		],
 		JobType: "Part-time",
 		Salary: "$16.00-$25.00/hour",
+		Location: "Calgary/Remote",
 		Note: ""
 	},
 	{
@@ -199,6 +201,7 @@ const ITProps = [
 		],
 		JobType: "Part-time",
 		Salary: "$15.00-$30.00/hour",
+		Location: "Calgary/Remote",
 		Note: ""
 	},
 	{
@@ -231,6 +234,7 @@ const ITProps = [
 		],
 		JobType: "Part-time",
 		Salary: "$16.00-$30.00/hour",
+		Location: "Calgary/Remote",
 		Note: ""
 	},	
 	{
@@ -263,6 +267,7 @@ const ITProps = [
 		],
 		JobType: "Part-time",
 		Salary: "$15.00-$22.00/hour",
+		Location: "Calgary/Remote",
 		Note: ""
 	}
 ];
@@ -293,6 +298,7 @@ const AdminProps = [
 		],
 		JobType: "Part-time",
 		Salary: "$15.00 – $22.00 per/hour",
+		Location: "Calgary/Remote",
 		Note: ""
 	},
 	{
@@ -320,6 +326,7 @@ const AdminProps = [
 		],
 		JobType: "Part-time",
 		Salary: "$15.00 – $20.00/hour",
+		Location: "Calgary/Remote",
 		Note: ""
 	},
 	{
@@ -347,6 +354,7 @@ const AdminProps = [
 		],
 		JobType: "Part-time",
 		Salary: "$15.00 – $20.00 per/hour",
+		Location: "Calgary/Remote",
 		Note: ""
 	},
 	{
@@ -373,6 +381,7 @@ const AdminProps = [
 		],
 		JobType: "Part-time",
 		Salary: "$18.00 – $30.00/hour",
+		Location: "Calgary/Remote",
 		Note: ""
 	},
 	{
@@ -397,6 +406,7 @@ const AdminProps = [
 		],
 		JobType: "Part-time",
 		Salary: "$15.00-$20.00/hour",
+		Location: "Calgary/Remote",
 		Note: ""
 	}
 ];
@@ -426,6 +436,7 @@ const GraphicProps = [
 		],
 		JobType: "Part-time",
 		Salary: "$20.00-$30.00/hour",
+		Location: "Calgary/Remote",
 		Note: ""
 	}
 ];
@@ -456,6 +467,7 @@ const SalesProps = [
 		],
 		JobType: "Full-time",
 		Salary: "$20.00 – $40.00/hour + Commission",
+		Location: "Calgary/Remote",
 		Note: ""
 	},
 	{
@@ -483,6 +495,7 @@ const SalesProps = [
 		],
 		JobType: "Full-time",
 		Salary: "Commission only",
+		Location: "Calgary/Remote",
 		Note: ""
 	},
 	{
@@ -511,6 +524,7 @@ const SalesProps = [
 		],
 		JobType: "Full-time",
 		Salary: "$18.50 – $25.00/hour + Commission",
+		Location: "Calgary/Remote",
 		Note: ""
 	}
 ];
