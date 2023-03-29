@@ -11,7 +11,7 @@ const StarsCareer = () => {
 				alt="stars-background"
 				src={Stars}
 				layout="fill"
-				objectFit="cover"
+				objectFit="contain"
 				/>
 			</div>
 		</>

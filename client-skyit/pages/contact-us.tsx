@@ -7,7 +7,7 @@ import Footer from "../components/shared/footer/Footer";
 import Banner from "../components/shared/banner/Banner";
 import BannerBackground from "../public/assets/contact-banner.jpg";
 import BannerShape from "../public/assets/contact-background.png";
-import BannerButton from "../public/assets/start-here-blue-button.png";
+import BannerButton from "../public/assets/Button-V3.svg";
 
 const BannerContent = {
   background: BannerBackground,

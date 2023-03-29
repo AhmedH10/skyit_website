@@ -1,8 +1,8 @@
 @import "/styles/variables.scss";
 
 .CareersPage {
-	background: #020816;
-	color: #FFFFFF;
+	background: $navBlack;
+	color: $white;
 	//font-family: Arial;
 	overflow-x: hidden;
 	overflow-y: hidden;
@@ -17,7 +17,7 @@
 .JoinFamily {
 	height: 982px;
 	color: white;
-	//background: url("../../public/assets/Window Frame 14_.png") #000000;
+	//background: url("../../public/assets/Window Frame 14_.png") $black;
 
 }
 
@@ -61,7 +61,7 @@
 	font-weight: 860;
 	size: 64px;
 	line-height: 76px;
-	color: #F5F9FC;
+	color: $white;
 	z-index: 1;
 }
 
@@ -350,9 +350,9 @@
 	height: 150px;
 	padding: 20px;
 
-	background: #FFFFFF;
+	background: $white;
 	box-shadow: inset 0px 4px 4px rgba(0, 0, 0, 0.25);
-	color: #000000;
+	color: $black;
 	justify-content: flex-start;
 	align-items: baseline;
 
@@ -438,7 +438,7 @@
     border-color: transparent;
     width: 100%;
     margin-top: 2%;
-    background: #FFFFFF;
+    background: $white;
 	box-shadow: inset 0px 4px 4px rgba(0, 0, 0, 0.25);
     border-radius: 10px;
 }
@@ -504,7 +504,7 @@
 }
 
 .job-modal {
-	background: #020816;
+	background: $navBlack;
     color: $white;
     min-width: 100%;
 }
@@ -556,7 +556,13 @@
 
 }
 
+@media screen and (max-width: 600px) {
+	.PositionsTitle {
+		text-align: center;
+		margin-top: 30%;
+	}
 
+}
 @media (max-width: 450px) {
 
 	.CareerList {
@@ -588,4 +594,9 @@
 	position: absolute;
 	bottom: 0;	
 	z-index: 0;
+}
+
+.footer-in-front {
+	position: relative;
+	z-index: 20;
 }
