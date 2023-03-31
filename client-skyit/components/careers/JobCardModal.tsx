@@ -1,0 +1,186 @@
+import RightArrowPic from "../../public/assets/right-arrow.png";
+import styles from "./Careers.module.scss";
+import Image from 'next/image';
+import Link from "next/link";
+import Card from 'react-bootstrap/Card';
+import CardGroup from 'react-bootstrap/CardGroup';
+import React, { useState } from 'react';
+import Button from 'react-bootstrap/Button';
+import Modal from 'react-bootstrap/Modal';
+
+interface Props {
+	area: string,
+	info: any
+}
+
+const JobCardModal: React.FC<Props> = ({info, area}) => {
+	/*
+	const handleCloseA = () => setLgShowA(false);
+    const [lgShowA, setLgShowA] = useState(false);
+	*/
+	
+	//create a array of booleans
+	let ShowModal = [];
+	
+	//populate it with false equal to the number of props in the array
+	for (let i = 0; i < info.length; i++){
+		ShowModal.push(false);
+	}
+	
+	const [lgShow, setLgShow] = useState(ShowModal);
+	
+	//takes in the index and uses it to determine which modal to hide/show
+	const handleClose = (i) => {
+		return () => {
+			let target = i;
+			setLgShow((arr) => {
+				let arrNew = [...arr];
+				arrNew[target] = false;
+				return arrNew;
+				})
+			}
+	};	
+	
+	const handleOpen = (i) => {
+		return () => {
+			let target = i;
+			setLgShow((arr) => {
+				let arrNew = [...arr];
+				arrNew[target] = true;
+				return arrNew;
+				})
+			}
+	};	
+	
+	return(
+		<>
+        <CardGroup className={styles['positions-subtempl']}>
+			<Card className={styles['posit-right']}>
+				<Card className={styles['posit-area']}>
+				<Card.Header as="h4" className={styles['pos-are']}> { `${area} (${info.length})` } </Card.Header>
+					{
+						info.map((ele, i) => {
+							return(
+								<Card className={styles['posit-job']}>
+								<Card.Body>
+									<Card.Text className={`mb-1 ${styles['black-text']}`}> { ele.Location } </Card.Text>
+									<Card.Title as="h4" className="mb-3">{ ele.JobTitle } </Card.Title>
+									<div>
+										<Card.Subtitle style={{"float": "left"}}> { ele.JobType } </Card.Subtitle>
+										<Card.Link style={{"float": "right"}} onClick={handleOpen(i)}>
+											<Image 
+											width={30}
+											height={15}
+											alt="right arrow"
+											src={ RightArrowPic }
+											/>
+										</Card.Link>
+									</div>
+								</Card.Body>
+							</Card>
+							);
+						})
+					}
+				</Card>
+			</Card>
+        </CardGroup>
+		{
+			info.map((ele, i) => {
+				return(
+					<Modal
+					contentClassName={styles['job-modal']}
+					size="lg"
+					show={lgShow[i]}
+					onHide={handleClose(i)}
+					backdrop="static"
+					keyboard={false}
+					aria-labelledby="contained-modal-title-vcenter"
+					centered
+					>
+						<Modal.Header closeButton closeVariant="white" style={{"borderBottom": "transparent"}}> </Modal.Header>
+						<Modal.Header>
+							<Modal.Title 
+							className={styles['title-gradient']}
+							>
+								{ele.JobTitle}
+							</Modal.Title>
+						</Modal.Header>
+						<Modal.Body>
+							<CardGroup className={styles['contact']}>
+								<Card className={styles['form']}>
+									<Card.Body>
+										<Card.Body>
+											<Card.Title className={styles['']}>Job Description:</Card.Title>
+											<Card.Text className={styles['']}> { ele.Descript } </Card.Text>
+										</Card.Body>
+										<Card.Body>
+											<Card.Text>To support your success we will be providing you with:</Card.Text>
+											<ul className={styles['job-card-list']}>
+												{
+													ele.SupportList.map((item, i) =>{
+														return(<li>{item}</li>);
+													})
+												}
+											</ul>
+										</Card.Body>
+										<Card.Body>
+											<Card.Text className={styles['']}> The culture you will be a part of at SkyIT is unmatched. We embrace diverse, skilled, and talented team members like yourself who take pride in delivering excellent results. </Card.Text>
+										</Card.Body>
+										<Card.Body>
+											<Card.Title className={styles['']}>Day in the life:</Card.Title>
+											<ul className={styles['job-card-list']}>
+												{
+													ele.DayInLife.map((item, i) =>{
+														return(<li>{item}</li>);
+													})
+												}
+											</ul>
+										</Card.Body>
+										<Card.Body>
+											<Card.Title className={styles['']}>What we are looking for:</Card.Title>
+											<ul className={styles['job-card-list']}>
+												{
+													ele.WhatWeLook.map((item, i) =>{
+														return(<li>{item}</li>);
+													})
+												}
+											</ul>
+										</Card.Body>
+									</Card.Body>
+									<Card.Body>
+										<Card.Title className="mb-3">Key Details</Card.Title>
+										<Card.Text className={styles['']}> Job Type: { ele.JobType } </Card.Text>
+										<Card.Text className={styles['']}> Salary: { ele.Salary } </Card.Text>
+										<Card.Text className={styles['']}> Location: { ele.Location } </Card.Text>
+									</Card.Body>
+									<Card.Body>
+										<Card.Text>You are a key player in our company as you help us accomplish and expand our mission to impact the Fleet Industry in not only Canada but all over the world!</Card.Text>
+										<Card.Text>For YOU, even Space is NOT the limit!</Card.Text>
+										{
+											ele.Note.length! ? 
+											<>
+												<Card.Text>Note: </Card.Text>
+												<Card.Text>{ele.Note}</Card.Text>
+											</>
+											 : null
+										}
+									</Card.Body>
+								</Card>
+							</CardGroup>
+						</Modal.Body>
+						<Modal.Footer>
+							<div className={styles['b-center']}>
+								<p>If you have what it takes to make a difference send your resume to admin@skyit.services</p>
+								{/*<p>Send your resume to admin@skyit.services</p>*/}
+								<Button variant="" href="mailto:admin@skyit.services?subject=Job Application" className={styles['btn-about']}>Apply Now</Button>
+							</div>
+						</Modal.Footer>
+					</Modal>
+				);
+			})
+		}
+        </>
+	);
+}
+
+export default JobCardModal;
