@@ -67,37 +67,39 @@ const MeetTheTeamCard: FC<Props> = ({
 }) => {
   return (
     <>
-      <Card className={styles["culture-card"]}>
-        <h2>{title}</h2>
-        <Row>
-          <Col xxl={3} md={6}>
-            <TeamMemberCard {...{ image: image1, text: text1 }} />
-          </Col>
-          <Col xxl={3} md={6}>
-            <TeamMemberCard {...{ image: image2, text: text2 }} />
-          </Col>
-          <Col xxl={3} md={6}>
-            <TeamMemberCard {...{ image: image3, text: text3 }} />
-          </Col>
-          <Col xxl={3} md={6}>
-            <TeamMemberCard {...{ image: image4, text: text4 }} />
-          </Col>
-        </Row>
-        <Row>
-          <Col xxl={3} md={6}>
-            <TeamMemberCard {...{ image: image5, text: text5 }} />
-          </Col>
-          <Col xxl={3} md={6}>
-            <TeamMemberCard {...{ image: image6, text: text6 }} />
-          </Col>
-          <Col xxl={3} md={6}>
-            <TeamMemberCard {...{ image: image7, text: text7 }} />
-          </Col>
-          <Col xxl={3} md={6}>
-            <TeamMemberCard {...{ image: image8, text: text8 }} />
-          </Col>
-        </Row>
-      </Card>
+      <div style={{ paddingBottom: "250px" }}>
+        <Card className={styles["culture-card"]}>
+          <h2>{title}</h2>
+          <Row>
+            <Col xxl={3} md={6}>
+              <TeamMemberCard {...{ image: image1, text: text1 }} />
+            </Col>
+            <Col xxl={3} md={6}>
+              <TeamMemberCard {...{ image: image2, text: text2 }} />
+            </Col>
+            <Col xxl={3} md={6}>
+              <TeamMemberCard {...{ image: image3, text: text3 }} />
+            </Col>
+            <Col xxl={3} md={6}>
+              <TeamMemberCard {...{ image: image4, text: text4 }} />
+            </Col>
+          </Row>
+          <Row>
+            <Col xxl={3} md={6}>
+              <TeamMemberCard {...{ image: image5, text: text5 }} />
+            </Col>
+            <Col xxl={3} md={6}>
+              <TeamMemberCard {...{ image: image6, text: text6 }} />
+            </Col>
+            <Col xxl={3} md={6}>
+              <TeamMemberCard {...{ image: image7, text: text7 }} />
+            </Col>
+            <Col xxl={3} md={6}>
+              <TeamMemberCard {...{ image: image8, text: text8 }} />
+            </Col>
+          </Row>
+        </Card>
+      </div>
     </>
   );
 };
