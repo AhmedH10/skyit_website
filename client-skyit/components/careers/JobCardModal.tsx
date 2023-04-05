@@ -14,10 +14,7 @@ interface Props {
 }
 
 const JobCardModal: React.FC<Props> = ({info, area}) => {
-	/*
-	const handleCloseA = () => setLgShowA(false);
-    const [lgShowA, setLgShowA] = useState(false);
-	*/
+
 	
 	//create a array of booleans
 	let ShowModal = [];
@@ -28,11 +25,21 @@ const JobCardModal: React.FC<Props> = ({info, area}) => {
 	}
 	
 	const [lgShow, setLgShow] = useState(ShowModal);
+	const [arrowShow, setArrowShow] = useState("visible");
+	
+	const handleArrowShow = () => {
+		setArrowShow("visible");
+	};
+	
+	const handleArrowHide = () => {
+		setArrowShow("hidden");
+	};
 	
 	//takes in the index and uses it to determine which modal to hide/show
 	const handleClose = (i) => {
 		return () => {
 			let target = i;
+			handleArrowShow();
 			setLgShow((arr) => {
 				let arrNew = [...arr];
 				arrNew[target] = false;
@@ -44,6 +51,7 @@ const JobCardModal: React.FC<Props> = ({info, area}) => {
 	const handleOpen = (i) => {
 		return () => {
 			let target = i;
+			handleArrowHide();
 			setLgShow((arr) => {
 				let arrNew = [...arr];
 				arrNew[target] = true;
@@ -67,7 +75,7 @@ const JobCardModal: React.FC<Props> = ({info, area}) => {
 									<Card.Title as="h4" className="mb-3">{ ele.JobTitle } </Card.Title>
 									<div>
 										<Card.Subtitle style={{"float": "left"}}> { ele.JobType } </Card.Subtitle>
-										<Card.Link style={{"float": "right"}} onClick={handleOpen(i)}>
+										<Card.Link style={{"float": "right", "visibility": arrowShow}} onClick={handleOpen(i)}>
 											<Image 
 											width={30}
 											height={15}
