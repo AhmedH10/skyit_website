@@ -10,10 +10,13 @@ import Modal from 'react-bootstrap/Modal';
 
 interface Props {
 	area: string,
-	info: any
+	info: any,
+	showArrow: any,
+	hideArrow: any,
+	arrowVis: string
 }
 
-const JobCardModal: React.FC<Props> = ({info, area}) => {
+const JobCardModal: React.FC<Props> = ({info, area, showArrow, hideArrow, arrowVis}) => {
 
 	
 	//create a array of booleans
@@ -25,21 +28,12 @@ const JobCardModal: React.FC<Props> = ({info, area}) => {
 	}
 	
 	const [lgShow, setLgShow] = useState(ShowModal);
-	const [arrowShow, setArrowShow] = useState("visible");
-	
-	const handleArrowShow = () => {
-		setArrowShow("visible");
-	};
-	
-	const handleArrowHide = () => {
-		setArrowShow("hidden");
-	};
 	
 	//takes in the index and uses it to determine which modal to hide/show
 	const handleClose = (i) => {
 		return () => {
 			let target = i;
-			handleArrowShow();
+			showArrow();
 			setLgShow((arr) => {
 				let arrNew = [...arr];
 				arrNew[target] = false;
@@ -51,7 +45,7 @@ const JobCardModal: React.FC<Props> = ({info, area}) => {
 	const handleOpen = (i) => {
 		return () => {
 			let target = i;
-			handleArrowHide();
+			hideArrow();
 			setLgShow((arr) => {
 				let arrNew = [...arr];
 				arrNew[target] = true;
@@ -75,7 +69,7 @@ const JobCardModal: React.FC<Props> = ({info, area}) => {
 									<Card.Title as="h4" className="mb-3">{ ele.JobTitle } </Card.Title>
 									<div>
 										<Card.Subtitle style={{"float": "left"}}> { ele.JobType } </Card.Subtitle>
-										<Card.Link style={{"float": "right", "visibility": arrowShow}} onClick={handleOpen(i)}>
+										<Card.Link style={{"float": "right", "visibility": arrowVis}} onClick={handleOpen(i)}>
 											<Image 
 											width={30}
 											height={15}

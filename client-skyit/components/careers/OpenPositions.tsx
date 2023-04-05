@@ -531,14 +531,25 @@ const SalesProps = [
 
 
 const OpenPositions = () => {	
+
+	const [arrowShow, setArrowShow] = useState("visible"); 
+	
+	const handleArrowShow = () => {
+		setArrowShow("visible");
+	};
+	
+	const handleArrowHide = () => {
+		setArrowShow("hidden");
+	};
+	
 	return(
 		<>
 			<div className={styles.OpenPositions}>
 				<h3 className={styles.PositionsTitle}>Open Positions:</h3>
-				<JobCardModal info={ITProps} area={"Engineering"} />
-				<JobCardModal info={SalesProps} area={"Sales/Marketing"} />
-				<JobCardModal info={GraphicProps} area={"Graphic Design"} />
-				<JobCardModal info={AdminProps} area={"Administrative"} />
+				<JobCardModal info={ITProps} area={"Engineering"} arrowVis={arrowShow} showArrow={handleArrowShow} hideArrow={handleArrowHide}/>
+				<JobCardModal info={SalesProps} area={"Sales/Marketing"} arrowVis={arrowShow} showArrow={handleArrowShow} hideArrow={handleArrowHide} />
+				<JobCardModal info={GraphicProps} area={"Graphic Design"} arrowVis={arrowShow} showArrow={handleArrowShow} hideArrow={handleArrowHide} />
+				<JobCardModal info={AdminProps} area={"Administrative"} arrowVis={arrowShow} showArrow={handleArrowShow} hideArrow={handleArrowHide} />
 			</div>
 		</>
 	);
