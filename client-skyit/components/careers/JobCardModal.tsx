@@ -17,7 +17,7 @@ interface Props {
 	info2: any
 }
 
-const JobCardModal: React.FC<Props> = ({info, area, showArrow, hideArrow, arrowVis}) => {
+const JobCardModal: React.FC<Props> = ({info, info2, area, showArrow, hideArrow, arrowVis}) => {
 
 	
 	//create a array of booleans
