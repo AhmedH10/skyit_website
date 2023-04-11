@@ -12,7 +12,6 @@ interface Props {
     text: any;
     buttontext: any;
     image: any;
-    imageB: any;
 }
 
 const PioneerCard: React.FC<Props> = ({
@@ -21,8 +20,7 @@ const PioneerCard: React.FC<Props> = ({
     titleC,
     text,
     buttontext,
-    image,
-    imageB,
+    image
 }) => {
     return (
         <div className={styles['pioneer-bg']}>

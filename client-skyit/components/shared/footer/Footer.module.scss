@@ -1,93 +1,105 @@
 @import "/styles/variables.scss";
-
-.footer-container {
-  max-width: 100%;
-  min-width: 100%;
-  //background-color: #000b33;
-  background-image: url(../../../public/assets/SkyIT-Footer.png);
-  background-repeat: no-repeat;
-  background-size: 100% 100%;
-  padding-top: 2em;
-  font-size: 18px;
+.grid-skyit {
+  grid-area: skyit;
+  margin: 0 0 0 30%;
 }
-.footer-content {
-  color: #f5f9fc;
-  padding: 2em;
-  a {
-    color: #f5f9fc;
-  }
-}
-.footer-links {
-  margin-bottom: 1.5em;
+.grid-links {
+  grid-area: links;
+  margin: auto auto;
   white-space: nowrap;
   a {
     text-decoration: none;
     font-weight: bold;
-    padding-bottom: 0.3em;
+    font-size: 18px;
   }
 }
-
-.footer-socials {
-  p {
-    padding-left: 1em;
-    margin-bottom: 0;
-  }
-}
-
-.footer-social-links {
+.grid-socials {
+  grid-area: socials;
   display: inline;
+  margin: auto auto;
   font-size: 1.8em;
   line-height: 99%;
-  a:nth-child(-n + 2) {
+  white-space: nowrap;
+  p {
+    margin: 0;
+  }
+  a:nth-child(-n + 3) {
     padding-right: 0.7em;
   }
-  // min-width: 250px;
 }
+.grid-gbcs {
+  grid-area: gbcs;
+  margin: auto auto;
 
-.gbcs-section {
-  margin-top: 4.5em;
-  // display: flex;
-  // flex-direction: row;
-  font-size: 12px;
-  white-space: nowrap;
-  img {
-    padding-bottom: 0.5em;
-  }
-}
-
-.skyit-section {
-  margin: auto;
   p {
-    font-size: 20px;
-    font-style: italic;
+    font-size: 15px;
   }
-  img {
-    width: 240px;
-    padding-bottom: 0.5em;
+  br {
+    display: none;
   }
-  white-space: nowrap;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-areas:
+    "skyit skyit skyit"
+    "skyit skyit skyit"
+    "links socials gbcs";
+
+  background-image: url(../../../public/assets/SkyIT-Footer.png);
+  background-repeat: no-repeat;
+  background-size: 101.5% 100%;
+  padding-top: 2em;
+
+  a {
+    color: white;
+  }
 }
 
 @media (max-width: 1000px) {
-  .footer-container {
-    background-size: 160% 100%;
+  .grid-skyit {
+    margin: 0 0 0 20%;
   }
 }
 
 @media (max-width: 765px) {
-  .gbcs-section {
-    font-size: 12px;
+  .footer-grid {
+    background-image: url(../../../public/assets/SkyIT-Footer.png);
+    background-size: 120% 100%;
   }
-  .skyit-section {
-    margin-bottom: 0;
+  .grid-gbcs {
+    br {
+      display: inline;
+    }
+  }
+}
+@media (max-width: 650px) {
+  .footer-grid {
+    grid-template-areas:
+      "skyit skyit skyit"
+      "links gbcs gbcs"
+      "socials gbcs gbcs";
+  }
+  .grid-skyit {
     img {
-      height: auto;
-      width: 150px;
+      width: 190px;
     }
     p {
       font-size: 12px;
-      margin-bottom: 0;
     }
-    white-space: normal;
+    margin: 0 0 0 15%;
+  }
+  .grid-links {
+    margin: 0 0 10% 35%;
+  }
+  .grid-socials {
+    margin: 0 0 15% 35%;
+  }
+  .grid-gbcs {
+    margin: 0.8em 0 0 35%;
+    p {
+      font-size: 12px;
+      margin-top: 0.5em;
+    }
   }
 }

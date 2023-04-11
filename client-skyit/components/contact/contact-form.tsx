@@ -3,6 +3,8 @@ import styles from "../contact/Contact.module.scss";
 import { Button, Form } from "react-bootstrap";
 import { FaYoutube, FaInstagram, FaLinkedin } from "react-icons/fa";
 import Footer from "../shared/footer/Footer";
+import Image from "next/image";
+import SubmitButton from "../../public/assets/Submit-Button.svg"
 
 const ContactForm = () => {
   return (
@@ -55,7 +57,10 @@ const ContactForm = () => {
                 />
               </Form.Group>
 
-              <Button variant="" type="submit"></Button>
+              {/* <Button variant="" type="submit"></Button> */}
+              <Button variant="" type="submit">
+                <Image alt="submit-button" src={SubmitButton}></Image>
+              </Button>
             </Form>
           </div>
 

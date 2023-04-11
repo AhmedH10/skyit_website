@@ -32,7 +32,7 @@ const Banner: FC<Props> = ({ background, shape, title, text, button }) => {
             <h1 className={styles["banner-title"]}>{title}</h1>
             <h5 className={styles["banner-description"]}>{text}</h5>
             <Link href="/contact-us">
-              <Button className={styles["start-here-button"]}>
+              <Button className={styles["start-here-button"]} variant="">
                 <Image alt="start-here-button" src={button}></Image>
               </Button>
             </Link>
