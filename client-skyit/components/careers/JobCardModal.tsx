@@ -243,8 +243,6 @@ const JobCardModal: React.FC<Props> = ({info, info2, area, showArrow, hideArrow,
 										<Card.Text className={styles['']}> { ele.LookingFor } </Card.Text>
 									</Card.Body>
 								</Card.Body>
-							</Card>
-							<Card className={styles['data']}> 
 								<Card.Body>
 									<Card.Title className="mb-3">Key Details</Card.Title>
 									<Card.Text className={styles['']}> Job Type: { ele.JobType } </Card.Text>
