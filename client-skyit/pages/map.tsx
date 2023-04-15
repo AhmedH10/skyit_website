@@ -22,7 +22,6 @@ const Map: NextPage = () => {
         <link rel="icon" href="/favicon.ico" />
     </Head>
     <Cesium />
-
     </>
     
   )

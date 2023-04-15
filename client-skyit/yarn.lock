@@ -17,10 +17,10 @@
   dependencies:
     "regenerator-runtime" "^0.13.4"
 
-"@cesium/engine@2.1.0":
-  "integrity" "sha512-U80bWcu+SmJYH/5nzowHcJI093qTkOd8wYj54Hgj7PKk1QhFKfE+oLCb8F577wAvwptoEZ57CdR4KgJNLGO1SA=="
-  "resolved" "https://registry.npmjs.org/@cesium/engine/-/engine-2.1.0.tgz"
-  "version" "2.1.0"
+"@cesium/engine@2.2.0":
+  "integrity" "sha512-4F/K06HURmtm7rSbFdqxMBLVTmkKbLi5WtoVqMHLl1ezA5Hed8j0niJaOh6WesK2kZgU9NWGTjvJ1PNPdYe2lQ=="
+  "resolved" "https://registry.npmjs.org/@cesium/engine/-/engine-2.2.0.tgz"
+  "version" "2.2.0"
   dependencies:
     "@tweenjs/tween.js" "^18.6.4"
     "@zip.js/zip.js" "2.4.x"
@@ -41,12 +41,12 @@
     "topojson-client" "^3.1.0"
     "urijs" "^1.19.7"
 
-"@cesium/widgets@2.1.0":
-  "integrity" "sha512-/sdDNr8nJMALjzHBdeeFdIxakP/9DbTccDouQWjOvpOj2aVe5iFNQWkYULssV38ywp2JEqmhvF5+eHsT0PAjPA=="
-  "resolved" "https://registry.npmjs.org/@cesium/widgets/-/widgets-2.1.0.tgz"
-  "version" "2.1.0"
+"@cesium/widgets@2.1.1":
+  "integrity" "sha512-s+vgNVmJgi9efwB30o8ly94BMDZ9Mgt/rFCuj4mOinyqK+qVfWu1sekprrMCRTTir3r93ADXs3H/y8ObWFIjkQ=="
+  "resolved" "https://registry.npmjs.org/@cesium/widgets/-/widgets-2.1.1.tgz"
+  "version" "2.1.1"
   dependencies:
-    "@cesium/engine" "2.1.0"
+    "@cesium/engine" "2.2.0"
     "nosleep.js" "^0.12.0"
 
 "@emotion/is-prop-valid@^0.8.2":
@@ -962,13 +962,13 @@
   "resolved" "https://registry.npmjs.org/caniuse-lite/-/caniuse-lite-1.0.30001462.tgz"
   "version" "1.0.30001462"
 
-"cesium@*", "cesium@^1.103.0", "cesium@1.x":
-  "integrity" "sha512-BoZx7Op/BYd8p8rBDnuv/u7b/yg2WpK3WBfrAKceemU1pv2QlMrFNBxKnd3PWHSUgJZc/yHtP7YrX5pIn7JSgA=="
-  "resolved" "https://registry.npmjs.org/cesium/-/cesium-1.103.0.tgz"
-  "version" "1.103.0"
+"cesium@*", "cesium@^1.104.0", "cesium@1.x":
+  "integrity" "sha512-2E2bJiyPgcvakQFbkGUXpIlHkex2kTtbMcZ+POf0cJd6qMi2SfASuYtyjkejU8ZeaaaWnnRm2d156I2wEDdbJw=="
+  "resolved" "https://registry.npmjs.org/cesium/-/cesium-1.104.0.tgz"
+  "version" "1.104.0"
   dependencies:
-    "@cesium/engine" "2.1.0"
-    "@cesium/widgets" "2.1.0"
+    "@cesium/engine" "2.2.0"
+    "@cesium/widgets" "2.1.1"
 
 "chalk@^4.0.0", "chalk@^4.1.0":
   "integrity" "sha512-oKnbhFyRIXpUuez8iBMmyEa4nbj4IOQyuhc/wy9kY7/WVPcwIO9VA668Pu8RkO7+0G76SLROeyw9CpQ061i4mA=="
@@ -2868,9 +2868,9 @@
     "react-is" "^16.13.1"
 
 "protobufjs@^7.1.0":
-  "integrity" "sha512-++PrQIjrom+bFDPpfmqXfAGSQs40116JRrqqyf53dymUMvvb5d/LMRyicRoF1AUKoXVS1/IgJXlEgcpr4gTF3Q=="
-  "resolved" "https://registry.npmjs.org/protobufjs/-/protobufjs-7.2.2.tgz"
-  "version" "7.2.2"
+  "integrity" "sha512-TtpvOqwB5Gdz/PQmOjgsrGH1nHjAQVCN7JG4A6r1sXRWESL5rNMAiRcBQlCAdKxZcAbstExQePYG8xof/JVRgg=="
+  "resolved" "https://registry.npmjs.org/protobufjs/-/protobufjs-7.2.3.tgz"
+  "version" "7.2.3"
   dependencies:
     "@protobufjs/aspromise" "^1.1.2"
     "@protobufjs/base64" "^1.1.2"
@@ -3109,10 +3109,10 @@
   "resolved" "https://registry.npmjs.org/require-from-string/-/require-from-string-2.0.2.tgz"
   "version" "2.0.2"
 
-"resium@^1.16.0":
-  "integrity" "sha512-cEiIuXzfTS4TRerD4ucaYQAb1exX3YUw4xrONpzSb1pAkmku//xsfCCsD7xR2hG39Zk1WJTEO74Mu6homvTR6Q=="
-  "resolved" "https://registry.npmjs.org/resium/-/resium-1.16.0.tgz"
-  "version" "1.16.0"
+"resium@^1.16.1":
+  "integrity" "sha512-I9vyClyR4+JZzQGUv5wc9DSc+bQWh9S7qMUwy6vYWJ3GkeSQW4vgTa7qiCv87w5zyw6lL+dRXZFjuiKogYnHJA=="
+  "resolved" "https://registry.npmjs.org/resium/-/resium-1.16.1.tgz"
+  "version" "1.16.1"
 
 "resolve-from@^4.0.0":
   "integrity" "sha512-pb/MYmXstAkysRFx8piNI1tGFNQIFA3vkE3Gq4EuA1dF6gHp/+vgZqsCGJapvy8N3Q+4o7FwvquPJcnZ7RYy4g=="
