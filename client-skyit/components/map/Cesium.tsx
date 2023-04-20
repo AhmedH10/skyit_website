@@ -1,5 +1,5 @@
-import { Viewer, Entity, PointGraphics, EntityDescription, BillboardGraphics, ShadowMap, Globe, Clock, ImageryLayer} from 'resium'
-import { JulianDate, ClockRange, ClockStep, ImageryProvider, createWorldImagery, Ion, IonImageryProvider, createWorldTerrainAsync } from 'cesium';
+import { Viewer, Entity, PointGraphics, EntityDescription, BillboardGraphics, ShadowMap, Globe, Clock, ImageryLayer, CameraFlyHome, Camera} from 'resium'
+import { JulianDate, ClockRange, ClockStep, ImageryProvider, createWorldImagery, Ion, IonImageryProvider, createWorldTerrainAsync, Timeline, destroyObject, ClockViewModel } from 'cesium';
 import { Cartesian3, createWorldTerrain, IonResource, CesiumTerrainProvider } from "cesium";
 import { useEffect, useMemo, useState } from 'react';
 import axios from 'axios';
@@ -10,7 +10,7 @@ const ionImageryProvider = new IonImageryProvider({ assetId: 3812 });
 
 export default function Cesium() {
     const [openskyData, setOpenSkyData] = useState([]);
-    const [reducedData, setReducedData] = useState<null | []>([]);
+    // const [reducedData, setReducedData] = useState<null | []>([]);
 
     useEffect(() => {
         const asyncFunction = async() =>{
@@ -28,23 +28,22 @@ export default function Cesium() {
         
       }, []);
 
-  useEffect(() => {
-      const reduceData = () => {
-        const tmp:[] = [];
-        for (var i = 0; i < openskyData.length; i = i + 120){
-          // console.log(openskyData[i]);
-          tmp.push(openskyData[i]);
-        }
-        setReducedData(tmp);
+    const reducedData = useMemo(() => {
+      const tmp:[] = [];
+      for (var i = 0; i < openskyData.length; i = i + 120){
+        // console.log(openskyData[i]);
+        tmp.push(openskyData[i]);
       }
-      reduceData();
-  }, [openskyData]);
+      return tmp;
+    }, [openskyData]);
 
   const getDate = (timestamp: number): Date => {
     return new Date(timestamp * 1000);
   };
 
   return (
+    <>
+    <div id='2'>1</div>
     <Viewer 
     style={{
         position: "absolute",
@@ -53,10 +52,26 @@ export default function Cesium() {
         right: 0,
         bottom: 0,
       }} 
+      timeline={false}
+      fullscreenButton={false}
+      navigationHelpButton={false}
+      projectionPicker={false}
+      sceneModePicker={false}
+      homeButton={false}
+      geocoder={false}
+      baseLayerPicker={false}
+      animation={false}
+      creditContainer={"2"}
       // terrainProvider={terrainProvider}  
       imageryProvider={ionImageryProvider}
+      
     >
-      {/* <ImageryLayer imageryProvider={ionImageryProvider} /> */}
+      <Camera 
+        position={Cartesian3.fromDegrees(-74.0707383, 40.7117244, 100)}
+        // direction={Cartesian3.fromDegrees(-74.0707383, 40.7117244, 0)}
+        up={Cartesian3.fromDegrees(-74.0707383, 40.7117244, 0)}
+      />
+      <CameraFlyHome duration={6} once />
       <Globe enableLighting />
       <Clock
       startTime={JulianDate.fromIso8601("2023-03-25")}
@@ -65,13 +80,15 @@ export default function Cesium() {
       clockRange={ClockRange.LOOP_STOP} // loop when we hit the end time
       clockStep={ClockStep.SYSTEM_CLOCK_MULTIPLIER}
       multiplier={4000} // how much time to advance each tick
-      shouldAnimate // Animation on by default
+      shouldAnimate={true} // Animation on by default
+      
     />
         {reducedData && reducedData.map((data) => (
             data[16] === 0 && data[5] && data[6] &&
             <Entity key={data} position={Cartesian3.fromDegrees(parseFloat(data[5]), parseFloat(data[6]))}>
                 <BillboardGraphics 
-                    image={"https://img.icons8.com/doodle/48/null/airplane-take-off.png"}
+                    // image={"https://img.icons8.com/doodle/48/null/airplane-take-off.png"}
+                    image={"https://img.icons8.com/external-konkapp-outline-color-konkapp/64/null/external-airplane-transportation-konkapp-outline-color-konkapp.png"}
                     scale={0.4}
                 />
                 {/* <a target="_blank" href="https://icons8.com/icon/qC_dhM0a7ebN/airplane-take-off">Airplane Take Off</a> 
@@ -85,5 +102,6 @@ export default function Cesium() {
         ))}
 
      </Viewer>
+     </>
   )
 }
