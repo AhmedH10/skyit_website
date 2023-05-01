@@ -16,8 +16,6 @@ interface Props {
 
 const PioneerCard: React.FC<Props> = ({
     titleA,
-    titleB,
-    titleC,
     text,
     buttontext,
     image
@@ -31,12 +29,12 @@ const PioneerCard: React.FC<Props> = ({
                             <Card.Text className={styles['title-text']}>
                                 {titleA}  
                             </Card.Text>
-                            <Card.Text className={styles['title-text']}>
+                            {/* <Card.Text className={styles['title-text']}>
                                 {titleB}  
                             </Card.Text>
                             <Card.Text className={styles['title-text']}>
                                 {titleC}  
-                            </Card.Text>
+                            </Card.Text> */}
                             <Card.Text className={styles['text']}>
                                 {text}  
                             </Card.Text>
