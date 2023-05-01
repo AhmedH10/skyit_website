@@ -38,10 +38,10 @@ const PioneerCard: React.FC<Props> = ({
                             {/* <Card.Text className={styles['text']}>
                                 {text}  
                             </Card.Text> */}
-                            <Image 
+                            {/* <Image 
                                 alt="image"
                                 src={ buttontext }
-                            />   
+                            />    */}
                         </Card.Body>
                     </Card>
                     {/* <Card className={styles['right']}>
