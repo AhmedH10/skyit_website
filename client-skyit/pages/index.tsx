@@ -78,9 +78,9 @@ const Home: NextPage = () => {
           <img src='assets/Dotted-line.png' alt='dotted-line' className='dotted-line'/>
         
           <PioneersCard {...CardOneProps} />
-          <PromisesCard {...CardFiveProps} />
+          {/* <PromisesCard {...CardFiveProps} /> */}
           <OrionCard {...CardTwoProps} />
-          <OrionDuoCard {...CardThreeProps} />
+          {/* <OrionDuoCard {...CardThreeProps} /> */}
           <AirlineCard {...CardFourProps} />
         </div>
       </div>

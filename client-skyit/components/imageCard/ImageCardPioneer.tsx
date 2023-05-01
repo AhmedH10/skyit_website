@@ -4,6 +4,7 @@ import CardGroup from 'react-bootstrap/CardGroup';
 import Image from "next/image";
 import Button from 'react-bootstrap/Button';
 import Navigation from "../shared/nav/Navigation_v2";
+import PromisesCard from './ImageCardPromises';
 
 interface Props {
     titleA: any;
@@ -13,6 +14,16 @@ interface Props {
     buttontext: any;
     image: any;
 }
+
+const CardFiveProps = {
+    title: "Our Promises",
+    value1: "Reliable",
+    text1: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas.",
+    value2: "Technological",
+    text2: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas.",
+    value3: "Innovating",
+    text3: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas.",
+  }
 
 const PioneerCard: React.FC<Props> = ({
     titleA,
@@ -59,6 +70,11 @@ const PioneerCard: React.FC<Props> = ({
                         </div> */}
                     {/* </Card> */}
                 </CardGroup>
+
+                <CardGroup>
+                    <PromisesCard {...CardFiveProps} />
+                </CardGroup>
+                
         </div>
     );
 };
