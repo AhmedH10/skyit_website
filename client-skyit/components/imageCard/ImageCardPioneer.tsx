@@ -7,8 +7,8 @@ import Navigation from "../shared/nav/Navigation_v2";
 
 interface Props {
     titleA: any;
-    titleB: any;
-    titleC: any;
+    // titleB: any;
+    // titleC: any;
     text: any;
     buttontext: any;
     image: any;
@@ -35,29 +35,29 @@ const PioneerCard: React.FC<Props> = ({
                             <Card.Text className={styles['title-text']}>
                                 {titleC}  
                             </Card.Text> */}
-                            <Card.Text className={styles['text']}>
+                            {/* <Card.Text className={styles['text']}>
                                 {text}  
-                            </Card.Text>
+                            </Card.Text> */}
                             <Image 
                                 alt="image"
                                 src={ buttontext }
                             />   
                         </Card.Body>
                     </Card>
-                    <Card className={styles['right']}>
-                        <div className={styles['img-pioneer']}>
+                    {/* <Card className={styles['right']}>
+                        {/* <div className={styles['img-pioneer']}>
                             <Image 
                             alt="image"
                             src={ image }
                             />
-                        </div>
+                        </div> */}
                         {/* <div className={styles['img-flight-line']}>
                             <Image 
                             alt="image"
                             src={ imageB }
                             />
                         </div> */}
-                    </Card>
+                    {/* </Card> */}
                 </CardGroup>
         </div>
     );

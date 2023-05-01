@@ -19,9 +19,9 @@ import Promise3 from '../public/assets/img-promise3.png'
 
 
 const CardOneProps = {
-    titleA: "Pioneering",
-    titleB: "Aviation Technology",
-    titleC: "of the Future",
+    titleA: "SkyIT's Promises",
+    // titleB: "Aviation Technology",
+    // titleC: "of the Future",
     text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu pellentesque viverra gravida.",
     buttontext: aboutUsButton,
     image: airtrafficImage,
