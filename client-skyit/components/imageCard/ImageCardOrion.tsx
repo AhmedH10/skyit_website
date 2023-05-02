@@ -21,9 +21,9 @@ const OrionCard: React.FC<Props> = ({
 }) => {
     return (
         <div className={styles['orion-bg']}>
-            <Card.Text className={styles['orion-title']}>
+            {/* <Card.Text className={styles['orion-title']}>
                 {servicesTitle}  
-            </Card.Text>
+            </Card.Text> */}
             <CardGroup className={styles['home-cards']}>
                     <Card className={styles['left']}>
                         <Card.Body>

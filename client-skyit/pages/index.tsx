@@ -23,7 +23,7 @@ const CardOneProps = {
     // titleB: "Aviation Technology",
     // titleC: "of the Future",
     text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu pellentesque viverra gravida.",
-    buttontext: aboutUsButton,
+    buttontext: learnMoreButton,
     image: airtrafficImage,
 }
 
@@ -31,7 +31,7 @@ const CardTwoProps = {
   servicesTitle: "Our Services",
   title: "Orion",
   text: "SkyIT specializes in providing support for aviation businesses by offering Software Web Services. Our solutions help businesses maximize their asset utilization and reduce overall costs. See latest news about our current exciting project.",
-  buttontext: visitOrionButton,
+  buttontext: learnMoreButton,
   image: orionImage,
 }
 
@@ -43,7 +43,7 @@ const CardThreeProps = {
 }
 
 const CardFourProps = {
-  title: "Airline and Aerospace Services",
+  title: "Komet",
   text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu pellentesque viverra gravida.",
   buttontext: learnMoreButton,
   image: airlineImage,
@@ -52,13 +52,13 @@ const CardFourProps = {
 const CardFiveProps = {
   title: "Our Promises",
   image1: Promise1,
-  value1: "Reliable",
+  value1: "Reliable.",
   text1: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas.",
   image2: Promise2,
-  value2: "Innovation",
+  value2: "Innovation.",
   text2: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas.",
   image3: Promise3,
-  value3: "Technology",
+  value3: "Technology.",
   text3: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas.",
 }
 

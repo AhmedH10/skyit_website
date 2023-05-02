@@ -2,6 +2,7 @@ import { FC } from "react";
 import { Card } from "react-bootstrap";
 import { CardGroup } from "react-bootstrap";
 import styles from "./ImageCard.module.scss";
+import learnMoreButton from '../../public/assets/learn-more-button.svg'
 import Image from "next/image";
 
 

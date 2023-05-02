@@ -17,11 +17,11 @@ interface Props {
 
 const CardFiveProps = {
     title: "Our Promises",
-    value1: "Reliable",
+    value1: "Reliable.",
     text1: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas.",
-    value2: "Technological",
+    value2: "Technological.",
     text2: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas.",
-    value3: "Innovating",
+    value3: "Innovating.",
     text3: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas.",
   }
 
@@ -69,11 +69,13 @@ const PioneerCard: React.FC<Props> = ({
                             />
                         </div> */}
                     {/* </Card> */}
+                    <Image alt="image" src={ buttontext }/>
                 </CardGroup>
 
                 <CardGroup>
                     <PromisesCard {...CardFiveProps} />
                 </CardGroup>
+               
                 
         </div>
     );
