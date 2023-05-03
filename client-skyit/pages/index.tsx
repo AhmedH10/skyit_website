@@ -19,7 +19,7 @@ import Promise3 from '../public/assets/img-promise3.png'
 
 
 const CardOneProps = {
-    titleA: "SkyIT's Promises",
+    titleA: "Pioneering Aviation Technology of the Future",
     // titleB: "Aviation Technology",
     // titleC: "of the Future",
     text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu pellentesque viverra gravida.",
@@ -50,16 +50,16 @@ const CardFourProps = {
 }
 
 const CardFiveProps = {
-  title: "Our Promises",
-  image1: Promise1,
+  title: "SkyIT's Promises",
+  // image1: Promise1,
   value1: "Reliable.",
-  text1: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas.",
-  image2: Promise2,
-  value2: "Innovation.",
-  text2: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas.",
-  image3: Promise3,
-  value3: "Technology.",
-  text3: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas.",
+  // text1: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas.",
+  // image2: Promise2,
+  value2: "Technological.",
+  // text2: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas.",
+  // image3: Promise3,
+  value3: "Innovation.",
+  // text3: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas.",
 }
 
 const Home: NextPage = () => {
@@ -78,7 +78,7 @@ const Home: NextPage = () => {
           <img src='assets/Dotted-line.png' alt='dotted-line' className='dotted-line'/>
         
           <PioneersCard {...CardOneProps} />
-          {/* <PromisesCard {...CardFiveProps} /> */}
+          <PromisesCard {...CardFiveProps} />
           <OrionCard {...CardTwoProps} />
           {/* <OrionDuoCard {...CardThreeProps} /> */}
           <AirlineCard {...CardFourProps} />

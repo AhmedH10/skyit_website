@@ -32,6 +32,7 @@ const PioneerCard: React.FC<Props> = ({
     image
 }) => {
     return (
+        
         <div className={styles['pioneer-bg']}>
             <Navigation/>
             <CardGroup className={styles['home-cards']}>
@@ -46,15 +47,16 @@ const PioneerCard: React.FC<Props> = ({
                             <Card.Text className={styles['title-text']}>
                                 {titleC}  
                             </Card.Text> */}
-                            {/* <Card.Text className={styles['text']}>
+                            <Card.Text className={styles['text']}>
                                 {text}  
-                            </Card.Text> */}
-                            {/* <Image 
+                            </Card.Text> 
+                            <Image 
                                 alt="image"
                                 src={ buttontext }
-                            />    */}
-                        </Card.Body>
-                    </Card>
+                                style={{display: "block", justifyContent: 'center', alignContent: 'center'}}
+                            />   
+                        {/* </Card.Body> */}
+                    {/* </Card> */}
                     {/* <Card className={styles['right']}>
                         {/* <div className={styles['img-pioneer']}>
                             <Image 
@@ -70,11 +72,13 @@ const PioneerCard: React.FC<Props> = ({
                         </div> */}
                     {/* </Card> */}
                     {/* </Card> */}
+                    </Card.Body>
+                    </Card>
                 </CardGroup>
 
-                <CardGroup>
+                {/* <CardGroup>
                     <PromisesCard {...CardFiveProps} />
-                </CardGroup>
+                </CardGroup> */}
                 
         </div>
     );

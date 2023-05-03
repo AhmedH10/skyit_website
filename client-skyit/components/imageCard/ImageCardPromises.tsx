@@ -9,10 +9,10 @@ import Image from "next/image";
 interface ValuesProps {
   // image: any;
   value: string;
-  text: string;
+  // text: string;
 }
 
-const ValuesCardValues: FC<ValuesProps> = ({  value, text }) => {
+const ValuesCardValues: FC<ValuesProps> = ({  value}) => {
   return (
     <>
       <Card className={styles["invisible-background"]}>
@@ -28,47 +28,47 @@ interface Props {
   title: string;
   // image1: any;
   value1: string;
-  text1: string;
+  // text1: string;
   // image2: any;
   value2: string;
-  text2: string;
+  // text2: string;
   // image3: any;
   value3: string;
-  text3: string;
+  // text3: string;
 }
 
 const ValuesCard: FC<Props> = ({
   title,
   // image1,
   value1,
-  text1,
+  // text1,
   // image2,
   value2,
-  text2,
+  // text2,
   // image3,
   value3,
-  text3,
+  // text3,
 }) => {
   return (
     <>
 
         <div className={styles['promises-bg']}>
-            {/* <CardGroup className={styles['home-cards']}>
+             <CardGroup className={styles['home-cards']}>
                     <Card className={styles['left']}>
                         <Card.Body>
                             <Card.Text className={styles['title-text']}>{title}</Card.Text>
                         </Card.Body>
                     </Card>
-                </CardGroup> */}
+                </CardGroup>
             <CardGroup className={styles['promises-card']}>
                     <ValuesCardValues
-                        {...{ value: value1, text: text1 }}
+                        {...{ value: value1 }}
                     />
                     <ValuesCardValues
-                        {...{ value: value2, text: text2 }}
+                        {...{ value: value2 }}
                     />
                     <ValuesCardValues
-                        {...{ value: value3, text: text3 }}
+                        {...{ value: value3}}
                     />
             </CardGroup>
         </div>
