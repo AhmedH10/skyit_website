@@ -69,13 +69,12 @@ const PioneerCard: React.FC<Props> = ({
                             />
                         </div> */}
                     {/* </Card> */}
-                    <Image alt="image" src={ buttontext }/>
+                    {/* </Card> */}
                 </CardGroup>
 
                 <CardGroup>
                     <PromisesCard {...CardFiveProps} />
                 </CardGroup>
-               
                 
         </div>
     );
