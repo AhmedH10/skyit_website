@@ -27,6 +27,11 @@ const OrionCard: React.FC<Props> = ({
             <CardGroup className={styles['home-cards']}>
                     <Card className={styles['left']}>
                         <Card.Body>
+                             
+                        </Card.Body>
+                    </Card>
+                    <Card className={styles['right']}>
+                        <Card.Body>
                             <Card.Text className={styles['small-title']}>
                                 {title}  
                             </Card.Text>
@@ -39,14 +44,15 @@ const OrionCard: React.FC<Props> = ({
                             />
                                 
                         </Card.Body>
-                    </Card>
-                    <Card className={styles['right']}>
+
+                        <Card.Body>
                         <div className={styles['img-orion']}>
                             <Image 
                             alt="image"
                             src={ image }
                             />
                         </div>
+                        </Card.Body>
                     </Card>
                 </CardGroup>
         </div>
