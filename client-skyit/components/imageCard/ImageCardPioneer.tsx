@@ -38,7 +38,7 @@ const PioneerCard: React.FC<Props> = ({
             <CardGroup className={styles['home-cards']}>
                     <Card className={styles['left']}>
                         <Card.Body>
-                            <Card.Text className={styles['title-text']}>
+                            <Card.Text style={{textAlign: 'center'}} className={styles['title-text']}>
                                 {titleA}  
                             </Card.Text>
                             {/* <Card.Text className={styles['title-text']}>
@@ -47,13 +47,12 @@ const PioneerCard: React.FC<Props> = ({
                             <Card.Text className={styles['title-text']}>
                                 {titleC}  
                             </Card.Text> */}
-                            <Card.Text className={styles['text']}>
+                            <Card.Text style={{textAlign: 'center'}} className={styles['text']}>
                                 {text}  
                             </Card.Text> 
                             <Image 
                                 alt="image"
                                 src={ buttontext }
-                                style={{display: "block", justifyContent: 'center', alignContent: 'center'}}
                             />   
                         {/* </Card.Body> */}
                     {/* </Card> */}
