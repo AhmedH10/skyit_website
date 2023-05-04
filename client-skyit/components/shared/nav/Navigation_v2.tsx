@@ -17,13 +17,13 @@ const Navigation_v2 = () => {
     return ( 
         <>
             <Container fluid className={styles['top-nav']}>
-                        {/* <Navbar.Brand href="/" className={styles['skyIT-brand']}>
+                         <Navbar.Brand href="/" className={styles['skyIT-brand']}>
                         <Image
                             src= { logo }
                             alt="navbar"
-                            // width="150px" height="70px"
+                            width="150px" height="70px"
                         />
-                        </Navbar.Brand> */}
+                        </Navbar.Brand>
                         <Navbar.Toggle className={styles['navbar-toggler']} onClick={handleShow}/>
                         <Navbar.Offcanvas
                             className={styles['menu']}
