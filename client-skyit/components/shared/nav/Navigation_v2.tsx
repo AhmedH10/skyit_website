@@ -8,7 +8,7 @@ import Offcanvas from 'react-bootstrap/Offcanvas';
 import Button from 'react-bootstrap/Button';
 import logo from '../../../public/assets/skyit-logo.png'
 
-const Navigation_v2 = () => {
+const Navigation = () => {
 
     const [show, setShow] = useState(false);
     const handleClose = () => setShow(false);
@@ -50,4 +50,4 @@ const Navigation_v2 = () => {
     );
 };
 
-export default Navigation_v2;
+export default Navigation;
