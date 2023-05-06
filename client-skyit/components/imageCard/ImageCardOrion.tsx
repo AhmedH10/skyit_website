@@ -42,7 +42,7 @@ const OrionCard: React.FC<Props> = ({
                         <Card.Body>
                             {/** Microsoft notice goes here*/}
                         </Card.Body>
-                        <Card.Body>
+                        <Card.Body className={styles['orion-button']}>
                             <Image 
                                 alt="image"
                                 src={ buttontext }

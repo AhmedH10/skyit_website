@@ -40,6 +40,7 @@ const AirlineCard: React.FC<Props> = ({
                             <Image 
                                 alt="image"
                                 src={ buttontext }
+                                style={{alignContent: 'right'}}
                             />  
                         </Card.Body>
                     </Card>

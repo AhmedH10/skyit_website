@@ -73,14 +73,14 @@ const ValuesCard: FC<Props> = ({
                         {...{ value: value3}}
                     />
             </CardGroup>
-            <CardGroup>
-              <Card.Body>
+            {/* <CardGroup> */}
+              <Card.Body className={styles['promises-button']}>
                 <Image 
                   alt="button text" 
                   src={buttontext} 
-                  style={{}}/>
+                  />
               </Card.Body>
-            </CardGroup>
+            {/* </CardGroup> */}
         </div>
     </>
   );

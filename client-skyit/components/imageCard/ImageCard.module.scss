@@ -161,6 +161,18 @@
 .services-background {
     background-color:$navBlack ;
   }
+
+  .promises-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .orion-button {
+    display: flex;
+    float: right;
+    justify-content: right;
+  }
   
   .culture-card {
     position: relative;
