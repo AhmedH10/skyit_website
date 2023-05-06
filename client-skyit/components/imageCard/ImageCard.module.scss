@@ -175,6 +175,12 @@
     float: right;
     // justify-content: right;
   }
+
+  .komet-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
   
   .culture-card {
     position: relative;

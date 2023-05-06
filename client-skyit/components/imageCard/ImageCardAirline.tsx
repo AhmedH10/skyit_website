@@ -37,10 +37,11 @@ const AirlineCard: React.FC<Props> = ({
                             <Card.Text className={styles['text']}>
                                 {text}  
                             </Card.Text>
+                        </Card.Body>
+                        <Card.Body className={styles['komet-button']}>
                             <Image 
                                 alt="image"
                                 src={ buttontext }
-                                style={{alignContent: 'right'}}
                             />  
                         </Card.Body>
                     </Card>
