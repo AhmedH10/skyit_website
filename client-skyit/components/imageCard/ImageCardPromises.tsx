@@ -73,9 +73,12 @@ const ValuesCard: FC<Props> = ({
                         {...{ value: value3}}
                     />
             </CardGroup>
-            <CardGroup style={{display: 'block', marginLeft: 'auto', marginRight: 'auto'}}>
+            <CardGroup>
               <Card.Body>
-                <Image alt="button text" src={buttontext}></Image>
+                <Image 
+                  alt="button text" 
+                  src={buttontext} 
+                  style={{}}/>
               </Card.Body>
             </CardGroup>
         </div>

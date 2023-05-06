@@ -27,7 +27,7 @@ const OrionCard: React.FC<Props> = ({
             <CardGroup className={styles['home-cards']}>
                     <Card className={styles['left']}>
                         <Card.Body>
-                             
+                                {/** orion goes here*/}
                         </Card.Body>
                     </Card>
                     <Card className={styles['right']}>
@@ -38,20 +38,19 @@ const OrionCard: React.FC<Props> = ({
                             <Card.Text className={styles['text']}>
                                 {text}  
                             </Card.Text>
+                        </Card.Body>
+                        <Card.Body>
+                            {/** Microsoft notice goes here*/}
+                        </Card.Body>
+                        <Card.Body>
                             <Image 
                                 alt="image"
                                 src={ buttontext }
                             />
-                                
                         </Card.Body>
 
                         <Card.Body>
-                        {/* <div className={styles['img-orion']}>
-                            <Image 
-                            alt="image"
-                            src={ image }
-                            />
-                        </div> */}
+                        {/* robot goes here */}
                         </Card.Body>
                     </Card>
                 </CardGroup>
