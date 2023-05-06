@@ -1,5 +1,9 @@
 @import "/styles/variables.scss";
 
+.body {
+  font-family: 'K2D';
+}
+
 .pioneer-bg {
     background: linear-gradient(180deg, #FDFEFF 4.69%, #2E5193 58.85%, #00255C 100%);
     //background: linear-gradient(180deg, #FDFEFF 0.69%, #2E5193 45%, #00255C 95%);
@@ -117,7 +121,7 @@
 }
 
 .small-title {
-    font-size: 150%;
+    font-size: 275%;
     font-weight: 500;
     margin-top: 15%;
     text-align: right;
