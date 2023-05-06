@@ -19,17 +19,17 @@ import Promise3 from '../public/assets/img-promise3.png'
 
 
 const CardOneProps = {
-    titleA: "Pioneering Aviation Technology of the Future",
-    // titleB: "Aviation Technology",
+    titleA: "PIONEERING AVIATION TECHNOLOGY OF",
+    titleB: "THE FUTURE",
     // titleC: "of the Future",
-    text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu pellentesque viverra gravida.",
+    text: "SkyIT is a company that provides Reliable, Innovating, and Technological services to help the aviation fleet industry overcome modern challenges.",
     buttontext: learnMoreButton,
     image: airtrafficImage,
 }
 
 const CardTwoProps = {
   servicesTitle: "Our Services",
-  title: "Orion",
+  title: "ORION",
   text: "SkyIT specializes in providing support for aviation businesses by offering Software Web Services. Our solutions help businesses maximize their asset utilization and reduce overall costs. See latest news about our current exciting project.",
   buttontext: learnMoreButton,
   image: orionImage,
@@ -43,22 +43,23 @@ const CardThreeProps = {
 }
 
 const CardFourProps = {
-  title: "Komet",
+  title: "KOMET",
   text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu pellentesque viverra gravida.",
   buttontext: learnMoreButton,
   image: airlineImage,
 }
 
 const CardFiveProps = {
-  title: "SkyIT's Promises",
+  title: "SKYIT'S PROMISE",
   // image1: Promise1,
-  value1: "Reliable.",
+  value1: "RELIABLE.",
   // text1: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas.",
   // image2: Promise2,
-  value2: "Technological.",
+  value2: "TECHNOLOGICAL.",
   // text2: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas.",
   // image3: Promise3,
-  value3: "Innovation.",
+  value3: "INNOVATION.",
+  buttontext: learnMoreButton
   // text3: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas.",
 }
 

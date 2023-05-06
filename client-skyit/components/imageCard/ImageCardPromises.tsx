@@ -34,6 +34,7 @@ interface Props {
   // text2: string;
   // image3: any;
   value3: string;
+  buttontext: any;
   // text3: string;
 }
 
@@ -48,6 +49,7 @@ const ValuesCard: FC<Props> = ({
   // image3,
   value3,
   // text3,
+  buttontext
 }) => {
   return (
     <>
@@ -70,6 +72,11 @@ const ValuesCard: FC<Props> = ({
                     <ValuesCardValues
                         {...{ value: value3}}
                     />
+            </CardGroup>
+            <CardGroup style={{display: 'block', marginLeft: 'auto', marginRight: 'auto'}}>
+              <Card.Body>
+                <Image alt="button text" src={buttontext}></Image>
+              </Card.Body>
             </CardGroup>
         </div>
     </>

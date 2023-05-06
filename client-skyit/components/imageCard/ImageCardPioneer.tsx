@@ -8,7 +8,7 @@ import PromisesCard from './ImageCardPromises';
 
 interface Props {
     titleA: any;
-    // titleB: any;
+    titleB: any;
     // titleC: any;
     text: any;
     buttontext: any;
@@ -27,6 +27,7 @@ const CardFiveProps = {
 
 const PioneerCard: React.FC<Props> = ({
     titleA,
+    titleB,
     text,
     buttontext,
     image
@@ -38,23 +39,18 @@ const PioneerCard: React.FC<Props> = ({
             <CardGroup className={styles['home-cards']}>
                     <Card className={styles['left']}>
                         <Card.Body>
-                            <Card.Text style={{textAlign: 'center'}} className={styles['title-text']}>
+                            <Card.Text style={{ textAlign: 'center', marginBottom: '4%'}} className={styles['title-text']}>
                                 {titleA}  
                             </Card.Text>
-                            {/* <Card.Text className={styles['title-text']}>
+                            <Card.Text style={{textAlign: 'center'}} className={styles['title-text']}>
                                 {titleB}  
                             </Card.Text>
-                            <Card.Text className={styles['title-text']}>
+                            {/* <Card.Text className={styles['title-text']}>
                                 {titleC}  
                             </Card.Text> */}
                             <Card.Text style={{textAlign: 'center'}} className={styles['text']}>
                                 {text}  
                             </Card.Text> 
-                           
-                           <Image 
-                                alt="image"
-                                src={ buttontext }
-                            />  
                         {/* </Card.Body> */}
                     {/* </Card> */}
                     {/* <Card className={styles['right']}>

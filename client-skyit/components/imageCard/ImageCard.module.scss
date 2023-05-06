@@ -118,14 +118,17 @@
     font-size: 150%;
     font-weight: 500;
     margin-top: 15%;
+    text-align: right;
 }
 
 
 .text {
     font-size: medium;
+    text-align: right;
 }
 
 .right {
+    border-color: transparent;
     border-color: transparent;
     background-color: transparent;
     align-items: center;
@@ -576,6 +579,7 @@
         font-size: 170%;
         font-weight: 500;
         margin-top: -26%;
+        text-align: left;
     }
     .title-text {
       font-size: 230%;
