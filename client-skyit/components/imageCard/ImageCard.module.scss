@@ -5,12 +5,14 @@
     //background: linear-gradient(180deg, #FDFEFF 0.69%, #2E5193 45%, #00255C 95%);
     min-width: 100%;
     min-height: 100%;
+    padding-bottom: 22%;
 }
 
 .promises-bg {
     background-color: #000B33;
     min-width: 100%;
     min-height: 100%;
+    padding-bottom: 30%;
 }
 
 .promises-card {
@@ -20,9 +22,9 @@
     border-color: transparent;
     border: none;
     background-color: transparent;
-    padding: 4.5vh 8.28vw;
-    margin-top: -10%;
-    padding-bottom: 8%;
+    padding: 0 8.28vw;
+    margin-top: -13%;
+    padding-bottom: 2%;
   }
   
   .promises-heading {
@@ -169,9 +171,9 @@
   }
   
   .orion-button {
-    display: flex;
+    // display: flex;
     float: right;
-    justify-content: right;
+    // justify-content: right;
   }
   
   .culture-card {
