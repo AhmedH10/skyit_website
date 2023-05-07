@@ -175,9 +175,10 @@
   }
   
   .orion-button {
-    // display: flex;
-    float: right;
-    // justify-content: right;
+    display: flex;
+    justify-content: flex-end;
+    justify-items: flex-end;
+    // float: right;
   }
 
   .komet-button {
