@@ -12,7 +12,7 @@ interface Props {
     image: any;
 }
 
-const AirlineCard: React.FC<Props> = ({
+const KometCard: React.FC<Props> = ({
     title,
     text,
     buttontext,
@@ -21,6 +21,14 @@ const AirlineCard: React.FC<Props> = ({
     return (    
         <div className={styles['airline-bg']}>
             <CardGroup className={styles['home-cards']}>
+                    <Card className={styles['right']}>
+                        {/* <div className={styles['img-airline']}>
+                            <Image 
+                            alt="image"
+                            src={ image }
+                            />
+                        </div> */}
+                    </Card>
                     <Card className={styles['left']}>
                         <Card.Body>
                             <Card.Text className={styles['small-title']}>
@@ -29,19 +37,13 @@ const AirlineCard: React.FC<Props> = ({
                             <Card.Text className={styles['text']}>
                                 {text}  
                             </Card.Text>
+                        </Card.Body>
+                        <Card.Body className={styles['komet-button']}>
                             <Image 
                                 alt="image"
                                 src={ buttontext }
                             />  
                         </Card.Body>
-                    </Card>
-                    <Card className={styles['right']}>
-                        <div className={styles['img-airline']}>
-                            <Image 
-                            alt="image"
-                            src={ image }
-                            />
-                        </div>
                     </Card>
                 </CardGroup>
                 {/* <Footer/> */}
@@ -52,4 +54,4 @@ const AirlineCard: React.FC<Props> = ({
     );
 };
 
-export default AirlineCard;
+export default KometCard;

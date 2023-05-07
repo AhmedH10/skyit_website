@@ -1,16 +1,22 @@
 @import "/styles/variables.scss";
 
+.body {
+  font-family: 'K2D';
+}
+
 .pioneer-bg {
     background: linear-gradient(180deg, #FDFEFF 4.69%, #2E5193 58.85%, #00255C 100%);
     //background: linear-gradient(180deg, #FDFEFF 0.69%, #2E5193 45%, #00255C 95%);
     min-width: 100%;
     min-height: 100%;
+    padding-bottom: 22%;
 }
 
 .promises-bg {
     background-color: #000B33;
     min-width: 100%;
     min-height: 100%;
+    padding-bottom: 30%;
 }
 
 .promises-card {
@@ -20,9 +26,9 @@
     border-color: transparent;
     border: none;
     background-color: transparent;
-    padding: 4.5vh 8.28vw;
-    margin-top: -10%;
-    padding-bottom: 8%;
+    padding: 0 8.28vw;
+    margin-top: -13%;
+    padding-bottom: 2%;
   }
   
   .promises-heading {
@@ -78,12 +84,14 @@
 }
 .home-footer {
   align-self: baseline;
-  margin-top: 45%;
+  margin-top: 20%;
 }
 
 .home-cards {
     padding: 0% 10% 10% 10%;
     position: relative;
+    // text-align: center;
+    // display: inline-block;
 }
 
 .left {
@@ -99,6 +107,7 @@
     margin-top: -5%;
     text-align: center;
     justify-content: center;
+    letter-spacing: 0.03em;
 }
 
 .orion-title {
@@ -112,17 +121,20 @@
 }
 
 .small-title {
-    font-size: 150%;
+    font-size: 280%;
     font-weight: 500;
     margin-top: 15%;
+    text-align: right;
 }
 
 
 .text {
     font-size: medium;
+    text-align: right;
 }
 
 .right {
+    border-color: transparent;
     border-color: transparent;
     background-color: transparent;
     align-items: center;
@@ -154,6 +166,25 @@
 //Services
 .services-background {
     background-color:$navBlack ;
+  }
+
+  .promises-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .orion-button {
+    display: flex;
+    justify-content: flex-end;
+    justify-items: flex-end;
+    // float: right;
+  }
+
+  .komet-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
   }
   
   .culture-card {
@@ -573,6 +604,7 @@
         font-size: 170%;
         font-weight: 500;
         margin-top: -26%;
+        text-align: left;
     }
     .title-text {
       font-size: 230%;

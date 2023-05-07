@@ -8,7 +8,7 @@ import Offcanvas from 'react-bootstrap/Offcanvas';
 import Button from 'react-bootstrap/Button';
 import logo from '../../../public/assets/skyit-logo.png'
 
-const Navigation_v2 = () => {
+const Navigation = () => {
 
     const [show, setShow] = useState(false);
     const handleClose = () => setShow(false);
@@ -17,11 +17,11 @@ const Navigation_v2 = () => {
     return ( 
         <>
             <Container fluid className={styles['top-nav']}>
-                        <Navbar.Brand href="/" className={styles['skyIT-brand']}>
+                         <Navbar.Brand href="/" className={styles['skyIT-brand']}>
                         <Image
                             src= { logo }
                             alt="navbar"
-                            // width="150px" height="70px"
+                            width="150px" height="70px"
                         />
                         </Navbar.Brand>
                         <Navbar.Toggle className={styles['navbar-toggler']} onClick={handleShow}/>
@@ -50,4 +50,4 @@ const Navigation_v2 = () => {
     );
 };
 
-export default Navigation_v2;
+export default Navigation;
