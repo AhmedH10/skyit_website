@@ -5,7 +5,7 @@ import PioneersCard from '../components/imageCard/ImageCardPioneer';
 import PromisesCard from '../components/imageCard/ImageCardPromises';
 import OrionCard from '../components/imageCard/ImageCardOrion';
 import OrionDuoCard from '../components/imageCard/ImageCardOrionDuo';
-import AirlineCard from '../components/imageCard/ImageCardAirline';
+import KometCard from '../components/imageCard/ImageCardKomet';
 import airtrafficImage from '../public/assets/airtraffic.png';
 import orionImage from '../public/assets/img-orion.png'
 import orionDuoImage from '../public/assets/img-orionduo.png'
@@ -82,7 +82,7 @@ const Home: NextPage = () => {
           <PromisesCard {...CardFiveProps} />
           <OrionCard {...CardTwoProps} />
           {/* <OrionDuoCard {...CardThreeProps} /> */}
-          <AirlineCard {...CardFourProps} />
+          <KometCard {...CardFourProps} />
         </div>
       </div>
     </>

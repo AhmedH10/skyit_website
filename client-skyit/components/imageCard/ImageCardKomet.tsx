@@ -12,7 +12,7 @@ interface Props {
     image: any;
 }
 
-const AirlineCard: React.FC<Props> = ({
+const KometCard: React.FC<Props> = ({
     title,
     text,
     buttontext,
@@ -54,4 +54,4 @@ const AirlineCard: React.FC<Props> = ({
     );
 };
 
-export default AirlineCard;
+export default KometCard;
