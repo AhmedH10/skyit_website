@@ -3,6 +3,9 @@ import Card from 'react-bootstrap/Card';
 import CardGroup from 'react-bootstrap/CardGroup';
 import Image from "next/image";
 import Button from 'react-bootstrap/Button';
+import microsoft from '../../public/assets/microsoft_notice.png';
+import orion from "../../public/assets/orion.png";
+import orion_phone from "../../public/assets/orion_phone.png";
 
 interface Props {
     servicesTitle: any;
@@ -26,9 +29,13 @@ const OrionCard: React.FC<Props> = ({
             </Card.Text> */}
             <CardGroup className={styles['home-cards']}>
                     <Card className={styles['left']}>
-                        <Card.Body>
+                        {/* <Card.Body> */}
                                 {/** orion goes here*/}
-                        </Card.Body>
+                                {/* <Image 
+                                alt="image"
+                                src={ orion } */}
+                            {/* /> */}
+                        {/* </Card.Body> */}
                     </Card>
                     <Card className={styles['right']}>
                         <Card.Body>
@@ -39,14 +46,20 @@ const OrionCard: React.FC<Props> = ({
                                 {text}  
                             </Card.Text>
                         </Card.Body>
-                        <Card.Body>
+                        <Card.Body>                            
                             {/** Microsoft notice goes here*/}
-                        </Card.Body>
-                        <Card.Body className={styles['orion-button']}>
                             <Image 
                                 alt="image"
-                                src={ buttontext }
+                                src={ microsoft }
                             />
+                        </Card.Body>
+                        <Card.Body>
+                            <div className={styles['orion-button']}>
+                                <Image 
+                                alt="image"
+                                src={ buttontext }
+                                />
+                            </div>
                         </Card.Body>
 
                         <Card.Body>

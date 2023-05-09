@@ -19,6 +19,10 @@
     padding-bottom: 30%;
 }
 
+.microsoft {
+
+}
+
 .promises-card {
     max-width: 100%;
     width: auto;
@@ -175,10 +179,7 @@
   }
   
   .orion-button {
-    display: flex;
-    justify-content: flex-end;
-    justify-items: flex-end;
-    // float: right;
+    display: inline;
   }
 
   .komet-button {
