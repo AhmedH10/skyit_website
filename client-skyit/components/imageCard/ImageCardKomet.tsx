@@ -21,7 +21,7 @@ const KometCard: React.FC<Props> = ({
     return (    
         <div className={styles['komet-bg']}>
             <CardGroup className={styles['home-cards']}>
-                    <Card className={styles['right']}>
+                    <Card className={styles['left']}>
                         {/* <div className={styles['img-airline']}>
                             <Image 
                             alt="image"
@@ -29,20 +29,22 @@ const KometCard: React.FC<Props> = ({
                             />
                         </div> */}
                     </Card>
-                    <Card className={styles['left']}>
+                    <Card className={styles['right']}>
                         <Card.Body>
-                            <Card.Text className={styles['small-title']}>
-                                {title}  
-                            </Card.Text>
-                            <Card.Text className={styles['text']}>
-                                {text}  
-                            </Card.Text>
-                        </Card.Body>
-                        <Card.Body className={styles['komet-button']}>
-                            <Image 
-                                alt="image"
-                                src={ buttontext }
-                            />  
+                            <div className={styles['komet-description']}>
+                                <Card.Text className={styles['small-title']}>
+                                    {title}  
+                                </Card.Text>
+                                <Card.Text className={styles['text']}>
+                                    {text}  
+                                </Card.Text>
+                                <div className={styles['komet-button']}>
+                                    <Image 
+                                        alt="image"
+                                        src={ buttontext }
+                                    />  
+                                </div>
+                            </div>
                         </Card.Body>
                     </Card>
                 </CardGroup>
