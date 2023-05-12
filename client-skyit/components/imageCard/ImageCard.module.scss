@@ -4,6 +4,10 @@
   font-family: 'K2D';
 }
 
+.microsoft-logo {
+  margin-top: -35%;
+}
+
 .pioneer-bg {
     background: linear-gradient(180deg, #FDFEFF 4.69%, #2E5193 58.85%, #00255C 100%);
     //background: linear-gradient(180deg, #FDFEFF 0.69%, #2E5193 45%, #00255C 95%);
@@ -178,8 +182,9 @@
     align-items: center;
   }
   
-  .orion-button {
-    display: inline;
+  .orion-button {    
+    margin-top: -180%;
+    display: flex;
   }
 
   .orion-image {

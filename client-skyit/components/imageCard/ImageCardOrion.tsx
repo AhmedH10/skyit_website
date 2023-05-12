@@ -50,11 +50,12 @@ const OrionCard: React.FC<Props> = ({
                             </Card.Text>
                         </Card.Body>
                         <Card.Body>                            
-                            {/** Microsoft notice goes here*/}
-                            <Image 
-                                alt="image"
-                                src={ microsoft }
-                            />
+                            <div className={styles['microsoft-logo']}>
+                                <Image 
+                                    alt="image"
+                                    src={ microsoft }
+                                />
+                            </div>
                         </Card.Body>
                         <Card.Body>
                             <div className={styles['orion-button']}>
