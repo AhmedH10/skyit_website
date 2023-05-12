@@ -19,7 +19,7 @@ const KometCard: React.FC<Props> = ({
     image,
 }) => {
     return (    
-        <div className={styles['airline-bg']}>
+        <div className={styles['komet-bg']}>
             <CardGroup className={styles['home-cards']}>
                     <Card className={styles['right']}>
                         {/* <div className={styles['img-airline']}>
