@@ -32,9 +32,12 @@ const OrionCard: React.FC<Props> = ({
                     <Card className={styles['left']}>
                          <Card.Body>
                                 {/** orion goes here*/}
-                                <Image 
-                                alt="image"
-                                src={ orion } />
+                                <div className={styles['orion-image']}>
+                                    <Image 
+                                        alt="image"
+                                        src={ orion } 
+                                        />
+                                </div>
                         </Card.Body>
                     </Card>
                     <Card className={styles['right']}>
