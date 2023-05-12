@@ -6,6 +6,7 @@ import Button from 'react-bootstrap/Button';
 import microsoft from '../../public/assets/microsoft_notice.png';
 import orion from "../../public/assets/orion.png";
 import orion_phone from "../../public/assets/orion_phone.png";
+import Orion_Robot from "../../public/assets/Orion-Robot.png";
 
 interface Props {
     servicesTitle: any;
@@ -29,13 +30,12 @@ const OrionCard: React.FC<Props> = ({
             </Card.Text> */}
             <CardGroup className={styles['home-cards']}>
                     <Card className={styles['left']}>
-                        {/* <Card.Body> */}
+                         <Card.Body>
                                 {/** orion goes here*/}
-                                {/* <Image 
+                                <Image 
                                 alt="image"
-                                src={ orion } */}
-                            {/* /> */}
-                        {/* </Card.Body> */}
+                                src={ orion } />
+                        </Card.Body>
                     </Card>
                     <Card className={styles['right']}>
                         <Card.Body>
