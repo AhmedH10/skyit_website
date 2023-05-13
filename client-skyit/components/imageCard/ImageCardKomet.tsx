@@ -4,6 +4,8 @@ import CardGroup from 'react-bootstrap/CardGroup';
 import Image from "next/image";
 import Button from 'react-bootstrap/Button';
 import Footer from "../shared/footer/Footer";
+import KometRobot from "../../public/assets/Komet_Robot.png";
+import KometPhone from "../../public/assets/Komet_Phone.png";
 
 interface Props {
     title: any;
@@ -22,12 +24,16 @@ const KometCard: React.FC<Props> = ({
         <div className={styles['komet-bg']}>
             <CardGroup className={styles['home-cards']}>
                     <Card className={styles['left']}>
-                        {/* <div className={styles['img-airline']}>
+                    <div className={styles['komet-images']}>
                             <Image 
-                            alt="image"
-                            src={ image }
+                                alt="image" 
+                                src={KometPhone}
                             />
-                        </div> */}
+                            <Image
+                                 alt="image" 
+                                 src={KometRobot}
+                            />
+                        </div>
                     </Card>
                     <Card className={styles['right']}>
                         <Card.Body>

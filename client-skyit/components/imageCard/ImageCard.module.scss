@@ -4,6 +4,10 @@
   font-family: 'K2D';
 }
 
+.komet-images {
+  margin-left: -20%;
+}
+
 .microsoft-logo {
   margin-top: -35%;
 }
@@ -29,7 +33,7 @@
 }
 
 .microsoft {
-
+  float: right;
 }
 
 .promises-card {
@@ -91,8 +95,8 @@
   background-repeat: no-repeat;
   background-size: cover;
   // background-position: top;
-  min-height: 100%;
-  min-width: 100%;
+  // min-height: 100%;
+  // min-width: 100%;
   margin-top: -1%;
 }
 .home-footer {

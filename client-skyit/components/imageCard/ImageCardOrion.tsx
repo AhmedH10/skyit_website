@@ -65,9 +65,8 @@ const OrionCard: React.FC<Props> = ({
                                 />
                             </div>
                         </Card.Body>
-
                         <Card.Body>
-                        {/* robot goes here */}
+                            
                         </Card.Body>
                     </Card>
                 </CardGroup>
