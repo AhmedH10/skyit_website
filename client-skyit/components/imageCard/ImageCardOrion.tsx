@@ -66,7 +66,10 @@ const OrionCard: React.FC<Props> = ({
                             </div>
                         </Card.Body>
                         <Card.Body>
-                            
+                            <div className={styles['orion-images']}>
+                                <Image alt="image" src={Orion_Robot} />
+                                <Image alt="image" src={orion_phone} />
+                            </div>
                         </Card.Body>
                     </Card>
                 </CardGroup>
