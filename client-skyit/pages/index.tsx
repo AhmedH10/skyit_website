@@ -8,6 +8,7 @@ const Cesium = dynamic(
     { ssr: false }
   )
 
+
 const Home: NextPage = () => {
   return (
     <>
@@ -20,9 +21,8 @@ const Home: NextPage = () => {
         <link rel="stylesheet" href="cesium/Widgets/widgets.css" />
         <link rel="icon" href="/favicon.ico" />
       </Head>
+
       <Cesium />
-    </>
-    
   )
 }
 

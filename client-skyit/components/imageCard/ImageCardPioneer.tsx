@@ -4,65 +4,78 @@ import CardGroup from 'react-bootstrap/CardGroup';
 import Image from "next/image";
 import Button from 'react-bootstrap/Button';
 import Navigation from "../shared/nav/Navigation_v2";
+import PromisesCard from './ImageCardPromises';
 
 interface Props {
     titleA: any;
     titleB: any;
-    titleC: any;
+    // titleC: any;
     text: any;
     buttontext: any;
     image: any;
-    imageB: any;
 }
+
+const CardFiveProps = {
+    title: "Our Promises",
+    value1: "Reliable.",
+    text1: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas.",
+    value2: "Technological.",
+    text2: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas.",
+    value3: "Innovating.",
+    text3: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas.",
+  }
 
 const PioneerCard: React.FC<Props> = ({
     titleA,
     titleB,
-    titleC,
     text,
     buttontext,
-    image,
-    imageB,
+    image
 }) => {
     return (
+        
         <div className={styles['pioneer-bg']}>
             <Navigation/>
             <CardGroup className={styles['home-cards']}>
                     <Card className={styles['left']}>
                         <Card.Body>
-                            <Card.Text className={styles['title-text']}>
+                            <Card.Text style={{ textAlign: 'center', marginBottom: '4%'}} className={styles['title-text']}>
                                 {titleA}  
                             </Card.Text>
-                            <Card.Text className={styles['title-text']}>
+                            <Card.Text style={{textAlign: 'center'}} className={styles['title-text']}>
                                 {titleB}  
                             </Card.Text>
-                            <Card.Text className={styles['title-text']}>
+                            {/* <Card.Text className={styles['title-text']}>
                                 {titleC}  
-                            </Card.Text>
-                            <Card.Text className={styles['text']}>
+                            </Card.Text> */}
+                            <Card.Text style={{textAlign: 'center'}} className={styles['text']}>
                                 {text}  
-                            </Card.Text>
-                            <Image 
-                                alt="image"
-                                src={ buttontext }
-                            />   
-                        </Card.Body>
-                    </Card>
-                    <Card className={styles['right']}>
-                        <div className={styles['img-pioneer']}>
+                            </Card.Text> 
+                        {/* </Card.Body> */}
+                    {/* </Card> */}
+                    {/* <Card className={styles['right']}>
+                        {/* <div className={styles['img-pioneer']}>
                             <Image 
                             alt="image"
                             src={ image }
                             />
-                        </div>
+                        </div> */}
                         {/* <div className={styles['img-flight-line']}>
                             <Image 
                             alt="image"
                             src={ imageB }
                             />
                         </div> */}
+                    {/* </Card> */}
+                    {/* </Card> */}
+                    </Card.Body>
                     </Card>
                 </CardGroup>
+
+                {/* <CardGroup>
+                    <PromisesCard {...CardFiveProps} />
+                </CardGroup> */}
+                
         </div>
     );
 };
