@@ -4,6 +4,24 @@
   font-family: 'K2D';
 }
 
+.komet-images {
+  margin-left: -20%;
+}
+
+.orion-images {
+  margin-top: -85%;
+  // display: flex;
+}
+
+.microsoft-logo {
+  margin-top: -35%;
+}
+
+.komet-description {
+  margin-top: 70%;
+  // margin-right: -26%;
+}
+
 .pioneer-bg {
     background: linear-gradient(180deg, #FDFEFF 4.69%, #2E5193 58.85%, #00255C 100%);
     //background: linear-gradient(180deg, #FDFEFF 0.69%, #2E5193 45%, #00255C 95%);
@@ -17,6 +35,10 @@
     min-width: 100%;
     min-height: 100%;
     padding-bottom: 30%;
+}
+
+.microsoft {
+  float: right;
 }
 
 .promises-card {
@@ -73,8 +95,8 @@
     min-height: 100%;
 }
 
-.airline-bg{
-  background: url(../../public/assets/stars-bg.svg);
+.komet-bg{
+  background: url(../../public/assets/komet_bg.png);
   background-repeat: no-repeat;
   background-size: cover;
   // background-position: top;
@@ -84,7 +106,7 @@
 }
 .home-footer {
   align-self: baseline;
-  margin-top: 20%;
+  margin-top: 10%;
 }
 
 .home-cards {
@@ -174,17 +196,20 @@
     align-items: center;
   }
   
-  .orion-button {
+  .orion-button {    
+    margin-top: -180%;
     display: flex;
-    justify-content: flex-end;
-    justify-items: flex-end;
-    // float: right;
+  }
+
+  .orion-image {
+    margin-top: -13%;
   }
 
   .komet-button {
     display: flex;
     justify-content: center;
     align-items: center;
+    margin-left: 60%;
   }
   
   .culture-card {
