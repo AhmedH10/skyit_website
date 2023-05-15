@@ -23,7 +23,8 @@ const Home: NextPage = () => {
       </Head>
 
       <Cesium />
+    </>
   )
 }
 
-export default Home
+export default Home;
