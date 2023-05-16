@@ -4,32 +4,50 @@ import { Button, Form } from "react-bootstrap";
 import { FaYoutube, FaInstagram, FaLinkedin } from "react-icons/fa";
 import Footer from "../shared/footer/Footer";
 import Image from "next/image";
-import SubmitButton from "../../public/assets/Submit-Button.svg"
+import SubmitButton from "../../public/assets/Submit-Button.svg";
 
 const ContactForm = () => {
   return (
     <>
-      
       <div className={styles["stars-background"]}>
-      
         <div className={styles["contact-grid"]}>
-          
           <div className={styles["contact-form"]}>
-          <h2 className="mb-3">WE'D LOVE TO HEAR FROM YOU</h2>
+            <h2 className="mb-3">WE'D LOVE TO HEAR FROM YOU</h2>
             <Form
               action="mailto:admin@skyit.services?subject=Contact Us"
               method="post"
               encType="text/plain"
-            > 
-              
-              <Form.Group className="mb-3">
-                <Form.Label >Your Name</Form.Label>
+            >
+              <Form.Group
+                className="mb-3"
+                style={{ display: "flex", alignItems: "baseline" }}
+              >
+                <Form.Label
+                  style={{
+                    width: "100px",
+                    borderBottom: "1px solid white",
+                    borderRadius: "0",
+                    color: "white",
+                    fontSize: "1rem",
+                    lineHeight: "2",
+                    verticalAlign: "bottom",
+                    marginBottom: "-1px",
+                  }}
+                >
+                  Your Name
+                </Form.Label>
                 <Form.Control
                   name="name"
                   type="text"
                   placeholder="Your Name"
                   required
-                  style={{ backgroundColor: 'transparent', color: 'white'}}
+                  style={{
+                    backgroundColor: "transparent",
+                    color: "white",
+                    border: "none",
+                    borderBottom: "1px solid white",
+                    
+                  }}
                 />
               </Form.Group>
 
@@ -40,25 +58,30 @@ const ContactForm = () => {
                   type="email"
                   placeholder="Enter e-mail address"
                   required
+                  style={{
+                    backgroundColor: "transparent",
+                    color: "white",
+                    border: "none",
+                    borderBottom: "1px solid white",
+                  }}
                 />
               </Form.Group>
 
               <Form.Group className="mb-3">
-                <Form.Label>Subject</Form.Label>
-                <Form.Control
-                  name="subject"
-                  type="text"
-                  placeholder="Enter subject heading"
-                />
-              </Form.Group>
+                <Form.Label className={styles["form-lable-inline"]}>
+                  Message
+                </Form.Label>
 
-              <Form.Group className="mb-3">
-                <Form.Label>Your Message</Form.Label>
                 <Form.Control
                   name="message"
                   as="textarea"
-                  rows={11}
                   placeholder="Enter message"
+                  style={{
+                    backgroundColor: "transparent",
+                    color: "white",
+                    border: "none",
+                    borderBottom: "1px solid white",
+                  }}
                 />
               </Form.Group>
 

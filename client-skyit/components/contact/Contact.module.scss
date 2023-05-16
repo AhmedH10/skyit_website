@@ -64,6 +64,18 @@
   }
 }
 
+.form-label-inline {
+  display: inline-block;
+  width: 30%;
+  margin-right: 10px;
+}
+
+.form-control-inline {
+  display: inline-block;
+  width: 70%;
+}
+
+
 @media (max-width: 990px) {
   .stars-background {
     h2 {
