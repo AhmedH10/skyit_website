@@ -9,22 +9,27 @@ import SubmitButton from "../../public/assets/Submit-Button.svg"
 const ContactForm = () => {
   return (
     <>
+      
       <div className={styles["stars-background"]}>
-        <h2>Get in touch with us!</h2>
+      
         <div className={styles["contact-grid"]}>
+          
           <div className={styles["contact-form"]}>
+          <h2 className="mb-3">WE'D LOVE TO HEAR FROM YOU</h2>
             <Form
               action="mailto:admin@skyit.services?subject=Contact Us"
               method="post"
               encType="text/plain"
-            >
+            > 
+              
               <Form.Group className="mb-3">
-                <Form.Label>Your Name</Form.Label>
+                <Form.Label >Your Name</Form.Label>
                 <Form.Control
                   name="name"
                   type="text"
-                  placeholder="Enter Name"
+                  placeholder="Your Name"
                   required
+                  style={{ backgroundColor: 'transparent', color: 'white'}}
                 />
               </Form.Group>
 
@@ -59,12 +64,13 @@ const ContactForm = () => {
 
               {/* <Button variant="" type="submit"></Button> */}
               <Button variant="" type="submit">
-                <Image alt="submit-button" src={SubmitButton}></Image>
+                {/* <Image alt="submit-button" src={SubmitButton}></Image> */}
+                Send
               </Button>
             </Form>
           </div>
 
-          <div className={styles["contact-info"]}>
+          {/* <div className={styles["contact-info"]}>
             <h3>Address:</h3>
             <p>
               330 - 5th Ave SW, 18 Floor<br></br>Calgary, AB T2P 0L4
@@ -101,7 +107,7 @@ const ContactForm = () => {
                 <FaLinkedin />
               </a>
             </div>
-          </div>
+          </div> */}
         </div>
 
         <Footer />

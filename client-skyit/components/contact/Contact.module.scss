@@ -1,23 +1,26 @@
 @import "/styles/variables.scss";
 
 .stars-background {
-  background-color: #dadada;
-  background-image: url(../../public/assets/stars.svg);
+  background-color: #0f0505;
+  background-image: url(../../public/assets/contact-banner.png);
   background-repeat: no-repeat;
-  background-position: bottom;
+  background-position: top;
   background-size: 100% auto;
 
   h2 {
-    color: black;
+    color: white;
     padding: 3em 0 0 2.5em;
   }
 }
 
+.contact-title{
+  background-color: black;
+}
 .contact-form {
   grid-area: form;
   font-size: 20px;
   font-weight: 500;
-
+  color: white;
   button {
     background-color: transparent;
     border: none;
