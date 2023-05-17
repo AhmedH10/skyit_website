@@ -7,7 +7,7 @@ import Navigation_v2 from "../../components/shared/nav/Navigation_v2";
 const ContactBanner = () => {
   return (
     <>
-      <Container>
+      <Container className={styles["contact-banner"]}>
         {/* <Navigation /> */}
         <Navigation_v2 />
         

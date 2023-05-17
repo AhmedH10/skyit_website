@@ -10,37 +10,27 @@ import SubmitButton from "../../public/assets/Submit-Button.svg";
 const ContactForm = () => {
   return (
     <>
+      
       <div className={styles["stars-background"]}>
+      <h2 className="text-center">WE'D LOVE TO HEAR FROM YOU</h2>
         <div className={styles["contact-grid"]}>
           <div className={styles["contact-form"]}>
-            <h2 className="mb-3 text-center">WE'D LOVE TO HEAR FROM YOU</h2>
+            
             <Form
               action="mailto:admin@skyit.services?subject=Contact Us"
               method="post"
               encType="text/plain"
             >
               <Form.Group
-                className="mb-3"
-                //style={{ display: "flex", alignItems: "baseline" }}
+                className="mt-5"
+
               >
-                {/*<Form.Label
-                  style={{
-                    width: "100px",
-                    borderBottom: "1px solid white",
-                    borderRadius: "0",
-                    color: "white",
-                    fontSize: "1rem",
-                    lineHeight: "2",
-                    verticalAlign: "bottom",
-                    marginBottom: "-1px",
-                  }}
-                >
-                  Your Name
-                </Form.Label>*/}
+                
 <FloatingLabel
         controlId="floatingInput"
         label="Your Name"
-        className="mb-3"
+        className="mb-3 "
+        style={{ marginLeft: "60px" }}
       >
          <Form.Control
               size="lg"
@@ -63,42 +53,17 @@ const ContactForm = () => {
 
 
 
-{/*<Container>
-  <Row>
-    <Col md={2}>
-    <FormLabel style={{borderBottom:"1px solid white", fontSize:"156%"}}>Your Name</FormLabel>
-    </Col>
-    <Col md={10}>
-                <Form.Control
-              size="lg"
-                  name="name"
-                  type="text"
-                  placeholder=""
-                  required
-                  style={{
-                    backgroundColor: "transparent",
-                    color: "white",
-                    border: "none",
-                    borderBottom: "1px solid white",
-                    borderRadius:"0%",
-                    marginBottom:"5%",
-                  marginLeft:"-6%"
-                  }}
-                />
-    </Col>
-    </Row>
-  </Container>
-                */}
                </Form.Group>
 
 
 
               <Form.Group className="mb-3">
-                {/*<Form.Label>Your email address</Form.Label>*/}
+                
               <FloatingLabel  
               controlId="floatingInput"
         label="Your Email Address"
-        className="mb-3">
+        className="mb-3"
+        style={{ marginLeft: "60px" }}>
 
 <Form.Control
                  size="lg"
@@ -118,42 +83,11 @@ const ContactForm = () => {
                 />
                 </FloatingLabel>
       
-      
-       {/*<Container>
-  <Row>
-    <Col md={3}>
-    <FormLabel style={{borderBottom:"1px solid white", fontSize:"156%"}}>Your Email Address</FormLabel>
-    </Col>
-    <Col md={9}>
-                <Form.Control
-                 size="lg"
-                  name="mail"
-                  type="email"
-                  placeholder=""
-                  required
-                  style={{
-                    backgroundColor: "transparent",
-                    color: "white",
-                    border: "none",
-                    borderBottom: "1px solid white",
-                    borderRadius:"0%",
-                    marginBottom:"5%",
-                    marginLeft:"-7%"
-                  }}
-                />
-    </Col>
-    </Row>
-  </Container>}
-              </Form.Group>
-
-              <Form.Group className="mb-3">
-                {/*<Form.Label className={styles["form-lable-inline"]}>
-                  Message
-                </Form.Label>*/}
  <FloatingLabel
         controlId="floatingInput"
         label="Messenger"
         className="mb-3"
+        style={{ marginLeft: "60px" }}
       >
 
  <Form.Control
@@ -172,39 +106,11 @@ const ContactForm = () => {
                 />
               </FloatingLabel>
 
-
-        {/*<Container>
-  <Row>
-    <Col md={1}>
-    <FormLabel style={{borderBottom:"1px solid white", fontSize:"156%",paddingTop:"34%",paddingRight:"35%"}}>Message</FormLabel>
-    </Col>
-    <Col md={10}>
-                <Form.Control
-                 size="lg"
-                  name="message"
-                  as="textarea"
-                  placeholder=""
-                  style={{
-                    backgroundColor: "transparent",
-                    color: "white",
-                    border: "none",
-                    borderBottom: "1px solid white",
-                    borderRadius:"0%",
-                    marginBottom:"5%",
-                    marginLeft:"4%"
-                  }}
-                />
-                
-                </Col>
-                </Row>
-                </Container>*/}
               </Form.Group>
                
 
-              {/* <Button variant="" type="submit"></Button> */}
               <div className="text-center">
               <Button className="btn btn-primary rounded-pill" variant="" type="submit">
-                {/* <Image alt="submit-button" src={SubmitButton}></Image> */}
                 Send
               </Button>
               </div>
