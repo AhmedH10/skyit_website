@@ -1,12 +1,16 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@200&display=swap');
 
+.toggler{
+    background-color: white;
+    margin-right: 2rem;
+}
 .nav-link{
     text-decoration: none;
     letter-spacing: 0.15em;
     display: inline-block;
     padding: 15px 20px;
     position: relative;
-    margin-right: 3rem;
+    margin-right: 2rem;
     transition: border-width 0.4s linear;
     font-family: Inter, sans-serif;
     font-size: 23px;
@@ -46,13 +50,7 @@
 
 
 .leftDiv{
-    img{
-        -webkit-filter: grayscale(100%); /* Safari 6.0 - 9.0 */
-        filter: grayscale(100%);
-    }
     margin-left: 2rem;
     padding: 15px 20px;
 }
-.outerDiv{
-    background-color: white;
-}
+

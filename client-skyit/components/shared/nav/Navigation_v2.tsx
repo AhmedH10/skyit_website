@@ -4,14 +4,14 @@ import Image from "next/image";
 import Container from 'react-bootstrap/Container';
 import Nav from 'react-bootstrap/Nav';
 import Navbar from 'react-bootstrap/Navbar';
-import logo from '../../../public/assets/skyit-logo.png'
+import logo from '../../../public/assets/SkyIT-logo-vector.png'
 
 const Navigation = () => {
 
     return ( 
 
         <>
-        <Navbar className={styles['mainDiv']} expand="lg">
+        <Navbar className={styles['mainDiv']} expand="lg" navbar-light>
                 <Navbar.Brand href="#home" className={styles['leftDiv']}>
                     <Image
                         src= { logo }
@@ -19,7 +19,7 @@ const Navigation = () => {
                         width="150px" height="70px"
                     />
                 </Navbar.Brand>
-                <Navbar.Toggle aria-controls="basic-navbar-nav" />
+                <Navbar.Toggle className= {styles["toggler"]} toggle-light/>
                 <Navbar.Collapse id="basic-navbar-nav">
                     <Nav className="ms-auto">
                         <Nav.Link className={styles['nav-link']} href="/">Home</Nav.Link>
