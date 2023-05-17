@@ -2,7 +2,6 @@ import type { NextPage } from 'next';
 import React from 'react';
 import Head from 'next/head';
 import dynamic from 'next/dynamic';
-import Navigation from '../components/shared/nav/Navigation_v2';
 
 const Cesium = dynamic(
     () => import('../components/map/Cesium'),
@@ -22,7 +21,6 @@ const Home: NextPage = () => {
         <link rel="stylesheet" href="cesium/Widgets/widgets.css" />
         <link rel="icon" href="/favicon.ico" />
       </Head>
-      <Navigation />
       <Cesium />
       </>
   )
