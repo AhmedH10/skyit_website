@@ -18,10 +18,10 @@ const Navigation = () => {
         <>
             <Container fluid className={styles['top-nav']}>
                          <Navbar.Brand href="/" className={styles['skyIT-brand']}>
-                        <Image
-                            src= { logo }
+                        <img
+                            src= {"/assets/skyit-logo.png"}
                             alt="navbar"
-                            width="150px" height="70px"
+                            width={"150px"} height={"70px"}
                         />
                         </Navbar.Brand>
                         <Navbar.Toggle className={styles['navbar-toggler']} onClick={handleShow}/>

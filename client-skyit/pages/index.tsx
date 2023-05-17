@@ -2,7 +2,7 @@ import type { NextPage } from 'next';
 import React from 'react';
 import Head from 'next/head';
 import dynamic from 'next/dynamic';
-
+import Navigation_v2 from '../components/shared/nav/Navigation_v2';
 const Cesium = dynamic(
     () => import('../components/map/Cesium'),
     { ssr: false }
@@ -23,6 +23,7 @@ const Home: NextPage = () => {
       </Head>
 
       <Cesium />
+      <Navigation_v2 />
     </>
   )
 }

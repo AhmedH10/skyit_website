@@ -1,10 +1,11 @@
 import React from "react";
 import styles from "../contact/Contact.module.scss";
-import { Button, Form } from "react-bootstrap";
+import { Button, Form, FloatingLabel} from "react-bootstrap";
 import { FaYoutube, FaInstagram, FaLinkedin } from "react-icons/fa";
 import Footer from "../shared/footer/Footer";
 import Image from "next/image";
 import SubmitButton from "../../public/assets/Submit-Button.svg";
+//import { Container } from "react-bootstrap/lib/Tab";
 
 const ContactForm = () => {
   return (
@@ -12,7 +13,7 @@ const ContactForm = () => {
       <div className={styles["stars-background"]}>
         <div className={styles["contact-grid"]}>
           <div className={styles["contact-form"]}>
-            <h2 className="mb-3">WE'D LOVE TO HEAR FROM YOU</h2>
+            <h2 className="mb-3 text-center">WE'D LOVE TO HEAR FROM YOU</h2>
             <Form
               action="mailto:admin@skyit.services?subject=Contact Us"
               method="post"
@@ -20,9 +21,9 @@ const ContactForm = () => {
             >
               <Form.Group
                 className="mb-3"
-                style={{ display: "flex", alignItems: "baseline" }}
+                //style={{ display: "flex", alignItems: "baseline" }}
               >
-                <Form.Label
+                {/*<Form.Label
                   style={{
                     width: "100px",
                     borderBottom: "1px solid white",
@@ -35,8 +36,14 @@ const ContactForm = () => {
                   }}
                 >
                   Your Name
-                </Form.Label>
-                <Form.Control
+                </Form.Label>*/}
+<FloatingLabel
+        controlId="floatingInput"
+        label="Your Name"
+        className="mb-3"
+      >
+         <Form.Control
+              size="lg"
                   name="name"
                   type="text"
                   placeholder="Your Name"
@@ -46,52 +53,164 @@ const ContactForm = () => {
                     color: "white",
                     border: "none",
                     borderBottom: "1px solid white",
-                    
+                    borderRadius:"0%",
+                    marginBottom:"5%",
+                  
                   }}
                 />
-              </Form.Group>
+              </FloatingLabel> 
 
-              <Form.Group className="mb-3">
-                <Form.Label>Your email address</Form.Label>
+
+
+
+{/*<Container>
+  <Row>
+    <Col md={2}>
+    <FormLabel style={{borderBottom:"1px solid white", fontSize:"156%"}}>Your Name</FormLabel>
+    </Col>
+    <Col md={10}>
                 <Form.Control
-                  name="mail"
-                  type="email"
-                  placeholder="Enter e-mail address"
+              size="lg"
+                  name="name"
+                  type="text"
+                  placeholder=""
                   required
                   style={{
                     backgroundColor: "transparent",
                     color: "white",
                     border: "none",
                     borderBottom: "1px solid white",
+                    borderRadius:"0%",
+                    marginBottom:"5%",
+                  marginLeft:"-6%"
                   }}
                 />
-              </Form.Group>
+    </Col>
+    </Row>
+  </Container>
+                */}
+               </Form.Group>
+
+
 
               <Form.Group className="mb-3">
-                <Form.Label className={styles["form-lable-inline"]}>
-                  Message
-                </Form.Label>
+                {/*<Form.Label>Your email address</Form.Label>*/}
+              <FloatingLabel  
+              controlId="floatingInput"
+        label="Your Email Address"
+        className="mb-3">
 
-                <Form.Control
-                  name="message"
-                  as="textarea"
-                  placeholder="Enter message"
+<Form.Control
+                 size="lg"
+                  name="mail"
+                  type="email"
+                  placeholder="Your Email Address"
+                  required
                   style={{
                     backgroundColor: "transparent",
                     color: "white",
                     border: "none",
                     borderBottom: "1px solid white",
+                    borderRadius:"0%",
+                    marginBottom:"5%"
+                   
                   }}
                 />
+                </FloatingLabel>
+      
+      
+       {/*<Container>
+  <Row>
+    <Col md={3}>
+    <FormLabel style={{borderBottom:"1px solid white", fontSize:"156%"}}>Your Email Address</FormLabel>
+    </Col>
+    <Col md={9}>
+                <Form.Control
+                 size="lg"
+                  name="mail"
+                  type="email"
+                  placeholder=""
+                  required
+                  style={{
+                    backgroundColor: "transparent",
+                    color: "white",
+                    border: "none",
+                    borderBottom: "1px solid white",
+                    borderRadius:"0%",
+                    marginBottom:"5%",
+                    marginLeft:"-7%"
+                  }}
+                />
+    </Col>
+    </Row>
+  </Container>}
               </Form.Group>
 
+              <Form.Group className="mb-3">
+                {/*<Form.Label className={styles["form-lable-inline"]}>
+                  Message
+                </Form.Label>*/}
+ <FloatingLabel
+        controlId="floatingInput"
+        label="Messenger"
+        className="mb-3"
+      >
+
+ <Form.Control
+                 size="lg"
+                  name="message"
+                  as="textarea"
+                  placeholder="Messenger"
+                  style={{
+                    backgroundColor: "transparent",
+                    color: "white",
+                    border: "none",
+                    borderBottom: "1px solid white",
+                    borderRadius:"0%",
+                    marginBottom:"5%",
+                  }}
+                />
+              </FloatingLabel>
+
+
+        {/*<Container>
+  <Row>
+    <Col md={1}>
+    <FormLabel style={{borderBottom:"1px solid white", fontSize:"156%",paddingTop:"34%",paddingRight:"35%"}}>Message</FormLabel>
+    </Col>
+    <Col md={10}>
+                <Form.Control
+                 size="lg"
+                  name="message"
+                  as="textarea"
+                  placeholder=""
+                  style={{
+                    backgroundColor: "transparent",
+                    color: "white",
+                    border: "none",
+                    borderBottom: "1px solid white",
+                    borderRadius:"0%",
+                    marginBottom:"5%",
+                    marginLeft:"4%"
+                  }}
+                />
+                
+                </Col>
+                </Row>
+                </Container>*/}
+              </Form.Group>
+               
+
               {/* <Button variant="" type="submit"></Button> */}
-              <Button variant="" type="submit">
+              <div className="text-center">
+              <Button className="btn btn-primary rounded-pill" variant="" type="submit">
                 {/* <Image alt="submit-button" src={SubmitButton}></Image> */}
                 Send
               </Button>
+              </div>
             </Form>
           </div>
+
 
           {/* <div className={styles["contact-info"]}>
             <h3>Address:</h3>
