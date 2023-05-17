@@ -9,11 +9,13 @@
 }
 
 .orion-images {
-  margin-top: -70%;
+  // margin-top: -70%;
+  display: inline-block;
 }
 
 .microsoft-logo {
   margin-top: -23%;
+  display: inline-block;
 }
 
 .komet-description {
@@ -197,7 +199,7 @@
   
   .orion-button {    
     margin-top: -110%;
-    display: flex;
+    display: inline;
   }
 
   .orion-image {
