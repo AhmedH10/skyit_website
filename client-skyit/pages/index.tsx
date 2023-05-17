@@ -1,67 +1,13 @@
 import type { NextPage } from 'next';
+import React from 'react';
 import Head from 'next/head';
+import dynamic from 'next/dynamic';
 
-import PioneersCard from '../components/imageCard/ImageCardPioneer';
-import PromisesCard from '../components/imageCard/ImageCardPromises';
-import OrionCard from '../components/imageCard/ImageCardOrion';
-import OrionDuoCard from '../components/imageCard/ImageCardOrionDuo';
-import KometCard from '../components/imageCard/ImageCardKomet';
-import airtrafficImage from '../public/assets/airtraffic.png';
-import orionImage from '../public/assets/img-orion.png'
-import orionDuoImage from '../public/assets/img-orionduo.png'
-import airlineImage from '../public/assets/img-airline.png'
-import aboutUsButton from '../public/assets/about-us-button.png'
-import visitOrionButton from '../public/assets/visit-orion-button.png'
-import learnMoreButton from '../public/assets/learn-more-button.svg'
-import Promise1 from '../public/assets/img-promise1.png'
-import Promise2 from '../public/assets/img-promise2.png'
-import Promise3 from '../public/assets/img-promise3.png'
+const Cesium = dynamic(
+    () => import('../components/map/Cesium'),
+    { ssr: false }
+  )
 
-
-const CardOneProps = {
-    titleA: "PIONEERING AVIATION TECHNOLOGY OF",
-    titleB: "THE FUTURE",
-    // titleC: "of the Future",
-    text: "SkyIT is a company that provides Reliable, Innovating, and Technological services to help the aviation fleet industry overcome modern challenges.",
-    buttontext: learnMoreButton,
-    image: airtrafficImage,
-}
-
-const CardTwoProps = {
-  servicesTitle: "Our Services",
-  title: "ORION",
-  text: "SkyIT specializes in providing support for aviation businesses by offering Software Web Services. Our solutions help businesses maximize their asset utilization and reduce overall costs. See latest news about our current exciting project.",
-  buttontext: learnMoreButton,
-  image: orionImage,
-}
-
-const CardThreeProps = {
-  title: "Orion Duo",
-  text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu pellentesque viverra gravida.",
-  buttontext: learnMoreButton,
-  image: orionDuoImage,
-}
-
-const CardFourProps = {
-  title: "KOMET",
-  text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu pellentesque viverra gravida.",
-  buttontext: learnMoreButton,
-  image: airlineImage,
-}
-
-const CardFiveProps = {
-  title: "SKYIT'S PROMISE",
-  // image1: Promise1,
-  value1: "RELIABLE.",
-  // text1: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas.",
-  // image2: Promise2,
-  value2: "TECHNOLOGICAL.",
-  // text2: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas.",
-  // image3: Promise3,
-  value3: "INNOVATION.",
-  buttontext: learnMoreButton
-  // text3: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas.",
-}
 
 const Home: NextPage = () => {
   return (
@@ -72,21 +18,11 @@ const Home: NextPage = () => {
           name="description"
           content="webpage"
         />
+        <link rel="stylesheet" href="cesium/Widgets/widgets.css" />
         <link rel="icon" href="/favicon.ico" />
       </Head>
-      <div className='home-container'>
-        <div className='dotted-line-container'>
-          <img src='assets/Dotted-line.png' alt='dotted-line' className='dotted-line'/>
-        
-          <PioneersCard {...CardOneProps} />
-          <PromisesCard {...CardFiveProps} />
-          <OrionCard {...CardTwoProps} />
-          {/* <OrionDuoCard {...CardThreeProps} /> */}
-          <KometCard {...CardFourProps} />
-        </div>
-      </div>
-    </>
-    
+      <Cesium />
+      </>
   )
 }
 

@@ -1,0 +1,132 @@
+import { Viewer, Entity, PointGraphics, EntityDescription, BillboardGraphics, ShadowMap, Globe, Clock, ImageryLayer, CameraFlyHome, Camera, CameraFlyTo} from 'resium'
+import { JulianDate, ClockRange, ClockStep, ImageryProvider, createWorldImagery, Ion, IonImageryProvider, createWorldTerrainAsync, Timeline, destroyObject, ClockViewModel } from 'cesium';
+import { Cartesian3, createWorldTerrain, IonResource, CesiumTerrainProvider } from "cesium";
+import { useEffect, useMemo, useState } from 'react';
+import axios from 'axios';
+
+const terrainProvider = createWorldTerrainAsync();
+// const position = Cartesian3.fromDegrees(-74.0707383, 40.7117244, 100);
+const ionImageryProvider = new IonImageryProvider({ assetId: 3812 });
+
+export default function Cesium() {
+    const [openskyData, setOpenSkyData] = useState([]);
+    // const [reducedData, setReducedData] = useState<null | []>([]);
+
+    useEffect(() => {
+        const asyncFunction = async() =>{
+            try {
+                await axios.get('https://opensky-network.org/api/states/all')
+                    .then(res => {
+                        setOpenSkyData(res.data.states);
+                    });
+                    
+            } catch (error){
+                return error;
+            }
+        }
+        asyncFunction();
+        
+      }, []);  
+
+    const reducedData = useMemo(() => {
+      const tmp:[] = [];
+      for (var i = 0; i < openskyData.length; i = i + 200){
+        // console.log(openskyData[i]);
+        tmp.push(openskyData[i]);
+      }
+      return tmp;
+    }, [openskyData]);
+
+    const getDate = (timestamp: number): Date => {
+      return new Date(timestamp * 1000);
+    };
+
+    const viewport = {
+      // up: Cartesian3.fromDegrees(-74.0707383, 40.7117244, 0),
+      pitch: 4.9,
+      roll: 0
+    }
+
+    return (
+      <>
+      <div className='credit-display' id='2'>1</div>
+      <Viewer 
+      style={{
+          position: "absolute",
+          height: "190vh",
+          top: 0,
+          left: 0,
+          right: 0,
+          bottom: 0,
+        }} 
+        
+        timeline={false}
+        fullscreenButton={false}
+        navigationHelpButton={false}
+        projectionPicker={false}
+        sceneModePicker={false}
+        homeButton={false}
+        geocoder={false}
+        baseLayerPicker={false}
+        animation={false}
+        creditContainer={"2"}
+        // terrainProvider={terrainProvider}  
+        imageryProvider={ionImageryProvider}
+      >
+        <div className='home-pioneering-container'>
+        <span className='home-pioneering'>PIONEERING AVIATION TECHNOLOGY OF THE FUTURE</span>
+        <span className='home-pioneering-description'>SkyIT is a Tech company that provides Reliable, Innovating, and Technological services to help the aviation fleet industry overcome modern challenges.</span>
+        </div>
+
+        <div className='promise-container'>
+          <span className='promise-title'>SkyIT’s Promise</span>
+          <div className='promise-content'>
+            <span className='promise-content1'>RELIABLE.</span>
+            <span className='promise-content2'>TECHNOLOGICAL.</span>
+            <span className='promise-content3'>INNOVATING.</span>
+          </div>
+          <button className='promise-button'>Learn More</button>
+        </div>
+        <div className='globe-cover'></div>
+        {/* <Camera 
+          position={Cartesian3.fromDegrees(-74.0707383, 40.7117244, 100)}
+          up={Cartesian3.fromDegrees(-74.0707383, 40.7117244, 0)}
+        /> */}
+        {/* <CameraFlyHome duration={6} once /> */}
+        <CameraFlyTo duration={3} 
+          once 
+          destination={Cartesian3.fromDegrees(-74.0707383, 40.7117244, 8000000)}
+          orientation={viewport}/>
+        <Globe enableLighting />
+        <Clock
+        startTime={JulianDate.fromIso8601("2023-03-25")}
+        currentTime={JulianDate.fromIso8601("2023-03-25")}
+        stopTime={JulianDate.fromIso8601("2023-03-26")}
+        clockRange={ClockRange.LOOP_STOP} // loop when we hit the end time
+        clockStep={ClockStep.SYSTEM_CLOCK_MULTIPLIER}
+        multiplier={4000} // how much time to advance each tick
+        shouldAnimate={true} // Animation on by default
+        
+      />
+          {reducedData && reducedData.map((data) => (
+              data[16] === 0 && data[5] && data[6] &&
+              <Entity key={data} position={Cartesian3.fromDegrees(parseFloat(data[5]), parseFloat(data[6]))}>
+                  <BillboardGraphics 
+                      // image={"https://img.icons8.com/doodle/48/null/airplane-take-off.png"}
+                      image={"https://img.icons8.com/external-konkapp-outline-color-konkapp/64/null/external-airplane-transportation-konkapp-outline-color-konkapp.png"}
+                      scale={0.4}
+                  />
+                  {/* <a target="_blank" href="https://icons8.com/icon/qC_dhM0a7ebN/airplane-take-off">Airplane Take Off</a> 
+                  icon by <a target="_blank" href="https://icons8.com">Icons8</a> */}
+                  {/* <PointGraphics pixelSize={10} /> */}
+                  <EntityDescription>
+                  <h1>Origin Country: {data[2]}</h1>
+                  <p>Local Time: {getDate(data[3]).toISOString()}</p>
+                  </EntityDescription>
+              </Entity>
+          ))}
+
+      </Viewer>
+      </>
+  )
+}

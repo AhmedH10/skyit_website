@@ -1,155 +1,56 @@
-@import "/styles/variables.scss";
-button.navbar-toggler{
-    border-radius: 1px;
-    border-color: transparent;
-    text-align: center;
-    padding: 0%;
-    width: 55px;
-    height: 60px; 
-    background-image: url("../../../public/assets/SKYITMenu Button_Base.png");
-    background-position: center;   
-    background-repeat: no-repeat;
-    float: right;
-    margin-top: 1%;   
-}
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@200&display=swap');
 
-.nav{
-    padding: 0%;
-    background-color: transparent;
-    z-index: 1;
+.toggler{
+    background-color: white;
+    margin-right: 2rem;
 }
-
-.top-nav{
-    background-color: transparent;
-    padding: 2% 8% 2% 7% !important;
-}
-
-.navbar-nav {
-    margin-top: 15%;
-    justify-content: end;
-    flex-grow: 1;
-    min-width: 100%;
-    position: absolute;
-    right: -10%;
-}
-
-.nav-link {
-    font-size: 1.5rem;
-    text-align: center;
-    margin-right: 10%;
-    font-weight: 500;
-    letter-spacing: 0.001em;
-    line-height: 200%;
-    color: $white;
-    display: block;
-    min-width: 100%;
-}
-
-.menu{
-    // background: linear-gradient(180deg, #494949 0%, $black 100%);   
-    border-left: 250px solid transparent !important;
-    border-bottom: 100vh solid #000B33 !important;
-    // background-position: center;
-    min-width: 50% !important;
-    // min-width: fit-content;
-    white-space: nowrap;
-    
-}
-
-.skyIT-brand {
-    max-width: 187px;
-    max-height: auto;
+.nav-link{
+    text-decoration: none;
+    letter-spacing: 0.15em;
     display: inline-block;
-    vertical-align: middle;
-}
+    padding: 15px 20px;
+    position: relative;
+    margin-right: 2rem;
+    transition: border-width 0.4s linear;
+    font-family: Inter, sans-serif;
+    font-size: 23px;
+    font-weight: 400;
+    line-height: 27px;
+    letter-spacing: 0em;
+    color: #FFFFFF;
 
-.btn-close{
-    background-image: url("../../../public/assets/Close_Button.png");
-    width: 55px;
-    height: 50px;
-    position: absolute;
-    right: 10px;
-    top: 10px;
-}
 
-@media screen and (max-width: 879px) {
-    .gbcs-brand{
-        max-width: 50px;
+    &:hover{
+        color: #FFFFFF;
+        border-width: 1px; 
     }
-}
-
-
-.btn-style {
-    margin-top: -80px;
-    margin-left: 110px;
-    display: block; 
-}
-
-@media screen and (max-width:600px) {  
-    .menu{
-        background: #000B33; 
-        // border-left: 250px solid #000B33 !important;
-        // border-bottom: 100vh solid #000B33 !important;
-        // width: 100% !important;
-        min-width: 60%;
-    }
-
-    .navbar-nav {
-        margin-top: 15%;
-        justify-content: end;
-        flex-grow: 1;
-        min-width: 100%;
-        right: 40%;
-        white-space: nowrap;
-    }
-
-    .nav-link {
-        font-size: 1.7rem;
-        text-align: center;
-        font-weight: 500;
-        letter-spacing: 0.001em;
-        line-height: 200%;
-        color: $white;
+    &:after{
+        background: none repeat scroll 0 0 transparent;
+        bottom: 0;
+        content: "";
         display: block;
-        min-width: 100%;
+        height: 2px;
+        left: 50%;
+        position: absolute;  color: #fdec6e;
+        text-shadow:0px 0px 30px #fdec6e;
+        background: #48A7FF;
+        box-shadow: 0px 0px 46px 7px #48A7FF, inset 0px 4px 12px #BBD9F5;
+        border-radius: 9px;
+        transition: width 0.3s ease 0s, left 0.3s ease 0s;
+        width: 0;
     }
+    &:hover:after{
+        width: 100%; 
+        left: 0; 
+    }
+    &:active{
+        color: white;
+    }
+    }
+
+
+.leftDiv{
+    margin-left: 2rem;
+    padding: 15px 20px;
 }
 
-@media screen and (min-width:1200px) {  
-    .menu{  
-        border-left: 250px solid transparent !important;
-        border-bottom: 100vh solid #000B33 !important;
-        min-width: 50% !important;
-        white-space: nowrap;
-    }
-
-    .navbar-nav {
-        margin-top: 15%;
-        justify-content: end;
-        flex-grow: 1;
-        min-width: 100%;
-        position: absolute;
-        right: -10%;
-    }
-    
-    .nav-link {
-        font-size: 2.5rem;
-        text-align: center;
-        margin-right: 10%;
-        font-weight: 500;
-        letter-spacing: 0.001em;
-        line-height: 200%;
-        color: $white;
-        display: block;
-        min-width: 100%;
-    }
-}
-
-@media screen and (min-width:1800px) {  
-    .menu{  
-        border-left: 250px solid transparent !important;
-        border-bottom: 100vh solid #000B33 !important;
-        min-width: 40% !important;
-        white-space: nowrap;
-    }
-}
