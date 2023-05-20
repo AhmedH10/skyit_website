@@ -3,25 +3,26 @@ import Card from 'react-bootstrap/Card';
 import CardGroup from 'react-bootstrap/CardGroup';
 import Image from "next/image";
 import Button from 'react-bootstrap/Button';
+import learnMoreButton from '../../public/assets/learn-more-button.png'
 import microsoft from '../../public/assets/microsoft_notice.png';
 import orion from "../../public/assets/orion.png";
 import orion_phone from "../../public/assets/orion_phone.png";
 import Orion_Robot from "../../public/assets/Orion-Robot.png";
 
 interface Props {
-    servicesTitle: any;
-    title: any;
-    text: any;
-    buttontext: any;
-    image: any;
+    // servicesTitle: any;
+    // title: any;
+    // text: any;
+    // buttontext: any;
+    // image: any;
 }
 
 const OrionCard: React.FC<Props> = ({
-    servicesTitle,
-    title,
-    text,
-    buttontext,
-    image,
+    // servicesTitle,
+    // title,
+    // text,
+    // buttontext,
+    // image,
 }) => {
     return (
         <div className={styles['orion-bg']}>
@@ -43,10 +44,10 @@ const OrionCard: React.FC<Props> = ({
                     <Card className={styles['right']}>
                         <Card.Body>
                             <Card.Text className={styles['small-title']}>
-                                {title}  
+                                Orion
                             </Card.Text>
                             <Card.Text className={styles['text']}>
-                                {text}  
+                                
                             </Card.Text>
                         </Card.Body>
                         <Card.Body>                            
@@ -61,7 +62,7 @@ const OrionCard: React.FC<Props> = ({
                             <div className={styles['orion-button']}>
                                 <Image 
                                 alt="image"
-                                src={ buttontext }
+                                src={learnMoreButton }
                                 />
                             </div>
                         </Card.Body>

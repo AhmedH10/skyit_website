@@ -3,22 +3,23 @@ import Card from 'react-bootstrap/Card';
 import CardGroup from 'react-bootstrap/CardGroup';
 import Image from "next/image";
 import Button from 'react-bootstrap/Button';
+import learnMoreButton from '../../public/assets/learn-more-button.png'
 import Footer from "../shared/footer/Footer";
 import KometRobot from "../../public/assets/Komet_Robot.png";
 import KometPhone from "../../public/assets/Komet_Phone.png";
 
 interface Props {
-    title: any;
-    text: any;
-    buttontext: any;
-    image: any;
+    // title: any;
+    // text: any;
+    // buttontext: any;
+    // image: any;
 }
 
 const KometCard: React.FC<Props> = ({
-    title,
-    text,
-    buttontext,
-    image,
+    // title,
+    // text,
+    // buttontext,
+    // image,
 }) => {
     return (    
         <div className={styles['komet-bg']}>
@@ -39,21 +40,24 @@ const KometCard: React.FC<Props> = ({
                         <Card.Body>
                             <div className={styles['komet-description']}>
                                 <Card.Text className={styles['small-title']}>
-                                    {title}  
+                                    Komet  
                                 </Card.Text>
                                 <Card.Text className={styles['text']}>
-                                    {text}  
+                                    
                                 </Card.Text>
-                                <div className={styles['komet-button']}>
-                                    <Image 
-                                        alt="image"
-                                        src={ buttontext }
-                                    />  
-                                </div>
                             </div>
                         </Card.Body>
+                        
+                    <Card.Body>
+                            <div className={styles['komet-button']}>
+                                <Image 
+                                    alt="image"
+                                    src={ learnMoreButton }
+                                />  
+                            </div>
+                    </Card.Body>
                     </Card>
-                </CardGroup>
+                    </CardGroup>
                 {/* <Footer/> */}
                 <div className={styles['home-footer']}><Footer/></div>
         </div>
