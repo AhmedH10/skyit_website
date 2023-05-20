@@ -43,7 +43,7 @@ const OrionCard: React.FC<Props> = ({
                     </Card>
                     <Card className={styles['right']}>
                         <Card.Body>
-                            <Card.Text className={styles['small-title']}>
+                            <Card.Text style={{marginTop: '100px'}} className={styles['small-title']}>
                                 Orion
                             </Card.Text>
                             <Card.Text className={styles['text']}>
