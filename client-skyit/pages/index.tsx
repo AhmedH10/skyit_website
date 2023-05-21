@@ -2,7 +2,6 @@ import type { NextPage } from 'next';
 import React from 'react';
 import Head from 'next/head';
 import dynamic from 'next/dynamic';
-
 const Cesium = dynamic(
     () => import('../components/map/Cesium'),
     { ssr: false }

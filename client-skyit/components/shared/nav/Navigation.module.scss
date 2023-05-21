@@ -54,3 +54,48 @@
     padding: 15px 20px;
 }
 
+.home-navDiv{
+    display: absolute !important; 
+    z-index: 2;
+    // margin-bottom: 300rem; */
+    width: 50%;
+    position: absolute;
+    top: 0.5rem;
+    visibility: hidden;
+    animation-delay: 2.0s;
+    animation-duration: 1.5s;
+    animation-name: nav-bar-in;
+    animation-timing-function: linear;
+    animation-fill-mode: forwards;
+  }
+  
+  @keyframes nav-bar-in{
+    0% {visibility: hidden;
+      opacity: 0;}
+    50% {visibility: visible;
+      opacity: 0.5;}
+    100% {visibility: visible;
+      opacity: 1;}
+    }
+
+  .rightDiv{
+
+    display: absolute !important; 
+    z-index: 2;
+    width: 100%;
+    position: absolute;
+    float: right;
+    margin-left: 71rem;
+  }
+  
+
+  .navWhole{
+
+    display: flex;
+    justify-content: space-between;
+
+  }
+
+  .mainDiv{
+    margin-top: 0.5rem;
+  }
