@@ -43,8 +43,6 @@ const OrionCard: React.FC<Props> = ({
     useEffect(()=> {
         if (inview) {
             control.start("visible")
-        } else {
-            control.start("hidden")
         }
     }, [control, inview])
     
@@ -110,18 +108,34 @@ const OrionCard: React.FC<Props> = ({
                             </motion.div>
                         </Card.Body>
                         <Card.Body>
-                            <div className={styles['orion-button']}>
-                                <Image 
-                                alt="image"
-                                src={learnMoreButton }
-                                />
+                            <motion.div
+                                className="box"
+                                ref={ref}
+                                variants={boxVariants}
+                                initial="hidden"
+                                animate={control}
+                            >   
+                                <div className={styles['orion-button']}>
+                                  <Image 
+                                     alt="image"
+                                     src={learnMoreButton }
+                                    />
                             </div>
+                            </motion.div>
                         </Card.Body>
                         <Card.Body>
-                            <div className={styles['orion-images']}>
-                                <Image alt="image" src={Orion_Robot} />
-                                <Image alt="image" src={orion_phone} />
-                            </div>
+                            <motion.div
+                                className="box"
+                                ref={ref}
+                                variants={boxVariants}
+                                initial="hidden"
+                                animate={control}
+                            > 
+                                <div className={styles['orion-images']}>
+                                    <Image alt="image" src={Orion_Robot} />
+                                    <Image alt="image" src={orion_phone} />
+                                </div>
+                            </motion.div>
                         </Card.Body>
                     </Card>
                 </CardGroup>
