@@ -4,6 +4,7 @@ import { Cartesian3, createWorldTerrain, IonResource, CesiumTerrainProvider } fr
 import { useEffect, useMemo, useState } from 'react';
 import axios from 'axios';
 import Navigation from '../shared/nav/Navigation_v2-homepage';
+import Footer from '../shared/footer/Footer-home';
 
 const terrainProvider = createWorldTerrainAsync();
 // const position = Cartesian3.fromDegrees(-74.0707383, 40.7117244, 100);
@@ -127,6 +128,7 @@ export default function Cesium() {
                   </EntityDescription>
               </Entity>
           ))}
+          <Footer />
 
       </Viewer>
       </>

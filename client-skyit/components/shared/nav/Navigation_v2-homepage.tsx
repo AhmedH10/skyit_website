@@ -20,7 +20,7 @@ const Navigation = () => {
                         width="150px" height="70px"
                     />
                 </Navbar.Brand>
-                <Navbar.Toggle className= {styles["toggler"]} toggle-light/>
+                <Navbar.Toggle className={styles["home-toggler"]}/>
                 <Navbar.Collapse id="basic-navbar-nav">
                     <Nav className={styles["rightDiv"]}>
                         <Nav.Link className={styles['nav-link']} href="/">Home</Nav.Link>

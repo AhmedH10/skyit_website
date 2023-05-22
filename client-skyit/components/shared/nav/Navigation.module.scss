@@ -4,6 +4,7 @@
     background-color: white;
     margin-right: 2rem;
 }
+
 .nav-link{
     text-decoration: none;
     letter-spacing: 0.15em;
@@ -49,12 +50,16 @@
     }
 
 
+// homepage styling
+
 .leftDiv{
     margin-left: 2rem;
     padding: 15px 20px;
 }
 
-.home-navDiv{
+  .home-navDiv{
+    // overflow: hidden; 
+    // white-space: nowrap;
     display: absolute !important; 
     z-index: 2;
     // margin-bottom: 300rem; */
@@ -98,4 +103,13 @@
 
   .mainDiv{
     margin-top: 0.5rem;
+  }
+
+  .home-toggler{
+    // display: absolute !important; 
+    // z-index: 2;
+    // position: relative;
+    // float: right;
+    // left: 19rem;
+    background-color: white;
   }

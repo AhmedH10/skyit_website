@@ -1,105 +1,118 @@
-@import "/styles/variables.scss";
-.grid-skyit {
-  grid-area: skyit;
-  margin: 0 0 0 30%;
+.wholeDiv{
+  display:block;
+  text-align: center;
 }
-.grid-links {
-  grid-area: links;
-  margin: auto auto;
+
+.footer{
+  justify-content: center;
+}
+
+.nav-link{
+  text-decoration: none;
+  letter-spacing: 0.15em;
+  display: inline-block;
+  padding: 15px 20px;
+  position: relative;
+  transition: border-width 0.4s linear;
+  font-family: Inter, sans-serif;
+  font-size: 22.5391px;
+  line-height: 27px;
+  font-weight: 400;
+  line-height: 27px;
+  letter-spacing: 0em;
+  color: #FFFFFF;
+
+
+  &:hover{
+      color: #FFFFFF;
+      border-width: 0.1rem; 
+  }
+  &:after{
+      background: none repeat scroll 0 0 transparent;
+      bottom: 0;
+      content: "";
+      display: block;
+      height: 2px;
+      left: 50%;
+      position: absolute;  color: #fdec6e;
+      text-shadow:0px 0px 30px #fdec6e;
+      background: #48A7FF;
+      box-shadow: 0px 0px 46px 7px #48A7FF, inset 0px 4px 12px #BBD9F5;
+      border-radius: 9px;
+      transition: width 0.3s ease 0s, left 0.3s ease 0s;
+      width: 0;
+  }
+  &:hover:after{
+      width: 100%; 
+      left: 0; 
+  }
+  &:active{
+      color: white;
+  }
+}
+
+.text-top{
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16.4844px;
+  line-height: 20px;
+  color: rgba(255, 255, 255, 0.31);
+}
+
+.text-bottom{
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14.1001px;
+  line-height: 17px;
+  color: rgba(255, 255, 255, 0.31);
+  margin:0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+@media screen and (max-width: 900px) {
+  .text-top{
+    font-size: 11px;
+    line-height: 13px;
+  }
+  .text-bottom{
+    font-size: 12px;
+    line-height: 15px;
+  }
+  .nav-link{
+    font-size: 13px;
+    line-height: 16px;
+  }
+}
+
+// homepage css
+
+.home-wholeDiv{
+  overflow: hidden;
   white-space: nowrap;
-  a {
-    text-decoration: none;
-    font-weight: bold;
-    font-size: 18px;
-  }
-}
-.grid-socials {
-  grid-area: socials;
-  display: inline;
-  margin: auto auto;
-  font-size: 1.8em;
-  line-height: 99%;
-  white-space: nowrap;
-  p {
-    margin: 0;
-  }
-  a:nth-child(-n + 3) {
-    padding-right: 0.7em;
-  }
-}
-.grid-gbcs {
-  grid-area: gbcs;
-  margin: auto auto;
-
-  p {
-    font-size: 15px;
-  }
-  br {
-    display: none;
-  }
+  display: absolute !important; 
+  z-index: 2;
+  // margin-bottom: 300rem; */
+  width: 100%;
+  position: absolute;
+  bottom: 0.5rem;
+  justify-content: center;
+  text-align: center;
+  visibility: hidden;
+  animation-delay: 2.0s;
+  animation-duration: 1.5s;
+  animation-name: nav-bar-in;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
 }
 
-.footer-grid {
-  display: grid;
-  grid-template-areas:
-    "skyit skyit skyit"
-    "skyit skyit skyit"
-    "links socials gbcs";
-
-  background-image: url(../../../public/assets/SkyIT-Footer.png);
-  background-repeat: no-repeat;
-  background-size: 101.5% 100%;
-  padding-top: 2em;
-
-  a {
-    color: white;
-  }
+@keyframes nav-bar-in{
+  0% {visibility: hidden;
+    opacity: 0;}
+  50% {visibility: visible;
+    opacity: 0.5;}
+  100% {visibility: visible;
+    opacity: 1;}
 }
 
-@media (max-width: 1000px) {
-  .grid-skyit {
-    margin: 0 0 0 20%;
-  }
-}
-
-@media (max-width: 765px) {
-  .footer-grid {
-    background-image: url(../../../public/assets/SkyIT-Footer.png);
-    background-size: 120% 100%;
-  }
-  .grid-gbcs {
-    br {
-      display: inline;
-    }
-  }
-}
-@media (max-width: 650px) {
-  .footer-grid {
-    grid-template-areas:
-      "skyit skyit skyit"
-      "links gbcs gbcs"
-      "socials gbcs gbcs";
-  }
-  .grid-skyit {
-    img {
-      width: 190px;
-    }
-    p {
-      font-size: 12px;
-    }
-    margin: 0 0 0 15%;
-  }
-  .grid-links {
-    margin: 0 0 10% 35%;
-  }
-  .grid-socials {
-    margin: 0 0 15% 35%;
-  }
-  .grid-gbcs {
-    margin: 0.8em 0 0 35%;
-    p {
-      font-size: 12px;
-      margin-top: 0.5em;
-    }
-  }
-}
