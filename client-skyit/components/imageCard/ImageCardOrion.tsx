@@ -3,6 +3,10 @@ import Card from 'react-bootstrap/Card';
 import CardGroup from 'react-bootstrap/CardGroup';
 import Image from "next/image";
 import Button from 'react-bootstrap/Button';
+import microsoft from '../../public/assets/microsoft_notice.png';
+import orion from "../../public/assets/orion.png";
+import orion_phone from "../../public/assets/orion_phone.png";
+import Orion_Robot from "../../public/assets/Orion-Robot.png";
 
 interface Props {
     servicesTitle: any;
@@ -26,8 +30,14 @@ const OrionCard: React.FC<Props> = ({
             </Card.Text> */}
             <CardGroup className={styles['home-cards']}>
                     <Card className={styles['left']}>
-                        <Card.Body>
+                         <Card.Body>
                                 {/** orion goes here*/}
+                                <div className={styles['orion-image']}>
+                                    <Image 
+                                        alt="image"
+                                        src={ orion } 
+                                        />
+                                </div>
                         </Card.Body>
                     </Card>
                     <Card className={styles['right']}>
@@ -39,18 +49,27 @@ const OrionCard: React.FC<Props> = ({
                                 {text}  
                             </Card.Text>
                         </Card.Body>
-                        <Card.Body>
-                            {/** Microsoft notice goes here*/}
+                        <Card.Body>                            
+                            <div className={styles['microsoft-logo']}>
+                                <Image 
+                                    alt="image"
+                                    src={ microsoft }
+                                />
+                            </div>
                         </Card.Body>
-                        <Card.Body className={styles['orion-button']}>
-                            <Image 
+                        <Card.Body>
+                            <div className={styles['orion-button']}>
+                                <Image 
                                 alt="image"
                                 src={ buttontext }
-                            />
+                                />
+                            </div>
                         </Card.Body>
-
                         <Card.Body>
-                        {/* robot goes here */}
+                            <div className={styles['orion-images']}>
+                                <Image alt="image" src={Orion_Robot} />
+                                <Image alt="image" src={orion_phone} />
+                            </div>
                         </Card.Body>
                     </Card>
                 </CardGroup>

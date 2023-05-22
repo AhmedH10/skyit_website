@@ -4,6 +4,8 @@ import CardGroup from 'react-bootstrap/CardGroup';
 import Image from "next/image";
 import Button from 'react-bootstrap/Button';
 import Footer from "../shared/footer/Footer";
+import KometRobot from "../../public/assets/Komet_Robot.png";
+import KometPhone from "../../public/assets/Komet_Phone.png";
 
 interface Props {
     title: any;
@@ -19,30 +21,36 @@ const KometCard: React.FC<Props> = ({
     image,
 }) => {
     return (    
-        <div className={styles['airline-bg']}>
+        <div className={styles['komet-bg']}>
             <CardGroup className={styles['home-cards']}>
-                    <Card className={styles['right']}>
-                        {/* <div className={styles['img-airline']}>
-                            <Image 
-                            alt="image"
-                            src={ image }
-                            />
-                        </div> */}
-                    </Card>
                     <Card className={styles['left']}>
-                        <Card.Body>
-                            <Card.Text className={styles['small-title']}>
-                                {title}  
-                            </Card.Text>
-                            <Card.Text className={styles['text']}>
-                                {text}  
-                            </Card.Text>
-                        </Card.Body>
-                        <Card.Body className={styles['komet-button']}>
+                    <div className={styles['komet-images']}>
                             <Image 
-                                alt="image"
-                                src={ buttontext }
-                            />  
+                                alt="image" 
+                                src={KometPhone}
+                            />
+                            <Image
+                                 alt="image" 
+                                 src={KometRobot}
+                            />
+                        </div>
+                    </Card>
+                    <Card className={styles['right']}>
+                        <Card.Body>
+                            <div className={styles['komet-description']}>
+                                <Card.Text className={styles['small-title']}>
+                                    {title}  
+                                </Card.Text>
+                                <Card.Text className={styles['text']}>
+                                    {text}  
+                                </Card.Text>
+                                <div className={styles['komet-button']}>
+                                    <Image 
+                                        alt="image"
+                                        src={ buttontext }
+                                    />  
+                                </div>
+                            </div>
                         </Card.Body>
                     </Card>
                 </CardGroup>
