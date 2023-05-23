@@ -7,12 +7,13 @@ const Footer = () => {
   return (
       <>
       <div className={styles['wholeDiv']}>
-        <Image
-          className = {styles['gbcsLogo']}
-          src= { logo }
-          alt="gbcs logo"
-          width="67.5px" height="95.2px"
-        />
+        <div className={styles['image']}>
+          <Image
+            className = {styles['gbcsLogo']}
+            src= { logo }
+            alt="navbar"
+          />
+        </div>
         <h3 className={styles["text-top"]}>SkyIT is a Proud Subsidiary of GBCS Group Ltd</h3>
         <Nav className={styles["footer"]}>
             <Nav.Link className={styles['nav-link']} href="/">Home</Nav.Link>

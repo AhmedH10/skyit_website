@@ -18,11 +18,12 @@
   font-size: 22.5391px;
   line-height: 27px;
   font-weight: 400;
-  line-height: 27px;
   letter-spacing: 0em;
   color: #FFFFFF;
 
-
+  &:before{
+    display: none;
+  }
   &:hover{
       color: #FFFFFF;
       border-width: 0.1rem; 
@@ -37,12 +38,12 @@
       position: absolute;  color: #fdec6e;
       text-shadow:0px 0px 30px #fdec6e;
       background: #48A7FF;
-      box-shadow: 0px 0px 46px 7px #48A7FF, inset 0px 4px 12px #BBD9F5;
       border-radius: 9px;
       transition: width 0.3s ease 0s, left 0.3s ease 0s;
       width: 0;
   }
   &:hover:after{
+      box-shadow: 0px 0px 46px 7px #48A7FF, inset 0px 4px 12px #BBD9F5;
       width: 100%; 
       left: 0; 
   }
@@ -72,6 +73,15 @@
   margin-bottom: 0.5rem;
 }
 
+.image{
+  overflow: hidden;
+  white-space: nowrap;
+  width: 50%;
+  margin:auto;
+  width: 67.5px;
+  height: 95.2px;
+}
+
 @media screen and (max-width: 900px) {
   .text-top{
     font-size: 11px;
@@ -84,6 +94,10 @@
   .nav-link{
     font-size: 13px;
     line-height: 16px;
+  }
+  .image{
+    width: 38.15px;
+    height: 50.32px;
   }
 }
 
@@ -116,4 +130,6 @@
   100% {visibility: visible;
     opacity: 1;}
 }
+
+
 
