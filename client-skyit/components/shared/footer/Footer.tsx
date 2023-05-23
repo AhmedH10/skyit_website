@@ -1,11 +1,18 @@
 import styles from "../footer/Footer.module.scss";
 import Nav from 'react-bootstrap/Nav';
-
+import Image from "next/image";
+import logo from "../../../public/assets/GBCS-Logo.png"
 
 const Footer = () => {
   return (
       <>
       <div className={styles['wholeDiv']}>
+        <Image
+          className = {styles['gbcsLogo']}
+          src= { logo }
+          alt="gbcs logo"
+          width="67.5px" height="95.2px"
+        />
         <h3 className={styles["text-top"]}>SkyIT is a Proud Subsidiary of GBCS Group Ltd</h3>
         <Nav className={styles["footer"]}>
             <Nav.Link className={styles['nav-link']} href="/">Home</Nav.Link>

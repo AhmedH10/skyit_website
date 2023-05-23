@@ -23,11 +23,11 @@ const Navigation = () => {
                 <Navbar.Toggle className={styles["home-toggler"]}/>
                 <Navbar.Collapse id="basic-navbar-nav">
                     <Nav className={styles["rightDiv"]}>
-                        <Nav.Link className={styles['nav-link']} href="/">Home</Nav.Link>
-                        <Nav.Link className={styles['nav-link']} href="/culture">Our Culture</Nav.Link>
-                        <Nav.Link className={styles['nav-link']} href="/services">Airline Services</Nav.Link>
-                        <Nav.Link className={styles['nav-link']} href="/careers">Careers</Nav.Link>
-                        <Nav.Link className={styles['nav-link']} href="/contact-us">Contact Us</Nav.Link>
+                        <Nav.Link className={styles['nav-link-home']} href="/">Home</Nav.Link>
+                        <Nav.Link className={styles['nav-link-home']} href="/culture">Our Culture</Nav.Link>
+                        <Nav.Link className={styles['nav-link-home']} href="/services">Airline Services</Nav.Link>
+                        <Nav.Link className={styles['nav-link-home']} href="/careers">Careers</Nav.Link>
+                        <Nav.Link className={styles['nav-link-home']} href="/contact-us">Contact Us</Nav.Link>
                     </Nav>
                 </Navbar.Collapse>
             </div>
