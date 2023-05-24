@@ -3,6 +3,8 @@ import { JulianDate, ClockRange, ClockStep, ImageryProvider, createWorldImagery,
 import { Cartesian3, createWorldTerrain, IonResource, CesiumTerrainProvider } from "cesium";
 import { useEffect, useMemo, useState } from 'react';
 import axios from 'axios';
+import Navigation from '../shared/nav/Navigation_v2-homepage';
+import Footer from '../shared/footer/Footer-home';
 
 const terrainProvider = createWorldTerrainAsync();
 // const position = Cartesian3.fromDegrees(-74.0707383, 40.7117244, 100);
@@ -73,6 +75,7 @@ export default function Cesium() {
         // terrainProvider={terrainProvider}  
         imageryProvider={ionImageryProvider}
       >
+        <Navigation />
         <div className='home-pioneering-container'>
         <span className='home-pioneering'>PIONEERING AVIATION TECHNOLOGY OF THE FUTURE</span>
         <span className='home-pioneering-description'>SkyIT is a Tech company that provides Reliable, Innovating, and Technological services to help the aviation fleet industry overcome modern challenges.</span>
@@ -125,6 +128,7 @@ export default function Cesium() {
                   </EntityDescription>
               </Entity>
           ))}
+          <Footer />
 
       </Viewer>
       </>
