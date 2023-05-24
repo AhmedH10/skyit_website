@@ -4,20 +4,19 @@
     background-color: white;
     margin-right: 2rem;
 }
+
 .nav-link{
-    text-decoration: none;
-    letter-spacing: 0.15em;
-    display: inline-block;
-    padding: 15px 20px;
-    position: relative;
-    margin-right: 2rem;
-    transition: border-width 0.4s linear;
-    font-family: Inter, sans-serif;
-    font-size: 23px;
-    font-weight: 400;
-    line-height: 27px;
-    letter-spacing: 0em;
-    color: #FFFFFF;
+  color: #FFFFFF;
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 27px;
+  margin-right: 37.57px; 
+  white-space: nowrap;
+  text-decoration: none;
+  position: relative;
+  transition: border-width 0.4s linear;
 
 
     &:hover{
@@ -49,8 +48,107 @@
     }
 
 
+// homepage styling
+
 .leftDiv{
     margin-left: 2rem;
     padding: 15px 20px;
 }
 
+  .home-navDiv{
+    // overflow: hidden; 
+    // white-space: nowrap;
+    display: absolute !important; 
+    z-index: 2;
+    // margin-bottom: 300rem; */
+    // width: 50%;
+    position: absolute;
+    top: 0.5rem;
+    visibility: hidden;
+    animation-delay: 2.0s;
+    animation-duration: 1.5s;
+    animation-name: nav-bar-in;
+    animation-timing-function: linear;
+    animation-fill-mode: forwards;
+  }
+  
+  @keyframes nav-bar-in{
+    0% {visibility: hidden;
+      opacity: 0;}
+    50% {visibility: visible;
+      opacity: 0.5;}
+    100% {visibility: visible;
+      opacity: 1;}
+    }
+
+  .rightDiv{
+
+    display: absolute !important; 
+    z-index: 2;
+    width: 100%;
+    position: absolute;
+    float: right;
+    margin-left: 70.5rem;
+  }
+  
+
+  .navWhole{
+    margin: 0 auto;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+
+  }
+
+  .mainDiv{
+    margin-top: 0.5rem;
+  }
+
+  .home-toggler{
+    // display: absolute !important; 
+    // z-index: 2;
+    // position: relative;
+    // float: right;
+    // left: 19rem;
+    background-color: white;
+  }
+  .nav-link-home{
+    color: #FFFFFF;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 27px;
+    margin-right: 37.57px; 
+    white-space: nowrap;
+    text-decoration: none;
+    position: relative;
+    transition: border-width 0.4s linear;
+
+    &:hover{
+      color: #FFFFFF;
+      border-width: 1px; 
+  }
+  &:after{
+      background: none repeat scroll 0 0 transparent;
+      bottom: 0;
+      content: "";
+      display: block;
+      height: 2px;
+      left: 50%;
+      position: absolute;  color: #fdec6e;
+      text-shadow:0px 0px 30px #fdec6e;
+      background: #48A7FF;
+      box-shadow: 0px 0px 46px 7px #48A7FF, inset 0px 4px 12px #BBD9F5;
+      border-radius: 9px;
+      transition: width 0.3s ease 0s, left 0.3s ease 0s;
+      width: 0;
+  }
+  &:hover:after{
+      width: 100%; 
+      left: 0; 
+  }
+  &:active{
+      color: white;
+  }
+  }
