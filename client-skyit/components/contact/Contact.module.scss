@@ -1,5 +1,7 @@
 @import "/styles/variables.scss";
-
+.contact-banner {
+  background-color: black;
+}
 .stars-background {
   background-color: #0f0505;
   background-image: url(../../public/assets/contact-banner.png);
@@ -40,6 +42,8 @@
   }
   
 }
+
+
 .contact-info {
   grid-area: contact;
   margin: 0 auto;

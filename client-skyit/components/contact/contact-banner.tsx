@@ -7,11 +7,13 @@ import Navigation_v2 from "../../components/shared/nav/Navigation_v2";
 const ContactBanner = () => {
   return (
     <>
-      <Container className={styles["contact-banner"]}>
+      <div className={styles["contact-banner"]}>
         {/* <Navigation /> */}
-        <Navigation_v2 />
         
-      </Container>
+          <Navigation_v2 />
+        
+        
+      </div>
     </>
   );
 };
