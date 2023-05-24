@@ -3,6 +3,21 @@ import type { NextPage } from "next";
 import Head from "next/head";
 import styles from '../components/leadership/Leadership.module.css';
 import Figure from '../components/leadership/Figure';
+import LeadershipCard from "../components/leadership/LeadershipCard";
+import Binary from "../public/assets/Binary_001.png"
+import Aurora from "../public/assets/Aurora.png"
+import Ellipse from "../public/assets/Ellipse.png"
+import GridText from "../public/assets/GridText.png"
+import Nav from "../components/shared/nav/Navigation_v2"
+
+const LeadershipProp = {
+  image1: Binary,
+  image2: Ellipse,
+  image3: GridText,
+  image4: Aurora,
+  title: "ABOUT SKYIT LEADERSHIP",
+  text: "We nurture inner leaders and cultivate an ego-free leadership culture where everyone's voice is valued equally. Our collaborative innovative, and motivational approach empowers our team to solve problems with creativity and passion, guided by a solution-oriented mindset. We believe in mentoring and developing our team members to lead toward a brighter and more sustainable future for our beautiful planet.",
+};
 
 const Leadership: React.FC = () => {
   const people = Array(6).fill({
@@ -18,8 +33,15 @@ const Leadership: React.FC = () => {
         <title>Leadership</title>
         <link rel="icon" href="/favicon.ico" />
       </Head>
-      <div style={{color: "#FFFFFF"}}>
-      <div className={[styles.container]}>
+      <div className={styles["leadership-top"]} style={{color: "#FFFFFF"}}>
+        <div className={styles.container}>
+        <Nav/>
+          {/*top part of leadership page*/}
+          <LeadershipCard {...LeadershipProp} />
+        </div>
+      </div>
+      <div className={styles["leadership-bottom"]} style={{color: "#FFFFFF"}}>
+      <div className={styles.container}>
           <h1 className={`${styles.textCenter} ${styles.text}`}>Leadership Team</h1>
           <h2 className={`${styles.textCenter} ${styles.text}`}>Professional leaders provide reliable and innovating solutions</h2>
           <div className={styles.row}>
