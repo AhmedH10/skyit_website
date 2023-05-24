@@ -8,7 +8,7 @@ import logo from '../../../public/assets/SkyIT-logo-vector.png'
 
 const Navigation = () => {
 
-    return ( 
+    return (
 
         <>
         <Navbar className={styles['mainDiv']} expand="lg" navbar-light>
@@ -24,6 +24,7 @@ const Navigation = () => {
                     <Nav className="ms-auto">
                         <Nav.Link className={styles['nav-link']} href="/">Home</Nav.Link>
                         <Nav.Link className={styles['nav-link']} href="/culture">Our Culture</Nav.Link>
+                        <Nav.Link className={styles['nav-link']} href="/leadership">Leadership</Nav.Link>
                         <Nav.Link className={styles['nav-link']} href="/services">Airline Services</Nav.Link>
                         <Nav.Link className={styles['nav-link']} href="/careers">Careers</Nav.Link>
                         <Nav.Link className={styles['nav-link']} href="/contact-us">Contact Us</Nav.Link>
