@@ -573,6 +573,52 @@
   padding: 2.13vh 3vw;
 }
 
+
+//community
+
+.community-body{
+  background-color:black;
+
+}
+
+.community-title {
+  font-size: 3.5rem;
+  text-align: center;
+  margin-top: 5%;
+  z-index: 1;
+}
+
+.community-text {
+  font-size: 1.2rem;
+  font-weight: 400;
+  margin-top: auto;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+@media screen and (min-width:1000px) {
+
+.image-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+    .image-container .image-middle {
+      top: -8vw;
+    }
+
+        .image-container .image-middle2 {
+          position: absolute;
+          top: 15vw;
+        }
+
+        .image-container .image-middle img {
+          
+          width:200%;
+        }
+
+}
+
 @media screen and (max-width:992px){
   .bannerServices-text {
     left: 9vw;
