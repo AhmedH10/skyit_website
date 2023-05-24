@@ -10,7 +10,7 @@
     "postinstall": "symlink-dir node_modules/cesium/Build/Cesium public/cesium"
   },
   "engines": {
-    "node": "16.20.0"
+    "node": ">=18.0.0"
   },
   "dependencies": {
     "@types/cesium": "^1.70.0",
