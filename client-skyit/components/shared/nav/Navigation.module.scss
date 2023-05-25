@@ -50,18 +50,27 @@
 
 // homepage styling
 
+// .navWhole{
+//   position: absolute;
+//   left: 1%;
+// }
+
+.navbar-elements{
+  display: flex;
+}
+
 .leftDiv{
-    padding: 15px 20px;
-    left: 0%;
+  padding-left: 15%;
+  padding-top: 2%;
 }
 
   .home-navDiv{
-    // overflow: hidden; 
+    // overflow-x: hidden; 
     // white-space: nowrap;
     display: absolute !important; 
     z-index: 2;
     // margin-bottom: 300rem; */
-    // width: 50%;
+    width: 100%;
     position: absolute;
     top: 0.5rem;
     visibility: hidden;
@@ -70,7 +79,7 @@
     animation-name: nav-bar-in;
     animation-timing-function: linear;
     animation-fill-mode: forwards;
-    right: 0%;
+    // right: 0%;
   }
   
   @keyframes nav-bar-in{

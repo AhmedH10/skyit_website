@@ -13,6 +13,7 @@ const Navigation = () => {
 <>
         <Navbar className={styles['home-navDiv']} expand="lg" navbar-light>
             <div className={styles["navWhole"]}>
+                <div className={styles['skyit-logo']}>
                 <Navbar.Brand href="/" className={styles['leftDiv']}>
                     <Image
                         src= { logo }
@@ -20,6 +21,8 @@ const Navigation = () => {
                         width="150px" height="70px"
                     />
                 </Navbar.Brand>
+                </div>
+                <div className={styles['navbar-elements']}>
                 <Navbar.Toggle className={styles["home-toggler"]}/>
                 <Navbar.Collapse id="basic-navbar-nav">
                     <Nav className={styles["rightDiv"]}>
@@ -31,6 +34,7 @@ const Navigation = () => {
                         <Nav.Link className={styles['nav-link-home']} href="/contact-us">Contact Us</Nav.Link>
                     </Nav>
                 </Navbar.Collapse>
+                </div>
             </div>
         </Navbar>
         </>
