@@ -4,7 +4,10 @@ import { Cartesian3, createWorldTerrain, IonResource, CesiumTerrainProvider } fr
 import { useEffect, useMemo, useState } from 'react';
 import axios from 'axios';
 
-const terrainProvider = createWorldTerrainAsync();
+const terrainProvider = createWorldTerrain({
+  requestWaterMask : true,
+  requestVertexNormals : true
+});
 // const position = Cartesian3.fromDegrees(-74.0707383, 40.7117244, 100);
 const ionImageryProvider = new IonImageryProvider({ assetId: 3812 });
 
@@ -42,10 +45,10 @@ export default function Cesium() {
     };
 
     const viewport = {
-      // up: Cartesian3.fromDegrees(-74.0707383, 40.7117244, 0),
-      pitch: 4.9,
-      roll: 0
-    }
+      heading: 0,
+      pitch: -1.37,  
+      roll: 0 
+    } 
 
     return (
       <>
@@ -53,7 +56,7 @@ export default function Cesium() {
       <Viewer 
       style={{
           position: "absolute",
-          height: "190vh",
+          height: "200vh",
           top: 0,
           left: 0,
           right: 0,
@@ -70,7 +73,7 @@ export default function Cesium() {
         baseLayerPicker={false}
         animation={false}
         creditContainer={"2"}
-        // terrainProvider={terrainProvider}  
+        terrainProvider={terrainProvider}  
         imageryProvider={ionImageryProvider}
       >
         <div className='home-pioneering-container'>
@@ -93,18 +96,18 @@ export default function Cesium() {
           up={Cartesian3.fromDegrees(-74.0707383, 40.7117244, 0)}
         /> */}
         {/* <CameraFlyHome duration={6} once /> */}
-        <CameraFlyTo duration={3} 
+        <CameraFlyTo duration={7} 
           once 
           destination={Cartesian3.fromDegrees(-74.0707383, 40.7117244, 8000000)}
           orientation={viewport}/>
         <Globe enableLighting />
         <Clock
-        startTime={JulianDate.fromIso8601("2023-03-25")}
-        currentTime={JulianDate.fromIso8601("2023-03-25")}
-        stopTime={JulianDate.fromIso8601("2023-03-26")}
+        startTime={JulianDate.now()}
+        currentTime={JulianDate.now()}
+        stopTime={JulianDate.fromIso8601("2100-03-26")}
         clockRange={ClockRange.LOOP_STOP} // loop when we hit the end time
         clockStep={ClockStep.SYSTEM_CLOCK_MULTIPLIER}
-        multiplier={4000} // how much time to advance each tick
+        multiplier={3000} // how much time to advance each tick
         shouldAnimate={true} // Animation on by default
         
       />
