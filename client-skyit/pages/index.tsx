@@ -2,8 +2,6 @@ import type { NextPage } from 'next';
 import React from 'react';
 import Head from 'next/head';
 import dynamic from 'next/dynamic';
-
-
 import OrionCard from '../components/imageCard/ImageCardOrion';
 import KometCard from '../components/imageCard/ImageCardKomet';
 import PioneerCard from '../components/imageCard/ImageCardPioneer';
@@ -19,6 +17,7 @@ const Cesium = dynamic(
 const Home: NextPage = () => {
   return (
     <>
+    <div>
     <Head>
         <title>SkyIT</title>
         <meta
@@ -31,6 +30,7 @@ const Home: NextPage = () => {
       <Cesium />
       <OrionCard/>
       <KometCard/>
+    </div>
       </>
   )
 }

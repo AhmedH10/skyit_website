@@ -71,7 +71,7 @@ const OrionCard: React.FC<Props> = ({
                            initial="hidden"
                            animate={control}
                         ><Card.Body>
-                        <Card.Text style={{marginTop: '100px'}} className={styles['small-title']}>  
+                        <Card.Text className={styles['small-title']}>  
                             ORION
                         </Card.Text>
                 
