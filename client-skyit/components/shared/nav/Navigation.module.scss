@@ -1,155 +1,154 @@
-@import "/styles/variables.scss";
-button.navbar-toggler{
-    border-radius: 1px;
-    border-color: transparent;
-    text-align: center;
-    padding: 0%;
-    width: 55px;
-    height: 60px; 
-    background-image: url("../../../public/assets/SKYITMenu Button_Base.png");
-    background-position: center;   
-    background-repeat: no-repeat;
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@200&display=swap');
+
+.toggler{
+    background-color: white;
+    margin-right: 2rem;
+}
+
+.nav-link{
+  color: #FFFFFF;
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 27px;
+  margin-right: 37.57px; 
+  white-space: nowrap;
+  text-decoration: none;
+  position: relative;
+  transition: border-width 0.4s linear;
+
+
+    &:hover{
+        color: #FFFFFF;
+        border-width: 1px; 
+    }
+    &:after{
+        background: none repeat scroll 0 0 transparent;
+        bottom: 0;
+        content: "";
+        display: block;
+        height: 2px;
+        left: 50%;
+        position: absolute;  color: #fdec6e;
+        text-shadow:0px 0px 30px #fdec6e;
+        background: #48A7FF;
+        box-shadow: 0px 0px 46px 7px #48A7FF, inset 0px 4px 12px #BBD9F5;
+        border-radius: 9px;
+        transition: width 0.3s ease 0s, left 0.3s ease 0s;
+        width: 0;
+    }
+    &:hover:after{
+        width: 100%; 
+        left: 0; 
+    }
+    &:active{
+        color: white;
+    }
+    }
+
+
+// homepage styling
+
+.leftDiv{
+    margin-left: 2rem;
+    padding: 15px 20px;
+}
+
+  .home-navDiv{
+    // overflow: hidden; 
+    // white-space: nowrap;
+    display: absolute !important; 
+    z-index: 2;
+    // margin-bottom: 300rem; */
+    // width: 50%;
+    position: absolute;
+    top: 0.5rem;
+    visibility: hidden;
+    animation-delay: 2.0s;
+    animation-duration: 1.5s;
+    animation-name: nav-bar-in;
+    animation-timing-function: linear;
+    animation-fill-mode: forwards;
+  }
+  
+  @keyframes nav-bar-in{
+    0% {visibility: hidden;
+      opacity: 0;}
+    50% {visibility: visible;
+      opacity: 0.5;}
+    100% {visibility: visible;
+      opacity: 1;}
+    }
+
+  .rightDiv{
+
+    display: absolute !important; 
+    z-index: 2;
+    width: 100%;
+    position: absolute;
     float: right;
-    margin-top: 1%;   
-}
+    margin-left: 70.5rem;
+  }
+  
 
-.nav{
-    padding: 0%;
-    background-color: transparent;
-    z-index: 1;
-}
+  .navWhole{
+    margin: 0 auto;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
 
-.top-nav{
-    background-color: transparent;
-    padding: 2% 8% 2% 7% !important;
-}
+  }
 
-.navbar-nav {
-    margin-top: 15%;
-    justify-content: end;
-    flex-grow: 1;
-    min-width: 100%;
-    position: absolute;
-    right: -10%;
-}
+  .mainDiv{
+    margin-top: 0.5rem;
+  }
 
-.nav-link {
-    font-size: 1.5rem;
-    text-align: center;
-    margin-right: 10%;
-    font-weight: 500;
-    letter-spacing: 0.001em;
-    line-height: 200%;
-    color: $white;
-    display: block;
-    min-width: 100%;
-}
-
-.menu{
-    // background: linear-gradient(180deg, #494949 0%, $black 100%);   
-    border-left: 250px solid transparent !important;
-    border-bottom: 100vh solid #000B33 !important;
-    // background-position: center;
-    min-width: 50% !important;
-    // min-width: fit-content;
+  .home-toggler{
+    // display: absolute !important; 
+    // z-index: 2;
+    // position: relative;
+    // float: right;
+    // left: 19rem;
+    background-color: white;
+  }
+  .nav-link-home{
+    color: #FFFFFF;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 27px;
+    margin-right: 37.57px; 
     white-space: nowrap;
-    
-}
+    text-decoration: none;
+    position: relative;
+    transition: border-width 0.4s linear;
 
-.skyIT-brand {
-    max-width: 187px;
-    max-height: auto;
-    display: inline-block;
-    vertical-align: middle;
-}
-
-.btn-close{
-    background-image: url("../../../public/assets/Close_Button.png");
-    width: 55px;
-    height: 50px;
-    position: absolute;
-    right: 10px;
-    top: 10px;
-}
-
-@media screen and (max-width: 879px) {
-    .gbcs-brand{
-        max-width: 50px;
-    }
-}
-
-
-.btn-style {
-    margin-top: -80px;
-    margin-left: 110px;
-    display: block; 
-}
-
-@media screen and (max-width:600px) {  
-    .menu{
-        background: #000B33; 
-        // border-left: 250px solid #000B33 !important;
-        // border-bottom: 100vh solid #000B33 !important;
-        // width: 100% !important;
-        min-width: 60%;
-    }
-
-    .navbar-nav {
-        margin-top: 15%;
-        justify-content: end;
-        flex-grow: 1;
-        min-width: 100%;
-        right: 40%;
-        white-space: nowrap;
-    }
-
-    .nav-link {
-        font-size: 1.7rem;
-        text-align: center;
-        font-weight: 500;
-        letter-spacing: 0.001em;
-        line-height: 200%;
-        color: $white;
-        display: block;
-        min-width: 100%;
-    }
-}
-
-@media screen and (min-width:1200px) {  
-    .menu{  
-        border-left: 250px solid transparent !important;
-        border-bottom: 100vh solid #000B33 !important;
-        min-width: 50% !important;
-        white-space: nowrap;
-    }
-
-    .navbar-nav {
-        margin-top: 15%;
-        justify-content: end;
-        flex-grow: 1;
-        min-width: 100%;
-        position: absolute;
-        right: -10%;
-    }
-    
-    .nav-link {
-        font-size: 2.5rem;
-        text-align: center;
-        margin-right: 10%;
-        font-weight: 500;
-        letter-spacing: 0.001em;
-        line-height: 200%;
-        color: $white;
-        display: block;
-        min-width: 100%;
-    }
-}
-
-@media screen and (min-width:1800px) {  
-    .menu{  
-        border-left: 250px solid transparent !important;
-        border-bottom: 100vh solid #000B33 !important;
-        min-width: 40% !important;
-        white-space: nowrap;
-    }
-}
+    &:hover{
+      color: #FFFFFF;
+      border-width: 1px; 
+  }
+  &:after{
+      background: none repeat scroll 0 0 transparent;
+      bottom: 0;
+      content: "";
+      display: block;
+      height: 2px;
+      left: 50%;
+      position: absolute;  color: #fdec6e;
+      text-shadow:0px 0px 30px #fdec6e;
+      background: #48A7FF;
+      box-shadow: 0px 0px 46px 7px #48A7FF, inset 0px 4px 12px #BBD9F5;
+      border-radius: 9px;
+      transition: width 0.3s ease 0s, left 0.3s ease 0s;
+      width: 0;
+  }
+  &:hover:after{
+      width: 100%; 
+      left: 0; 
+  }
+  &:active{
+      color: white;
+  }
+  }
