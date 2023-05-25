@@ -162,6 +162,10 @@
   .image-container .image-middle {
     position: absolute;
   }
+  
+  .image-container .image-middle {
+    position: absolute;
+  }
 
   .image-container .image-right {
     position: relative;

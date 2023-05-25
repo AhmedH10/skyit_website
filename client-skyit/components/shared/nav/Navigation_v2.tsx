@@ -12,7 +12,7 @@ const Navigation = () => {
 
         <>
         <Navbar className={styles['mainDiv']} expand="lg" navbar-light>
-                <Navbar.Brand href="#home" className={styles['leftDiv']}>
+                <Navbar.Brand href="/" className={styles['leftDiv']}>
                     <Image
                         src= { logo }
                         alt="navbar"
@@ -27,6 +27,7 @@ const Navigation = () => {
                         <Nav.Link className={styles['nav-link']} href="/leadership">Leadership</Nav.Link>
                         <Nav.Link className={styles['nav-link']} href="/services">Airline Services</Nav.Link>
                         <Nav.Link className={styles['nav-link']} href="/careers">Careers</Nav.Link>
+                        <Nav.Link className={styles['nav-link']} href="/community">Community</Nav.Link>
                         <Nav.Link className={styles['nav-link']} href="/contact-us">Contact Us</Nav.Link>
                     </Nav>
                 </Navbar.Collapse>

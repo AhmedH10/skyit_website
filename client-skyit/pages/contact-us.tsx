@@ -5,7 +5,7 @@ import ContactBanner from "../components/contact/contact-banner";
 import ContactForm from "../components/contact/contact-form";
 import Footer from "../components/shared/footer/Footer";
 import Banner from "../components/shared/banner/Banner";
-import BannerBackground from "../public/assets/contact-banner.jpg";
+import BannerBackground from "../public/assets/contact-banner.png";
 import BannerShape from "../public/assets/contact-background.png";
 import BannerButton from "../public/assets/Button-V3.svg";
 
@@ -25,8 +25,8 @@ const Contact: NextPage = () => {
         <meta name="description" content="Desc goes here" />
         <link rel="icon" href="/favicon.ico" />
       </Head>
-      <div style={{ color: "#000b33" }}>
-        <Banner {...BannerContent} />
+      <div style={{ color: "#1E1E1E" }}>
+        <ContactBanner />
       </div>
       <ContactForm />
     </>

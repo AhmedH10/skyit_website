@@ -3,6 +3,13 @@ import React from 'react';
 import Head from 'next/head';
 import dynamic from 'next/dynamic';
 
+
+import OrionCard from '../components/imageCard/ImageCardOrion';
+import KometCard from '../components/imageCard/ImageCardKomet';
+import PioneerCard from '../components/imageCard/ImageCardPioneer';
+import ValuesCard from '../components/imageCard/ImageCardPromises';
+
+
 const Cesium = dynamic(
     () => import('../components/map/Cesium'),
     { ssr: false }
@@ -22,6 +29,8 @@ const Home: NextPage = () => {
         <link rel="icon" href="/favicon.ico" />
       </Head>
       <Cesium />
+      <OrionCard/>
+      <KometCard/>
       </>
   )
 }
