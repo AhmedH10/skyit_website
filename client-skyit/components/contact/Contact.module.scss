@@ -1,15 +1,18 @@
 @import "/styles/variables.scss";
-
+.contact-banner {
+  background-color: black;
+}
 .stars-background {
-  background-color: #dadada;
-  background-image: url(../../public/assets/stars.svg);
+  background-color: #0f0505;
+  background-image: url(../../public/assets/contact-banner.png);
   background-repeat: no-repeat;
-  background-position: bottom;
+  background-position: top;
   background-size: 100% auto;
 
   h2 {
-    color: black;
-    padding: 3em 0 0 2.5em;
+    color: white;
+    padding: 1em 2em 3em 0;
+    font-size: 400%;
   }
 }
 
@@ -17,22 +20,30 @@
   grid-area: form;
   font-size: 20px;
   font-weight: 500;
+  color: white;
   button {
-    background-image: url(/assets/SkyIT_Button_Submit.png);
-    background-repeat: no-repeat;
-    background-size: contain;
-    background-color: transparent;
-    font-size: 15px;
-    height: 1.9em;
-    width: 8.8em;
+   
     border: none;
-    border-radius: 0;
-    margin: 2em 0;
+    padding: 0;
+    width:10%;
+    height:50px;
   }
+  
   button:hover {
     background-color: transparent;
+    border: none;
   }
+  
+  button:focus {
+    background-color: transparent;
+    border: none;
+    box-shadow: none;
+    outline: none;
+  }
+  
 }
+
+
 .contact-info {
   grid-area: contact;
   margin: 0 auto;
@@ -57,6 +68,19 @@
   }
 }
 
+.form-label-inline {
+  display: inline-block;
+  width: 30%;
+  margin-right: 10px;
+}
+
+
+
+.form-control-inline {
+  display: inline-block;
+  width: 70%;
+}
+
 @media (max-width: 990px) {
   .stars-background {
     h2 {
@@ -67,12 +91,9 @@
     grid-template-areas:
       "form"
       "contact";
-    margin: 2em 2em 25em 2em;
+    margin: 2em;
   }
   .contact-info {
     margin: 0;
   }
 }
-
-// @media (max-width: 765px) {
-// }

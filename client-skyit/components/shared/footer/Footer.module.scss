@@ -1,93 +1,135 @@
-@import "/styles/variables.scss";
-
-.footer-container {
-  max-width: 100%;
-  min-width: 100%;
-  //background-color: #000b33;
-  background-image: url(../../../public/assets/SkyIT-Footer.png);
-  background-repeat: no-repeat;
-  background-size: 100% 100%;
-  padding-top: 2em;
-  font-size: 18px;
+.wholeDiv{
+  display:block;
+  text-align: center;
 }
-.footer-content {
-  color: #f5f9fc;
-  padding: 2em;
-  a {
-    color: #f5f9fc;
+
+.footer{
+  justify-content: center;
+}
+
+.nav-link{
+  text-decoration: none;
+  letter-spacing: 0.15em;
+  display: inline-block;
+  padding: 15px 20px;
+  position: relative;
+  transition: border-width 0.4s linear;
+  font-family: Inter, sans-serif;
+  font-size: 22.5391px;
+  line-height: 27px;
+  font-weight: 400;
+  letter-spacing: 0em;
+  color: #FFFFFF;
+
+  &:before{
+    display: none;
+  }
+  &:hover{
+      color: #FFFFFF;
+      border-width: 0.1rem; 
+  }
+  &:after{
+      background: none repeat scroll 0 0 transparent;
+      bottom: 0;
+      content: "";
+      display: block;
+      height: 2px;
+      left: 50%;
+      position: absolute;  color: #fdec6e;
+      text-shadow:0px 0px 30px #fdec6e;
+      background: #48A7FF;
+      border-radius: 9px;
+      transition: width 0.3s ease 0s, left 0.3s ease 0s;
+      width: 0;
+  }
+  &:hover:after{
+      box-shadow: 0px 0px 46px 7px #48A7FF, inset 0px 4px 12px #BBD9F5;
+      width: 100%; 
+      left: 0; 
+  }
+  &:active{
+      color: white;
   }
 }
-.footer-links {
-  margin-bottom: 1.5em;
+
+.text-top{
+  margin-top: 15.2px;
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16.4844px;
+  line-height: 20px;
+  color: rgba(255, 255, 255, 0.31);
+}
+
+.text-bottom{
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14.1001px;
+  line-height: 17px;
+  color: rgba(255, 255, 255, 0.31);
+  margin:0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.image{
+  overflow: hidden;
   white-space: nowrap;
-  a {
-    text-decoration: none;
-    font-weight: bold;
-    padding-bottom: 0.3em;
-  }
+  width: 50%;
+  margin:auto;
+  width: 67.5px;
+  height: 95.2px;
 }
 
-.footer-socials {
-  p {
-    padding-left: 1em;
-    margin-bottom: 0;
+@media screen and (max-width: 900px) {
+  .text-top{
+    font-size: 11px;
+    line-height: 13px;
   }
-}
-
-.footer-social-links {
-  display: inline;
-  font-size: 1.8em;
-  line-height: 99%;
-  a:nth-child(-n + 2) {
-    padding-right: 0.7em;
-  }
-  // min-width: 250px;
-}
-
-.gbcs-section {
-  margin-top: 4.5em;
-  // display: flex;
-  // flex-direction: row;
-  font-size: 12px;
-  white-space: nowrap;
-  img {
-    padding-bottom: 0.5em;
-  }
-}
-
-.skyit-section {
-  margin: auto;
-  p {
-    font-size: 20px;
-    font-style: italic;
-  }
-  img {
-    width: 240px;
-    padding-bottom: 0.5em;
-  }
-  white-space: nowrap;
-}
-
-@media (max-width: 1000px) {
-  .footer-container {
-    background-size: 160% 100%;
-  }
-}
-
-@media (max-width: 765px) {
-  .gbcs-section {
+  .text-bottom{
     font-size: 12px;
+    line-height: 15px;
   }
-  .skyit-section {
-    margin-bottom: 0;
-    img {
-      height: auto;
-      width: 150px;
-    }
-    p {
-      font-size: 12px;
-      margin-bottom: 0;
-    }
-    white-space: normal;
+  .nav-link{
+    font-size: 13px;
+    line-height: 16px;
+  }
+  .image{
+    width: 38.15px;
+    height: 50.32px;
   }
 }
+
+// homepage css
+
+.home-wholeDiv{
+  overflow: hidden;
+  white-space: nowrap;
+  display: absolute !important; 
+  z-index: 2;
+  // margin-bottom: 300rem; */
+  width: 100%;
+  position: absolute;
+  bottom: 0.5rem;
+  justify-content: center;
+  text-align: center;
+  visibility: hidden;
+  animation-delay: 2.0s;
+  animation-duration: 1.5s;
+  animation-name: nav-bar-in;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+
+@keyframes nav-bar-in{
+  0% {visibility: hidden;
+    opacity: 0;}
+  50% {visibility: visible;
+    opacity: 0.5;}
+  100% {visibility: visible;
+    opacity: 1;}
+}
+
+
+

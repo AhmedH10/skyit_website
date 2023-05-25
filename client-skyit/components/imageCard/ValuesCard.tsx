@@ -12,7 +12,7 @@ interface ValuesProps {
   text: string;
 }
 
-const ValuesCardValues: FC<ValuesProps> = ({ image, value, text }) => {
+const ValuesCardValues: FC<ValuesProps> = ({ image, value }) => {
   return (
     <>
       <Card className={styles["invisible-background"]}>
@@ -22,7 +22,7 @@ const ValuesCardValues: FC<ValuesProps> = ({ image, value, text }) => {
           className={styles["values-image"]}
         ></Image>
         <h3 className={styles["values-value"]}>{value}</h3>
-        <p className={styles["values-value-description"]}>{text}</p>
+        {/* <p className={styles["values-value-description"]}>{text}</p> */}
       </Card>
     </>
   );
@@ -33,13 +33,13 @@ interface Props {
   description: string;
   image1: any;
   value1: string;
-  text1: string;
+  // text1: string;
   image2: any;
   value2: string;
-  text2: string;
+  // text2: string;
   image3: any;
   value3: string;
-  text3: string;
+  // text3: string;
 }
 
 const ValuesCard: FC<Props> = ({
@@ -47,13 +47,13 @@ const ValuesCard: FC<Props> = ({
   description,
   image1,
   value1,
-  text1,
+  // text1,
   image2,
   value2,
-  text2,
+  // text2,
   image3,
   value3,
-  text3,
+  // text3,
 }) => {
   return (
     <>
@@ -63,17 +63,17 @@ const ValuesCard: FC<Props> = ({
         <Row>
           <Col xl={4}>
             <ValuesCardValues
-              {...{ image: image1, value: value1, text: text1 }}
+              {...{ image: image1, value: value1}}
             />
           </Col>
           <Col xl={4}>
             <ValuesCardValues
-              {...{ image: image2, value: value2, text: text2 }}
+              {...{ image: image2, value: value2}}
             />
           </Col>
           <Col xl={4}>
             <ValuesCardValues
-              {...{ image: image3, value: value3, text: text3 }}
+              {...{ image: image3, value: value3 }}
             />
           </Col>
         </Row>

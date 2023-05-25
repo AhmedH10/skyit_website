@@ -1,65 +1,124 @@
 import React from "react";
 import styles from "../contact/Contact.module.scss";
-import { Button, Form } from "react-bootstrap";
+import { Button, Form, FloatingLabel} from "react-bootstrap";
 import { FaYoutube, FaInstagram, FaLinkedin } from "react-icons/fa";
 import Footer from "../shared/footer/Footer";
+import Image from "next/image";
+import SubmitButton from "../../public/assets/Submit-Button.svg";
+//import { Container } from "react-bootstrap/lib/Tab";
 
 const ContactForm = () => {
   return (
     <>
+      
       <div className={styles["stars-background"]}>
-        <h2>Get in touch with us!</h2>
+      <h2 className="text-center">WE'D LOVE TO HEAR FROM YOU</h2>
         <div className={styles["contact-grid"]}>
           <div className={styles["contact-form"]}>
+            
             <Form
               action="mailto:admin@skyit.services?subject=Contact Us"
               method="post"
               encType="text/plain"
             >
-              <Form.Group className="mb-3">
-                <Form.Label>Your Name</Form.Label>
-                <Form.Control
+              <Form.Group
+                className="mt-5"
+
+              >
+                
+<FloatingLabel
+        controlId="floatingInput"
+        label="Your Name"
+        className="mb-3 "
+        style={{ marginLeft: "60px" }}
+      >
+         <Form.Control
+              size="lg"
                   name="name"
                   type="text"
-                  placeholder="Enter Name"
+                  placeholder="Your Name"
                   required
+                  style={{
+                    backgroundColor: "transparent",
+                    color: "white",
+                    border: "none",
+                    borderBottom: "1px solid white",
+                    borderRadius:"0%",
+                    marginBottom:"5%",
+                  
+                  }}
                 />
-              </Form.Group>
+              </FloatingLabel> 
+
+
+
+
+               </Form.Group>
+
+
 
               <Form.Group className="mb-3">
-                <Form.Label>Your email address</Form.Label>
-                <Form.Control
+                
+              <FloatingLabel  
+              controlId="floatingInput"
+        label="Your Email Address"
+        className="mb-3"
+        style={{ marginLeft: "60px" }}>
+
+<Form.Control
+                 size="lg"
                   name="mail"
                   type="email"
-                  placeholder="Enter e-mail address"
+                  placeholder="Your Email Address"
                   required
+                  style={{
+                    backgroundColor: "transparent",
+                    color: "white",
+                    border: "none",
+                    borderBottom: "1px solid white",
+                    borderRadius:"0%",
+                    marginBottom:"5%"
+                   
+                  }}
                 />
-              </Form.Group>
+                </FloatingLabel>
+      
+ <FloatingLabel
+        controlId="floatingInput"
+        label="Messenger"
+        className="mb-3"
+        style={{ marginLeft: "60px" }}
+      >
 
-              <Form.Group className="mb-3">
-                <Form.Label>Subject</Form.Label>
-                <Form.Control
-                  name="subject"
-                  type="text"
-                  placeholder="Enter subject heading"
-                />
-              </Form.Group>
-
-              <Form.Group className="mb-3">
-                <Form.Label>Your Message</Form.Label>
-                <Form.Control
+ <Form.Control
+                 size="lg"
                   name="message"
                   as="textarea"
-                  rows={11}
-                  placeholder="Enter message"
+                  placeholder="Messenger"
+                  style={{
+                    backgroundColor: "transparent",
+                    color: "white",
+                    border: "none",
+                    borderBottom: "1px solid white",
+                    borderRadius:"0%",
+                    marginBottom:"5%",
+                  }}
                 />
-              </Form.Group>
+              </FloatingLabel>
 
-              <Button variant="" type="submit"></Button>
+              </Form.Group>
+               
+
+              <div className="text-center">
+              <Button className="btn btn-primary rounded-pill" variant="" type="submit">
+                Send
+              </Button>
+              </div>
             </Form>
           </div>
 
-          <div className={styles["contact-info"]}>
+
+          {/* <div className={styles["contact-info"]}>
             <h3>Address:</h3>
             <p>
               330 - 5th Ave SW, 18 Floor<br></br>Calgary, AB T2P 0L4
@@ -96,7 +155,7 @@ const ContactForm = () => {
                 <FaLinkedin />
               </a>
             </div>
-          </div>
+          </div> */}
         </div>
 
         <Footer />

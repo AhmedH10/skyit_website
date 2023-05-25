@@ -1,26 +1,46 @@
 @import "/styles/variables.scss";
 
+.body {
+  font-family: 'K2D';
+}
+
+.komet-images {
+  margin-left: -20%;
+  display: inline;
+}
+
+.orion-images {
+  margin-right: -70%;
+ display: inline;
+}
+
+.microsoft-logo {
+  margin-top: -23%;
+  display: inline-block;
+}
+
+.komet-description {
+  margin-top: 70%;
+  // margin-right: -26%;
+}
+
 .pioneer-bg {
     background: linear-gradient(180deg, #FDFEFF 4.69%, #2E5193 58.85%, #00255C 100%);
     //background: linear-gradient(180deg, #FDFEFF 0.69%, #2E5193 45%, #00255C 95%);
     min-width: 100%;
     min-height: 100%;
-}
-.img-flight-line {
-    position: absolute;
-    left: 0%;
-    right: 0%;
-    top: 58%;
-    bottom: 0%;
-    
-    height: 200%;
-    width: 200%;
+    padding-bottom: 22%;
 }
 
 .promises-bg {
     background-color: #000B33;
     min-width: 100%;
     min-height: 100%;
+    padding-bottom: 30%;
+}
+
+.microsoft {
+  float: right;
 }
 
 .promises-card {
@@ -30,15 +50,15 @@
     border-color: transparent;
     border: none;
     background-color: transparent;
-    padding: 4.5vh 8.28vw;
-    margin-top: -10%;
-    padding-bottom: 8%;
-    
+    padding: 0 8.28vw;
+    margin-top: -13%;
+    padding-bottom: 2%;
   }
   
   .promises-heading {
     margin: auto;
-    font-size: 30px;
+    text-align: center;
+    font-size: 38px;
     line-height: 30px;
     align-items: center;
     letter-spacing: 0.001em;
@@ -56,7 +76,7 @@
     margin: auto;
     width: auto;
     height: auto;
-    object-fit: none;
+    object-fit: contain;
   }
 
   .invisible-background {
@@ -69,6 +89,7 @@
     background-color: #281158;
     min-width: 100%;
     min-height: 100%;
+    margin-top: 91%;
 }
 
 .orionduo-bg {
@@ -77,22 +98,25 @@
     min-height: 100%;
 }
 
-.airline-bg{
-  background: url(../../public/assets/stars-bg.svg);
+.komet-bg{
+  background: url(../../public/assets/komet_bg.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  // background-position: top;
   min-height: 100%;
   min-width: 100%;
   margin-top: -1%;
-
-  position: absolute;
 }
 .home-footer {
   align-self: baseline;
-  margin-top: 45%;
+  margin-top: 10%;
 }
 
 .home-cards {
     padding: 0% 10% 10% 10%;
     position: relative;
+    // text-align: center;
+    // display: inline-block;
 }
 
 .left {
@@ -106,20 +130,36 @@
     font-size: 300%;
     font-weight: 700;
     margin-top: -5%;
+    text-align: center;
+    justify-content: center;
+    letter-spacing: 0.03em;
+}
+
+.orion-title {
+  font-size: 300%;
+  font-weight: 700;
+  color: white;
+  text-align: center;
+  padding: 5% 10%;
+  margin-top: -4%;
+  margin-bottom: -5%;
 }
 
 .small-title {
-    font-size: 150%;
+    font-size: 280%;
     font-weight: 500;
     margin-top: 15%;
+    text-align: right;
 }
 
 
 .text {
     font-size: medium;
+    text-align: right;
 }
 
 .right {
+    border-color: transparent;
     border-color: transparent;
     background-color: transparent;
     align-items: center;
@@ -151,6 +191,27 @@
 //Services
 .services-background {
     background-color:$navBlack ;
+  }
+
+  .promises-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .orion-button {    
+    margin-top: -110%;
+    display: inline;
+  }
+
+  .orion-image {
+    margin-top: -9%;
+  }
+
+  .komet-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
   }
   
   .culture-card {
@@ -263,7 +324,7 @@
   }
   // counsulting
   .counsult-bg {
-    background-color: #020816;
+    background-color: $navBlack;
     min-width: 100%;
     min-height: 100%;
 }
@@ -296,7 +357,7 @@
     //background-size: max(100vw, 1920px) auto;
     min-width: 100%;
     padding: 0;
-    background-color: #020816;
+    background-color: $navBlack;
   }
 // Worked
 .work-card {
@@ -322,7 +383,7 @@
     line-height: 50px;
     align-items: center;
     letter-spacing: 0.001em;
-    color: #ffffff;
+    color: $white;
   }
   .workImage {
     margin: auto;
@@ -333,7 +394,7 @@
   
 
 .culture-background {
-  background-color: #020816;
+  background-color: $navBlack;
 }
 
 .culture-card {
@@ -449,7 +510,7 @@
 
 .mission-body {
   position: relative;
-  width: max(65%, 300px);
+  width: max(65%, 275px);
   height: auto;
   margin: auto;
   background-color: #2E333E;
@@ -460,7 +521,7 @@
 .mission-text {
   align-items: left;
   font-weight: 510;
-  margin: 5vh 1vw 5vh 3vw;
+  margin: 3em;
 }
 
 .mission-image {
@@ -512,6 +573,52 @@
   padding: 2.13vh 3vw;
 }
 
+
+//community
+
+.community-body{
+  background-color:black;
+
+}
+
+.community-title {
+  font-size: 3.5rem;
+  text-align: center;
+  margin-top: 5%;
+  z-index: 1;
+}
+
+.community-text {
+  font-size: 1.2rem;
+  font-weight: 400;
+  margin-top: auto;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+@media screen and (min-width:1000px) {
+
+.image-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+    .image-container .image-middle {
+      top: -8vw;
+    }
+
+        .image-container .image-middle2 {
+          position: absolute;
+          top: 15vw;
+        }
+
+        .image-container .image-middle img {
+          
+          width:200%;
+        }
+
+}
+
 @media screen and (max-width:992px){
   .bannerServices-text {
     left: 9vw;
@@ -541,21 +648,23 @@
     .img-airline{
         height: 75%;
         width: 75%;
-        margin-top: 20%;
+        margin-top: 90%;
         margin-right: 10%;
     }
 
     .promises-heading {
-        margin: auto;
-        font-size: 40px;
+      margin: auto;
+      text-align: center;
+        font-size: 31px;
         line-height: 30px;
         align-items: center;
+        white-space: nowrap;
         letter-spacing: 0.001em;
         padding: 2vh 0vw;
         color: $white;
       }
       .promises-description {
-        font-size: 25px;
+        font-size: 20px;
         max-width: 80%;
         margin-left: 10%;
         text-align: center;
@@ -567,8 +676,28 @@
     .small-title {
         font-size: 170%;
         font-weight: 500;
-        margin-top: 15%;
+        margin-top: -26%;
+        text-align: left;
     }
+    .title-text {
+      font-size: 230%;
+      font-weight: 700;
+      margin-top: -10%;
+      white-space: inherit;
+      text-align: center;
+      justify-content: center;
+    }
+    .img-orion {
+      margin-top: 50%;
+  }
   
+  .img-orionduo {
+      height: 70%;
+      width: 70%;
+      margin-top: 60%;   
+  }
+
+  
+    
 }
 

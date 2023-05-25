@@ -7,12 +7,12 @@ import WorkWithUs from "../components/careers/WorkWithUs";
 import OpenPositions from "../components/careers/OpenPositions";
 import StarsCareer from "../components/careers/StarsCareer";
 import Footer from "../components/shared/footer/Footer";
-import Navigation from "../components/shared/nav/Navigation";
-import Navigation_v2 from '../components/shared/nav/Navigation_v2';
+// import Navigation from "../components/shared/nav/Navigation";
+// import Navigation_v2 from '../components/shared/nav/Navigation_v2';
 import JoinNowBtn from "../../public/assets/SkyIT Button_Variant.png";
 import BannerBackground from "../public/assets/careers-banner-background.png";
 import BannerShape from "../public/assets/careers-banner-shape.svg";
-import BannerButton from "../public/assets/start_here.png";
+import BannerButton from "../public/assets/Button-V2.svg";
 import Image from 'next/image';
 import Banner from "../components/shared/banner/Banner"
 
@@ -34,16 +34,18 @@ const Careers: NextPage = () => {
 			<link rel="icon" href="/favicon.ico" />
 		</Head>
 		<div className={styles.CareersPage}>
-			<div className={styles['pos-absolute']}>
+			{/* <div className={styles['pos-absolute']}>
 				<Navigation_v2 />
-			</div>
+			</div> */}
 			<div style={{color: "#FFFFFF"}}>
 			<Banner {...BannerContent} />
 			</div>
 			<JoinFamily />
 			<OpenPositions />
 			<StarsCareer />
-			<Footer />
+			<div className={styles['footer-in-front']}>
+				<Footer />
+			</div>
 		</div>
 	</>
 	);
