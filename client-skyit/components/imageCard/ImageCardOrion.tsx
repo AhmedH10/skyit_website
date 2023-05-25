@@ -71,7 +71,7 @@ const OrionCard: React.FC<Props> = ({
                            initial="hidden"
                            animate={control}
                         ><Card.Body>
-                        <Card.Text className={styles['small-title']}>  
+                        <Card.Text style={{marginTop: '120px'}} className={styles['small-title']}>  
                             ORION
                         </Card.Text>
                 
@@ -98,8 +98,8 @@ const OrionCard: React.FC<Props> = ({
                     </Card.Body>
                     <Card.Body>
                         <div className={styles['orion-images']}>
-                            <Image alt="image" src={Orion_Robot} />
-                            <Image alt="image" src={orion_phone} />
+                            <Image alt="image" src={Orion_Robot} className={styles['orion-robot']}/>
+                            <Image alt="image" src={orion_phone} className={styles['orion-phone']}/>
                         </div>
                     </Card.Body>
                 </motion.div>

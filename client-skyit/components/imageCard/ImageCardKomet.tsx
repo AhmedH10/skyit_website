@@ -52,10 +52,12 @@ const KometCard: React.FC<Props> = ({
                             <Image 
                                 alt="image" 
                                 src={KometPhone}
+                                className={styles['komet-phone']}
                             />
                             <Image
                                  alt="image" 
                                  src={KometRobot}
+                                 className={styles['komet-robot']}
                             />
                         </div>
                     </motion.div>
