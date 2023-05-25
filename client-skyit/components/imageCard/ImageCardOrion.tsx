@@ -1,3 +1,4 @@
+import React, { useState } from 'react';
 import styles from "../imageCard/ImageCard.module.scss";
 import Card from 'react-bootstrap/Card';
 import CardGroup from 'react-bootstrap/CardGroup';

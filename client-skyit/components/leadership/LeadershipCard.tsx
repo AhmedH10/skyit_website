@@ -1,5 +1,5 @@
 import { FC } from "react";
-import { Card } from "react-bootstrap";
+import { Card, Nav } from "react-bootstrap";
 import styles from "./Leadership.module.css";
 import Image from "next/image";
 
