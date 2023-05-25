@@ -3,6 +3,21 @@ import type { NextPage } from "next";
 import Head from "next/head";
 import styles from '../components/leadership/Leadership.module.css';
 import Figure from '../components/leadership/Figure';
+import LeadershipCard from "../components/leadership/LeadershipCard";
+import Binary from "../public/assets/Binary_001.png";
+import Aurora from "../public/assets/Aurora.png";
+import Ellipse from "../public/assets/Ellipse.png";
+import GridText from "../public/assets/GridText.png";
+import Banner from "../components/shared/nav/Navigation_v2";
+
+const LeadershipProp = {
+  image1: Binary,
+  image2: Ellipse,
+  image3: GridText,
+  image4: Aurora,
+  title: "ABOUT SKYIT LEADERSHIP",
+  text: "We nurture inner leaders and cultivate an ego-free leadership culture where everyone's voice is valued equally. Our collaborative innovative, and motivational approach empowers our team to solve problems with creativity and passion, guided by a solution-oriented mindset. We believe in mentoring and developing our team members to lead toward a brighter and more sustainable future for our beautiful planet.",
+};
 
 const Leadership: React.FC = () => {
   const people = Array(6).fill({
@@ -13,13 +28,20 @@ const Leadership: React.FC = () => {
   });
 
   return (
-  <>
+    <>
       <Head>
         <title>Leadership</title>
         <link rel="icon" href="/favicon.ico" />
       </Head>
-      <div style={{color: "#FFFFFF"}}>
-      <div className={[styles.container]}>
+        <div style={{ backgroundColor: "black" }}>
+        <Banner {...Banner} />
+          {/*upper-half part of leadership page*/}
+          <LeadershipCard {...LeadershipProp} />
+          </div>
+          {/*lower-half part of leadership page*/}
+      <div className={styles["leadership-bottom"]} style={{color: "#FFFFFF"}}>
+      <div className={styles.container}>
+
           <h1 className={`${styles.textCenter} ${styles.text}`}>Leadership Team</h1>
           <h2 className={`${styles.textCenter} ${styles.text}`}>Professional leaders provide reliable and innovating solutions</h2>
           <div className={styles.row}>
@@ -31,11 +53,11 @@ const Leadership: React.FC = () => {
           <img className={styles.logo} src="https://www.gbcsgroup.com/_next/static/media/gbcs_trspt.fe722cfe.png?imwidth=128" alt="Owner Company" />
           <footer className={styles.containerFluid}>
           <nav className={`${styles.nav} ${styles.justifyContentEnd}`}>
-            <a className={`${styles.navItem} ${styles.navLink}`} href="#">Home</a>
-            <a className={`${styles.navItem} ${styles.navLink}`} href="#">Leadership</a>
-            <a className={`${styles.navItem} ${styles.navLink}`} href="#">Services</a>
-            <a className={`${styles.navItem} ${styles.navLink}`} href="#">Careers</a>
-            <a className={`${styles.navItem} ${styles.navLink}`} href="#">Contact</a>
+            <a className={`${styles.navItem} ${styles.navLink}`} href="/">Home</a>
+            <a className={`${styles.navItem} ${styles.navLink}`} href="/leadership">Leadership</a>
+            <a className={`${styles.navItem} ${styles.navLink}`} href="/services">Services</a>
+            <a className={`${styles.navItem} ${styles.navLink}`} href="/careers">Careers</a>
+            <a className={`${styles.navItem} ${styles.navLink}`} href="/contact-us">Contact</a>
           </nav>
           </footer>
           </div>

@@ -12,6 +12,7 @@
     width: 100%;
     max-width: 100%;
     margin: auto;
+    padding-top: 100px;
   }
 
   .textCenter {
@@ -19,11 +20,13 @@
     padding-top: 15px;
     padding-right: 5px;
     padding-bottom: 10px;
+    font-style: italic;
   }
 
   .text {
     color: #ffc107;
     font-size: 1.5rem;
+    font-weight: bold;
   }
 
   .text1 {
@@ -31,6 +34,7 @@
     font-size: 1.2rem;
     padding-top: 10px;
     padding-bottom: 10px;
+    font-weight: bold;
   }
 
   .text2 {
@@ -56,7 +60,7 @@
   text-align: center;
 }
 
-  .imgFluid {
+.imgFluid {
     width: 250px;
     height: auto;
     border-radius: 50%;
@@ -104,4 +108,74 @@
   .navLink:hover {
     color: #ffc107; /* Gold color on hover */
     text-decoration: underline;
+  }
+
+  /*styles for top part of leadership page*/
+
+  .leadership-body {
+    background-color: black;
+    margin-top: 6%;
+    max-width: 100%;
+    max-height: 100%;
+    margin-bottom: -75%;
+  }
+
+  .leadership-title {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 1rem;
+    z-index: 1;
+  }
+
+  .leadership-text {
+    font-size: 2.2rem;
+    font-weight: 400;
+    margin-top: auto;
+    margin-bottom: 2rem;
+  }
+
+  @media (max-width: 1000px) {
+    .leadership-title {
+      font-size: 1.4rem;
+    }
+
+    .leadership-text {
+      font-size: 1rem;
+    }
+  }
+
+  .leadership-body .image-text-overlay {
+    position: absolute;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 90%;
+    z-index: 1;
+  }
+
+  .image-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .image-container .image-middle {
+    position: absolute;
+  }
+
+  .image-container .image-right {
+    position: relative;
+    top: -3vw;
+  }
+
+  .image-container .image-left {
+    position: relative;
+    top: 2vw;
+  }
+
+  .image-bottom {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    top: -40vw;
   }
