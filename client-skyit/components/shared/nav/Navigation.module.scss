@@ -51,8 +51,8 @@
 // homepage styling
 
 .leftDiv{
-    margin-left: 2rem;
     padding: 15px 20px;
+    left: 0%;
 }
 
   .home-navDiv{
@@ -70,6 +70,7 @@
     animation-name: nav-bar-in;
     animation-timing-function: linear;
     animation-fill-mode: forwards;
+    right: 0%;
   }
   
   @keyframes nav-bar-in{
@@ -88,7 +89,7 @@
     width: 100%;
     position: relative;
     float: right;
-    margin-left: 46rem;
+    right: 0%;    
   }
   
 
