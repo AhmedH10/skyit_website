@@ -17,21 +17,21 @@
   dependencies:
     "regenerator-runtime" "^0.13.4"
 
-"@cesium/engine@2.2.0":
-  "integrity" "sha512-4F/K06HURmtm7rSbFdqxMBLVTmkKbLi5WtoVqMHLl1ezA5Hed8j0niJaOh6WesK2kZgU9NWGTjvJ1PNPdYe2lQ=="
-  "resolved" "https://registry.npmjs.org/@cesium/engine/-/engine-2.2.0.tgz"
-  "version" "2.2.0"
+"@cesium/engine@2.4.0":
+  "integrity" "sha512-U5/m0XSpoxr5uo7rf0+rBNw4AwTMdQRRB5FX5bcunfE6J2eyKWtMp0lRhcTKVDN0O7HZwJIIZt0rtiXt/aC0tQ=="
+  "resolved" "https://registry.npmjs.org/@cesium/engine/-/engine-2.4.0.tgz"
+  "version" "2.4.0"
   dependencies:
     "@tweenjs/tween.js" "^18.6.4"
     "@zip.js/zip.js" "2.4.x"
     "autolinker" "^4.0.0"
     "bitmap-sdf" "^1.0.3"
-    "dompurify" "^2.2.2"
+    "dompurify" "^3.0.2"
     "earcut" "^2.2.4"
     "grapheme-splitter" "^1.0.4"
     "jsep" "^1.3.8"
-    "kdbush" "^3.0.0"
-    "ktx-parse" "^0.4.5"
+    "kdbush" "^4.0.1"
+    "ktx-parse" "^0.5.0"
     "lerc" "^2.0.0"
     "mersenne-twister" "^1.1.0"
     "meshoptimizer" "^0.18.1"
@@ -41,12 +41,12 @@
     "topojson-client" "^3.1.0"
     "urijs" "^1.19.7"
 
-"@cesium/widgets@2.1.1":
-  "integrity" "sha512-s+vgNVmJgi9efwB30o8ly94BMDZ9Mgt/rFCuj4mOinyqK+qVfWu1sekprrMCRTTir3r93ADXs3H/y8ObWFIjkQ=="
-  "resolved" "https://registry.npmjs.org/@cesium/widgets/-/widgets-2.1.1.tgz"
-  "version" "2.1.1"
+"@cesium/widgets@2.3.0":
+  "integrity" "sha512-U+lHh1LoDezuKN/f4Hu5WROh87S5YECsO8Vb0gcXoEEG6hHyHz2zOO8GXmDWtKPSTjq88gxAp4APGKztvn7pxQ=="
+  "resolved" "https://registry.npmjs.org/@cesium/widgets/-/widgets-2.3.0.tgz"
+  "version" "2.3.0"
   dependencies:
-    "@cesium/engine" "2.2.0"
+    "@cesium/engine" "2.4.0"
     "nosleep.js" "^0.12.0"
 
 "@emotion/is-prop-valid@^0.8.2":
@@ -205,9 +205,9 @@
   dependencies:
     "glob" "7.1.7"
 
-"@next/swc-darwin-x64@12.2.5":
-  "integrity" "sha512-5o8bTCgAmtYOgauO/Xd27vW52G2/m3i5PX7MUYePquxXAnX73AAtqA3WgPXBRitEB60plSKZgOTkcpqrsh546A=="
-  "resolved" "https://registry.npmjs.org/@next/swc-darwin-x64/-/swc-darwin-x64-12.2.5.tgz"
+"@next/swc-win32-x64-msvc@12.2.5":
+  "integrity" "sha512-7h5/ahY7NeaO2xygqVrSG/Y8Vs4cdjxIjowTZ5W6CKoTKn7tmnuxlUc2h74x06FKmbhAd9agOjr/AOKyxYYm9Q=="
+  "resolved" "https://registry.npmjs.org/@next/swc-win32-x64-msvc/-/swc-win32-x64-msvc-12.2.5.tgz"
   "version" "12.2.5"
 
 "@nodelib/fs.scandir@2.1.5":
@@ -790,13 +790,13 @@
   "resolved" "https://registry.npmjs.org/caniuse-lite/-/caniuse-lite-1.0.30001462.tgz"
   "version" "1.0.30001462"
 
-"cesium@*", "cesium@^1.104.0":
-  "integrity" "sha512-2E2bJiyPgcvakQFbkGUXpIlHkex2kTtbMcZ+POf0cJd6qMi2SfASuYtyjkejU8ZeaaaWnnRm2d156I2wEDdbJw=="
-  "resolved" "https://registry.npmjs.org/cesium/-/cesium-1.104.0.tgz"
-  "version" "1.104.0"
+"cesium@*", "cesium@^1.105.2":
+  "integrity" "sha512-iX4YpOuF4qgce2iHrimMs3Yi0TY+qWiIWoeM7GZyy8fo0zubzqPd/sadr37bEtKhzOFn+JaP5nodxNUJ5exRWQ=="
+  "resolved" "https://registry.npmjs.org/cesium/-/cesium-1.105.2.tgz"
+  "version" "1.105.2"
   dependencies:
-    "@cesium/engine" "2.2.0"
-    "@cesium/widgets" "2.1.1"
+    "@cesium/engine" "2.4.0"
+    "@cesium/widgets" "2.3.0"
 
 "chalk@^4.0.0", "chalk@^4.1.0":
   "integrity" "sha512-oKnbhFyRIXpUuez8iBMmyEa4nbj4IOQyuhc/wy9kY7/WVPcwIO9VA668Pu8RkO7+0G76SLROeyw9CpQ061i4mA=="
@@ -1136,10 +1136,10 @@
   dependencies:
     "domelementtype" "^2.2.0"
 
-"dompurify@^2.2.2":
-  "integrity" "sha512-jggCCd+8Iqp4Tsz0nIvpcb22InKEBrGz5dw3EQJMs8HPJDsKbFIO3STYtAvCfDx26Muevn1MHVI0XxjgFfmiSA=="
-  "resolved" "https://registry.npmjs.org/dompurify/-/dompurify-2.4.5.tgz"
-  "version" "2.4.5"
+"dompurify@^3.0.2":
+  "integrity" "sha512-axQ9zieHLnAnHh0sfAamKYiqXMJAVwu+LM/alQ7WDagoWessyWvMSFyW65CqF3owufNu8HBcE4cM2Vflu7YWcQ=="
+  "resolved" "https://registry.npmjs.org/dompurify/-/dompurify-3.0.3.tgz"
+  "version" "3.0.3"
 
 "domutils@^2.5.2", "domutils@^2.8.0":
   "integrity" "sha512-w96Cjofp72M5IIhpjgobBimYEfoPjx1Vx0BSX9P30WBdZW2WIKU0T1Bd0kz2eNZ9ikjKgHbEyKx8BB6H1L3h3A=="
@@ -1583,11 +1583,6 @@
   "integrity" "sha512-OO0pH2lK6a0hZnAdau5ItzHPI6pUlvI7jMVnxUQRtw4owF2wk8lOSabtGDCTP4Ggrg2MbGnWO9X8K1t4+fGMDw=="
   "resolved" "https://registry.npmjs.org/fs.realpath/-/fs.realpath-1.0.0.tgz"
   "version" "1.0.0"
-
-"fsevents@~2.3.2":
-  "integrity" "sha512-xiqMQR4xAeHTuB9uWm+fFRcIOgKBMiOBP+eXiyT7jsgVCq1bkVygt00oASowB7EdtpOHaaPgKt812P9ab+DDKA=="
-  "resolved" "https://registry.npmjs.org/fsevents/-/fsevents-2.3.2.tgz"
-  "version" "2.3.2"
 
 "function-bind@^1.1.1":
   "integrity" "sha512-yIovAzMX49sF8Yl58fSCWJ5svSLuaibPxXQJFLmBObTuCr0Mf1KiPopGM9NiFjiYBCbfaa2Fh6breQ6ANVTI0A=="
@@ -2083,15 +2078,15 @@
     "array-includes" "^3.1.5"
     "object.assign" "^4.1.3"
 
-"kdbush@^3.0.0":
-  "integrity" "sha512-hRkd6/XW4HTsA9vjVpY9tuXJYLSlelnkTmVFu4M9/7MIYQtFcHpbugAU7UbOfjOiVSVYl2fqgBuJ32JUmRo5Ew=="
-  "resolved" "https://registry.npmjs.org/kdbush/-/kdbush-3.0.0.tgz"
-  "version" "3.0.0"
+"kdbush@^4.0.1":
+  "integrity" "sha512-WbCVYJ27Sz8zi9Q7Q0xHC+05iwkm3Znipc2XTlrnJbsHMYktW4hPhXUE8Ys1engBrvffoSCqbil1JQAa7clRpA=="
+  "resolved" "https://registry.npmjs.org/kdbush/-/kdbush-4.0.2.tgz"
+  "version" "4.0.2"
 
-"ktx-parse@^0.4.5":
-  "integrity" "sha512-MK3FOody4TXbFf8Yqv7EBbySw7aPvEcPX++Ipt6Sox+/YMFvR5xaTyhfNSk1AEmMy+RYIw81ctN4IMxCB8OAlg=="
-  "resolved" "https://registry.npmjs.org/ktx-parse/-/ktx-parse-0.4.5.tgz"
-  "version" "0.4.5"
+"ktx-parse@^0.5.0":
+  "integrity" "sha512-5IZrv5s1byUeDTIee1jjJQBiD5LPDB0w9pJJ0oT9BCKKJf16Tuj123vm1Ps0GOHSHmeWPgKM0zuViCVuTRpqaA=="
+  "resolved" "https://registry.npmjs.org/ktx-parse/-/ktx-parse-0.5.0.tgz"
+  "version" "0.5.0"
 
 "language-subtag-registry@~0.3.2":
   "integrity" "sha512-tN0MCzyWnoz/4nHS6uxdlFWoUZT7ABptwKPQ52Ea7URk6vll88bWBVhodtnlfEuCcKWNGoc+uGbw1cwa9IKh/w=="
@@ -2136,9 +2131,9 @@
   "version" "4.17.21"
 
 "long@^5.0.0":
-  "integrity" "sha512-GKSNGeNAtw8IryjjkhZxuKB3JzlcLTwjtiQCHKvqQet81I93kXslhDQruGI/QsddO83mcDToBVy7GqGS/zYf/A=="
-  "resolved" "https://registry.npmjs.org/long/-/long-5.2.1.tgz"
-  "version" "5.2.1"
+  "integrity" "sha512-lcHwpNoggQTObv5apGNCTdJrO69eHOZMi4BNC+rTLER8iHAqGrUVeLh/irVIM7zTw2bOXA8T6uNPeujwOLg/2Q=="
+  "resolved" "https://registry.npmjs.org/long/-/long-5.2.3.tgz"
+  "version" "5.2.3"
 
 "loose-envify@^1.0.0", "loose-envify@^1.1.0", "loose-envify@^1.4.0":
   "integrity" "sha512-lyuxPGr/Wfhrlem2CL/UcnUc1zcqKAImBDzukY7Y5F/yQiNdko6+fRLevlw1HgMySw7f611UIY408EtxRSoK3Q=="
