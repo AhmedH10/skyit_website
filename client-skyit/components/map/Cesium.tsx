@@ -131,8 +131,6 @@ export default function Cesium() {
                   </EntityDescription>
               </Entity>
           ))}
-          <Footer />
-
       </Viewer>
       </>
   )
