@@ -9,6 +9,7 @@ import Aurora from "../public/assets/Aurora.png";
 import Ellipse from "../public/assets/Ellipse.png";
 import GridText from "../public/assets/GridText.png";
 import Banner from "../components/shared/nav/Navigation_v2";
+import Footer from "../components/shared/footer/Footer";
 
 const LeadershipProp = {
   image1: Binary,
@@ -49,7 +50,7 @@ const Leadership: React.FC = () => {
             <Figure key={index} {...person} />
           ))}
           </div>
-          <div className={styles.footerRow}>
+          {/*<div className={styles.footerRow}>
           <img className={styles.logo} src="https://www.gbcsgroup.com/_next/static/media/gbcs_trspt.fe722cfe.png?imwidth=128" alt="Owner Company" />
           <footer className={styles.containerFluid}>
           <nav className={`${styles.nav} ${styles.justifyContentEnd}`}>
@@ -64,7 +65,8 @@ const Leadership: React.FC = () => {
           <div className={styles.brand}>
             <h5 className={styles.navbarBrand}>SkyIT is a Proud Subsidiary of GBCS Group Ltd.</h5>
             <h6 className={styles.navbarBrand}>&copy; SkyIT 2023 - Powered by GBCS Group LTD.</h6>
-          </div>
+          </div>*/}
+          <Footer/>
         </div>
         </div>
     </>
