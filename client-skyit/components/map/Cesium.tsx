@@ -48,7 +48,7 @@ export default function Cesium() {
 
     const viewport = {
       heading: 0,
-      pitch: -1.3,  
+      pitch: -1.4,  
       roll: 0 
     } 
 
