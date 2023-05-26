@@ -7,7 +7,7 @@ import Navigation from '../shared/nav/Navigation_v2-homepage';
 import Footer from '../shared/footer/Footer-home';
 
 const terrainProvider = createWorldTerrain({
-  requestWaterMask : true,
+  // requestWaterMask : true,
   requestVertexNormals : true
 });
 // const position = Cartesian3.fromDegrees(-74.0707383, 40.7117244, 100);
@@ -48,7 +48,7 @@ export default function Cesium() {
 
     const viewport = {
       heading: 0,
-      pitch: -1.37,  
+      pitch: -1.4,  
       roll: 0 
     } 
 
@@ -105,12 +105,12 @@ export default function Cesium() {
           orientation={viewport}/>
         <Globe enableLighting />
         <Clock
-        startTime={JulianDate.now()}
-        currentTime={JulianDate.now()}
-        stopTime={JulianDate.fromIso8601("2100-03-26")}
+        startTime={JulianDate.fromIso8601("2023-03-24")}
+        currentTime={JulianDate.fromIso8601("2023-03-24")}
+        stopTime={JulianDate.fromIso8601("2100-03-25")}
         clockRange={ClockRange.LOOP_STOP} // loop when we hit the end time
         clockStep={ClockStep.SYSTEM_CLOCK_MULTIPLIER}
-        multiplier={3000} // how much time to advance each tick
+        multiplier={2000} // how much time to advance each tick
         shouldAnimate={true} // Animation on by default
         
       />
