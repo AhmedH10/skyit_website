@@ -21,27 +21,30 @@ const OrionDuoCard: React.FC<Props> = ({
 }) => {
     return (
         <div className={styles['orionduo-bg']}>
-            <CardGroup className={styles['orion-duo-card']}>
-                    <Card>
-                        <Card.Body>
-                            <div className={styles['img-orionduo']}>
-                                <Image 
-                                    alt="image"
-                                    src={ OrionDuo}
-                                />
-                            </div>
-                            <Card.Text className={styles['text']}>
-                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu pellentesque viverra gravida
-                            </Card.Text>
-                            <Image 
-                                alt="image"
-                                src={ learnMoreButton }
+            <Card>
+                <Card.Body>
+                    <div className={styles['img-orionduo']}>
+                        <Image 
+                            alt="image"
+                            src={ OrionDuo}
                             />
+                    </div>
+                </Card.Body>
+
+                <Card.Body>
+                    <Card.Text className={styles['text']}  style={{textAlign: 'center'}}>
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu pellentesque viverra gravida
+                    </Card.Text>
+                </Card.Body>
+
+                <Card.Body>
+                    <Image 
+                        alt="image"
+                        src={ learnMoreButton }
+                        />
                                 
-                        </Card.Body>
-                    </Card>
-                    
-                </CardGroup>
+                </Card.Body>
+            </Card>
         </div>
     );
 };
