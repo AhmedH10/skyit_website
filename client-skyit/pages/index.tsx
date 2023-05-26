@@ -4,6 +4,7 @@ import Head from 'next/head';
 import dynamic from 'next/dynamic';
 import OrionCard from '../components/imageCard/ImageCardOrion';
 import KometCard from '../components/imageCard/ImageCardKomet';
+import OrionDuoCard from '../components/imageCard/ImageCardOrionDuo';
 import PioneerCard from '../components/imageCard/ImageCardPioneer';
 import ValuesCard from '../components/imageCard/ImageCardPromises';
 

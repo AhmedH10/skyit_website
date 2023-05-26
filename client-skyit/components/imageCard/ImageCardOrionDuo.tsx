@@ -4,6 +4,7 @@ import CardGroup from 'react-bootstrap/CardGroup';
 import Image from "next/image";
 import Button from 'react-bootstrap/Button';
 import learnMoreButton from '../../public/assets/learn-more-button.png';
+import OrionDuo from "../../public/assets/Orion_Duo_title.png";
 
 interface Props {
     // title: any;
@@ -20,7 +21,7 @@ const OrionDuoCard: React.FC<Props> = ({
 }) => {
     return (
         <div className={styles['orionduo-bg']}>
-            <CardGroup className={styles['home-cards']}>
+            <CardGroup className={styles['orion-duo-card']}>
                 {/* <Card className={styles['right']}>
                         <div className={styles['img-orionduo']}>
                             <Image 
@@ -29,11 +30,14 @@ const OrionDuoCard: React.FC<Props> = ({
                             />
                         </div>
                     </Card> */}
-                    <Card className={styles['left']}>
+                    <Card>
                         <Card.Body>
-                            <Card.Text className={styles['small-title']}>
-                                ORION DUO  
-                            </Card.Text>
+                            <div className={styles['img-orionduo']}>
+                                <Image 
+                                    alt="image"
+                                    src={ OrionDuo}
+                                />
+                            </div>
                             <Card.Text className={styles['text']}>
                                 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu pellentesque viverra gravida
                             </Card.Text>
