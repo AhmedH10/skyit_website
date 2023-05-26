@@ -30,6 +30,7 @@ const Home: NextPage = () => {
       </Head>
       <Cesium />
       <OrionCard/>
+      <OrionDuoCard/>
       <KometCard/>
     </div>
       </>
