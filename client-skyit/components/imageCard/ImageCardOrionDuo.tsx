@@ -38,10 +38,12 @@ const OrionDuoCard: React.FC<Props> = ({
                 </Card.Body>
 
                 <Card.Body>
-                    <Image 
-                        alt="image"
-                        src={ learnMoreButton }
-                        />
+                    <div className={styles['orionduo-button']}>
+                        <Image 
+                            alt="image"
+                            src={ learnMoreButton }
+                            />
+                    </div>
                                 
                 </Card.Body>
             </Card>
