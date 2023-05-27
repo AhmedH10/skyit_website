@@ -30,6 +30,7 @@ const Navigation = () => {
                         <Nav.Link className={styles['nav-link-home']} href="/leadership">Leadership</Nav.Link>
                         <Nav.Link className={styles['nav-link-home']} href="/services">Airline Services</Nav.Link>
                         <Nav.Link className={styles['nav-link-home']} href="/careers">Careers</Nav.Link>
+                        <Nav.Link className={styles['nav-link']} href="/community">Community</Nav.Link>
                         <Nav.Link className={styles['nav-link-home']} href="/contact-us">Contact Us</Nav.Link>
                     </Nav>
                 </Navbar.Collapse>
