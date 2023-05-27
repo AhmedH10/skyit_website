@@ -9,6 +9,7 @@ import Aurora from "../public/assets/Aurora.png"
 import Ellipse from "../public/assets/Ellipse.png"
 import GridText from "../public/assets/GridText.png"
 import Nav from "../components/shared/nav/Navigation_v2"
+import Navigation from '../components/shared/nav/Navigation_v2-homepage';
 
 const LeadershipProp = {
   image1: Binary,
@@ -35,6 +36,7 @@ const Leadership: React.FC = () => {
       </Head>
       <div className={styles["leadership-top"]} style={{color: "#FFFFFF"}}>
         <div className={styles.container}>
+        <Navigation />
         <Nav/>
           {/*top part of leadership page*/}
           <LeadershipCard {...LeadershipProp} />
