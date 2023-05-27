@@ -124,7 +124,7 @@
 .orionduo-text {
   font-size: medium;
   text-align: left;
-  
+  margin-right: 50%;
 }
 
 .orionduo-bg {
@@ -215,11 +215,11 @@
 .img-orionduo {
     height: 70%;
     width: 70%;
-    margin-top: 4%;   
-    display: flex;
+    margin-top: 1%;   
+    display: inline-flex;
     justify-content: center;
     align-items: center;
-    
+    // margin-left: auto;
 }
 
 .img-airline {
