@@ -128,10 +128,12 @@
 }
 
 .orionduo-bg {
+    background-color: #000000;
+    // border-color: transparent;
     min-width: 100%;
     min-height: 100%;
-    margin-top: -2%;
-    background-color: black;
+    margin-top: -4%;
+    margin-bottom: 3%;
 }
 
 .komet-bg{
@@ -153,6 +155,12 @@
     position: relative;
     // text-align: center;
     // display: inline-block;
+}
+
+.orion-duo-card {
+  border-color: transparent;
+    background-color: transparent;
+    color: white;
 }
 
 .left {
