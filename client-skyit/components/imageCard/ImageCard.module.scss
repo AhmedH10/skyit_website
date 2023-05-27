@@ -127,7 +127,6 @@
 }
 
 .orionduo-bg {
-  background-color: black!important;
     min-width: 100%;
     min-height: 100%;
     margin-top: -2%;
@@ -215,8 +214,10 @@
     height: 70%;
     width: 70%;
     margin-top: 4%;   
-    margin-left: 50%;
-    margin-right: 50%;
+    justify-content: center;
+    align-items: center;
+    // margin-left: 50%;
+    // margin-right: 50%;
     
 }
 
