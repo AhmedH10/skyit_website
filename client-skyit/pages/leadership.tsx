@@ -10,6 +10,12 @@ import Ellipse from "../public/assets/Ellipse.png";
 import GridText from "../public/assets/GridText.png";
 import Banner from "../components/shared/nav/Navigation_v2";
 import Footer from "../components/shared/footer/Footer";
+import Binary from "../public/assets/Binary_001.png"
+import Aurora from "../public/assets/Aurora.png"
+import Ellipse from "../public/assets/Ellipse.png"
+import GridText from "../public/assets/GridText.png"
+import Nav from "../components/shared/nav/Navigation_v2"
+import Navigation from '../components/shared/nav/Navigation_v2-homepage';
 
 const LeadershipProp = {
   image1: Binary,
@@ -37,6 +43,11 @@ const Leadership: React.FC = () => {
         <div style={{ backgroundColor: "black" }}>
         <Banner {...Banner} />
           {/*upper-half part of leadership page*/}
+      <div className={styles["leadership-top"]} style={{color: "#FFFFFF"}}>
+        <div className={styles.container}>
+        <Navigation />
+        <Nav/>
+          {/*top part of leadership page*/}
           <LeadershipCard {...LeadershipProp} />
           </div>
           {/*lower-half part of leadership page*/}
