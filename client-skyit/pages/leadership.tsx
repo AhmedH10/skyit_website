@@ -10,12 +10,6 @@ import Ellipse from "../public/assets/Ellipse.png";
 import GridText from "../public/assets/GridText.png";
 import Banner from "../components/shared/nav/Navigation_v2";
 import Footer from "../components/shared/footer/Footer";
-import Binary from "../public/assets/Binary_001.png"
-import Aurora from "../public/assets/Aurora.png"
-import Ellipse from "../public/assets/Ellipse.png"
-import GridText from "../public/assets/GridText.png"
-import Nav from "../components/shared/nav/Navigation_v2"
-import Navigation from '../components/shared/nav/Navigation_v2-homepage';
 
 const LeadershipProp = {
   image1: Binary,
@@ -40,13 +34,11 @@ const Leadership: React.FC = () => {
         <title>Leadership</title>
         <link rel="icon" href="/favicon.ico" />
       </Head>
-        <div style={{ backgroundColor: "black" }}>
+      <div style={{ backgroundColor: "black" }}>
         <Banner {...Banner} />
           {/*upper-half part of leadership page*/}
       <div className={styles["leadership-top"]} style={{color: "#FFFFFF"}}>
         <div className={styles.container}>
-        <Navigation />
-        <Nav/>
           {/*top part of leadership page*/}
           <LeadershipCard {...LeadershipProp} />
           </div>
@@ -78,6 +70,8 @@ const Leadership: React.FC = () => {
             <h6 className={styles.navbarBrand}>&copy; SkyIT 2023 - Powered by GBCS Group LTD.</h6>
           </div>*/}
           <Footer/>
+        </div>
+        </div>
         </div>
         </div>
     </>
