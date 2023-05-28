@@ -66,48 +66,14 @@
     border-radius: 50%;
   }
 
-  .logo {
-    max-width: 100%;
-    height: auto;
-  }
-
-  .brand {
-    text-align: center;
-    background-color: black; /* Black background */
-    color: #808080; /* Grey text color */
-    margin-top: 20px;
-  }
-
   .containerFluid {
     background-color: black; /* Black background color for footer */
     max-width: 100%;
     height: auto;
   }
 
-  .nav {
-    display: flex;
-    justify-content: space-between;
-    list-style: none;
-  }
-
   .justifyContentEnd {
     justify-content: flex-end;
-  }
-
-  .navItem {
-    display: block;
-  }
-
-  .navLink {
-    display: block;
-    padding: .5em 1em;
-    color: white; /* White link color */
-    text-decoration: none;
-  }
-
-  .navLink:hover {
-    color: #ffc107; /* Gold color on hover */
-    text-decoration: underline;
   }
 
   /*styles for top part of leadership page*/
@@ -117,43 +83,114 @@
     max-width: 100%;
     max-height: 100%;
     margin-bottom: -98%;
+    margin-top: 22rem;
   }
 
   .leadership-title {
-    font-size: 2.5rem;
+    font-size: 4rem !important;
     text-align: center;
-    margin-top: 18rem;
+    margin-top: 50rem;
+    margin-left: 11rem;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 700;
+    line-height: 98.52%;
+    text-align: center;
+    color: #CEE8FF;
+    text-shadow: 0px 0px 11.2935px #48A7FF;
     z-index: 1;
   }
 
+  @media (min-width: 300px) and (max-width: 422px) {
+    .leadership-title {
+      position: absolute;
+      font-size: 1.5rem !important;
+      top: -20rem;
+      left: -9rem;
+    }
+
+    .leadership-body {
+      margin-bottom: 0%;
+    }
+  }
+
+  @media (min-width: 423px) and (max-width: 500px) {
+    .leadership-title {
+      position: absolute;
+      font-size: 2.2rem !important;
+      top: -14rem;
+      left: -9.5rem;
+    }
+
+    .leadership-body {
+      margin-bottom: -10%;
+    }
+  }
+
+  @media (min-width: 501px) and (max-width: 699px) {
+    .leadership-title {
+      position: absolute;
+      font-size: 2.6rem !important;
+      top: -20rem;
+      left: -6.5rem;
+    }
+
+    .leadership-body {
+      margin-bottom: -40%;
+    }
+}
+
+@media (min-width: 700px) and (max-width: 899px){
+
+  .leadership-title {
+      position: absolute;
+      font-size: 2.8rem !important;
+      top: -8rem !important;
+      left: -6rem;
+    }
+
   .leadership-text {
-    font-size: 1.4rem;
+    font-size: 1.3rem;
+    margin-top: 70% !important;
+    text-align: left;
+    font-family: 'Inter';
+    text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+  }
+
+  .leadership-body {
+    margin-bottom: -110%;
+  }
+}
+
+@media (min-width: 899.1px) {
+
+  .leadership-title {
+      position: absolute;
+      font-size: 4.2rem !important;
+      top: 5rem;
+      left: -6rem;
+    }
+
+  .leadership-text {
+    font-size: 1.3rem;
+    margin-top: 60% !important;
+    text-align: left;
+    font-family: 'Inter';
+    text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+  }
+
+  .leadership-body {
+    margin-bottom: -120%;
+  }
+}
+
+  .leadership-text {
+    font-size: 1.9rem;
     font-weight: 400;
     margin-top: 52rem;
-  }
-
-  @media (max-width: 700px) {
-    .leadership-title {
-      font-size: 1.2rem;
-      margin-top: 15%;
-      margin-bottom: 15%;
-    }
-
-    .leadership-text {
-      font-size: 1.1rem;
-      margin-top: 145%;
-    }
-  }
-
-  @media (min-width: 888px) {
-    .leadership-title {
-      font-size: 1.9rem;
-    }
-
-    .leadership-text {
-      font-size: 2rem;
-      margin-top: 115%;
-    }
+    text-align: left;
+    font-family: 'Inter';
+    text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
   }
 
   .leadership-body .image-text-overlay {
@@ -189,5 +226,5 @@
     position: relative;
     display: flex;
     justify-content: center;
-    top: -40vw;
+    top: -60vw;
   }
