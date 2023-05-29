@@ -30,7 +30,7 @@ const ContactForm = () => {
                     controlId="floatingInput"
                     label="Your Name"
                     className="mb-3 text-white"
-                    style={{ fontSize: "120%" }}
+                    style={{ fontSize: "120%"}}
                   >
                     <Form.Control
                       size="lg"
@@ -45,6 +45,8 @@ const ContactForm = () => {
                         borderBottom: "1px solid white",
                         borderRadius: "0%",
                         marginBottom: "8%",
+                
+   
                       }}
                     />
                   </FloatingLabel>
@@ -155,6 +157,7 @@ const ContactForm = () => {
         </div>
 
         <Footer />
+        <div style={{ backgroundColor: "black", height: "1px" }}></div> {/* Black color row */}
       </div>
     </>
   );
