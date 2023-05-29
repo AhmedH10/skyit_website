@@ -2,6 +2,7 @@ import { FC } from "react";
 import Card from 'react-bootstrap/Card';
 import styles from "./ImageCard.module.scss";
 import Image from "next/image";
+import Navigation from "../shared/nav/Navigation_v2";
 
 interface Props {
   image1: any;
@@ -16,7 +17,7 @@ const CommunityCard: FC<Props> = ({ image1, image2, title, text}) => {
     return(
        <>
 <Card className={styles["community-body"]}>
-
+   <Navigation />
      <h2 className={styles["community-title"]}>{title}</h2>
 
       <div className={styles["image-container"]}>

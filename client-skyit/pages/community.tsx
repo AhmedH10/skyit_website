@@ -27,7 +27,6 @@ return(
 		</Head>
          
         <div style={{backgroundColor: "#000000"}}>
-        <Navigation_v2/>
 <CommunityCard {...LeadershipProp}></CommunityCard>
     
     </div>

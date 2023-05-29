@@ -5,22 +5,38 @@ import Container from 'react-bootstrap/Container';
 import Nav from 'react-bootstrap/Nav';
 import Navbar from 'react-bootstrap/Navbar';
 import logo from '../../../public/assets/SkyIT-logo-vector.png'
+import { FaBars, FaTimes } from 'react-icons/fa';
+
 
 const Navigation = () => {
+
+    const [isCollapsed, setIsCollapsed] = useState(false);
+
+    const handleToggle = () => {
+      setIsCollapsed(!isCollapsed);
+    };
 
     return (
 
         <>
+        {isCollapsed && <div className={styles['overlay']}></div>}
         <Navbar className={styles['mainDiv']} expand="lg" navbar-light>
-                <Navbar.Brand href="/" className={styles['defaultLeftDiv']}>
+            <div className={styles['defaultLeftDiv']}>
+                <div className={styles['image']}>
                     <Image
+                        className = {styles['skyitLogo']}
                         src= { logo }
                         alt="navbar"
-                        width="150px" height="70px"
                     />
-                </Navbar.Brand>
-                <Navbar.Toggle className= {styles["toggler"]} toggle-light/>
-                <Navbar.Collapse id="basic-navbar-nav">
+                </div>
+            </div>
+            <div className={styles["defaultRightDiv"]}>
+                <Navbar.Toggle
+                    as={isCollapsed ? FaTimes : FaBars} // Use FaBars component from react-icons
+                    className={styles['toggle-icon']}
+                    onClick={handleToggle}
+                />
+                <Navbar.Collapse id="basic-navbar-nav" className={`${styles['nav-items-wrapper']} ${isCollapsed ? 'show' : ''}`}>
                     <Nav className="ms-auto">
                         <Nav.Link className={styles['nav-link']} href="/">Home</Nav.Link>
                         <Nav.Link className={styles['nav-link']} href="/culture">Our Culture</Nav.Link>
@@ -31,6 +47,7 @@ const Navigation = () => {
                         <Nav.Link className={styles['nav-link']} href="/contact-us">Contact Us</Nav.Link>
                     </Nav>
                 </Navbar.Collapse>
+            </div>
         </Navbar>
         </>
     );

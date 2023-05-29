@@ -1,13 +1,24 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@200&display=swap');
+// @import '~bootstrap/scss/bootstrap';
 
-.toggler{
-    background-color: white;
-    margin-right: 2rem;
+.mainDiv{
+  top: 1.1rem;
+  display: flex;
+  justify-content: space-between;
+}
+
+.image{
+  width: 151px;
+  height: 68.03px;
 }
 
 .defaultLeftDiv{
   margin-left: 37.57px;
 }
+
+// .defaultRightDiv{
+//   margin-left: 30rem;
+// }
 .nav-link{
   color: #FFFFFF;
   font-family: 'Inter';
@@ -50,6 +61,59 @@
     }
     }
 
+  .toggle-icon {
+    // Add your custom styles for the toggle icon here
+    position: absolute;
+    top: 1.55rem;
+    right: 2%;
+    transform: translateY(-50%);
+    background-color: transparent;
+    color: #D9D9D9;
+    font-size: 2.5rem;
+    border: none;
+  }
+
+  .overlay{
+    position: fixed;
+    background-color: rgba(0,0,0,0.8);
+    margin-top: -1.55rem;
+    padding-bottom: 30rem;
+    width: 100%;
+    height: 1000px;
+    // font-size: 300rem;
+  }
+
+  @media screen and (max-width: 1318px)  {
+    .defaultLeftDiv{
+      position: absolute;
+      top: 0.4rem;
+      left: 50%;
+      transform: translate(-100%);
+    }
+    .image{
+      width: 71.03px;
+      height: 32px;
+      text-align: center;
+    }
+    .nav-items-wrapper {
+      position: absolute;
+      top: 4rem;
+      left: 50%;
+      transform: translate(-50%);
+      text-align: center;
+      // background: #6C6C6C;
+    }
+  
+    .nav-items {
+      display: flex;
+      flex-direction: row;
+      text-align: center;
+      font-family: 'Inter';
+    }
+    .nav-link{
+      margin: 0;
+    }
+  }
 
 // homepage styling
 
@@ -64,7 +128,6 @@
 
 .leftDiv{
   padding-left: 37.57px;
-  padding-top: 2%;
 }
 
   .home-navDiv{
@@ -113,17 +176,22 @@
 
   }
 
-  .mainDiv{
-    margin-top: 0.5rem;
-  }
-
   .home-toggler{
-    // display: absolute !important; 
-    // z-index: 2;
-    // position: relative;
-    // float: right;
-    // left: 19rem;
-    background-color: white;
+    // position: absolute;
+    // right: 2%;
+    // top: 1.55rem;
+    // background-color: transparent;
+    // color: #D9D9D9;
+    // font-size: 2.5rem;
+    // border: none;
+    position: absolute;
+    top: 1.55rem;
+    right: 2%;
+    transform: translateY(-50%);
+    background-color: transparent;
+    color: #D9D9D9;
+    font-size: 2.5rem;
+    border: none;
   }
   .nav-link-home{
     color: #FFFFFF;
@@ -164,4 +232,42 @@
   &:active{
       color: white;
   }
+  }
+
+  .home-image{
+    width: 151px;
+    height: 68.03px;
+  }
+
+  .home-overlay{
+    z-index: 2;
+    position: fixed;
+    background-color: rgba(0,0,0,0.8);
+    margin-top: -1.55rem;
+    width: 100%;
+    height: 1000px;
+    padding-bottom: 300rem;
+  }
+
+  @media screen and (max-width: 1318px)  {
+    .leftDiv{
+      padding: 0;
+      position: absolute;
+      top: 0.4rem;
+      left: 50%;
+      transform: translate(-35%);
+      text-align: center;
+    }
+    .home-nav-items-wrapper{
+      position: absolute;
+      top: 4rem;
+      left: 50%;
+      transform: translate(-35%);
+      text-align: center;
+    }
+    .home-image{
+      width: 71.03px;
+      height: 32px;
+      text-align: center;
+    }
   }
