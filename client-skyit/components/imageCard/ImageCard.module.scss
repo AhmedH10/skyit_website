@@ -812,6 +812,7 @@
 
   .orionduo-bg {
     margin-top: -5%;
+    margin-bottom: 45%;
   }
 
   .komet-bg {
@@ -854,6 +855,14 @@
     width: 58%;
   }
 
+  .text, .orionduo-text {
+    font-size: smaller;
+  }
+
+  .orion-button, .orionduo-button, .komet-button {
+    min-width: 75%;
+  }
+
 }
 
 @media screen and (min-width:576px) and (max-width:600px) //Orion Duo title image is weird as sin
@@ -863,3 +872,47 @@
   }
 }
 
+@media screen and (min-width: 575px) and (max-width:861px) //orion robot and phone not on same line
+{
+  .orion-images {
+    width: 58%;
+  }
+}
+
+@media screen and (min-width: 575px) and (max-width:600px) {
+  .text, .orionduo-text{
+    font-size: smaller;
+  }
+
+  .small-title {
+    text-align: right;
+  }
+}
+
+@media screen and (min-width: 576px) and (max-width:600px)
+{
+  .komet-button {
+    margin-top: -79%;
+  }
+}
+
+@media screen and (min-width: 600px) and (max-width:692px)
+{
+  .komet-button {
+    margin-top: -50%;
+  }
+}
+
+@media screen and (min-width: 693px) and (max-width:783px)
+{
+  .komet-button {
+    margin-top: -70%;
+  }
+}
+
+@media screen and (min-width: 783px) and (max-width:1014px)
+{
+  .komet-button {
+    margin-top: -90%;
+  }
+}
