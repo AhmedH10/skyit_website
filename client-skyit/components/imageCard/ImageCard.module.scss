@@ -804,9 +804,13 @@
 
 }
 
-@media screen and (max-width:575px) //Orion title and text need to be center aligned, Komet phone offscreen, white space between Orion and Orion Duo and Orion Duo and Komet, Orion Duo margin-top too large
+@media screen and (max-width:575px) //Orion and Komet title and text need to be center aligned, Komet phone offscreen, white space between Orion and Orion Duo and Orion Duo and Komet, Orion Duo margin-top too large
 {
+  .img-orionduo {
+    margin-top: 10%;
+  }
 
+  
 }
 
 @media screen and (min-width:576px) and (max-width:600px) //Orion Duo title image is weird as sin
