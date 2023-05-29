@@ -118,8 +118,8 @@
     background-color: #281158;
     min-width: 100%;
     min-height: 100%;
-    position: relative;
-    margin-top: 89%;
+    position:relative;
+    margin-top: -1%;
 }
 
 .orionduo-button {
@@ -767,5 +767,52 @@
 @media screen and (max-width: 584px) //white space between Orion, Komet and orion duo sections
 {
 
+}
+
+@media screen and (max-width: 1104px) //Orion Phone not outside page anymore
+{
+
+}
+
+@media screen and (max-width:860px) //Orion and Phone not in one line
+ {
+
+}
+
+@media screen and (max-width:1014px) //Komet Phone and robot not on same line
+{
+
+}
+
+@media screen and (max-width:961px) //pioneering desc overlaps title
+{
+
+}
+
+@media screen and (max-width:470px) //promises overlap promises title
+{
+
+}
+
+@media screen and (max-width:507px) //promises don't fit entire screen width
+{
+
+}
+
+@media screen and (max-width: 694px) //Pioneering Aviation Technology of the Future font should be a bit smaller
+{
+
+}
+
+@media screen and (max-width:575px) //Orion title and text need to be center aligned, Komet phone offscreen, white space between Orion and Orion Duo and Orion Duo and Komet, Orion Duo margin-top too large
+{
+
+}
+
+@media screen and (min-width:576px) and (max-width:600px) //Orion Duo title image is weird as sin
+{
+  .img-orionduo {
+    margin-top: 0%;
+  }
 }
 
