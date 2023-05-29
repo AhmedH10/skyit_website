@@ -12,6 +12,7 @@ import microsoft from '../../public/assets/microsoft_notice.png';
 import orion from "../../public/assets/orion.png";
 import orion_phone from "../../public/assets/orion_phone.png";
 import Orion_Robot from "../../public/assets/Orion-Robot.png";
+import Head from 'next/head';
 
 const boxVariants = {
     visible: {opacity: 1, scale: 1, x:0, transition: {duration:1}},
@@ -48,6 +49,7 @@ const OrionCard: React.FC<Props> = ({
     }, [control, inview])
     
     return (
+        <>
         <div className={styles['orion-bg']}>
             {/* <Card.Text className={styles['orion-title']}>
                 {servicesTitle}  
@@ -65,82 +67,49 @@ const OrionCard: React.FC<Props> = ({
                         </Card.Body>
                     </Card>
                     <Card className={styles['right']}>
-                        <Card.Body>
-
-                            <motion.div
-                                className="box"
-                                ref={ref}
-                                variants={boxVariants}
-                                initial="hidden"
-                                animate={control}
-                            >
-                                <Card.Text style={{marginTop: '100px'}} className={styles['small-title']}>  
-                                    ORION
-                                </Card.Text>
-                            </motion.div>
-                            
-                            <motion.div
-                                className="box"
-                                ref={ref}
-                                variants={boxVariants}
-                                initial="hidden"
-                                animate={control}
-                            >
-                            <Card.Text className={styles['text']}>
-                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu pellentesque viverra gravida
-                            </Card.Text>
-                            </motion.div>
-
-                        </Card.Body>
-                        <Card.Body>   
                         <motion.div
-                                className="box"
-                                ref={ref}
-                                variants={boxVariants}
-                                initial="hidden"
-                                animate={control}
-                            >    
-                            <div className={styles['microsoft-logo']}>
-                                <Image 
-                                    alt="image"
-                                    src={ microsoft }
-                                />
-                            </div>
-                            </motion.div>
-                        </Card.Body>
-                        <Card.Body>
-                            <motion.div
-                                className="box"
-                                ref={ref}
-                                variants={boxVariants}
-                                initial="hidden"
-                                animate={control}
-                            >   
-                                <div className={styles['orion-button']}>
-                                  <Image 
-                                     alt="image"
-                                     src={learnMoreButton }
-                                    />
-                            </div>
-                            </motion.div>
-                        </Card.Body>
-                        <Card.Body>
-                            <motion.div
-                                className="box"
-                                ref={ref}
-                                variants={boxVariants}
-                                initial="hidden"
-                                animate={control}
-                            > 
-                                <div className={styles['orion-images']}>
-                                    <Image alt="image" src={Orion_Robot} />
-                                    <Image alt="image" src={orion_phone} />
-                                </div>
-                            </motion.div>
-                        </Card.Body>
+                           className="box"
+                           ref={ref}
+                           variants={boxVariants}
+                           initial="hidden"
+                           animate={control}
+                        ><Card.Body>
+                        <Card.Text style={{marginTop: '140px'}} className={styles['small-title']}>  
+                            ORION
+                        </Card.Text>
+                
+                    <Card.Text className={styles['text']}>
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu pellentesque viverra gravida
+                    </Card.Text>
+
+                </Card.Body>
+                <Card.Body>     
+                    <div className={styles['microsoft-logo']}>
+                        <Image 
+                            alt="image"
+                            src={ microsoft }
+                        />
+                    </div>
+                </Card.Body>
+                    <Card.Body>
+                        <div className={styles['orion-button']}>
+                          <Image 
+                             alt="image"
+                             src={learnMoreButton }
+                            />
+                        </div>
+                    </Card.Body>
+                    <Card.Body>
+                        <div className={styles['orion-images']}>
+                            <Image alt="image" src={Orion_Robot} className={styles['orion-robot']}/>
+                            <Image alt="image" src={orion_phone} className={styles['orion-phone']}/>
+                        </div>
+                    </Card.Body>
+                </motion.div>
                     </Card>
                 </CardGroup>
         </div>
+        </>
     );
 };
 
