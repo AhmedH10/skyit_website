@@ -826,7 +826,33 @@
     text-align: center;
   }
 
-  
+  .komet-images {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 59%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: -30%;
+  }
+
+  .orion-images {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+    width: 64%;
+    margin-top: 10%;
+  }
+
+  .orion-image {
+    margin-bottom: -45%;
+    margin-top: -25%;
+    margin-left: auto;
+    margin-right: auto;
+    width: 58%;
+  }
 
 }
 
