@@ -130,8 +130,8 @@
 
 .orionduo-text {
   font-size: medium;
-  text-align: left;
-  margin-right: 50%;
+  text-align: center;
+  // margin-right: 50%;
 }
 
 .orionduo-bg {
@@ -810,7 +810,24 @@
     margin-top: 10%;
   }
 
+  .orionduo-bg {
+    margin-top: -5%;
+  }
+
+  .komet-bg {
+    margin-top: -46.4%;
+  }
+
+  .small-title {
+    text-align: center;
+  }
+
+  .text {
+    text-align: center;
+  }
+
   
+
 }
 
 @media screen and (min-width:576px) and (max-width:600px) //Orion Duo title image is weird as sin
