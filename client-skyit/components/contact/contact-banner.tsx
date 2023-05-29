@@ -9,6 +9,7 @@ const ContactBanner = () => {
     <>
       <div className={styles["contact-banner"]}>
         {/* <Navigation /> */}
+        <div style={{ backgroundColor: "black", height: "1px" }}></div> {/* Black color row */}
         
           <Navigation_v2 />
         
