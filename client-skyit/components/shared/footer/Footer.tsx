@@ -7,6 +7,7 @@ const Footer = () => {
   return (
       <>
       <div className={styles['wholeDiv']}>
+        <hr className={styles['footer-line']}></hr>
         <div className={styles['image']}>
           <Image
             className = {styles['gbcsLogo']}
