@@ -5,7 +5,7 @@ import Container from 'react-bootstrap/Container';
 import Nav from 'react-bootstrap/Nav';
 import Navbar from 'react-bootstrap/Navbar';
 import logo from '../../../public/assets/SkyIT-logo-vector.png'
-import { FaBars } from 'react-icons/fa';
+import { FaBars, FaTimes } from 'react-icons/fa';
 
 
 const Navigation = () => {
@@ -19,19 +19,20 @@ const Navigation = () => {
     return (
 
         <>
+        {isCollapsed && <div className={styles['overlay']}></div>}
         <Navbar className={styles['mainDiv']} expand="lg" navbar-light>
             <div className={styles['defaultLeftDiv']}>
-            <div className={styles['image']}>
-                <Image
-                    className = {styles['skyitLogo']}
-                    src= { logo }
-                    alt="navbar"
-                />
-            </div>
+                <div className={styles['image']}>
+                    <Image
+                        className = {styles['skyitLogo']}
+                        src= { logo }
+                        alt="navbar"
+                    />
+                </div>
             </div>
             <div className={styles["defaultRightDiv"]}>
                 <Navbar.Toggle
-                    as={FaBars} // Use FaBars component from react-icons
+                    as={isCollapsed ? FaTimes : FaBars} // Use FaBars component from react-icons
                     className={styles['toggle-icon']}
                     onClick={handleToggle}
                 />
@@ -48,7 +49,6 @@ const Navigation = () => {
                 </Navbar.Collapse>
             </div>
         </Navbar>
-        {isCollapsed && <div className="overlay"></div>}
         </>
     );
 };
