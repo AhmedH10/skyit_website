@@ -57,7 +57,7 @@ export default function Cesium() {
       <div className='credit-display' id='2'>1</div>
       <Viewer 
       style={{
-          position: "absolute",
+          position: "relative",
           height: "200vh",
           top: 0,
           left: 0,
