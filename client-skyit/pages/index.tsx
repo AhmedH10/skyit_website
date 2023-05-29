@@ -26,6 +26,7 @@ const Home: NextPage = () => {
           content="webpage"
         />
         <link rel="stylesheet" href="cesium/Widgets/widgets.css" />
+        <link href="https://fonts.googleapis.com/css?family=Inter" rel='stylesheet'/>
         <link rel="icon" href="/favicon.ico" />
       </Head>
       <Cesium />

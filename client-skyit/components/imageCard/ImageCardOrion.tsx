@@ -12,6 +12,7 @@ import microsoft from '../../public/assets/microsoft_notice.png';
 import orion from "../../public/assets/orion.png";
 import orion_phone from "../../public/assets/orion_phone.png";
 import Orion_Robot from "../../public/assets/Orion-Robot.png";
+import Head from 'next/head';
 
 const boxVariants = {
     visible: {opacity: 1, scale: 1, x:0, transition: {duration:1}},
@@ -48,6 +49,7 @@ const OrionCard: React.FC<Props> = ({
     }, [control, inview])
     
     return (
+        <>
         <div className={styles['orion-bg']}>
             {/* <Card.Text className={styles['orion-title']}>
                 {servicesTitle}  
@@ -107,6 +109,7 @@ const OrionCard: React.FC<Props> = ({
                     </Card>
                 </CardGroup>
         </div>
+        </>
     );
 };
 

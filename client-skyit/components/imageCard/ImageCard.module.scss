@@ -1,7 +1,12 @@
 @import "/styles/variables.scss";
 
+@font-face {
+  font-family: Inter;
+  src: url('https://fonts.googleapis.com/css?family=Inter');
+}
+
 .body {
-  font-family: 'K2D';
+  // font-family: 'K2D';
 }
 
 .orion-robot {
@@ -109,6 +114,7 @@
   }
 
 .orion-bg {
+    font-family: Inter;
     background-color: #281158;
     min-width: 100%;
     min-height: 100%;
@@ -128,6 +134,7 @@
 }
 
 .orionduo-bg {
+  font-family: Inter;
     background-color: #000000;
     // border-color: transparent;
     min-width: 100%;
@@ -137,6 +144,7 @@
 }
 
 .komet-bg{
+  font-family: Inter;
   background: url(../../public/assets/komet_bg.png);
   background-repeat: no-repeat;
   background-size: cover;

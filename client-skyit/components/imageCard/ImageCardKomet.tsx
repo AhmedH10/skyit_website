@@ -10,6 +10,7 @@ import learnMoreButton from '../../public/assets/learn-more-button.png'
 import Footer from "../shared/footer/Footer";
 import KometRobot from "../../public/assets/Komet_Robot.png";
 import KometPhone from "../../public/assets/Komet_Phone.png";
+import Head from "next/head";
 
 interface Props {
     // title: any;

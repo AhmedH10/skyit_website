@@ -5,6 +5,7 @@ import Image from "next/image";
 import Button from 'react-bootstrap/Button';
 import learnMoreButton from '../../public/assets/learn-more-button.png';
 import OrionDuo from "../../public/assets/Orion_Duo_title.png";
+import Head from "next/head";
 
 interface Props {
     // title: any;
