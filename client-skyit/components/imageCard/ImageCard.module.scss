@@ -1,10 +1,14 @@
 @import "/styles/variables.scss";
+@import "/styles/variables.scss";
 
 @font-face {
   font-family: Inter;
   src: url('https://fonts.googleapis.com/css?family=Inter');
 }
 
+.promise-title {
+  
+}
 .body {
   // font-family: 'K2D';
 }
@@ -793,6 +797,9 @@
 
 @media screen and (max-width:470px) //promises overlap promises title
 {
+  .promise-title {
+    margin-bottom: 10%;
+  }  
 
 }
 
@@ -1043,5 +1050,17 @@
 // {
 //   .komet-button {
 //     margin-top: -10%;
+//   }
+// }
+
+// @media screen and (max-width:1105px) {
+//   .orion-bg {
+//     margin-top: 500px;
+//   }
+// }
+
+// @media screen and (max-width:1105px) {
+//   .orion-bg {
+//     margin-top: 110%;
 //   }
 // }
