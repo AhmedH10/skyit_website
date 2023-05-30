@@ -877,6 +877,19 @@
   }
 }
 
+// @media screen and (min-width:576px) and (max-width:735px) //Orion Duo title image is weird as sin
+// {
+//   .microsoft-logo {
+//     width: 150%;
+//     margin-right: -40%;
+//   }
+// }
+
+@media screen and (min-width:736px) and (max-width:930px)
+{
+
+}
+
 @media screen and (min-width: 575px) and (max-width:861px) //orion robot and phone not on same line
 {
   .orion-images {
