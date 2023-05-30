@@ -914,45 +914,51 @@
   }
 }
 
-@media screen and (min-width: 576px) and (max-width:600px)
-{
-  .komet-button {
-    margin-top: -79%;
-  }
-}
+// @media screen and (min-width: 576px) and (max-width:600px)
+// {
+//   .komet-button {
+//     margin-top: -79%;
+//   }
+// }
 
 @media screen and (min-width: 576px) and (max-width:1014px)
 {
   .komet-images {
-    width: 48%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: -10%;
+    margin-top: 40%;
+    // margin-right: auto;
+    width: 98%;
   }
 }
 
 
-@media screen and (min-width: 600px) and (max-width:692px)
-{
-  .komet-button {
-    margin-top: -40%;
-  }
-}
+// @media screen and (min-width: 600px) and (max-width:692px)
+// {
+//   .komet-button {
+//     margin-top: -40%;
+//   }
+// }
 
-@media screen and (min-width: 693px) and (max-width:783px)
-{
-  .komet-button {
-    margin-top: -70%;
-  }
-}
+// @media screen and (min-width: 693px) and (max-width:783px)
+// {
+//   .komet-button {
+//     margin-top: -70%;
+//   }
+// }
 
-@media screen and (min-width: 986px) and (max-width:1014px)
-{
-  .komet-images {
-    margin-left: -23.5%;
-  }
+// @media screen and (min-width: 986px) and (max-width:1014px)
+// {
+//   .komet-images {
+//     margin-left: -23.5%;
+//   }
 
-  .komet-button {
-    margin-top: -10%;
-  }
-}
+//   .komet-button {
+//     margin-top: -10%;
+//   }
+// }
 
 @media screen and (max-width: 576px)
 {
@@ -966,17 +972,21 @@
   }
 }
 
-@media screen and (min-width: 576px)
-{
-  .komet-images {
-    // display: inline-block;
-    // margin-left: -24%;
-  }
+// @media screen and (min-width: 577px) and (max-width:600px)
+// {
+//   .komet-button {
+//     margin-top: -60%;
+//   }
 
-  // .komet-description {
-  //   margin-top: 30%;
-  // }
-}
+//   .komet-images {
+//     display: inline-flex;
+//     margin-left: -1%;
+//   }
+
+//   // .komet-description {
+//   //   margin-top: 30%;
+//   // }
+// }
 
 @media screen and (min-width:1001px) and (max-width:1104px)
 {
