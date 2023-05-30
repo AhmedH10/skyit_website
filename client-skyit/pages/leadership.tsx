@@ -8,8 +8,6 @@ import Binary from "../public/assets/Binary_001.png"
 import Aurora from "../public/assets/Aurora.png"
 import Ellipse from "../public/assets/Ellipse.png"
 import GridText from "../public/assets/GridText.png"
-import Nav from "../components/shared/nav/Navigation_v2"
-import Navigation from '../components/shared/nav/Navigation_v2-homepage';
 
 const LeadershipProp = {
   image1: Binary,
@@ -34,14 +32,10 @@ const Leadership: React.FC = () => {
         <title>Leadership</title>
         <link rel="icon" href="/favicon.ico" />
       </Head>
-      <div className={styles["leadership-top"]} style={{color: "#FFFFFF"}}>
         <div className={styles.container}>
-        <Navigation />
-        <Nav/>
           {/*top part of leadership page*/}
           <LeadershipCard {...LeadershipProp} />
         </div>
-      </div>
       <div className={styles["leadership-bottom"]} style={{color: "#FFFFFF"}}>
       <div className={styles.container}>
           <h1 className={`${styles.textCenter} ${styles.text}`}>Leadership Team</h1>
