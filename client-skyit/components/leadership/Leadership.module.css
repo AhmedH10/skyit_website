@@ -18,6 +18,7 @@
     width: 100%;
     max-width: 100%;
     margin: auto;
+    padding-top: 100px;
   }
 
   .textCenter {
@@ -25,11 +26,13 @@
     padding-top: 15px;
     padding-right: 5px;
     padding-bottom: 10px;
+    font-style: italic;
   }
 
   .text {
     color: #ffc107;
     font-size: 1.5rem;
+    font-weight: bold;
   }
 
   .text1 {
@@ -37,6 +40,7 @@
     font-size: 1.2rem;
     padding-top: 10px;
     padding-bottom: 10px;
+    font-weight: bold;
   }
 
   .text2 {
@@ -62,7 +66,7 @@
   text-align: center;
 }
 
-  .figureImg {
+.imgFluid {
     box-shadow: 0px 8px 15px 0px rgb(4, 164, 237);
   }
   .imgFluid {
@@ -71,24 +75,95 @@
     border-radius: 50%;
   }
 
-  .logo {
-    max-width: 100%;
-    height: auto;
-  }
-
-  .brand {
-    text-align: center;
-    background-color: black; /* Black background */
-    color: #808080; /* Grey text color */
-    margin-top: 20px;
-  }
-
   .containerFluid {
     background-color: black; /* Black background color for footer */
     max-width: 100%;
     height: auto;
   }
 
+  .justifyContentEnd {
+    justify-content: flex-end;
+  }
+
+  /*styles for top part of leadership page*/
+
+  .leadership-body {
+    background-color: black;
+    max-width: 100%;
+    max-height: 100%;
+    margin-bottom: -98%;
+    margin-top: 22rem;
+  }
+
+  .leadership-title {
+    font-size: 4rem !important;
+    text-align: center;
+    margin-top: 50rem;
+    margin-left: 11rem;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 700;
+    line-height: 98.52%;
+    text-align: center;
+    color: #CEE8FF;
+    text-shadow: 0px 0px 11.2935px #48A7FF;
+    z-index: 1;
+  }
+
+  @media (min-width: 300px) and (max-width: 422px) {
+    .leadership-title {
+      position: absolute;
+      font-size: 1.5rem !important;
+      top: -20rem;
+      left: -9rem;
+    }
+
+    .leadership-body {
+      margin-bottom: 0%;
+    }
+  }
+
+  @media (min-width: 423px) and (max-width: 500px) {
+    .leadership-title {
+      position: absolute;
+      font-size: 2.2rem !important;
+      top: -14rem;
+      left: -9.5rem;
+    }
+
+    .leadership-body {
+      margin-bottom: -10%;
+    }
+  }
+
+  @media (min-width: 501px) and (max-width: 699px) {
+    .leadership-title {
+      position: absolute;
+      font-size: 2.6rem !important;
+      top: -20rem;
+      left: -6.5rem;
+    }
+
+    .leadership-body {
+      margin-bottom: -40%;
+    }
+}
+
+@media (min-width: 700px) and (max-width: 899px){
+
+  .leadership-title {
+      position: absolute;
+      font-size: 2.8rem !important;
+      top: -8rem !important;
+      left: -6rem;
+    }
+
+  .leadership-text {
+    font-size: 1.3rem;
+    margin-top: 70% !important;
+    text-align: left;
+    font-family: 'Inter';
+    text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
 
   .Navigation{
     position: relative;
@@ -96,9 +171,21 @@
     width: 100%;
   }
 
-  /*styles for top part of leadership page*/
-  
   .leadership-body {
+    margin-bottom: -110%;
+  }
+}
+
+@media (min-width: 899.1px) {
+
+  .leadership-title {
+      position: absolute;
+      font-size: 4rem !important;
+      top: 3rem;
+      left: -9rem;
+    }
+
+  .leadership-text {
     background-color: black;
     font-family: Inter;
     /* margin-top: 6%; */
@@ -132,28 +219,50 @@
     filter: drop-shadow(0 2mm 4mm #1E90FF);
     font-weight:600;
     text-shadow: 1px 1px #48A7FF;
-
-    
-  
   }
   
   .leadership-text {
-    font-size: 2.2rem;
-    font-weight: 400;
-    margin-top: auto;
-    margin-bottom: 2rem;
+    font-size: 1.3rem;
+    margin-top: 60% !important;
+    text-align: left;
+    font-family: 'Inter';
+    text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
   }
-  
-  @media (max-width: 1000px) {
+
+  .leadership-body {
+    margin-bottom: -120%;
+  }
+}
+
+@media (min-width: 1100px) {
+
+  .leadership-title {
+      position: absolute;
+      font-size: 5rem !important;
+      top: 10rem;
+      left: -7rem;
+    }
+  }
+
+@media (min-width: 1200px) {
+
     .leadership-title {
-      font-size: 1.4rem;
+        position: absolute;
+        font-size: 5rem !important;
+        top: 19rem;
+        left: -7rem;
+      }
     }
-  
-    .leadership-text {
-      font-size: 1rem;
-    }
+
+  .leadership-text {
+    font-size: 1.9rem;
+    font-weight: 400;
+    margin-top: 52rem;
+    text-align: left;
+    font-family: 'Inter';
+    text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
   }
-  
+
   .leadership-body .image-text-overlay {
     position: absolute;
     justify-content: center;
@@ -162,30 +271,30 @@
     width: 90%;
     z-index: 1;
   }
-  
+
   .image-container {
     display: flex;
     justify-content: center;
     align-items: center;
   }
-  
+
   .image-container .image-middle {
     position: absolute;
   }
-  
+
   .image-container .image-right {
     position: relative;
     top: -3vw;
   }
-  
+
   .image-container .image-left {
     position: relative;
     top: 2vw;
   }
-  
+
   .image-bottom {
     position: relative;
     display: flex;
     justify-content: center;
-    top: -40vw;
-  } 
+    top: -60vw;
+  }
