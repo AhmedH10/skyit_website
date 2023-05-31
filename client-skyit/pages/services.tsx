@@ -59,8 +59,8 @@ return (
     <CounsultingCard {...CardTwoProps} />
     <Card className={styles["servicesStars"]}>
     <WorkedCard {...CardThreeProps} />
-    <Footer/>
     </Card>
+    <Footer/>
     </div>
 
 </>

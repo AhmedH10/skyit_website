@@ -6,6 +6,7 @@ import Image from 'next/image';
 import CommunityCard from "../components/imageCard/CommunityCard";
 import Binary from "../public/assets/Binary_black_008 1.png";
 import Eclipse from "../public/assets/Ellipse 11.png";
+import Footer from "../components/shared/footer/Footer";
 
 const Community: NextPage=()=>{
 
@@ -27,9 +28,8 @@ return(
 		</Head>
          
         <div style={{backgroundColor: "#000000"}}>
-        <Navigation_v2/>
 <CommunityCard {...LeadershipProp}></CommunityCard>
-    
+<Footer />
     </div>
 
     </>

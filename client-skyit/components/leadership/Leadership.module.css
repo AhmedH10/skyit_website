@@ -1,5 +1,11 @@
 /* Author Melody and Edited by Ahmed H
    Leadership.module.css */
+
+   @font-face {
+    font-family: Inter;
+    src: url('https://fonts.googleapis.com/css?family=Inter');
+   }
+
 .footerRow {
     display: flex;
     align-items: center;
@@ -61,6 +67,9 @@
 }
 
 .imgFluid {
+    box-shadow: 0px 8px 15px 0px rgb(4, 164, 237);
+  }
+  .imgFluid {
     width: 250px;
     height: auto;
     border-radius: 50%;
@@ -155,6 +164,11 @@
     text-align: left;
     font-family: 'Inter';
     text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+
+  .Navigation{
+    position: relative;
+    z-index: 9999; /* Set a high z-index value to ensure it's above all layers */
+    width: 100%;
   }
 
   .leadership-body {
@@ -171,6 +185,42 @@
       left: -9rem;
     }
 
+  .leadership-text {
+    background-color: black;
+    font-family: Inter;
+    /* margin-top: 6%; */
+    max-width: 100%;
+    max-height: 100%;
+    margin-bottom: -75%;
+  }
+
+  .leadership-bottom {
+    font-family: Inter;
+  }
+  
+  .leadership-title {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 1rem;
+    z-index: 1;
+    margin-top: 5rem;
+    text-shadow: 1px 1px #48A7FF;
+  }
+
+  .leadership-team {
+    text-align: center;
+    padding-top: 15px;
+    padding-right: 5px;
+    padding-bottom: 10px;
+    font-size: 1.5rem;
+    color: white;
+    font-weight: bold;
+    letter-spacing: 0.06rem;
+    filter: drop-shadow(0 2mm 4mm #1E90FF);
+    font-weight:600;
+    text-shadow: 1px 1px #48A7FF;
+  }
+  
   .leadership-text {
     font-size: 1.3rem;
     margin-top: 60% !important;

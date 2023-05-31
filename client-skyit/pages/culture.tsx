@@ -87,8 +87,8 @@ const Culture: NextPage = () => {
         <Card className={styles["culture-stars-background"]}>
           <ValuesCard {...CultureValuesCard} />
           <MeetTheTeamCard {...CultureMeetTheTeamCard} />
-          <Footer />
         </Card>
+        <Footer />
       </div>
     </>
   );

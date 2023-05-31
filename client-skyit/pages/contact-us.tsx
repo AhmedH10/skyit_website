@@ -25,10 +25,11 @@ const Contact: NextPage = () => {
         <meta name="description" content="Desc goes here" />
         <link rel="icon" href="/favicon.ico" />
       </Head>
-      <div style={{ color: "#1E1E1E" }}>
+      <div style={{ backgroundColor: "black", color: "#1E1E1E" }}>
         <ContactBanner />
+        <ContactForm />
       </div>
-      <ContactForm />
+      
     </>
   );
 };

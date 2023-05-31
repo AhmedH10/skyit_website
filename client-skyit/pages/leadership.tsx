@@ -33,6 +33,7 @@ const Leadership: React.FC = () => {
       <Head>
         <title>Leadership</title>
         <link rel="icon" href="/favicon.ico" />
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter"/>
       </Head>
       <div style={{ backgroundColor: "black" }}>
         <Banner {...Banner} />
@@ -44,9 +45,9 @@ const Leadership: React.FC = () => {
           </div>
           {/*lower-half part of leadership page*/}
       <div className={styles["leadership-bottom"]} style={{color: "#FFFFFF"}}>
-      <div className={styles.container}>
+        <div className={styles.container}>
+        <h1 className={styles["leadership-team"]}>LEADERSHIP TEAM</h1>
 
-          <h1 className={`${styles.textCenter} ${styles.text}`}>Leadership Team</h1>
           <h2 className={`${styles.textCenter} ${styles.text}`}>Professional leaders provide reliable and innovating solutions</h2>
           <div className={styles.row}>
           {people.map((person, index) => (
@@ -72,8 +73,11 @@ const Leadership: React.FC = () => {
           <Footer/>
         </div>
         </div>
+          <div className={styles['footer']}>
+            <Footer />
+          </div>
         </div>
-        </div>
+      </div>
     </>
   );
 };
