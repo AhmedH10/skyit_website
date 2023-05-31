@@ -40,7 +40,8 @@ const Leadership: React.FC = () => {
         </div>
       <div className={styles["leadership-bottom"]} style={{color: "#FFFFFF"}}>
         <div className={styles.container}>
-          <h1 className={styles["leadership-team"]}>LEADERSHIP TEAM</h1>
+        <h1 className={styles["leadership-team"]}>LEADERSHIP TEAM</h1>
+  
           <h2 className={`${styles.textCenter} ${styles.text}`}>Professional leaders provide reliable and innovating solutions</h2>
           <div className={styles.row}>
           {people.map((person, index) => (
