@@ -117,6 +117,7 @@
     margin-bottom: 1rem;
     z-index: 1;
     margin-top: 5rem;
+    text-shadow: 1px 1px #48A7FF;
   }
 
   .leadership-team {
@@ -129,6 +130,11 @@
     font-weight: bold;
     letter-spacing: 0.06rem;
     filter: drop-shadow(0 2mm 4mm #1E90FF);
+    font-weight:600;
+    text-shadow: 1px 1px #48A7FF;
+
+    
+  
   }
   
   .leadership-text {
