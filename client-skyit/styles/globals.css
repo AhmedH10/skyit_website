@@ -194,9 +194,12 @@ a {
   }
 } */
 
-@media screen and (max-width:961px) /*pioneering desc overlaps title */ 
+@media screen and (min-width: 694px) and (max-width:961px) /*pioneering desc overlaps title */ 
 {
-
+  .home-pioneering-description {
+    margin-top: 6%;
+    width: 50%;
+  }
 }
 
 @media screen and (max-width:470px) /*romises overlap promises title*/
@@ -211,5 +214,27 @@ a {
 
 @media screen and (max-width: 694px) /*Pioneering Aviation Technology of the Future font should be a bit smaller*/
 {
+  .home-pioneering {
+    font-size: 24px;
+    width: 75%;
+  }
+}
 
+@media screen and (max-width:480px)
+{
+  .home-pioneering-description {
+    margin-top: 10%;
+  }
+}
+
+@media screen and (max-width:348px)
+{
+  .home-pioneering-description {
+    margin-top: 10%;
+  }
+
+  .home-pioneering {
+    font-size: 20px;
+    width: 88%;
+  }
 }
