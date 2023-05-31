@@ -194,3 +194,22 @@ a {
   }
 } */
 
+@media screen and (max-width:961px) /*pioneering desc overlaps title */ 
+{
+
+}
+
+@media screen and (max-width:470px) /*romises overlap promises title*/
+{
+
+}
+
+@media screen and (max-width:507px) /*promises don't fit entire screen width*/
+{
+
+}
+
+@media screen and (max-width: 694px) /*Pioneering Aviation Technology of the Future font should be a bit smaller*/
+{
+
+}
