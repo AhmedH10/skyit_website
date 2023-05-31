@@ -71,7 +71,7 @@ const ContactForm = () => {
                         border: "none",
                         borderBottom: "1px solid white",
                         borderRadius: "0%",
-                        marginBottom: "8%",
+                        marginBottom: "10%",
                       }}
                     />
                   </FloatingLabel>
