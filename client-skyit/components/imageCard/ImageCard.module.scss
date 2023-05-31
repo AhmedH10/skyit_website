@@ -855,7 +855,7 @@
     margin-left: auto;
     margin-right: auto;
     width: 64%;
-    margin-top: 10%;
+    margin-top: -3%;
   }
 
   .orion-image {
@@ -872,9 +872,13 @@
 
   .orion-button, .orionduo-button, .komet-button {
     display: flex;
+    float: none;
     align-items: center;
     justify-content: center;
-    margin-right: 25%;
+    margin-left: auto;
+    margin-right: auto;
+    // margin-bottom: -10%
+    // margin-right: 25%;
   }
 
 }
