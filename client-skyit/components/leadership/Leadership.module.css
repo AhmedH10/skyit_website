@@ -118,6 +118,18 @@
     z-index: 1;
     margin-top: 5rem;
   }
+
+  .leadership-team {
+    text-align: center;
+    padding-top: 15px;
+    padding-right: 5px;
+    padding-bottom: 10px;
+    font-size: 1.5rem;
+    color: white;
+    font-weight: bold;
+    letter-spacing: 0.06rem;
+    filter: drop-shadow(0 2mm 4mm #1E90FF);
+  }
   
   .leadership-text {
     font-size: 2.2rem;
