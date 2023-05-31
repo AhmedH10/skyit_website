@@ -157,7 +157,6 @@ const ContactForm = () => {
         </div>
 
         <Footer />
-        <div style={{ backgroundColor: "black", height: "1px" }}></div> {/* Black color row */}
       </div>
     </>
   );
