@@ -204,12 +204,19 @@ a {
 
 @media screen and (max-width:470px) /*romises overlap promises title*/
 {
-
+  .promise-title {
+    font-size: 28px;
+    width: 75%;
+  }
 }
 
-@media screen and (max-width:507px) /*promises don't fit entire screen width*/
+@media screen and (min-width:402px) and (max-width:603px) /*promises don't fit entire screen width*/
 {
-
+  .promise-content > * {
+    font-size: 18px;
+    margin-left: 5%;
+    margin-right: 4%;
+  }
 }
 
 @media screen and (max-width: 694px) /*Pioneering Aviation Technology of the Future font should be a bit smaller*/
