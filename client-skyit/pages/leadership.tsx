@@ -31,6 +31,7 @@ const Leadership: React.FC = () => {
       <Head>
         <title>Leadership</title>
         <link rel="icon" href="/favicon.ico" />
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter"/>
       </Head>
         <div className={styles.container}>
           {/*top part of leadership page*/}
