@@ -5,6 +5,7 @@ import { useEffect, useMemo, useState } from 'react';
 import axios from 'axios';
 import Navigation from '../shared/nav/Navigation_v2-homepage';
 import Footer from '../shared/footer/Footer-home';
+import styles from "../../components/imageCard/ImageCard.module.scss";
 
 const terrainProvider = createWorldTerrain({
   // requestWaterMask : true,
@@ -57,7 +58,7 @@ export default function Cesium() {
       <div className='credit-display' id='2'>1</div>
       <Viewer 
       style={{
-          position: "absolute",
+          position: "relative",
           height: "200vh",
           top: 0,
           left: 0,

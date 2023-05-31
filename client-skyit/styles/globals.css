@@ -194,3 +194,88 @@ a {
   }
 } */
 
+@media screen and (min-width: 694px) and (max-width:961px) /*pioneering desc overlaps title */ 
+{
+  .home-pioneering-description {
+    margin-top: 6%;
+    width: 50%;
+  }
+}
+
+@media screen and (max-width:470px) /*romises overlap promises title*/
+{
+  .promise-title {
+    font-size: 28px;
+    width: 75%;
+  }
+}
+
+@media screen and (max-width:274px)
+{
+  .promise-title {
+    font-size: 18px;
+  }
+
+  .promise-content > * {
+    font-size: 3px;
+  }
+
+}
+
+@media screen and (max-width:401px)
+{
+  .promise-content > * {
+    font-size: 13px;
+    margin-left: 3%;
+    margin-right: 4%;
+  }
+
+  .promise-container {
+  /* .promise-container { */
+    padding-left: 5%;
+    padding-right: 5%;    
+
+  }
+}
+
+@media screen and (min-width:402px) and (max-width:603px) /*promises don't fit entire screen width*/
+{
+  .promise-content > * {
+    font-size: 18px;
+    margin-left: 5%;
+    margin-right: 5%;
+  }
+
+  .promise-container{
+    padding-left: 5%;
+    padding-right: 5%;    
+
+  }
+}
+
+@media screen and (max-width: 694px) /*Pioneering Aviation Technology of the Future font should be a bit smaller*/
+{
+  .home-pioneering {
+    font-size: 24px;
+    width: 75%;
+  }
+}
+
+@media screen and (max-width:480px)
+{
+  .home-pioneering-description {
+    margin-top: 10%;
+  }
+}
+
+@media screen and (max-width:348px)
+{
+  .home-pioneering-description {
+    margin-top: 10%;
+  }
+
+  .home-pioneering {
+    font-size: 20px;
+    width: 88%;
+  }
+}
