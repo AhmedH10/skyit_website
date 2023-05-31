@@ -31,6 +31,7 @@ const Leadership: React.FC = () => {
       <Head>
         <title>Leadership</title>
         <link rel="icon" href="/favicon.ico" />
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter"/>
       </Head>
         <div className={styles.container}>
           {/*top part of leadership page*/}
@@ -38,7 +39,7 @@ const Leadership: React.FC = () => {
         </div>
       <div className={styles["leadership-bottom"]} style={{color: "#FFFFFF"}}>
       <div className={styles.container}>
-          <h1 className={`${styles.textCenter} ${styles.text}`}>Leadership Team</h1>
+          <h1 className={styles["leadership-team"]}>LEADERSHIP TEAM</h1>
           <h2 className={`${styles.textCenter} ${styles.text}`}>Professional leaders provide reliable and innovating solutions</h2>
           <div className={styles.row}>
           {people.map((person, index) => (
@@ -59,7 +60,7 @@ const Leadership: React.FC = () => {
           </div>
           <div className={styles.brand}>
             <h5 className={styles.navbarBrand}>SkyIT is a Proud Subsidiary of GBCS Group Ltd.</h5>
-            <h6 className={styles.navbarBrand}>&copy; SkyIT 2023 - Powered by GBCS Group LTD.</h6>
+            <h6 style={{paddingBottom: '3px', marginBottom: '0px'}} className={styles.navbarBrand}>&copy; SkyIT 2023 - Powered by GBCS Group LTD.</h6>
           </div>
         </div>
         </div>
