@@ -280,6 +280,17 @@ a {
   }
 }
 
+/* @media screen and  (min-width:570px) and (max-width:600px) */
+/* { */
+  /* .home-pioneering-description { */
+    /* margin-bottom: 20%;
+  }
+
+  .promise-title {
+    margin-top: 10%;
+  } */
+/* } */
+
 @media screen and (max-width:600px)
 {
   .home-pioneering {
@@ -298,12 +309,11 @@ a {
   }
 
   .promise-title {
-    margin-top: 70%;
+    margin-top: 51%;
   }
 
   .promise-content > * {
-    margin-top: 168%;
-    margin-bottom: -10%;
+    margin-top: 120%;
   }
 
   .promise-button {
