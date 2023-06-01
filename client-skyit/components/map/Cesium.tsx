@@ -19,9 +19,9 @@ export default function Cesium() {
     const [windowSize, setWindowSize] = useState([window.innerWidth, window.innerHeight])
 
     useEffect(()=>{
-      const handleWindowSize = () => {setWindowSize([window.innerWidth, window.innerHeight])}
+      // const handleWindowSize = () => {setWindowSize([window.innerWidth, window.innerHeight])}
 
-      window.addEventListener('resize', handleWindowSize)
+      // window.addEventListener('resize', handleWindowSize)
     })
 
     const returnPromisesTitle = () => {
@@ -47,7 +47,13 @@ export default function Cesium() {
                 return error;
             }
         }
+
+       const windowHeight = () => {
+        const handleWindowSize = () => {setWindowSize([window.innerWidth, window.innerHeight])}
+        window.addEventListener('resize', handleWindowSize)
+      }
         asyncFunction();
+        windowHeight();
         
       }, []);  
 
