@@ -93,10 +93,12 @@ const OrionCard: React.FC<Props> = ({
                 </Card.Body>
                     <Card.Body>
                         <div className={styles['orion-button']}>
-                          <Image 
+                          {/* <Image 
                              alt="image"
                              src={learnMoreButton }
-                            />
+                            /> */}
+
+                            <button className={styles['orion-actual-button']}>Learn More</button>
                         </div>
                     </Card.Body>
                     <Card.Body>

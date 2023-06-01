@@ -39,6 +39,46 @@
   
 }
 
+.orion-actual-button {
+  // position: absolute;
+  // z-index: 2;
+  // top: 70%;
+  // width: 100px;
+  color: #2F2F2F;
+  font-weight: 600;
+  background: #C3D0EF;
+  border-radius: 8px;
+  padding: 0.5% 3%;
+  border: none;
+}
+
+.orion-duo-actual-button {
+  // position: absolute;
+  // z-index: 2;
+  // top: 70%; 
+  // width: 100px;
+  color: #2F2F2F;
+  font-weight: 600;
+  background: #C3D0EF;
+  border-radius: 8px;
+  padding: 0.5% 3%;
+  border: none;
+}
+
+.komet-actual-button {
+  // position: absolute;
+  // position: absolute;
+  // z-index: 2;
+  // top: 70%;
+  // width: 100px;
+  color: #2F2F2F;
+  font-weight: 600;
+  background: #C3D0EF;
+  border-radius: 8px;
+  padding: 0.5% 3%;
+  border: none;
+}
+
 .orion-duo-card {
   margin-top: 4%;
   margin-bottom: 3%;
@@ -899,10 +939,14 @@
     float: none;
     align-items: center;
     justify-content: center;
-    margin-left: auto;
-    margin-right: auto;
+    // margin-left: auto;
+    // margin-right: auto;
     // margin-bottom: -10%
     // margin-right: 25%;
+  }
+
+  .komet-button {
+    width: 120px;
   }
 
 }

@@ -41,10 +41,11 @@ const OrionDuoCard: React.FC<Props> = ({
 
                 <Card.Body>
                     <div className={styles['orionduo-button']}>
-                        <Image 
+                        {/* <Image 
                             alt="image"
                             src={ learnMoreButton }
-                            />
+                            /> */}
+                            <button className={styles['orion-duo-actual-button']}>Learn More</button>
                     </div>
                                 
                 </Card.Body>
