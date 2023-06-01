@@ -31,7 +31,7 @@ const JobCardModal: React.FC<Props> = ({info, info2, area, showArrow, hideArrow,
 	const [lgShow, setLgShow] = useState(ShowModal);
 	
 	//takes in the index and uses it to determine which modal to hide/show
-	const handleClose = (i) => {
+	const handleClose = (i:any) => {
 		return () => {
 			let target = i;
 			showArrow();
@@ -43,7 +43,7 @@ const JobCardModal: React.FC<Props> = ({info, info2, area, showArrow, hideArrow,
 			}
 	};	
 	
-	const handleOpen = (i) => {
+	const handleOpen = (i:any) => {
 		return () => {
 			let target = i;
 			hideArrow();
@@ -62,15 +62,15 @@ const JobCardModal: React.FC<Props> = ({info, info2, area, showArrow, hideArrow,
 				<Card className={styles['posit-area']}>
 				<Card.Header as="h4" className={styles['pos-are']}> { `${area} (${info.length + info2.length})` } </Card.Header>
 					{
-						info.map((ele, i) => {
+						info.map((ele:any, i:any) => {
 							return(
-								<Card className={styles['posit-job']}>
+								<Card className={styles['posit-job']} key={i}>
 								<Card.Body>
 									<Card.Text className={`mb-1 ${styles['black-text']}`}> { ele.Location } </Card.Text>
 									<Card.Title as="h4" className="mb-3">{ ele.JobTitle } </Card.Title>
 									<div>
 										<Card.Subtitle style={{"float": "left"}}> { ele.JobType } </Card.Subtitle>
-										<Card.Link style={{"float": "right", "visibility": arrowVis}} onClick={handleOpen(i)}>
+										<Card.Link style={{"float": "right"}} onClick={handleOpen(i)}>
 											<Image 
 											width={30}
 											height={15}
@@ -85,15 +85,15 @@ const JobCardModal: React.FC<Props> = ({info, info2, area, showArrow, hideArrow,
 						})
 					}
 					{
-						info2.map((ele, i) => {
+						info2.map((ele:any, i:any) => {
 							return(
-								<Card className={styles['posit-job']}>
+								<Card className={styles['posit-job']} key={i}>
 								<Card.Body>
 									<Card.Text className={`mb-1 ${styles['black-text']}`}> { ele.Location } </Card.Text>
 									<Card.Title as="h4" className="mb-3">{ ele.JobTitle } </Card.Title>
 									<div>
 										<Card.Subtitle style={{"float": "left"}}> { ele.JobType } </Card.Subtitle>
-										<Card.Link style={{"float": "right", "visibility": arrowVis}} onClick={handleOpen(i + info.length)}>
+										<Card.Link style={{"float": "right"}} onClick={handleOpen(i + info.length)}>
 											<Image 
 											width={30}
 											height={15}
@@ -111,7 +111,7 @@ const JobCardModal: React.FC<Props> = ({info, info2, area, showArrow, hideArrow,
 			</Card>
         </CardGroup>
 		{
-			info.map((ele, i) => {
+			info.map((ele:any, i:any) => {
 				return(
 					<Modal
 					contentClassName={styles['job-modal']}
@@ -122,6 +122,7 @@ const JobCardModal: React.FC<Props> = ({info, info2, area, showArrow, hideArrow,
 					keyboard={false}
 					aria-labelledby="contained-modal-title-vcenter"
 					centered
+					key={i}
 					>
 						<Modal.Header closeButton closeVariant="white" style={{"borderBottom": "transparent"}}> </Modal.Header>
 						<Modal.Header>
@@ -143,8 +144,8 @@ const JobCardModal: React.FC<Props> = ({info, info2, area, showArrow, hideArrow,
 											<Card.Text>To support your success we will be providing you with:</Card.Text>
 											<ul className={styles['job-card-list']}>
 												{
-													ele.SupportList.map((item, i) =>{
-														return(<li>{item}</li>);
+													ele.SupportList.map((item:any, i:any) =>{
+														return(<li key={i}>{item}</li>);
 													})
 												}
 											</ul>
@@ -156,8 +157,8 @@ const JobCardModal: React.FC<Props> = ({info, info2, area, showArrow, hideArrow,
 											<Card.Title className={styles['']}>Day in the life:</Card.Title>
 											<ul className={styles['job-card-list']}>
 												{
-													ele.DayInLife.map((item, i) =>{
-														return(<li>{item}</li>);
+													ele.DayInLife.map((item:any, i:any) =>{
+														return(<li key={i}>{item}</li>);
 													})
 												}
 											</ul>
@@ -166,8 +167,8 @@ const JobCardModal: React.FC<Props> = ({info, info2, area, showArrow, hideArrow,
 											<Card.Title className={styles['']}>What we are looking for:</Card.Title>
 											<ul className={styles['job-card-list']}>
 												{
-													ele.WhatWeLook.map((item, i) =>{
-														return(<li>{item}</li>);
+													ele.WhatWeLook.map((item:any, i:any) =>{
+														return(<li key={i}>{item}</li>);
 													})
 												}
 											</ul>
@@ -206,7 +207,7 @@ const JobCardModal: React.FC<Props> = ({info, info2, area, showArrow, hideArrow,
 			})
 		}
 		{
-			info2.map((ele, i) => {
+			info2.map((ele:any, i:any) => {
 				return(
 					<Modal
 					contentClassName={styles['job-modal']}
@@ -217,6 +218,7 @@ const JobCardModal: React.FC<Props> = ({info, info2, area, showArrow, hideArrow,
 					keyboard={false}
 					aria-labelledby="contained-modal-title-vcenter"
 					centered
+					key={i + info.length}
 					>
 					<Modal.Header closeButton closeVariant="white" style={{"borderBottom": "transparent"}}> </Modal.Header>
 					<Modal.Header>
