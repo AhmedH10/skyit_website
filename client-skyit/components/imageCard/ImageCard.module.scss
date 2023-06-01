@@ -805,9 +805,9 @@
       .text {
         font-size: larger;
     }
-      .orionduo-text {
-        font-size: larger
-      }
+      // .orionduo-text {
+      //   font-size: larger
+      // }
     // .small-title {
     //     font-size: larger;
     //     font-weight: 500;
@@ -941,6 +941,10 @@
     font-size: smaller;
   }
 
+  .orionduo-text {
+    text-align: left;
+  }
+
   .orion-button, .orionduo-button, .komet-button {
     display: flex;
     float: none;
@@ -996,6 +1000,10 @@
 @media screen and (min-width: 576px) and (max-width:600px) {
   .text, .orionduo-text{
     font-size: smaller;
+  }
+
+  .orionduo-text {
+    text-align: left;
   }
 
   .small-title {
