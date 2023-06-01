@@ -60,7 +60,7 @@ const ValuesCard: FC<Props> = ({
       <Card className={styles["culture-card"]}>
         <h2>{title}</h2>
         <p className={styles["values-text"]}>{description}</p>
-        <Row>
+        {/* <Row>
           <Col xl={4}>
             <ValuesCardValues
             text={""} {...{ image: image1, value: value1 }}            />
@@ -73,10 +73,11 @@ const ValuesCard: FC<Props> = ({
             <ValuesCardValues
             text={""} {...{ image: image3, value: value3 }}            />
           </Col>
-        </Row>
+        </Row> */}
       </Card>
     </>
   );
 };
+ 
 
 export default ValuesCard;
