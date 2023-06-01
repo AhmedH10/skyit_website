@@ -866,6 +866,13 @@
   .orion-bg {
     background-color: black;
   }
+
+  .komet-bg {
+    background: url('../../public/assets/komet_mobile_bg.png');
+    background-size:cover;
+    background-repeat: no-repeat;
+    margin-right: 70%;
+  }
 }
 
 @media screen and (max-width:470px) //promises overlap promises title
