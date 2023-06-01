@@ -16,17 +16,24 @@ const ionImageryProvider = new IonImageryProvider({ assetId: 3812 });
 
 export default function Cesium() {
     const [openskyData, setOpenSkyData] = useState([]);    // const [reducedData, setReducedData] = useState<null | []>([]);
-    const windowSize = useRef([window.innerWidth, window.innerHeight])
+    const [windowSize, setWindowSize] = useState([window.innerWidth, window.innerHeight])
 
-    const checkWidth = () => {
-      if (windowSize.current[0] < 600)
+    useEffect(()=>{
+      const handleWindowSize = () => {setWindowSize([window.innerWidth, window.innerHeight])}
+
+      window.addEventListener('resize', handleWindowSize)
+    })
+
+    const returnPromisesTitle = () => {
+
+      if (windowSize[0] < 600)
       {
-        // document.getElementsByClassName("promise-title")[0].innerHTML = "Our Promise"
-        // elements[0].innerHTML= "Our Promise"
+        return "Our Promise"
+      }
+      else {
+        return "SkyIT Promise"
       }
     }
-
-    checkWidth();
 
     useEffect(() => {
         const asyncFunction = async() =>{
@@ -96,7 +103,7 @@ export default function Cesium() {
         </div>
 
         <div className='promise-container'>
-          <span className='promise-title'>SkyIT’s Promise</span>
+          <span className='promise-title'>{returnPromisesTitle()}</span>
           <div className='promise-content'>
             <span className='promise-content1'>RELIABLE.</span>
             <span className='promise-content2'>TECHNOLOGICAL.</span>
