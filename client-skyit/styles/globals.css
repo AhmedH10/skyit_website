@@ -279,3 +279,38 @@ a {
     width: 88%;
   }
 }
+
+@media screen and (max-width:600px)
+{
+  .home-pioneering {
+    margin-top: 130%;
+    width: 81%;
+    /* margin-bottom: -10%; */
+    font-size: 18px;
+    line-height: 1.2em;
+  }
+  
+  .home-pioneering-description {
+    margin-top: 122%;
+    width: 85%;
+    font-size: smaller;
+    line-height: 1.2em;
+  }
+
+  .promise-title {
+    margin-top: 70%;
+  }
+
+  .promise-content > * {
+    margin-top: 168%;
+    margin-bottom: -10%;
+  }
+
+  .promise-button {
+    visibility: hidden;
+  }
+
+  /* .promise-button {
+    margin-top: 175%;
+  } */
+}

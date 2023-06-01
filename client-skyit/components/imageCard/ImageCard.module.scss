@@ -861,6 +861,13 @@
 
 }
 
+@media screen and (max-width:600px)
+{
+  .orion-bg {
+    background-color: black;
+  }
+}
+
 @media screen and (max-width:470px) //promises overlap promises title
 {
   .promise-title {
