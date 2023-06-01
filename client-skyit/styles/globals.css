@@ -283,7 +283,7 @@ a {
 @media screen and (max-width:580px)
 {
   .home-pioneering-description {
-    margin-top: 122%;
+    margin-top: 135%;
     width: 80%;
     font-size: smaller;
     line-height: 1.2em;
@@ -293,7 +293,7 @@ a {
 @media screen and (min-width:581px) and (max-width:600px)
 {
   .home-pioneering-description {
-    margin-top: 117%;
+    margin-top: 133%;
     width: 65%;
     font-size: smaller;
     line-height: 1.2em;
@@ -312,7 +312,7 @@ a {
 @media screen and (max-width:600px)
 {
   .home-pioneering {
-    margin-top: 130%;
+    margin-top: 145%;
     width: 81%;
     /* margin-bottom: -10%; */
     font-size: 18px;
