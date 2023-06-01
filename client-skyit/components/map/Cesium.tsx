@@ -1,11 +1,11 @@
 import { Viewer, Entity, PointGraphics, EntityDescription, BillboardGraphics, ShadowMap, Globe, Clock, ImageryLayer, CameraFlyHome, Camera, CameraFlyTo} from 'resium'
 import { JulianDate, ClockRange, ClockStep, ImageryProvider, createWorldImagery, Ion, IonImageryProvider, createWorldTerrainAsync, Timeline, destroyObject, ClockViewModel } from 'cesium';
 import { Cartesian3, createWorldTerrain, IonResource, CesiumTerrainProvider } from "cesium";
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useState, useRef } from 'react';
 import axios from 'axios';
 import Navigation from '../shared/nav/Navigation_v2-homepage';
 import Footer from '../shared/footer/Footer-home';
-import styles from "../../components/imageCard/ImageCard.module.scss";
+// import styles from "../../styles/globals.css";
 
 const terrainProvider = createWorldTerrain({
   // requestWaterMask : true,
@@ -15,8 +15,18 @@ const terrainProvider = createWorldTerrain({
 const ionImageryProvider = new IonImageryProvider({ assetId: 3812 });
 
 export default function Cesium() {
-    const [openskyData, setOpenSkyData] = useState([]);
-    // const [reducedData, setReducedData] = useState<null | []>([]);
+    const [openskyData, setOpenSkyData] = useState([]);    // const [reducedData, setReducedData] = useState<null | []>([]);
+    const windowSize = useRef([window.innerWidth, window.innerHeight])
+
+    const checkWidth = () => {
+      if (windowSize.current[0] < 600)
+      {
+        document.getElementsByClassName("promise-title")[0].innerHTML = "Our Promise"
+        // elements[0].innerHTML= "Our Promise"
+      }
+    }
+
+    checkWidth();
 
     useEffect(() => {
         const asyncFunction = async() =>{
