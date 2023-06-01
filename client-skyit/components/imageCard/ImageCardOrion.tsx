@@ -15,7 +15,7 @@ import Orion_Robot from "../../public/assets/Orion-Robot.png";
 import Head from 'next/head';
 
 const boxVariants = {
-    visible: {opacity: 1, scale: 1, x:0, delay: 20, ransition: {duration:1}},
+    visible: {opacity: 1, scale: 1, x:0, transition: {duration:1, delay:7}},
     hidden: {opacity: 0, scale: 0, x: 200}
 }
 
