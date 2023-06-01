@@ -79,7 +79,9 @@ export default function Cesium() {
         terrainProvider={terrainProvider}  
         imageryProvider={ionImageryProvider}
       >
-        <Navigation />
+        <div className='HomePage-Nav-Div'>
+          <Navigation />
+        </div>
         <div className='home-pioneering-container'>
         <span className='home-pioneering'>PIONEERING AVIATION TECHNOLOGY OF THE FUTURE</span>
         <span className='home-pioneering-description'>SkyIT is a Tech company that provides Reliable, Innovating, and Technological services to help the aviation fleet industry overcome modern challenges.</span>
