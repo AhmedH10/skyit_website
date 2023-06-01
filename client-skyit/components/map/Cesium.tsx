@@ -21,7 +21,7 @@ export default function Cesium() {
     const checkWidth = () => {
       if (windowSize.current[0] < 600)
       {
-        document.getElementsByClassName("promise-title")[0].innerHTML = "Our Promise"
+        // document.getElementsByClassName("promise-title")[0].innerHTML = "Our Promise"
         // elements[0].innerHTML= "Our Promise"
       }
     }

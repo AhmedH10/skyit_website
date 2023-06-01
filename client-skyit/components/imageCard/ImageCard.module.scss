@@ -43,7 +43,7 @@
   // position: absolute;
   // z-index: 2;
   // top: 70%;
-  // width: 100px;
+  width: 100px;
   color: #2F2F2F;
   font-weight: 600;
   background: #C3D0EF;
@@ -70,7 +70,7 @@
   // position: absolute;
   // z-index: 2;
   // top: 70%;
-  // width: 100px;
+  width: 100px;
   color: #2F2F2F;
   font-weight: 600;
   background: #C3D0EF;
@@ -946,6 +946,7 @@
     float: none;
     align-items: center;
     justify-content: center;
+    // width: 100px;
     // margin-left: auto;
     // margin-right: auto;
     // margin-bottom: -10%
@@ -953,7 +954,7 @@
   }
 
   .komet-button {
-    width: 120px;
+    width: 150px;
   }
 
 }
