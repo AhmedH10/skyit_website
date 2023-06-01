@@ -31,6 +31,7 @@
   text-decoration: none;
   position: relative;
   transition: border-width 0.4s linear;
+  padding-bottom: 1.5rem;
 
 
     &:hover{
@@ -39,7 +40,7 @@
     }
     &:after{
         background: none repeat scroll 0 0 transparent;
-        bottom: 0;
+        bottom: 15px;
         content: "";
         display: block;
         height: 2px;
@@ -205,6 +206,7 @@
     text-decoration: none;
     position: relative;
     transition: border-width 0.4s linear;
+    padding-bottom: 1.5rem;
 
     &:hover{
       color: #FFFFFF;
@@ -212,7 +214,7 @@
   }
   &:after{
       background: none repeat scroll 0 0 transparent;
-      bottom: 0;
+      bottom: 18px;
       content: "";
       display: block;
       height: 2px;
