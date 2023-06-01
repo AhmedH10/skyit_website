@@ -9,6 +9,16 @@
 .promise-title {
   
 }
+
+.hidden-sections {
+  visibility: hidden;
+  animation-delay: 2.0s;
+  animation-duration: 1.5s;
+  animation-name: nav-bar-in;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+
 .body {
   // font-family: 'K2D';
 }
@@ -117,6 +127,15 @@
     padding: 5vh 0 0 0;
   }
 
+  @keyframes nav-bar-in{
+    0% {visibility: hidden;
+      opacity: 0;}
+    50% {visibility: visible;
+      opacity: 0.5;}
+    100% {visibility: visible;
+      opacity: 1;}
+    }
+
 .orion-bg {
     font-family: Inter;
     background-color: #281158;
@@ -124,6 +143,9 @@
     min-height: 100%;
     position:relative;
     margin-top: -1%;
+    // right: 0%;
+
+
 }
 
 .orionduo-button {
