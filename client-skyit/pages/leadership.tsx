@@ -70,7 +70,7 @@ const Leadership: React.FC = () => {
             <h5 className={styles.navbarBrand}>SkyIT is a Proud Subsidiary of GBCS Group Ltd.</h5>
             <h6 className={styles.navbarBrand}>&copy; SkyIT 2023 - Powered by GBCS Group LTD.</h6>
           </div>*/}
-          <Footer/>
+    
         </div>
         </div>
           <div className={styles['footer']}>
