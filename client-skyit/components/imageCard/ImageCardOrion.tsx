@@ -15,7 +15,7 @@ import Orion_Robot from "../../public/assets/Orion-Robot.png";
 import Head from 'next/head';
 
 const boxVariants = {
-    visible: {opacity: 1, scale: 1, x:0, transition: {duration:1}},
+    visible: {opacity: 1, scale: 1, x:0, transition: {duration:1, delay:7}},
     hidden: {opacity: 0, scale: 0, x: 200}
 }
 
@@ -74,13 +74,13 @@ const OrionCard: React.FC<Props> = ({
                            initial="hidden"
                            animate={control}
                         ><Card.Body>
-                        <Card.Text style={{marginTop: '140px'}} className={styles['small-title']}>  
+                        <Card.Text className={styles['orion-title']}>  
                             ORION
                         </Card.Text>
                 
-                    <Card.Text className={styles['text']}>
+                    {/* <Card.Text className={styles['text']}>
                         Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu pellentesque viverra gravida
-                    </Card.Text>
+                    </Card.Text> */}
 
                 </Card.Body>
                 <Card.Body>     
@@ -93,10 +93,12 @@ const OrionCard: React.FC<Props> = ({
                 </Card.Body>
                     <Card.Body>
                         <div className={styles['orion-button']}>
-                          <Image 
+                          {/* <Image 
                              alt="image"
                              src={learnMoreButton }
-                            />
+                            /> */}
+
+                            <button className={styles['orion-actual-button']}>Learn More</button>
                         </div>
                     </Card.Body>
                     <Card.Body>

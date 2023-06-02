@@ -78,18 +78,7 @@ const KometCard: React.FC<Props> = ({
                                     KOMET
                                 </Card.Text>
                                 </motion.div>
-
-                            <motion.div
-                                className="box"
-                                ref={ref}
-                                variants={boxVariants}
-                                initial="hidden"
-                                animate={control}
-                                >
-                                <Card.Text className={styles['text']}>
-                                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu pellentesque viverra gravida
-                                </Card.Text>
-                                </motion.div>
+                            
                             </div>
                         </Card.Body>
                         
@@ -103,10 +92,13 @@ const KometCard: React.FC<Props> = ({
                                 >
 
                                 <div className={styles['komet-button']}>
-                                    <Image 
+                                    {/* <Image 
                                       alt="image"
                                       src={ learnMoreButton }
-                                    />  
+                                    />   */}
+
+                                    {/* <button className={styles['komet-actual-button']}>Learn More</button> */}
+                                    <button className={styles['komet-actual-button']}>Learn More</button>
                                 </div>
                                 </motion.div>
                     </Card.Body>
