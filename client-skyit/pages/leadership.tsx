@@ -21,48 +21,12 @@ const LeadershipProp = {
 };
 
 const Leadership: React.FC = () => {
-  const people = [{
-    imageUrl: "https://www.linkpicture.com/q/Ellipse-25_1.png",
-    altText: "Free Stock Image of Flower",
-    name: "Shahab Seyedi",
-    description: "Executive Director(SkyIT Ltd)",
-    arcEllipse: "https://www.linkpicture.com/q/Ellipse-4.png"
-  },
-  {
-    imageUrl: "https://www.linkpicture.com/q/Ellipse-16_2.png",
-    altText: "Free Stock Image of Flower",
-    name: "Hiba Badran",
-    description: "President and CEO",
-    arcEllipse: "https://www.linkpicture.com/q/Ellipse-21_1.png"
-  },
-  {
-    imageUrl: "https://www.linkpicture.com/q/Ellipse-17_1.png",
-    altText: "Free Stock Image of Flower",
-    name: "Lydia Pelchat",
-    description: "Vice President of Fleet Operations",
-    arcEllipse: "https://www.linkpicture.com/q/Ellipse-22.png"
-  },
-  {
-    imageUrl: "https://www.linkpicture.com/q/Ellipse-18_1.png",
-    altText: "Free Stock Image of Flower",
-    name: "Kai Badran",
-    description: "Aukai FleetGuru",
-    arcEllipse: "https://www.linkpicture.com/q/Ellipse-24_2.png"
-  },
-  {
-    imageUrl: "https://www.linkpicture.com/q/Ellipse-19_1.png",
-    altText: "Free Stock Image of Flower",
-    name: "Loka Badran",
-    description: "Lokomotive FleetGuru",
-    arcEllipse: "https://www.linkpicture.com/q/Ellipse-23_2.png"
-  },
-  {
-    imageUrl: "https://www.linkpicture.com/q/Ellipse-20_1.png",
-    altText: "Free Stock Image of Flower",
-    name: "Ori Badran",
-    description: "Orion FleetGuru",
-    arcEllipse: "https://www.linkpicture.com/q/a_102.png"
-  }];
+  const people = Array(6).fill({
+    imageUrl: 'https://images.pexels.com/photos/130574/pexels-photo-130574.jpeg?auto=compress&cs=tinysrgb&w=250&h=250&dpr=1',
+    altText: 'Free Stock Image of Flower',
+    name: 'Person name',
+    description: 'Person Job or Description',
+  });
 
   return (
     <>
@@ -87,8 +51,7 @@ const Leadership: React.FC = () => {
           <h2 className={`${styles.textCenter} ${styles.text}`}>Professional leaders provide reliable and innovating solutions</h2>
           <div className={styles.row}>
           {people.map((person, index) => (
-            <Figure key={index} {...person} 
-            isImgLeft={index % 2 === 0} />
+            <Figure key={index} {...person} />
           ))}
           </div>
           {/*<div className={styles.footerRow}>
@@ -107,7 +70,7 @@ const Leadership: React.FC = () => {
             <h5 className={styles.navbarBrand}>SkyIT is a Proud Subsidiary of GBCS Group Ltd.</h5>
             <h6 className={styles.navbarBrand}>&copy; SkyIT 2023 - Powered by GBCS Group LTD.</h6>
           </div>*/}
-    
+
         </div>
         </div>
           <div className={styles['footer']}>
