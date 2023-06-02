@@ -10,32 +10,35 @@ import Navigation from "../nav/Navigation_v2";
 
 interface Props {
   background: any;
-  shape: any;
+  // shape: any;
   title: string;
   text: string;
-  button: any;
+  // button: any;
 }
 
-const Banner: FC<Props> = ({ background, shape, title, text, button }) => {
+const Banner: FC<Props> = ({ background, /*shape,*/ title, text /*button*/ }) => {
   return (
     <>
       <Card className={styles["banner"]}>
         <div className={styles["nav"]}>
           <Navigation />
+
         </div>
+
         <div className={styles["background-wrapper"]}>
-          <Image alt="banner-background" src={background} layout="fill"></Image>
+          <Image className = {styles["banner-bg"]} alt="banner-background" src={background} layout="fill"></Image>
         </div>
         <div className={styles["banner-overlay"]}>
-          <Image alt="banner-shape" src={shape}></Image>
+          {/* <Image alt="banner-shape" src={shape}></Image> */}
           <Card.ImgOverlay className={styles["banner-text"]}>
-            <h1 className={styles["banner-title"]}>{title}</h1>
+          <h1 className={styles["banner-title"]}>{title}</h1>
+
             <h5 className={styles["banner-description"]}>{text}</h5>
-            <Link href="/contact-us">
+            {/* <Link href="/contact-us">
               <Button className={styles["start-here-button"]} variant="">
                 <Image alt="start-here-button" src={button}></Image>
               </Button>
-            </Link>
+            </Link> */}
           </Card.ImgOverlay>
         </div>
       </Card>

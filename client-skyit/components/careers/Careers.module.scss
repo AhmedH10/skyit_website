@@ -133,10 +133,12 @@
 .OpenPositions {
 	padding-left: 30px;
 	padding-bottom: 250px;
+	padding-top: 50px;
 	z-index: 2;
 	position: relative;
-	background: transparent;
+	background-color: rgb(0, 0, 0);
 }
+
 
 .WorkWithUs {
 	height: auto;
@@ -362,6 +364,8 @@
 }
 
 .PositionsTitle {
+	font-size: 30px;
+	font-weight: bold;
 	padding-left: 5%;
 }
 

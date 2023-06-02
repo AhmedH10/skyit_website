@@ -16,9 +16,8 @@ interface Props {
 const LeadershipCard: FC<Props> = ({ image1, image2, image3, image4, title, text }) => {
   return (
     <>
-      <div className ={styles['Navigation']}>
-        <Navigation />
-      </div>
+      
+    
       <div className={styles["leadership-body"]}>
         <h2 className={styles["leadership-title"]}>{title}</h2>
         <div className={styles["image-container"]}>
@@ -38,7 +37,7 @@ const LeadershipCard: FC<Props> = ({ image1, image2, image3, image4, title, text
         <div className={styles["image-bottom"]}>
           <Image className={styles["image4"]} alt="Aurora" src={image4} />
         </div>
-       
+
       </div>
     </>
   );

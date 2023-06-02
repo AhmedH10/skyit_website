@@ -9,6 +9,7 @@ body {
 
 /*, */
 
+
 h1 {
   font-size: 300%;
   font-weight: 700;
@@ -40,6 +41,14 @@ a {
 
 * {
   box-sizing: border-box;
+}
+
+
+.HomePage-Nav-Div{
+  position: absolute;
+  top: 0%;
+  z-index: 2;
+  width: 100%;
 }
 
 .credit-display{
@@ -183,6 +192,7 @@ a {
   padding: 0.5% 3%;
   border: none;
 }
+
 
 /* @media (prefers-color-scheme: dark) {
   html {

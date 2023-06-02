@@ -22,6 +22,7 @@ const Footer = () => {
             <Nav.Link className={styles['nav-link']} href="/leadership">Leadership</Nav.Link>
             <Nav.Link className={styles['nav-link']} href="/services">Airline Services</Nav.Link>
             <Nav.Link className={styles['nav-link']} href="/careers">Careers</Nav.Link>
+            <Nav.Link className={styles['nav-link']} href="/community">Community</Nav.Link>
             <Nav.Link className={styles['nav-link']} href="/contact-us">Contact Us</Nav.Link>
         </Nav>
         <h3 className={styles["text-bottom"]}>SkyIT 2023 - Powered by GBCS Group LTD.</h3>
