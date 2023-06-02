@@ -115,7 +115,7 @@
 }
 
 .promises-bg {
-    background-color: #000B33;
+    background-color: #000000;
     min-width: 100%;
     min-height: 100%;
     padding-bottom: 30%;
@@ -178,7 +178,7 @@
 
 .orion-bg {
     font-family: Inter;
-    background-color: #281158;
+    background-color: #000000;
     min-width: 100%;
     min-height: 100%;
     position:relative;
@@ -260,21 +260,29 @@
     letter-spacing: 0.03em;
 }
 
-.orion-title {
-  font-size: 300%;
-  font-weight: 700;
-  color: white;
-  text-align: center;
-  padding: 5% 10%;
-  margin-top: -4%;
-  margin-bottom: -5%;
-}
+// .orion-title {
+//   font-size: 300%;
+//   font-weight: 700;
+//   color: white;
+//   text-align: center;
+//   padding: 5% 10%;
+//   margin-top: -4%;
+//   margin-bottom: -5%;
+// }
 
 .small-title {
     font-size: 280%;
     font-weight: 500;
     margin-top: 15%;
     text-align: right;
+}
+
+.orion-title {
+  font-size: 280%;
+  font-weight: 500;
+  margin-top: 15%;
+  margin-bottom: 10%;
+  text-align: right;
 }
 
 
@@ -814,23 +822,23 @@
     //     margin-top: -26%;
     //     text-align: left;
     // }
-    .title-text {
-      font-size: 230%;
-      font-weight: 700;
-      margin-top: -10%;
-      white-space: inherit;
-      text-align: center;
-      justify-content: center;
-    }
+    // .title-text {
+    //   font-size: 230%;
+    //   font-weight: 700;
+    //   margin-top: -10%;
+    //   white-space: inherit;
+    //   text-align: center;
+    //   justify-content: center;
+    // }
     .img-orion {
       margin-top: 50%;
   }
   
-  .img-orionduo {
-      height: 70%;
-      width: 70%;
-      margin-top: 60%;   
-  }
+  // .img-orionduo {
+  //     height: 70%;
+  //     width: 70%;
+  //     margin-top: 60%;   
+  // }
 
   
     
@@ -867,12 +875,99 @@
     background-color: black;
   }
 
+  .orion-image {
+    width: 38%;
+    float: left;
+    margin-left: -8%;
+    margin-bottom: -10%;
+    margin-top: 10%;
+    position: absolute;
+  }
+
+  // .orion-title {
+  //   margin-top: -10%;
+  // }
+
+  .microsoft-logo {
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    margin-top: 50%;
+    position:absolute;
+  }
+
+  .orion-button {
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    margin-top: 60%;
+    position:relative;
+  }
+
+  .orion-images {
+    float: right;
+    display: flex;
+    width: 74%;
+    justify-content: center;
+    align-items: center;
+    margin-right: -13%;
+    position:relative;
+    margin-top: -105%;
+  }
   .komet-bg {
     background: url('../../public/assets/komet_mobile_bg.png');
     background-size:cover;
     background-repeat: no-repeat;
     margin-right: 70%;
   }
+
+  .small-title
+  {
+    margin-top: -40%;
+    text-align: center;
+  }
+
+  .home-cards > left {
+    padding: 0% 5% 5% 5%;
+    position: absolute;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    display: inline-flex;
+}
+
+.home-cards > right  {
+  padding: 0% 5% 5% 5%;
+  position: absolute;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  display: inline-flex;
+}
+
+  .orion-title {
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: -34%;
+    // margin-left: 50%;
+    // margin-right: 50%
+  }
+  
+  .small-title {
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: -35%;
+  }
+
+  // .orion-image {
+  //   // position: absolute;
+  //   margin-top: 100%;
+  //   width: 30%;
+  // }
 }
 
 @media screen and (max-width:470px) //promises overlap promises title
@@ -909,7 +1004,11 @@
   }
 
   .small-title {
-    text-align: center;
+    // text-align: center;
+  }
+
+  .orion-title {
+    // text-align: center;
   }
 
   .text {
@@ -921,27 +1020,25 @@
     justify-content: center;
     align-items: center;
     width: 59%;
-    margin-left: auto;
-    margin-right: auto;
-    margin-bottom: -30%;
+    // margin-left: auto;
+    // margin-right: auto;
+    // margin-bottom: -30%;
   }
 
   .orion-images {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin-left: auto;
-    margin-right: auto;
-    width: 64%;
-    margin-top: -3%;
+    // margin-left: auto;
+    // margin-right: auto;
+    // width: 54%;
+    // margin-top: -3%;
   }
 
   .orion-image {
-    margin-bottom: -45%;
-    margin-top: -25%;
-    margin-left: auto;
-    margin-right: auto;
-    width: 58%;
+    // margin-bottom: -45%;
+    // margin-top: -25%;
+    // margin-left: auto;
+    // margin-right: auto;
+    // // width: 58%;
+    // width: 30%;
   }
 
   .text, .orionduo-text {
@@ -997,15 +1094,15 @@
 @media screen and (min-width: 575px) and (max-width:861px) //orion robot and phone not on same line
 {
   .orion-images {
-    width: 58%;
+    // width: 58%;
   }
 }
 
 @media screen and (max-width: 576px)
 {
-  .small-title {
-    text-align: center;
-  }
+  // .small-title, .orion-title {
+  //   text-align: center;
+  // }
 }
 
 @media screen and (min-width: 576px) and (max-width:600px) {
@@ -1017,9 +1114,9 @@
     text-align: left;
   }
 
-  .small-title {
-    text-align: right;
-  }
+  // .small-title, .orion-title {
+  //   text-align: right;
+  // }
 }
 
 // @media screen and (min-width: 576px) and (max-width:600px)
@@ -1038,7 +1135,7 @@
     margin-left: -20%;
     margin-top: 50%;
     // margin-right: auto;
-    width: 100%;
+    // width: 100%;
   }
 }
 
@@ -1125,19 +1222,19 @@
 @media screen and (min-width:576px) and (max-width:1000px)
 {
   .orion-image {
-    margin-top: 22%;
-    width: 185%;
-    margin-left: -50%;
+    // margin-top: 22%;
+    // // width: 185%;
+    // margin-left: -50%;
   }
 
   .orion-images {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin-left: auto;
-    margin-right: auto;
-    margin-top: 10%;
-    width: 120%;
+    // display: flex;
+    // justify-content: center;
+    // align-items: center;
+    // margin-left: auto;
+    // margin-right: auto;
+    // margin-top: 10%;
+    // width: 120%;
   }
 }
 
