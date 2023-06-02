@@ -875,12 +875,24 @@
     background-color: black;
   }
 
+  .orionduo-bg {
+    margin-top: -25%;
+    margin-bottom: 45%;
+  }
+
+  .orion-actual-button, .orion-duo-actual-button, .komet-actual-button {
+    color: white;
+    background-color: #000000;
+    box-shadow: 2px 3px 5px white;
+    border: 1px solid white;
+  }
+
   .orion-image {
     width: 38%;
     float: left;
     margin-left: -8%;
     margin-bottom: -10%;
-    margin-top: 10%;
+    margin-top: -3%;
     position: absolute;
   }
 
@@ -907,12 +919,12 @@
   .orion-images {
     float: right;
     display: flex;
-    width: 74%;
+    width: 68%;
     justify-content: center;
     align-items: center;
     margin-right: -13%;
     position:relative;
-    margin-top: -105%;
+    margin-top: -110%;
   }
   .komet-bg {
     background: url('../../public/assets/komet_mobile_bg.png');
@@ -923,8 +935,16 @@
 
   .small-title
   {
-    margin-top: -40%;
+    margin-top: 20%;
     text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+  }
+
+  .komet-images {
+    position: absolute;
   }
 
   .home-cards > left {
@@ -995,8 +1015,8 @@
   }
 
   .orionduo-bg {
-    margin-top: -5%;
-    margin-bottom: 45%;
+    // margin-top: -5%;
+    // margin-bottom: 45%;
   }
 
   .komet-bg {
