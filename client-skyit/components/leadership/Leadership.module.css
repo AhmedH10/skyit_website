@@ -23,10 +23,6 @@
 
   .textCenter {
     text-align: center;
-    padding-top: 15px;
-    padding-right: 5px;
-    padding-bottom: 10px;
-    font-style: italic;
   }
 
   .text {
@@ -182,6 +178,7 @@
   
   .image-container .image-middle {
     position: absolute;
+    top: 8vw; 
   }
   
   .image-container .image-right {
