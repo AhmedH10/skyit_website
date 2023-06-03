@@ -139,7 +139,7 @@
 .OpenPositions {
 	padding-left: 30px;
 	padding-bottom: 250px;
-	padding-top: 50px;
+	// padding-top: 50px;
 	z-index: 2;
 	position: relative;
 	background-color: rgb(2, 0, 0);
@@ -622,4 +622,16 @@
 .footer-in-front {
 	position: relative;
 	z-index: 20;
+}
+
+@media screen and (max-width:400px)
+{
+
+}
+
+@media screen and (min-width:601px) and (max-width:650px)
+{
+	.OpenPositions {
+		margin-top: 10%;
+	}
 }

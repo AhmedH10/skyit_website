@@ -179,3 +179,12 @@
     font-size: 15px;
   }
 }
+
+@media screen and (max-width:400px)
+{
+    .banner-description {
+      width: 150%;
+      font-size: xx-small;
+      margin-left: -16%;
+    }
+}
