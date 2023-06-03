@@ -12,26 +12,62 @@
     justify-content: space-between;
   }
 
-  .container {
+  .body {
     background-color: black;
+    z-index: 0;
+  }
+
+  .topContainer {
     color: white;
     width: 100%;
     max-width: 100%;
-    margin: auto;
-    padding-top: 100px;
+  }
+
+  .bottomContainer {
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+    width: 100%;
+    max-width: 100%;
+    margin-top: -125vw;
+    margin-bottom: 20vw;
+    z-index: 1;
   }
 
   .textCenter {
-    text-align: center;
-    padding-top: 15px;
-    padding-right: 5px;
-    padding-bottom: 10px;
-    font-style: italic;
+    text-shadow: 0 4px 10px rgba(4, 164, 237, 1);
   }
 
-  .text {
-    color: #ffc107;
-    font-size: 1.5rem;
+  @media (min-width: 701px) {
+    .text {
+      color: white;
+      margin-bottom: 25vh;
+    }
+
+    .textCenter {
+      text-align: center;
+      margin-top: 8vh;
+      z-index: inherit;
+    }
+  }
+
+  @media (max-width: 700px) {
+    .textCenter {
+      text-align: center; /* Horizontal centering */
+      display: flex;
+      justify-content: center;
+      align-items: center; /* Vertical centering */
+      width: 50vw;
+      font-size: 1.2rem;
+      margin-bottom: 1rem;
+    }
+
+    .text {
+      color: white;
+      font-size: 0.6rem;
+    }
   }
 
   .text1 {
@@ -44,7 +80,7 @@
     color: white;
     font-size: 0.8rem;
   }
-
+  
   .containerFluid {
     background-color: black; /* Black background color for footer */
     max-width: 100%;
@@ -64,7 +100,7 @@
     margin-bottom: 3em;
     margin-top: 55px;
     max-width: 100%;
-    color: #ffc107;
+    z-index: 1;
   }
 
   .row > * {
@@ -84,7 +120,6 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    color: #ffc107;
     margin: 0;
     padding: 0;
   }
@@ -111,15 +146,15 @@
     width: 180px;
     margin-left: 10px;
   }
-
+  
   .imgLeft {
     order: 0;
   }
-
+  
   .imgRight {
     order: 1;
     padding-left: 3rem;
-  }
+  }  
 
   .mobileText1 {
     font-size: 0.8em;
@@ -132,364 +167,93 @@
   }
 
   /*styles for top part of leadership page*/
-
+  
   .leadership-body {
     background-color: black;
+    margin-top: 6%;
     max-width: 100%;
     max-height: 100%;
-    margin-bottom: -98%;
-    margin-top: 22rem;
+    margin-bottom: -75%;
+    z-index: 0;
   }
-
+  
   .leadership-title {
+    font-size: 2.5rem;
     text-align: center;
-    margin-top: 50rem;
-    margin-left: 11rem;
-    font-family: 'Inter';
-    font-style: normal;
-    font-weight: 700;
-    line-height: 98.52%;
-    color: #CEE8FF;
-    text-shadow: 0px 0px 11.2935px #48A7FF;
-    z-index: 1;
+    margin-top: 8rem;
+    margin-bottom: 2rem;
+    text-shadow: 0 4px 10px rgba(4, 164, 237, 1);
   }
-
-  @media (min-width: 300px) and (max-width: 422px) {
-    .leadership-title {
-      position: absolute;
-      font-size: 1.3rem !important;
-      top: -43.3rem;
-      left: -10.5rem;
-    }
-
-    .leadership-text {
-      position: absolute;
-      font-size: 0.8rem !important;
-      top: -55rem;
-      left: 0rem;
-    }
-
-    .leadership-body {
-      margin-top: -10%;
-      margin-bottom: -150%;
-    }
-
-    .leadership-team {
-      font-size: 2rem;
-      text-align: center;
-      filter: drop-shadow(0 2mm 4mm #1E90FF);
-      text-shadow: 1px 1px #48A7FF;
-    }
-  }
-
-  @media (min-width: 423px) and (max-width: 500px) {
-    .leadership-title {
-      position: absolute;
-      font-size: 1.8rem !important;
-      top: -41rem;
-      left: -9.5rem;
-    }
-
-    .leadership-text {
-    position: absolute;
-    font-size: 0.9rem !important;
-    top: -53rem;
-    left: 0rem;
-  }
-
-    .leadership-body {
-      margin-top: -10%;
-      margin-bottom: -160%;
-    }
-
-    .leadership-team {
-      font-size: 2rem;
-      text-align: center;
-      filter: drop-shadow(0 2mm 4mm #1E90FF);
-      text-shadow: 1px 1px #48A7FF;
-    }
-  }
-
-  @media (min-width: 501px) and (max-width: 599px) {
-    .leadership-title {
-      position: absolute;
-      font-size: 2.2rem !important;
-      top: -41rem;
-      left: -10rem;
-    }
-
-    .leadership-text {
-    position: absolute;
-    font-size: 1.2rem !important;
-    top: -55rem;
-    left: 0rem;
-    }
-
-    .leadership-body {
-      margin-top: -10%;
-      margin-bottom: -156%;
-    }
-
-    .leadership-team {
-      font-size: 2rem;
-      text-align: center;
-      filter: drop-shadow(0 2mm 4mm #1E90FF);
-      text-shadow: 1px 1px #48A7FF;
-    }
-}
-
-@media (min-width: 600px) and (max-width: 699px) {
-  .leadership-title {
-    position: absolute;
-    font-size: 2.7rem !important;
-    top: -41rem;
-    left: -9.5rem;
-  }
-
+  
   .leadership-text {
-  position: absolute;
-  font-size: 1.3rem !important;
-  top: -54rem;
-  left: 0rem;
-  }
-
-  .leadership-body {
-    margin-top: -10%;
-    margin-bottom: -156%;
-  }
-
-  .leadership-team {
-    font-size: 2rem;
-    text-align: center;
-    filter: drop-shadow(0 2mm 4mm #1E90FF);
-    text-shadow: 1px 1px #48A7FF;
-  }
-}
-
-@media (min-width: 700px) and (max-width: 799px){
-
-  .leadership-title {
-      position: absolute;
-      font-size: 2.9rem !important;
-      top: -39.9rem !important;
-      left: -7rem;
-    }
-
-    .leadership-text {
-    position: absolute;
-    font-size: 1.4rem !important;
-    top: -54rem;
-    left: 0rem;
-    }
-
-    .leadership-body {
-      margin-top: -10%;
-      margin-bottom: -150%;
-    }
-
-    .leadership-team {
-      font-size: 2rem;
-      text-align: center;
-      filter: drop-shadow(0 2mm 4mm #1E90FF);
-      text-shadow: 1px 1px #48A7FF;
-    }
-}
-
-@media (min-width: 800px) and (max-width: 899px){
-
-  .leadership-title {
-      position: absolute;
-      font-size: 3.4rem !important;
-      top: -39.9rem !important;
-      left: -7rem;
-    }
-
-    .leadership-text {
-    position: absolute;
-    font-size: 1.7rem !important;
-    top: -55rem;
-    left: 0rem;
-    }
-
-    .leadership-body {
-      margin-top: -10%;
-      margin-bottom: -150%;
-    }
-
-    .leadership-team {
-      font-size: 2rem;
-      text-align: center;
-      filter: drop-shadow(0 2mm 4mm #1E90FF);
-      text-shadow: 1px 1px #48A7FF;
-    }
-}
-
-@media (min-width: 900px) and (max-width: 991px){
-
-  .leadership-title {
-      position: absolute;
-      font-size: 3.5rem !important;
-      top: -39.9rem !important;
-      left: -4rem;
-    }
-
-    .leadership-text {
-    position: absolute;
-    font-size: 1.9rem !important;
-    top: -55rem;
-    left: 0rem;
-    }
-
-    .leadership-body {
-      margin-top: -10%;
-      margin-bottom: -150%;
-    }
-
-    .leadership-team {
-      font-size: 2rem;
-      text-align: center;
-      filter: drop-shadow(0 2mm 4mm #1E90FF);
-      text-shadow: 1px 1px #48A7FF;
-    }
-}
-
-@media (min-width: 992px) and (max-width: 1000px){
-
-  .leadership-title {
-      position: absolute;
-      font-size: 3.6rem !important;
-      top: -29.9rem !important;
-      left: -5rem;
-    }
-
-    .leadership-text {
-    position: absolute;
-    font-size: 2.1rem !important;
-    top: -56rem;
-    left: 0rem;
-    }
-
-    .leadership-body {
-      margin-top: 8%;
-      margin-bottom: -150%;
-    }
-
-    .leadership-team {
-      font-size: 2rem;
-      text-align: center;
-      filter: drop-shadow(0 2mm 4mm #1E90FF);
-      text-shadow: 1px 1px #48A7FF;
-    }
-}
-
-@media (min-width: 1001px) and (max-width: 1100px){
-
-  .leadership-title {
-      position: absolute;
-      font-size: 3.9rem !important;
-      top: -29.9rem !important;
-      left: -4rem;
-    }
-
-    .leadership-text {
-    position: absolute;
-    font-size: 1.9rem !important;
-    top: -55rem;
-    left: 0rem;
-    }
-
-    .leadership-body {
-      margin-top: 8%;
-      margin-bottom: -148%;
-    }
-
-    .leadership-team {
-      font-size: 2rem;
-      text-align: center;
-      filter: drop-shadow(0 2mm 4mm #1E90FF);
-      text-shadow: 1px 1px #48A7FF;
-    }
-}
-
-@media (min-width: 1101px){
-
-  .leadership-title {
-      position: absolute;
-      font-size: 4.5rem !important;
-      top: -22rem !important;
-      left: -7rem;
-    }
-
-    .leadership-text {
-      position: absolute;
-      font-size: 2.4rem !important;
-      top: -57rem;
-      left: 0rem;
-    }
-
-    .leadership-body {
-      margin-top: 8%;
-      margin-bottom: -145%;
-    }
-
-    .leadership-team {
-      font-size: 2rem;
-      text-align: center;
-      filter: drop-shadow(0 2mm 4mm #1E90FF);
-      text-shadow: 1px 1px #48A7FF;
-    }
-}
-
-  .leadership-text {
-    font-size: 1.9rem;
-    text-align: center !important;
+    font-size: 2.2rem;
     font-weight: 400;
     margin-top: auto;
     margin-bottom: 2rem;
   }
-
+  
   @media (max-width: 1000px) {
     .leadership-title {
       font-size: 1.4rem;
     }
-
+  
     .leadership-text {
       font-size: 1rem;
     }
   }
-
+  
   .leadership-body .image-text-overlay {
     position: absolute;
     justify-content: center;
     align-items: center;
     text-align: center;
     width: 90%;
-    z-index: 1;
+    z-index: inherit;
   }
-
+  
   .image-container {
     display: flex;
     justify-content: center;
     align-items: center;
+    z-index: 0;
+  }
+
+  .image-left {
+    z-index: 0;
+  }
+
+  .image-right {
+    z-index: 0;
   }
 
   .image-container .image-middle {
     position: absolute;
+    top: 5vw; 
   }
 
+  @media (max-width: 700px) {
+    .image-container .image-middle {
+      position: absolute;
+      top: 30vw; 
+      z-index: 0;
+    }
+  }
+  
   .image-container .image-right {
     position: relative;
     top: -3vw;
   }
-
+  
   .image-container .image-left {
     position: relative;
     top: 2vw;
   }
-
+  
   .image-bottom {
     position: relative;
     display: flex;
     justify-content: center;
     top: -40vw;
-  }
+    z-index: inherit;
+  } 
+  

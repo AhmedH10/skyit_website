@@ -6,6 +6,7 @@
   src: url('https://fonts.googleapis.com/css?family=Inter');
 }
 
+
 .promise-title {
   
 }
@@ -38,6 +39,7 @@
 .komet-phone {
   
 }
+
 
 .orion-actual-button {
   // position: absolute;
@@ -718,47 +720,96 @@
 
 .community-body{
   background-color:black;
-
 }
 
 .community-title {
   font-size: 3.5rem;
   text-align: center;
-  margin-top: 5%;
+  margin-top: 8vw;
   z-index: 1;
 }
 
 .community-text {
-  font-size: 1.2rem;
+  font-size: 2rem;
   font-weight: 400;
   margin-top: auto;
   margin-bottom: 2rem;
   text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-left: 5rem;
+  margin-right: 5rem;
 }
 
-@media screen and (min-width:1000px) {
-
 .image-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.image-container .image-middle {
+  margin-top: -10vw;
+  margin-bottom: -15vw;
+}
+
+.image-container .image-middle2 {
+  position: absolute;
+  top: 20vw;
+}
+
+@media screen and (max-width:700px) {
+
+  .community-title {
+    font-size: 2rem;
+    text-align: center;
+    margin-top: 8vw;
+    z-index: 1;
+  }
+  
+  .community-text {
+    font-size: 1rem;
+    font-weight: 400;
+    margin-top: auto;
+    margin-bottom: 2rem;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 2rem;
+    margin-right: 2rem;
+  }
+  
+  .image-container {
     display: flex;
     justify-content: center;
     align-items: center;
   }
-    .image-container .image-middle {
-      top: -8vw;
-    }
 
-        .image-container .image-middle2 {
-          position: absolute;
-          top: 15vw;
-        }
+  .image-container .image-middle {
+    margin-top: -20vw;
+  }
 
-        .image-container .image-middle img {
-          
-          width:200%;
-        }
-
+  .image-container .image-middle2 {
+    position: absolute;
+    top: 30vw;
+  }
 }
+  
+  @media screen and (max-width:992px){
+    .bannerServices-text {
+      left: 9vw;
+    
+    }
+  }
+  @media screen and (max-width:768px){
+    .counsulting-cards {
+      max-height:800px;
+   } 
+   
+  }
 
+/*----- end of community -----*/
 @media screen and (max-width:992px){
   .bannerServices-text {
     left: 9vw;

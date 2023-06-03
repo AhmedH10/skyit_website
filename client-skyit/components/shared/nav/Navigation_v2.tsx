@@ -37,15 +37,17 @@ const Navigation = () => {
                     onClick={handleToggle}
                 />
                 <Navbar.Collapse id="basic-navbar-nav" className={`${styles['nav-items-wrapper']} ${isCollapsed ? 'show' : ''}`}>
-                    <Nav className="ms-auto">
-                        <Nav.Link className={styles['nav-link']} href="/">Home</Nav.Link>
-                        <Nav.Link className={styles['nav-link']} href="/culture">Our Culture</Nav.Link>
-                        <Nav.Link className={styles['nav-link']} href="/leadership">Leadership</Nav.Link>
-                        <Nav.Link className={styles['nav-link']} href="/services">Airline Services</Nav.Link>
-                        <Nav.Link className={styles['nav-link']} href="/careers">Careers</Nav.Link>
-                        <Nav.Link className={styles['nav-link']} href="/community">Community</Nav.Link>
-                        <Nav.Link className={styles['nav-link']} href="/contact-us">Contact Us</Nav.Link>
-                    </Nav>
+                    <div className={styles['defaultRightDiv']}>
+                        <Nav className="ms-auto">
+                            <Nav.Link className={styles['nav-link']} href="/">Home</Nav.Link>
+                            <Nav.Link className={styles['nav-link']} href="/culture">Our Culture</Nav.Link>
+                            <Nav.Link className={styles['nav-link']} href="/leadership">Leadership</Nav.Link>
+                            <Nav.Link className={styles['nav-link']} href="/services">Airline Services</Nav.Link>
+                            <Nav.Link className={styles['nav-link']} href="/careers">Careers</Nav.Link>
+                            <Nav.Link className={styles['nav-link']} href="/community">Community</Nav.Link>
+                            <Nav.Link className={styles['nav-link']} href="/contact-us">Contact Us</Nav.Link>
+                        </Nav>
+                    </div>
                 </Navbar.Collapse>
             </div>
         </Navbar>
