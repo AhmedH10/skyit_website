@@ -12,26 +12,62 @@
     justify-content: space-between;
   }
 
-  .container {
+  .body {
     background-color: black;
+    z-index: 0;
+  }
+
+  .topContainer {
     color: white;
     width: 100%;
     max-width: 100%;
-    margin: auto;
-    padding-top: 100px;
+  }
+
+  .bottomContainer {
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+    width: 100%;
+    max-width: 100%;
+    margin-top: -125vw;
+    margin-bottom: 20vw;
+    z-index: 1;
   }
 
   .textCenter {
-    text-align: center;
-    padding-top: 15px;
-    padding-right: 5px;
-    padding-bottom: 10px;
-    font-style: italic;
+    text-shadow: 0 4px 10px rgba(4, 164, 237, 1);
   }
 
-  .text {
-    color: #ffc107;
-    font-size: 1.5rem;
+  @media (min-width: 701px) {
+    .text {
+      color: white;
+      margin-bottom: 25vh;
+    }
+
+    .textCenter {
+      text-align: center;
+      margin-top: 8vh;
+      z-index: inherit;
+    }
+  }
+
+  @media (max-width: 700px) {
+    .textCenter {
+      text-align: center; /* Horizontal centering */
+      display: flex;
+      justify-content: center;
+      align-items: center; /* Vertical centering */
+      width: 50vw;
+      font-size: 1.2rem;
+      margin-bottom: 1rem;
+    }
+
+    .text {
+      color: white;
+      font-size: 0.6rem;
+    }
   }
 
   .text1 {
@@ -64,7 +100,7 @@
     margin-bottom: 3em;
     margin-top: 55px;
     max-width: 100%;
-    color: #ffc107;
+    z-index: 1;
   }
 
   .row > * {
@@ -84,7 +120,6 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    color: #ffc107;
     margin: 0;
     padding: 0;
   }
@@ -139,13 +174,15 @@
     max-width: 100%;
     max-height: 100%;
     margin-bottom: -75%;
+    z-index: 0;
   }
   
   .leadership-title {
     font-size: 2.5rem;
     text-align: center;
-    margin-bottom: 1rem;
-    z-index: 1;
+    margin-top: 8rem;
+    margin-bottom: 2rem;
+    text-shadow: 0 4px 10px rgba(4, 164, 237, 1);
   }
   
   .leadership-text {
@@ -171,17 +208,35 @@
     align-items: center;
     text-align: center;
     width: 90%;
-    z-index: 1;
+    z-index: inherit;
   }
   
   .image-container {
     display: flex;
     justify-content: center;
     align-items: center;
+    z-index: 0;
   }
-  
+
+  .image-left {
+    z-index: 0;
+  }
+
+  .image-right {
+    z-index: 0;
+  }
+
   .image-container .image-middle {
     position: absolute;
+    top: 5vw; 
+  }
+
+  @media (max-width: 700px) {
+    .image-container .image-middle {
+      position: absolute;
+      top: 30vw; 
+      z-index: 0;
+    }
   }
   
   .image-container .image-right {
@@ -199,5 +254,6 @@
     display: flex;
     justify-content: center;
     top: -40vw;
+    z-index: inherit;
   } 
   
