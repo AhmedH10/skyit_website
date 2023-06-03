@@ -185,5 +185,18 @@
     .banner-description {
       font-size: x-small;
       margin-right: 20%;
+      margin-left: -10%;
     }
+}
+
+@media screen and (max-width:270px)
+{
+  .banner-title {
+    margin-left: -10%;
+    font-size: large;
+  }
+
+  .banner-text {
+    // margin-left: -10%;
+  }
 }
