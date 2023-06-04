@@ -10,7 +10,7 @@ import Button from 'react-bootstrap/Button';
 import learnMoreButton from '../../public/assets/learn-more-button.png'
 import microsoft from '../../public/assets/microsoft_notice.png';
 import orion from "../../public/assets/orion.png";
-import orion_phone from "../../public/assets/orion_phone.png";
+import orion_phone from "../../public/assets/Orion_phone.png";
 import Orion_Robot from "../../public/assets/Orion-Robot.png";
 import Head from 'next/head';
 
