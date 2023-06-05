@@ -168,92 +168,67 @@
 
   /*styles for top part of leadership page*/
   
-  .leadership-body {
+  .lead-body {
     background-color: black;
-    margin-top: 6%;
     max-width: 100%;
     max-height: 100%;
-    margin-bottom: -75%;
     z-index: 0;
-  }
-  
-  .leadership-title {
-    font-size: 2.5rem;
-    text-align: center;
-    margin-top: 8rem;
-    margin-bottom: 2rem;
-    text-shadow: 0 4px 10px rgba(4, 164, 237, 1);
-  }
-  
-  .leadership-text {
-    font-size: 2.2rem;
-    font-weight: 400;
-    margin-top: auto;
-    margin-bottom: 2rem;
-  }
-  
-  @media (max-width: 1000px) {
-    .leadership-title {
-      font-size: 1.4rem;
-    }
-  
-    .leadership-text {
-      font-size: 1rem;
-    }
-  }
-  
-  .leadership-body .image-text-overlay {
-    position: absolute;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    width: 90%;
-    z-index: inherit;
-  }
-  
-  .image-container {
     display: flex;
-    justify-content: center;
+    flex-direction: column;
     align-items: center;
-    z-index: 0;
   }
 
-  .image-left {
-    z-index: 0;
-  }
-
-  .image-right {
-    z-index: 0;
-  }
-
-  .image-container .image-middle {
-    position: absolute;
-    top: 5vw; 
-  }
-
-  @media (max-width: 700px) {
-    .image-container .image-middle {
-      position: absolute;
-      top: 30vw; 
-      z-index: 0;
-    }
-  }
-  
-  .image-container .image-right {
-    position: relative;
-    top: -3vw;
-  }
-  
-  .image-container .image-left {
-    position: relative;
-    top: 2vw;
-  }
-  
-  .image-bottom {
+  .globe {
     position: relative;
     display: flex;
+    flex-direction: column;
     justify-content: center;
-    top: -40vw;
-    z-index: inherit;
-  } 
+    align-items: center;
+    width: 100%;
+    margin-top: 10%;
+  }
+
+  .rectangle {
+    position: absolute;
+    bottom: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
   
+  .info {
+    position: absolute;
+    bottom: 0;
+  }
+
+  .title {
+    position: relative;
+    right: 0;
+    left: 0;
+    text-align: center;
+  }
+
+  @media (max-width: 700px){
+
+    .title{
+      margin-bottom: 2rem;
+    }
+
+    .text {
+      text-align: left;
+      margin-left: 3rem;
+      margin-right: 3rem;
+    }
+  }
+
+  @media (min-width: 701px){
+
+    .title{
+      margin-bottom: 2rem;
+    }
+
+    .text {
+      text-align: left;
+    }
+  }
