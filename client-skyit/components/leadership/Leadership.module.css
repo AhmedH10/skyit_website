@@ -65,7 +65,7 @@
     }
 
     .text {
-      color: #ffc107;
+      color: white;
       font-size: 0.6rem;
     }
   }
@@ -230,6 +230,5 @@
 
     .text {
       text-align: left;
-   
     }
   }

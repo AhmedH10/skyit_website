@@ -4,11 +4,16 @@
 	src: url('https://fonts.googleapis.com/css?family=Inter');
 	} 
 
+@font-face {
+	font-family: Inter;
+	src: url("https://fonts.googleapis.com/css?family=Inter");
+}
 .CareersPage {
 	background: $navBlack;
 	color: $white;
 	//font-family: Arial;
 	overflow-x: hidden;
+	font-family: Inter;
 	overflow-y: hidden;
 	position: relative;
 }
@@ -134,7 +139,7 @@
 .OpenPositions {
 	padding-left: 30px;
 	padding-bottom: 250px;
-	padding-top: 50px;
+	// padding-top: 50px;
 	z-index: 2;
 	position: relative;
 	background-color: rgb(2, 0, 0);
@@ -617,4 +622,25 @@
 .footer-in-front {
 	position: relative;
 	z-index: 20;
+}
+
+@media screen and (max-width:400px)
+{
+	.PositionsTitle {
+		margin-top: 40%;
+	}
+}
+
+@media screen and (max-width:264px)
+{
+	.OpenPositions {
+		font-size: large;
+	}
+}
+
+@media screen and (min-width:601px) and (max-width:650px)
+{
+	.OpenPositions {
+		margin-top: 10%;
+	}
 }
