@@ -1,32 +1,30 @@
 import React, { useState } from 'react';
-// import JobCardModal from "./JobCardModal.tsx";
+import JobCardModal from "./JobCardModal.tsx";
 import styles from "./Careers.module.scss";
 
-/*
-	{
-		JobTitle: string,
-		Descript: string,
-		SupportList: [],
-		DayInLife: [],
-		WhatWeLook: [],
-		JobType: string,
-		Salary: string,
-		Location: string,
-		Note: string
-	}
-*/
+// {
+// 	JobTitle: string,
+// 	Descript: string,
+// 	SupportList: [],
+// 	DayInLife: [],
+// 	WhatWeLook: [],
+// 	JobType: string,
+// 	Salary: string,
+// 	Location: string,
+// 	Note: string
+// }
 
-/*
-	{
-		JobTitle: string,
-		Location: string,
-		JobType: string,
-		Description: string,
-		Day: string,
-		LookingFor: string,
-		Compensation: string
-	}
-*/
+
+// {
+// 	JobTitle: string,
+// 	Location: string,
+// 	JobType: string,
+// 	Description: string,
+// 	Day: string,
+// 	LookingFor: string,
+// 	Compensation: string
+// }
+
 
 const ITProps = [
 	{
@@ -248,7 +246,7 @@ const ITProps = [
 		Salary: "$16.00-$30.00/hour",
 		Location: "Calgary/Remote",
 		Note: ""
-	},	
+	},
 	{
 		JobTitle: "Fleet Analyst",
 		Descript: "ARE YOU PASSIONATE ABOUT ANALYZING? Whether you are a research-pro or looking to complement a stellar career we are ready for YOU! SkyIT is a modern tech company that aims to make digital transformations in the Aviation Fleet Industry by providing our partners and clients clean technologies to manage assets, measure and reduce carbon emissions, and streamline operations through Machine Learning and Artificial Intelligence. As our Fleet Analyst, you will be responsible for performing research and analytical work  particularly in the areas of fixed and operating cost management, asset replacement schedules and performance benchmarking.",
@@ -429,7 +427,7 @@ const AdminProps = [
 	{
 		JobTitle: "RFP Proposal and Report Writer",
 		Descript: "ARE YOU PASSIONATE ABOUT DATA? Whether you are a detailed-pro or looking to complement a stellar career we are ready for YOU! SkyIT is a modern tech company that aims to make digital transformations in the Aviation Fleet Industry by providing our partners and clients clean technologies to manage assets, measure and reduce carbon emissions, and streamline operations through Machine Learning and Artificial Intelligence. As a RFP Proposal and Report Writer, you will be collecting, creating, reviewing, and editing compelling proposals.",
-		SupportList: [			
+		SupportList: [
 			"Comprehensive Project Training",
 			"Flexible work schedule – remote work!",
 			"Supportive and Creative Team",
@@ -576,13 +574,13 @@ const SalesProps = [
 	{
 		JobTitle: "Sales & Marketing Associate",
 		Descript: "ARE YOU PASSIONATE ABOUT STRATEGY? Whether you are a visionary and/or ready to apply your technical skills we are ready for YOU! SkyIT is a modern tech company that aims to make digital transformations in the Aviation Fleet Industry by providing our partners and clients clean technologies to manage assets, measure and reduce carbon emissions, and streamline operations through Machine Learning and Artificial Intelligence. As a Sales & Marketing Associate, you will be utilizing your strategic skills to impact our marketing platforms to connect with new business leads for our Sales Team.",
-		SupportList: [			
+		SupportList: [
 			"Comprehensive Sales Training",
 			"Flexible work schedule – remote work!",
 			"Compelling Commission structure",
 			"Commitment to your development and growth"
 		],
-		DayInLife: [			
+		DayInLife: [
 			"Prospecting new business leads to reach weekly/monthly/quarterly sales targets",
 			"Continuously improve client and sales outreach strategies with other departments in the organization to optimize the business development process",
 			"Attend sales training and develop a deep understanding of the products and services at SkyIT – offering professional, creative and efficient support to current and potential clients",
@@ -591,7 +589,7 @@ const SalesProps = [
 			"Communicating with stakeholders on status of projects – making adjustments as needed to comply with feedback while meeting company standards",
 			"Assist the team on administrative assignments to support an efficient day!"
 		],
-		WhatWeLook: [			
+		WhatWeLook: [
 			"Bachelor in Business, Marketing and/or equivalent is preferred",
 			"Results-driven with a proven ability to meet and exceed sales quotas",
 			"Excellent communication, interpersonal, problem-solving, presentation, and organizational skills",
@@ -605,26 +603,26 @@ const SalesProps = [
 ];
 
 
-const OpenPositions = () => {	
+const OpenPositions = () => {
 
-	const [arrowShow, setArrowShow] = useState("visible"); 
-	
+	const [arrowShow, setArrowShow] = useState("visible");
+
 	const handleArrowShow = () => {
 		setArrowShow("visible");
 	};
-	
+
 	const handleArrowHide = () => {
 		setArrowShow("hidden");
 	};
-	
-	return(
+
+	return (
 		<>
 			<div className={styles.OpenPositions}>
 				<h3 className={styles.PositionsTitle}>Open Positions:</h3>
-				{/* <JobCardModal info={ITProps} info2={ITProps2} area={"Engineering"} arrowVis={arrowShow} showArrow={handleArrowShow} hideArrow={handleArrowHide}/>
+				<JobCardModal info={ITProps} info2={ITProps2} area={"Engineering"} arrowVis={arrowShow} showArrow={handleArrowShow} hideArrow={handleArrowHide}/>
 				<JobCardModal info={SalesProps} info2={[]} area={"Sales/Marketing"} arrowVis={arrowShow} showArrow={handleArrowShow} hideArrow={handleArrowHide} />
 				<JobCardModal info={GraphicProps} info2={GraphicProps2} area={"Graphic Design"} arrowVis={arrowShow} showArrow={handleArrowShow} hideArrow={handleArrowHide} />
-				<JobCardModal info={AdminProps} info2={AdminProps2} area={"Administrative"} arrowVis={arrowShow} showArrow={handleArrowShow} hideArrow={handleArrowHide} /> */}
+				<JobCardModal info={AdminProps} info2={AdminProps2} area={"Administrative"} arrowVis={arrowShow} showArrow={handleArrowShow} hideArrow={handleArrowHide} />
 			</div>
 		</>
 	);
