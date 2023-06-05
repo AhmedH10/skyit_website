@@ -15,7 +15,7 @@ import Orion_Robot from "../../public/assets/Orion-Robot.png";
 import Head from 'next/head';
 
 const boxVariants = {
-    visible: {opacity: 1, scale: 1, x:0, transition: {duration:1, delay:7}},
+    visible: {opacity: 1, scale: 1, x:0, transition: {duration:1}},
     hidden: {opacity: 0, scale: 0, x: 200}
 }
 
@@ -45,6 +45,9 @@ const OrionCard: React.FC<Props> = ({
     useEffect(()=> {
         if (inview) {
             control.start("visible")
+        }
+        else{
+            control.start("hidden")
         }
     }, [control, inview])
     

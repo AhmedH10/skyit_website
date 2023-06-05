@@ -37,6 +37,9 @@ const KometCard: React.FC<Props> = ({
         if (inview) {
             control.start("visible")
         } 
+        else {
+            control.start("hidden")
+        }
     }, [control, inview])
     return (    
         <div className={styles['komet-bg']}>
