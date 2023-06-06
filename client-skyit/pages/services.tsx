@@ -2,9 +2,11 @@ import type { NextPage } from "next";
 import Head from "next/head";
 import { Card } from "react-bootstrap";
 import styles from "../components/imageCard/imageCard.module.scss";
-import ServiceCard from "../components/imageCard/ImageCardService";
-import Banner from "../components/shared/banner/Banner";
-import BackgroundImage from "../public/assets/sust-counter.jpg";
+
+import CounsultingCard from "../components/imageCard/ImageCardCounsulting";
+import Banner from "../components/shared/banner/Banner-new";
+import BackgroundImage from "../public/assets/star-service.png";
+
 import CardImage from "../public/assets/consulting_services.png";
 import BannerButton from "../public/assets/Button-V2.svg";
 import learnMoreButton from '../public/assets/learn-more-button.svg'
@@ -19,10 +21,10 @@ import WorkedCard from '../components/imageCard/ImageCardWorked';
 
 const ServicesBanner = {
     background:BackgroundImage,
-    shape:CardImage,
-    title: "Airline and Aerospace Services",
-    text: "Here at the Global Business Consulting Services Group, we offer .... Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean nulla donec in mauris maecenas at. Faucibus mattis orci, senectus dictum.",
-    button: BannerButton
+    shape:"",
+    title: "Services",
+    text: "SkyIT offers innovative aviation services for Greenhouse Gas Management of fleet using machine learning.",
+    button: ""
   };
   const CardTwoProps = {
     title: "Consulting",
