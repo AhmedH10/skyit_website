@@ -236,7 +236,7 @@ a {
 @media screen and (max-width:401px)
 {
   .promise-content > * {
-    font-size: 13px;
+    font-size: 16px;
     margin-left: 3%;
     margin-right: 4%;
   }
@@ -332,7 +332,7 @@ a {
   }
 
   .home-pioneering-description {
-    margin-top: 129%;
+    margin-top: 128%;
     width: 87%;
     font-size: smaller;
     line-height: 1.2em;
@@ -353,4 +353,41 @@ a {
   /* .promise-button {
     margin-top: 175%;
   } */
+}
+
+@media screen and (max-width:281px)
+{
+  .promise-content>* {
+    font-size: 14px;
+  }
+
+  .home-pioneering {
+    margin-top: 210%;
+  }
+
+  .home-pioneering-description {
+    margin-top: 205%;
+  }
+}
+
+@media screen and (min-width:586px) and (max-width:600px)
+{
+  .home-pioneering {
+    width: 60%;
+  }
+}
+
+@media screen and (min-width: 495px) and (max-width:600px)
+{
+  .promise-content>* {
+    margin-top: 65%;
+  }
+
+  .home-pioneering {
+    margin-top: 110%;
+  }
+
+  .home-pioneering-description {
+    margin-top: 105%;
+  }
 }
