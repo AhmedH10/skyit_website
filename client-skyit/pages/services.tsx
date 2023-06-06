@@ -2,13 +2,15 @@ import type { NextPage } from "next";
 import Head from "next/head";
 import { Card } from "react-bootstrap";
 import styles from "../components/imageCard/imageCard.module.scss";
+
 import CounsultingCard from "../components/imageCard/ImageCardCounsulting";
 import Banner from "../components/shared/banner/Banner-new";
 import BackgroundImage from "../public/assets/star-service.png";
+
 import CardImage from "../public/assets/consulting_services.png";
 import BannerButton from "../public/assets/Button-V2.svg";
 import learnMoreButton from '../public/assets/learn-more-button.svg'
-import counsultingImage from '../public/assets/triangle.png';
+import counsultingImage from '../public/assets/HugePlane.png';
 import Footer from "../components/shared/footer/Footer";
 import Work1 from '../public/assets/WESTJET.png'
 import Work2 from '../public/assets/SCHLUMB.png'
@@ -27,7 +29,11 @@ const ServicesBanner = {
   const CardTwoProps = {
     title: "Consulting",
     text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu pellentesque viverra gravida. Rhoncus, egestas egestas et elit donec orci.",
-    buttontext: learnMoreButton,
+    image: counsultingImage,
+  }
+  const CardPlane = {
+    title: "Airline Services",
+    text: "SkyIT connects pilots with trusted airlines through online application services.",
     image: counsultingImage,
   }
   const CardThreeProps = {
@@ -54,9 +60,9 @@ return (
     <div style={{color: "#FFFFFF"}}>
     <Banner {...ServicesBanner} />
     </div>
-    <CounsultingCard {...CardTwoProps} />
-    <CounsultingCard {...CardTwoProps} />
-    <CounsultingCard {...CardTwoProps} />
+    <ServiceCard {...CardPlane} />
+    {/* <ServiceCard {...CardTwoProps} />
+    <ServiceCard {...CardTwoProps} /> */}
     <Card className={styles["servicesStars"]}>
     <WorkedCard {...CardThreeProps} />
     </Card>

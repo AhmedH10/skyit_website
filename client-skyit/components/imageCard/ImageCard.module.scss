@@ -7,9 +7,6 @@
 }
 
 
-.promise-title {
-  
-}
 
 .hidden-sections {
   visibility: hidden;
@@ -24,21 +21,6 @@
   // font-family: 'K2D';
 }
 
-.orion-robot {
-
-}
-
-.orion-phone {
-
-}
-
-.komet-robot {
-
-}
-
-.komet-phone {
-  
-}
 
 
 .orion-actual-button {
@@ -273,9 +255,9 @@
 // }
 
 .small-title {
-    font-size: 280%;
+    font-size: 200%;
     font-weight: 500;
-    margin-top: 15%;
+    margin-top: 0;
     text-align: right;
 }
 
@@ -288,7 +270,7 @@
 }
 
 
-.text {
+.intr-text {
     font-size: medium;
     text-align: right;
 }
@@ -477,17 +459,21 @@
    max-height:500px;
 }
 .left-consult {
-    border-color: transparent;
-    background-color: transparent;
-    color: $white;
-    padding-top:8%;
+  border-color: transparent;
+  background-color: transparent;
+  color: $white;
+  margin-top: 20%;
   
 }
 .right-consult {
-    border-color: transparent;
-    background-color: transparent;
-    align-items: center;
+  border-color:transparent;
+  background-color: transparent;
+  align-items: center;
 
+}
+
+.rotate-plane{
+  transform: rotate(45deg);
 }
 .img-consult {
     margin-top: 0px;
@@ -795,6 +781,65 @@
     top: 30vw;
   }
 }
+
+.templ {
+  max-width: 100%;
+  height: auto;
+  margin: 0% 20% 0% 20%;
+  padding: 2%;
+}
+
+.caro-templ {
+  max-width: 885px;
+  margin: 0% auto 5% auto;
+  img{
+      border-radius: 10%;
+  }
+}
+
+.templ .empower-card {
+  background-color: #000000;
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+}
+
+.astronaut {
+  background-color: transparent;
+  position: absolute;
+  bottom: 10vw;
+  width: 5rem;
+  min-width: 5rem;
+  left: 95%;
+  z-index: 1;
+}
+
+.empower-logo {
+  background-color: black;
+  width: 100%;
+  height: 100%;
+}
+
+.info-card {
+  background-color: #000000;
+}
+
+.text-card {
+  background-color: transparent;
+}
+
+.text-div {
+  font-weight: 400;
+}
+
+.button-card {
+  background-color: transparent;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/*--- end of community ---*/
   
   @media screen and (max-width:992px){
     .bannerServices-text {
@@ -809,7 +854,6 @@
    
   }
 
-/*----- end of community -----*/
 @media screen and (max-width:992px){
   .bannerServices-text {
     left: 9vw;
@@ -820,6 +864,25 @@
   .counsulting-cards {
     max-height:800px;
  } 
+ .mobile-text{
+  font-weight: 500;
+  font-size: larger;
+  text-align: center;
+  }
+  .left-consult{
+    padding-left: 20%;
+    padding-right: 20%;
+    margin-top: -10%;
+    justify-content: center;
+    text-align: center;
+  }
+  .intr-text{
+    font-size: medium;
+    text-align: right;
+  }
+  .small-title{
+    text-align: right;
+  }
  
 }
 @media screen and (max-width:600px) {
@@ -863,6 +926,17 @@
       }
       .text {
         font-size: larger;
+    }
+    .small-title {
+        font-size: larger;
+        font-weight: 500;
+        margin-top: -26%;
+        text-align: left;
+    }
+    .mobile-text{
+      font-weight: 500;
+      font-size: larger;
+      text-align: center;
     }
       // .orionduo-text {
       //   font-size: larger
@@ -1030,9 +1104,6 @@
   //   position: absolute;
   // }
 
-  .komet-button {
-
-  }
 
   .home-cards > left {
     padding: 0% 5% 5% 5%;
