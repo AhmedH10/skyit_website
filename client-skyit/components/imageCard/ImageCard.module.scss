@@ -21,8 +21,12 @@
   // font-family: 'K2D';
 }
 
-
-
+.rotate-plane{
+  transform: rotate(45deg);
+}
+.counsulting-cards{
+  background-color: #000000;
+}
 .orion-actual-button {
   // position: absolute;
   // z-index: 2;
@@ -255,10 +259,15 @@
 // }
 
 .small-title {
-    font-size: 200%;
-    font-weight: 500;
-    margin-top: 0;
-    text-align: right;
+  font-size: 200%;
+  font-weight: 500;
+  margin-top: 0;
+  text-align: right;
+}
+
+.intr-text{
+  font-size: 100%;
+  font-weight: 300;
 }
 
 .orion-title {
@@ -465,16 +474,31 @@
   margin-top: 20%;
   
 }
+
+.sate-text {
+  border-color: transparent;
+  background-color: transparent;
+  color: $white;
+  margin-top: 20%;
+  
+}
+.sate-text2 {
+  border-color: transparent;
+  background-color: transparent;
+  color: $white;
+  margin-top: 20%;
+  
+}
 .right-consult {
   border-color:transparent;
   background-color: transparent;
   align-items: center;
+  min-width: 500px;
+  max-width: 500px;
 
 }
 
-.rotate-plane{
-  transform: rotate(45deg);
-}
+
 .img-consult {
     margin-top: 0px;
 }
@@ -876,6 +900,20 @@
     justify-content: center;
     text-align: center;
   }
+  .sate-text{
+    padding-left: 20%;
+    padding-right: 20%;
+    margin-top: -20%;
+    justify-content: center;
+    text-align: center;
+  }
+  .sate-text2{
+    padding-left: 20%;
+    padding-right: 20%;
+    margin-top: -20%;
+    justify-content: center;
+    text-align: center;
+  }
   .intr-text{
     font-size: medium;
     text-align: right;
@@ -886,6 +924,46 @@
  
 }
 @media screen and (max-width:600px) {
+    .sate-text{
+      .small-title{
+        margin-top: -20%;
+        margin-left: -20%;
+      }
+      .intr-text{
+        max-width: 150px;
+        margin-left: -30%;
+        margin-top: -5%
+      }
+     
+    }
+
+    .sate-text{
+      .small-title{
+        margin-top: -20%;
+        margin-left: -20%;
+      }
+      .intr-text{
+        max-width: 150px;
+        margin-left: -30%;
+        margin-top: -5%
+      }
+     
+    }
+
+    .sate-text2{
+      .small-title{
+        margin-top: -50%;
+        margin-left: 70%;
+        min-width: 200px;
+      }
+      .intr-text{
+        max-width: 150px;
+        margin-left:  70%;
+        margin-top: -5%;
+        min-width: 200px;
+      }
+     
+    }
     .pioneer-bg {
         //background: linear-gradient(180deg, #FDFEFF 4.69%, #2E5193 58.85%, #00255C 100%);
         background: linear-gradient(180deg, #FDFEFF 0.69%, #2E5193 45%, #00255C 95%);
@@ -924,13 +1002,10 @@
         text-align: center;
         color: $white;
       }
-      .text {
-        font-size: larger;
-    }
     .small-title {
         font-size: larger;
         font-weight: 500;
-        margin-top: -26%;
+        margin-top: 5%;
         text-align: left;
     }
     .mobile-text{
@@ -1001,6 +1076,20 @@
 
 @media screen and (max-width:600px)
 {
+
+  .small-title {      //mobile
+    font-size: 100%;
+    font-weight: 700;
+    margin-left: 20%;
+  
+  }
+  .intr-text{
+    font-size: 70%;
+    font-weight: 100;
+    align-items: center;
+  }
+  
+
   .orion-bg {
     background-color: black;
   }
@@ -1086,15 +1175,7 @@
     // position: relative;
   }
 
-  // .small-title
-  // {
-  //   margin-top: -20%;
-  //   text-align: center;
-  //   display: flex;
-  //   justify-content: center;
-  //   align-items: center;
-  //   position: absolute;
-  // }
+  
 
   // .komet-images {
   //   display: flex;
@@ -1133,14 +1214,7 @@
     // margin-right: 50%
   }
   
-  .small-title {
-    text-align: center;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    // position: absolute;
-    margin-top: -90%;
-  }
+  
 
   .komet-images {
     display: flex;
@@ -1200,17 +1274,11 @@
     // margin-top: -46.4%;
   }
 
-  .small-title {
-    // text-align: center;
-  }
-
+  
   .orion-title {
     // text-align: center;
   }
 
-  .text {
-    text-align: center;
-  }
 
   .komet-images {
     display: flex;
@@ -1238,7 +1306,7 @@
     // width: 30%;
   }
 
-  .text, .orionduo-text {
+.orionduo-text {
     font-size: smaller;
   }
 
@@ -1303,7 +1371,7 @@
 }
 
 @media screen and (min-width: 576px) and (max-width:600px) {
-  .text, .orionduo-text{
+   .orionduo-text{
     font-size: smaller;
   }
 
@@ -1311,9 +1379,6 @@
     text-align: left;
   }
 
-  // .small-title, .orion-title {
-  //   text-align: right;
-  // }
 }
 
 // @media screen and (min-width: 576px) and (max-width:600px)
