@@ -2,7 +2,6 @@ import { FC } from "react";
 import { Card, Nav } from "react-bootstrap";
 import styles from "./Leadership.module.css";
 import Image from "next/image";
-import Navigation from "../shared/nav/Navigation_v2";
 
 interface Props {
   image1: any;
@@ -13,7 +12,7 @@ interface Props {
   text: string;
 }
 
-const LeadershipCard: FC<Props> = ({ image1, image2, image3, image4, title, text }) => {
+const LeadershipCard: FC<Props> = ({ image1, image2, image3, image4, image5, title, text }) => {
   return (
     <>
       <div className={styles["leadership-body"]}>

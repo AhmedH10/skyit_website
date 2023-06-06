@@ -1,5 +1,6 @@
 import React from 'react';
 import type { NextPage } from "next";
+import Image from "next/image";
 import Head from "next/head";
 import styles from '../components/leadership/Leadership.module.css';
 import Figure from '../components/leadership/Figure';
@@ -8,6 +9,7 @@ import Binary from "../public/assets/Binary_001.png";
 import Aurora from "../public/assets/Aurora.png";
 import Ellipse from "../public/assets/Ellipse.png";
 import GridText from "../public/assets/GridText.png";
+import Glow from "../public/assets/Glow.png";
 import Banner from "../components/shared/nav/Navigation_v2";
 import Footer from "../components/shared/footer/Footer";
 
@@ -51,6 +53,9 @@ const Leadership: React.FC = () => {
               <Figure key={index} {...person}
               isImgLeft={index % 2 === 0} />
               ))}
+            </div>
+            <div className={styles["background-img"]}>
+              <Image className={styles["image5"]} alt="Glow" src={Glow} />
             </div>
             {/*<div className={styles.footerRow}>
             <img className={styles.logo} src="https://www.gbcsgroup.com/_next/static/media/gbcs_trspt.fe722cfe.png?imwidth=128" alt="Owner Company" />
