@@ -12,6 +12,7 @@ import microsoft from '../../public/assets/microsoft_notice.png';
 import orion from "../../public/assets/orion.png";
 import orion_phone from "../../public/assets/orion_phone.png";
 import Orion_Robot from "../../public/assets/Orion-Robot.png";
+import orion_font from "../../public/assets/Orion_Font.png";
 import Head from 'next/head';
 
 const boxVariants = {
@@ -58,7 +59,11 @@ const OrionCard: React.FC<Props> = ({
                 {servicesTitle}  
             </Card.Text> */}
             <div className={styles['orion-title']}>
-                ORION
+                <Image 
+                    src={orion_font}
+                    alt='Image'
+                    // style={{marginTop: '9px', paddingBottom: '10px'}}
+                />
             </div>
             <CardGroup className={styles['home-cards']}>
                     <Card className={styles['left']}>
@@ -71,8 +76,8 @@ const OrionCard: React.FC<Props> = ({
                                         />
                                 </div> */}
                             <div className={styles['orion-images']}>
+                            <Image alt="image" src={orion_phone} className={styles['orion-phone']}/>
                                 <Image alt="image" src={Orion_Robot} className={styles['orion-robot']}/>
-                                <Image alt="image" src={orion_phone} className={styles['orion-phone']}/>
                             </div>
                         </Card.Body>
                     </Card>
