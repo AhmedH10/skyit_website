@@ -97,6 +97,7 @@ a {
   width: 70%;
   position: absolute;
   top: 18%;
+  text-align: left;
   font-weight: 300;
   font-size: large;
   line-height: 30px;
@@ -342,7 +343,7 @@ a {
   }
 
   .promise-content > * {
-    margin-top: 138%;
+    margin-top: 90%;
   }
 
   .promise-button {
