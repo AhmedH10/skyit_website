@@ -104,7 +104,7 @@ const ContactForm = () => {
                       as="textarea"
                       placeholder="Message"
                       style={{
-                        backgroundColor: "grey",
+                        backgroundColor: "rgb(98,117,109,1)",
                         color: "white",
                         border: "none",
                         borderBottom: "1px solid white",

@@ -172,3 +172,40 @@
     //top: -25px;
   }
 }
+
+@media screen and (min-width:651px) and (max-width:669px)
+{
+  .banner-description {
+    font-size: 15px;
+  }
+}
+
+@media screen and (min-width:312px) and (max-width:400px)
+{
+    .banner-description {
+      font-size: x-small;
+      margin-right: 20%;
+      margin-left: -10%;
+    }
+}
+
+@media screen and (max-width:311px)
+{
+  .banner-description {
+    margin-left: -14%;
+    font-size: x-small;
+    margin-right: 35%;
+  }
+}
+
+@media screen and (max-width:270px)
+{
+  .banner-title {
+    margin-left: -10%;
+    font-size: large;
+  }
+
+  .banner-text {
+    // margin-left: -10%;
+  }
+}
