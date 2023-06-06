@@ -2,14 +2,9 @@ import type { NextPage } from "next";
 import Head from "next/head";
 import { Card } from "react-bootstrap";
 import styles from "../components/imageCard/imageCard.module.scss";
-
-import CounsultingCard from "../components/imageCard/ImageCardCounsulting";
 import Banner from "../components/shared/banner/Banner-new";
+import ServiceCard from "../components/imageCard/ImageCardService";
 import BackgroundImage from "../public/assets/star-service.png";
-
-import CardImage from "../public/assets/consulting_services.png";
-import BannerButton from "../public/assets/Button-V2.svg";
-import learnMoreButton from '../public/assets/learn-more-button.svg'
 import counsultingImage from '../public/assets/HugePlane.png';
 import Footer from "../components/shared/footer/Footer";
 import Work1 from '../public/assets/WESTJET.png'

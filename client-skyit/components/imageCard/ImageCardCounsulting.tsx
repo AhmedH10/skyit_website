@@ -34,7 +34,7 @@ const CounsultingCard: React.FC<Props> = ({
             <Card className={styles["left-consult"]}>
               <Card.Body>
                 <Card.Text className={styles["small-title"]}>{title}</Card.Text>
-                <Card.Text className={styles["text"]}>{text}</Card.Text>
+                <Card.Text className={styles["sub-text"]}>{text}</Card.Text>
                 <Image alt="image" src={buttontext} />
               </Card.Body>
             </Card>

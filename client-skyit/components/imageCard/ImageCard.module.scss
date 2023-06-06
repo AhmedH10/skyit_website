@@ -255,10 +255,18 @@
 // }
 
 .small-title {
-    font-size: 200%;
-    font-weight: 500;
-    margin-top: 0;
-    text-align: right;
+  font-size: 200%;
+  font-weight: 500;
+  margin-top: 0;
+  text-align: right;
+  color: red;
+}
+
+.sub-text{
+  font-size: 100%;
+  font-weight: 300;
+  margin-top: 20%;
+  color: red;
 }
 
 .orion-title {
@@ -924,13 +932,10 @@
         text-align: center;
         color: $white;
       }
-      .text {
-        font-size: larger;
-    }
     .small-title {
         font-size: larger;
         font-weight: 500;
-        margin-top: -26%;
+        margin-top: 5%;
         text-align: left;
     }
     .mobile-text{
@@ -1001,6 +1006,23 @@
 
 @media screen and (max-width:600px)
 {
+
+  .small-title {      //mobile
+    font-size: 200%;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  
+  }
+  .subtext{
+    text-shadow: #b14a4a;
+    font-size: 50%;
+    font-weight: 100;
+    margin-top: 50%;
+  }
+  
+
   .orion-bg {
     background-color: black;
   }
@@ -1086,15 +1108,7 @@
     // position: relative;
   }
 
-  // .small-title
-  // {
-  //   margin-top: -20%;
-  //   text-align: center;
-  //   display: flex;
-  //   justify-content: center;
-  //   align-items: center;
-  //   position: absolute;
-  // }
+  
 
   // .komet-images {
   //   display: flex;
@@ -1133,14 +1147,7 @@
     // margin-right: 50%
   }
   
-  .small-title {
-    text-align: center;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    // position: absolute;
-    margin-top: -90%;
-  }
+  
 
   .komet-images {
     display: flex;
@@ -1200,17 +1207,11 @@
     // margin-top: -46.4%;
   }
 
-  .small-title {
-    // text-align: center;
-  }
-
+  
   .orion-title {
     // text-align: center;
   }
 
-  .text {
-    text-align: center;
-  }
 
   .komet-images {
     display: flex;
@@ -1238,7 +1239,7 @@
     // width: 30%;
   }
 
-  .text, .orionduo-text {
+.orionduo-text {
     font-size: smaller;
   }
 
@@ -1303,7 +1304,7 @@
 }
 
 @media screen and (min-width: 576px) and (max-width:600px) {
-  .text, .orionduo-text{
+   .orionduo-text{
     font-size: smaller;
   }
 
@@ -1311,9 +1312,6 @@
     text-align: left;
   }
 
-  // .small-title, .orion-title {
-  //   text-align: right;
-  // }
 }
 
 // @media screen and (min-width: 576px) and (max-width:600px)
