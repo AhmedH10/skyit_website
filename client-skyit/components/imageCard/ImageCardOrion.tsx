@@ -7,7 +7,7 @@ import {motion, useAnimation} from 'framer-motion';
 import { useEffect } from "react";
 import { useInView } from "react-intersection-observer";
 import Button from 'react-bootstrap/Button';
-import learnMoreButton from '../../public/assets/learn-more-button.png'
+import learnMoreButton from '../../public/assets/updated_button.png'
 import microsoft from '../../public/assets/microsoft_notice.png';
 import orion from "../../public/assets/orion.png";
 import orion_phone from "../../public/assets/orion_phone.png";
@@ -96,12 +96,10 @@ const OrionCard: React.FC<Props> = ({
                 </Card.Body>
                     <Card.Body>
                         <div className={styles['orion-button']}>
-                          {/* <Image 
+                          <Image 
                              alt="image"
                              src={learnMoreButton }
-                            /> */}
-
-                            <button className={styles['orion-actual-button']}>Learn More</button>
+                            />
                         </div>
                     </Card.Body>
                     <Card.Body>

@@ -6,7 +6,7 @@ import Button from 'react-bootstrap/Button';
 import {motion, useAnimation} from 'framer-motion';
 import { useEffect } from "react";
 import { useInView } from "react-intersection-observer";
-import learnMoreButton from '../../public/assets/learn-more-button.png'
+import learnMoreButton from '../../public/assets/updated_button.png'
 import Footer from "../shared/footer/Footer";
 import KometRobot from "../../public/assets/Komet_Robot.png";
 import KometPhone from "../../public/assets/Komet_Phone.png";
@@ -95,13 +95,13 @@ const KometCard: React.FC<Props> = ({
                                 >
 
                                 <div className={styles['komet-button']}>
-                                    {/* <Image 
+                                    <Image 
                                       alt="image"
                                       src={ learnMoreButton }
-                                    />   */}
+                                    />  
 
                                     {/* <button className={styles['komet-actual-button']}>Learn More</button> */}
-                                    <button className={styles['komet-actual-button']}>Learn More</button>
+                                    {/* <button className={styles['komet-actual-button']}>Learn More</button> */}
                                 </div>
                                 </motion.div>
                     </Card.Body>

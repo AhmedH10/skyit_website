@@ -3,7 +3,7 @@ import Card from 'react-bootstrap/Card';
 import CardGroup from 'react-bootstrap/CardGroup';
 import Image from "next/image";
 import Button from 'react-bootstrap/Button';
-import learnMoreButton from '../../public/assets/learn-more-button.png';
+import learnMoreButton from '../../public/assets/updated_button.png';
 import OrionDuo from "../../public/assets/Orion_Duo_title.png";
 import Head from "next/head";
 
@@ -41,11 +41,11 @@ const OrionDuoCard: React.FC<Props> = ({
 
                 <Card.Body>
                     <div className={styles['orionduo-button']}>
-                        {/* <Image 
+                        <Image 
                             alt="image"
                             src={ learnMoreButton }
-                            /> */}
-                            <button className={styles['orion-duo-actual-button']}>Learn More</button>
+                            />
+                            {/* <button className={styles['orion-duo-actual-button']}>Learn More</button> */}
                     </div>
                                 
                 </Card.Body>
