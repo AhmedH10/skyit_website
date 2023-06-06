@@ -321,6 +321,40 @@ a {
   } */
 /* } */
 
+@media screen and (min-width:601px)
+{
+  .home-pioneering {
+    top: 62%;
+    width: 60%;
+  }
+
+  .home-pioneering-description {
+    top: 70%;
+  }
+
+  .promise-content {
+    top: 83%;
+  }
+}
+
+@media screen and (min-width:601px) and (max-width:693px)
+{
+  .promise-content {
+    top: 82%;
+  }
+
+  .home-pioneering-description {
+    font-size: large;
+  }
+}
+
+@media screen and (min-width:694px) and (max-width:962px)
+{
+  .home-pioneering-description {
+   top:66%;
+  }
+}
+
 @media screen and (max-width:600px)
 {
   .home-pioneering {
@@ -344,6 +378,7 @@ a {
 
   .promise-content > * {
     margin-top: 90%;
+    width: fit-content;
   }
 
   .promise-button {
