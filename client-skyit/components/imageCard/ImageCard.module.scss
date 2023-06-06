@@ -92,11 +92,11 @@
 .orion-images {
   margin-right: -71%;
  display: inline-block;
- margin-top: 7%;
+ margin-top: -10%;
 }
 
 .microsoft-logo {
-  margin-top: -3%;
+  margin-top: -5%;
   margin-bottom: 4%;
   display: flex;
   float: none;
@@ -293,7 +293,8 @@
 
 .text {
     font-size: medium;
-    text-align: right;
+    text-align: center;
+    margin-top: 35%;
 }
 
 .right {
@@ -342,9 +343,11 @@
   }
   
   .orion-button {    
-    margin-top: 2%;
-    display: inline;
-    float: right;
+    margin-top: -5%;
+    display: flex;
+    float: none;
+    justify-content: center;
+    align-items: center;
   }
 
   .orion-image {
