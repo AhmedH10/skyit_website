@@ -201,6 +201,10 @@
 .orionduo-text {
   font-size: medium;
   text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
   // margin-right: 50%;
 }
 
@@ -949,13 +953,12 @@
   }
 
   .orion-images {
-    float: right;
-    display: flex;
+    display: inline-block;
     width: 68%;
     justify-content: center;
     align-items: center;
     margin-right: -13%;
-    position:relative;
+    position:absolute;
     margin-top: -110%;
   }
   .komet-bg {
@@ -989,23 +992,23 @@
 
   }
 
-  .home-cards > left {
-    padding: 0% 5% 5% 5%;
-    position: absolute;
-    text-align: center;
-    justify-content: center;
-    align-items: center;
-    display: inline-flex;
-}
+//   .home-cards > left {
+//     padding: 0% 5% 5% 5%;
+//     position: absolute;
+//     text-align: center;
+//     justify-content: center;
+//     align-items: center;
+//     display: inline-flex;
+// }
 
-.home-cards > right  {
-  padding: 0% 5% 5% 5%;
-  position: absolute;
-  text-align: center;
-  justify-content: center;
-  align-items: center;
-  display: inline-flex;
-}
+// .home-cards > right  {
+//   padding: 0% 5% 5% 5%;
+//   position: absolute;
+//   text-align: center;
+//   justify-content: center;
+//   align-items: center;
+//   display: inline-flex;
+// }
 
   .orion-title {
     text-align: center;
@@ -1107,10 +1110,10 @@
   }
 
   .orion-images {
-    // margin-left: auto;
-    // margin-right: auto;
-    // width: 54%;
-    // margin-top: -3%;
+    margin-left: auto;
+    margin-right: auto;
+    width: 54%;
+    margin-top: -3%;
   }
 
   .orion-image {
@@ -1118,7 +1121,7 @@
     // margin-top: -25%;
     // margin-left: auto;
     // margin-right: auto;
-    // // width: 58%;
+    // width: 58%;
     // width: 30%;
   }
 
@@ -1277,11 +1280,11 @@
 @media screen and (min-width:1001px) and (max-width:1104px)
 {
   .orion-images {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin-left: auto;
-    margin-right: auto;
+    // display: flex;
+    // justify-content: center;
+    // align-items: center;
+    // margin-left: auto;
+    // margin-right: auto;
     width: 120%;
   }
 
