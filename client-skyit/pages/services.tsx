@@ -4,8 +4,12 @@ import { Card } from "react-bootstrap";
 import styles from "../components/imageCard/imageCard.module.scss";
 import Banner from "../components/shared/banner/Banner-new";
 import ServiceCard from "../components/imageCard/ImageCardService";
+import SatelliteCard from "../components/imageCard/ImageCardSatellite";
+import SateCard from "../components/imageCard/ImageCardSate";
 import BackgroundImage from "../public/assets/star-service.png";
 import counsultingImage from '../public/assets/HugePlane.png';
+import satellite1 from '../public/assets/satellite.png';
+import satellite2 from '../public/assets/satellite2.png';
 import Footer from "../components/shared/footer/Footer";
 import Work1 from '../public/assets/WESTJET.png'
 import Work2 from '../public/assets/SCHLUMB.png'
@@ -21,16 +25,24 @@ const ServicesBanner = {
     text: "SkyIT offers innovative aviation services for Greenhouse Gas Management of fleet using machine learning.",
     button: ""
   };
-  const CardTwoProps = {
-    title: "Consulting",
-    text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu pellentesque viverra gravida. Rhoncus, egestas egestas et elit donec orci.",
-    image: counsultingImage,
-  }
   const CardPlane = {
     title: "Airline Services",
     text: "SkyIT connects pilots with trusted airlines through online application services.",
     image: counsultingImage,
   }
+
+  const Satellite1 = {
+    title: "Flight School Services ",
+    text: "SkyIT applies industry standard training to our Flight Schools.",
+    image: satellite1,
+  }
+
+  const Satellite2 = {
+    title: "IT Services ",
+    text: "Fleet Services utilize Clean Technologies for asset management and emissions reduction while streaming your operations.",
+    image: satellite2,
+  }
+
   const CardThreeProps = {
     title: "Who We Worked With",
     image1: Work1,
@@ -56,8 +68,9 @@ return (
     <Banner {...ServicesBanner} />
     </div>
     <ServiceCard {...CardPlane} />
-    {/* <ServiceCard {...CardTwoProps} />
-    <ServiceCard {...CardTwoProps} /> */}
+    <SatelliteCard {...Satellite2} />
+    <SateCard {...Satellite1} />
+    
     <Card className={styles["servicesStars"]}>
     <WorkedCard {...CardThreeProps} />
     </Card>
