@@ -97,8 +97,11 @@
 
 .microsoft-logo {
   margin-top: -3%;
-  display: inline;
-  float: right;
+  margin-bottom: 4%;
+  display: flex;
+  float: none;
+  align-content: center;
+  justify-content: center;
 }
 
 .komet-description {
@@ -278,11 +281,13 @@
 }
 
 .orion-title {
+  text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
   font-size: 280%;
   font-weight: 500;
-  margin-top: 15%;
-  margin-bottom: 10%;
-  text-align: right;
+  color: white;
 }
 
 

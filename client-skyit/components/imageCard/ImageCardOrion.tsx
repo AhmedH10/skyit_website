@@ -57,16 +57,23 @@ const OrionCard: React.FC<Props> = ({
             {/* <Card.Text className={styles['orion-title']}>
                 {servicesTitle}  
             </Card.Text> */}
+            <div className={styles['orion-title']}>
+                ORION
+            </div>
             <CardGroup className={styles['home-cards']}>
                     <Card className={styles['left']}>
                          <Card.Body>
                                 {/** orion goes here*/}
-                                <div className={styles['orion-image']}>
+                                {/* <div className={styles['orion-image']}>
                                     <Image 
                                         alt="image"
                                         src={ orion } 
                                         />
-                                </div>
+                                </div> */}
+                            <div className={styles['orion-images']}>
+                                <Image alt="image" src={Orion_Robot} className={styles['orion-robot']}/>
+                                <Image alt="image" src={orion_phone} className={styles['orion-phone']}/>
+                            </div>
                         </Card.Body>
                     </Card>
                     <Card className={styles['right']}>
@@ -76,7 +83,8 @@ const OrionCard: React.FC<Props> = ({
                            variants={boxVariants}
                            initial="hidden"
                            animate={control}
-                        ><Card.Body>
+                        >
+                {/* <Card.Body>
                         <Card.Text className={styles['orion-title']}>  
                             ORION
                         </Card.Text>
@@ -85,15 +93,7 @@ const OrionCard: React.FC<Props> = ({
                         Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu pellentesque viverra gravida
                     </Card.Text> */}
 
-                </Card.Body>
-                <Card.Body>     
-                    <div className={styles['microsoft-logo']}>
-                        <Image 
-                            alt="image"
-                            src={ microsoft }
-                        />
-                    </div>
-                </Card.Body>
+                {/* </Card.Body> */} 
                     <Card.Body>
                         <div className={styles['orion-button']}>
                           <Image 
@@ -102,15 +102,29 @@ const OrionCard: React.FC<Props> = ({
                             />
                         </div>
                     </Card.Body>
-                    <Card.Body>
+                    {/* <Card.Body>     
+                    <div className={styles['microsoft-logo']}>
+                        <Image 
+                            alt="image"
+                            src={ microsoft }
+                        />
+                    </div>
+                </Card.Body> */}
+                    {/* <Card.Body>
                         <div className={styles['orion-images']}>
                             <Image alt="image" src={Orion_Robot} className={styles['orion-robot']}/>
                             <Image alt="image" src={orion_phone} className={styles['orion-phone']}/>
                         </div>
-                    </Card.Body>
+                    </Card.Body> */}
                 </motion.div>
                     </Card>
                 </CardGroup>
+            <div className={styles['microsoft-logo']}>
+                    <Image 
+                        alt="image"
+                        src={ microsoft }
+                    />
+            </div>
         </div>
         </>
     );
