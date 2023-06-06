@@ -182,6 +182,10 @@
 .orion-bg {
     font-family: Inter;
     background-color: #000000;
+    background-image: url('../../public/assets/Ellipse.png');
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
     min-width: 100%;
     min-height: 100%;
     position:relative;
@@ -211,6 +215,10 @@
 .orionduo-bg {
   font-family: Inter;
     background-color: #000000;
+    background-image: url('../../public/assets/Ellipse.png');
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
     // border-color: transparent;
     min-width: 100%;
     min-height: 100%;
@@ -221,9 +229,11 @@
 
 .komet-bg{
   font-family: Inter;
-  background: url(../../public/assets/komet_bg.png);
+  background-color: black;
+  background-image: url(../../public/assets/Ellipse.png);
   background-repeat: no-repeat;
-  background-size: cover;
+  background-size: contain;
+  background-position: center;
   // background-position: top;
   min-height: 100%;
   min-width: 100%;
@@ -891,7 +901,7 @@
   }
 
   .orionduo-bg {
-    margin-top: -20%;
+    // margin-top: -20%;
     margin-bottom: 45%;
   }
 
@@ -919,8 +929,9 @@
     display: flex;
     align-content: center;
     justify-content: center;
-    margin-top: 50%;
-    position:absolute;
+    margin-left: 5%;
+    // margin-top: 50%;
+    // position:absolute;
   }
 
   .orion-button, .orionduo-button, .komet-button {
@@ -1015,7 +1026,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    margin-top: -34%;
+    margin-top: 5%;
     // margin-left: 50%;
     // margin-right: 50%
   }
@@ -1110,10 +1121,10 @@
   }
 
   .orion-images {
-    margin-left: auto;
-    margin-right: auto;
-    width: 54%;
+    margin-right: -58%;
+    width: 48%;
     margin-top: -3%;
+    display: inline-block;
   }
 
   .orion-image {
