@@ -1332,26 +1332,27 @@
 //   //   margin-top: 30%;
 //   // }
 // }
+@media screen and (min-width:1001px) {
+  .orion-button {
+    margin-bottom: 4%;
+    margin-top: 200%;
+  }
+}
 
 @media screen and (min-width:1001px) and (max-width:1104px)
 {
   .orion-images {
-    // display: flex;
-    // justify-content: center;
-    // align-items: center;
-    // margin-left: auto;
-    // margin-right: auto;
-    width: 120%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 140%;
+    margin-left: -25%;
   }
 
   .orion-image {
     margin-top: -34%;
     margin-left: -40%;
     width: 160%;
-  }
-
-  .orion-button {
-    margin-bottom: 4%;
   }
 
   .orion-bg {
