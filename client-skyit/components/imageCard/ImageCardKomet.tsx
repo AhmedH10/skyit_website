@@ -9,7 +9,7 @@ import { useInView } from "react-intersection-observer";
 import learnMoreButton from '../../public/assets/updated_button.png'
 import Footer from "../shared/footer/Footer";
 import KometRobot from "../../public/assets/Komet_Robot.png";
-import KometPhone from "../../public/assets/Komet_Phone.png";
+import KometPhone from "../../public/assets/komet_phone.png";
 import Head from "next/head";
 
 interface Props {

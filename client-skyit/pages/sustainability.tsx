@@ -1,30 +1,37 @@
 import type { NextPage } from "next";
 import Head from "next/head";
-import SusBanner from "../components/sustainability/sus-banner";
-import ContactForm from "../components/contact/contact-form";
+import styles from "../components/imageCard/imageCard.module.scss";
+import Banner from "../components/shared/banner/Banner-new";
+import BackgroundImage from "../public/assets/blue-star.png";
 import Footer from "../components/shared/footer/Footer";
-import Banner from "../components/shared/banner/Banner";
-import BannerBackground from "../public/assets/contact-banner.png";
-import BannerShape from "../public/assets/contact-background.png";
-import BannerButton from "../public/assets/Button-V3.svg";
 
 
-
+const SusBanner = {
+    background:BackgroundImage,
+    title: "Sustainability",
+    text: "Culture and people was found to resonate deepest within the organization, and it is an area we have made solid progress but aspire to do even more.",
+  };
+  
+  
+  
 const Sustainability: NextPage = () => {
-  return (
-    <>
-      <Head>
-        <title>Sustainability</title>
+return (
+<>
+    <Head>
+        <title>Services</title>
         <meta name="description" content="Desc goes here" />
         <link rel="icon" href="/favicon.ico" />
-      </Head>
-      <div style={{ backgroundColor: "black", color: "#EEEEEE", height: "100vh", width: "100vw", position: "fixed", top: 0, left: 0 }}>
-        <SusBanner/>
-        
-      </div>
-      
-    </>
-  );
+    </Head>
+
+    <div className={styles["services-background"]}>
+    <div style={{color: "#FFFFFF"}}>
+    <Banner {...SusBanner} />
+    </div>
+    <Footer/>
+    </div>
+
+</>
+);
 };
 
 export default Sustainability;

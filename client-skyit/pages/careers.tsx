@@ -33,6 +33,7 @@ const Careers: NextPage = () => {
 				<title>Careers</title>
 				<meta name="description" content="part-time and full-timecareers" />
 				<link rel="icon" href="/favicon.ico" />
+				<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter"/>
 			</Head>
 			<div className={styles.CareersPage}>
 				{/* <div className={styles['pos-absolute']}>
