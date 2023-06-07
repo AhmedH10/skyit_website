@@ -43,6 +43,9 @@ const KometCard: React.FC<Props> = ({
     }, [control, inview])
     return (    
         <div className={styles['komet-bg']}>
+            <div className={styles['komet-title']}>
+                
+            </div>
             <CardGroup className={styles['home-cards']}>
                     <Card className={styles['left']}>
                     {/* <motion.div
@@ -67,7 +70,7 @@ const KometCard: React.FC<Props> = ({
                     {/* </motion.div> */}
                     </Card>
                     <Card className={styles['right']}>
-                        <Card.Body>
+                        {/* <Card.Body>
                             <div className={styles['komet-description']}>
 
                             {/* <motion.div
@@ -77,13 +80,13 @@ const KometCard: React.FC<Props> = ({
                                 initial="hidden"
                                 animate={control}
                                 > */}
-                                <Card.Text className={styles['small-title']}>
+                                {/* <Card.Text className={styles['small-title']}>
                                     KOMET
-                                </Card.Text>
+                                </Card.Text> */}
                                 {/* </motion.div> */}
                             
-                            </div>
-                        </Card.Body>
+                            {/* </div>
+                        </Card.Body> */}
                         
                     <Card.Body>
                             {/* <motion.div
