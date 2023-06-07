@@ -65,7 +65,7 @@ return (
 
     <div className={styles["services-background"]}>
     <div style={{color: "#FFFFFF"}}>
-    <Banner {...ServicesBanner} />
+    {/* <Banner {...ServicesBanner} /> */}
     </div>
     <ServiceCard {...CardPlane} />
     <SatelliteCard {...Satellite2} />
