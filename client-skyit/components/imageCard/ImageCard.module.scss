@@ -24,6 +24,23 @@
 .rotate-plane{
   transform: rotate(45deg);
 }
+
+.orion-phone {
+
+}
+
+.komet-robot {
+
+}
+
+.orionduo-phone {
+  margin-bottom: 60%;
+  // margin-right: 15%;
+  // margin-left: 15%;
+}
+
+.komet-phone {
+}
 .counsulting-cards{
   background-color: #000000;
 }
@@ -53,6 +70,12 @@
   border: none;
 }
 
+.komet-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
 .komet-actual-button {
   // position: absolute;
   // position: absolute;
@@ -73,20 +96,26 @@
 }
 
 .komet-images {
-  margin-left: -20%;
+  margin-left: 10%;
+  margin-top: 15px;
+  width: 95%;
   display: inline;
+  position: relative;
 }
 
 .orion-images {
   margin-right: -71%;
  display: inline-block;
- margin-top: 7%;
+ margin-top: -10%;
 }
 
 .microsoft-logo {
-  margin-top: -3%;
-  display: inline;
-  float: right;
+  margin-top: -5%;
+  margin-bottom: 4%;
+  display: flex;
+  float: none;
+  align-content: center;
+  justify-content: center;
 }
 
 .komet-description {
@@ -167,10 +196,16 @@
 .orion-bg {
     font-family: Inter;
     background-color: #000000;
+    background-image: url('../../public/assets/Ellipse.png'), url('../../public/assets/transparent-orion.png');
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
     min-width: 100%;
     min-height: 100%;
     position:relative;
-    margin-top: -1%;
+    margin-top: -10%;
+    padding-top: 5%;
+    padding-bottom: 20%;
     // right: 0%;
 
 
@@ -185,29 +220,43 @@
 .orionduo-text {
   font-size: medium;
   text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
   // margin-right: 50%;
 }
 
 .orionduo-bg {
   font-family: Inter;
     background-color: #000000;
+    background-image: url('../../public/assets/Ellipse.png');
+    background-position: center;
+    background-position-y: 70px;
+    background-size: contain;
+    background-repeat: no-repeat;
     // border-color: transparent;
     min-width: 100%;
     min-height: 100%;
-    margin-top: -4%;
+    margin-top: -5%;
     margin-bottom: 44%;
+    padding-bottom: 10px;
     position: relative;
 }
 
 .komet-bg{
   font-family: Inter;
-  background: url(../../public/assets/komet_bg.png);
+  background-color: black;
+  background-image: url('../../public/assets/Ellipse.png'), url('../../public/assets/Blue\ NewComet\ 2\ \(1\).png');
   background-repeat: no-repeat;
-  background-size: cover;
+  background-size: contain;
+  background-position: center;
+  background-position-y: -200px;
+  // background-position-x: 200px;
   // background-position: top;
   min-height: 100%;
   min-width: 100%;
-  margin-top: -45%;
+  margin-top: -45.5%;
   padding-bottom: 11px;
   margin-bottom: 0%;
   position: relative;
@@ -271,17 +320,17 @@
 }
 
 .orion-title {
-  font-size: 280%;
-  font-weight: 500;
-  margin-top: 15%;
-  margin-bottom: 10%;
-  text-align: right;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
 }
 
 
 .intr-text {
     font-size: medium;
-    text-align: right;
+    text-align: center;
+    margin-top: 35%;
 }
 
 .right {
@@ -330,9 +379,11 @@
   }
   
   .orion-button {    
-    margin-top: 2%;
-    display: inline;
-    float: right;
+    margin-top: 80%;
+    display: flex;
+    float: none;
+    justify-content: center;
+    align-items: center;
   }
 
   .orion-image {
@@ -1095,7 +1146,7 @@
   }
 
   .orionduo-bg {
-    margin-top: -20%;
+    // margin-top: -20%;
     margin-bottom: 45%;
   }
 
@@ -1123,8 +1174,9 @@
     display: flex;
     align-content: center;
     justify-content: center;
-    margin-top: 50%;
-    position:absolute;
+    margin-left: 5%;
+    margin-top: 10%;
+    // position:absolute;
   }
 
   .orion-button, .orionduo-button, .komet-button {
@@ -1140,12 +1192,13 @@
   }
 
   .orion-button {
-    display: flex;
-    float: none;
-    align-content: center;
-    justify-content: center;
-    margin-top: 60%;
-    position:relative;
+        /* display: flex; */
+        float: right;
+        position: absolute;
+        margin-top: -10%;
+        margin-left: 15%;
+        /* align-items: center; */
+        /* justify-content: center; */
   }
 
   .komet-button {
@@ -1157,23 +1210,26 @@
   }
 
   .orion-images {
-    float: right;
-    display: flex;
+    display: inline-block;
     width: 68%;
     justify-content: center;
     align-items: center;
     margin-right: -13%;
-    position:relative;
+    position:absolute;
     margin-top: -110%;
   }
+
   .komet-bg {
-    background: url('../../public/assets/komet_mobile_bg.png');
-    background-size:cover;
-    background-repeat: no-repeat;
-    margin-right: 70%;
-    margin-top: -46%;
-    // position: relative;
+    background-image: url('../../public/assets/Ellipse.png'), url('../../public/assets/Blue\ NewComet\ 1.png');
   }
+  // .komet-bg {
+  //   background: url('../../public/assets/komet_mobile_bg.png');
+  //   background-size:cover;
+  //   background-repeat: no-repeat;
+  //   margin-right: 70%;
+  //   margin-top: -46%;
+  //   // position: relative;
+  // }
 
   
 
@@ -1186,30 +1242,30 @@
   // }
 
 
-  .home-cards > left {
-    padding: 0% 5% 5% 5%;
-    position: absolute;
-    text-align: center;
-    justify-content: center;
-    align-items: center;
-    display: inline-flex;
-}
+//   .home-cards > left {
+//     padding: 0% 5% 5% 5%;
+//     position: absolute;
+//     text-align: center;
+//     justify-content: center;
+//     align-items: center;
+//     display: inline-flex;
+// }
 
-.home-cards > right  {
-  padding: 0% 5% 5% 5%;
-  position: absolute;
-  text-align: center;
-  justify-content: center;
-  align-items: center;
-  display: inline-flex;
-}
+// .home-cards > right  {
+//   padding: 0% 5% 5% 5%;
+//   position: absolute;
+//   text-align: center;
+//   justify-content: center;
+//   align-items: center;
+//   display: inline-flex;
+// }
 
   .orion-title {
     text-align: center;
     display: flex;
     align-items: center;
     justify-content: center;
-    margin-top: -34%;
+    margin-top: 5%;
     // margin-left: 50%;
     // margin-right: 50%
   }
@@ -1221,9 +1277,9 @@
     align-items: center;
     justify-content: center;
     position: absolute;
-    width: 63%;
+    width: 54%;
     margin-left: -8%;
-    margin-top: 2%;
+    // margin-top: 40%;
   }
 
   .komet-button {
@@ -1262,7 +1318,7 @@
 @media screen and (max-width:575px) //Orion and Komet title and text need to be center aligned, Komet phone offscreen, white space between Orion and Orion Duo and Orion Duo and Komet, Orion Duo margin-top too large
 {
   .img-orionduo {
-    margin-top: 10%;
+    margin-top: -5%;
   }
 
   .orionduo-bg {
@@ -1291,10 +1347,10 @@
   }
 
   .orion-images {
-    // margin-left: auto;
-    // margin-right: auto;
-    // width: 54%;
-    // margin-top: -3%;
+    margin-left: -15%;
+    width: 68%;
+    margin-top: -20%;
+    display: flex;
   }
 
   .orion-image {
@@ -1302,7 +1358,7 @@
     // margin-top: -25%;
     // margin-left: auto;
     // margin-right: auto;
-    // // width: 58%;
+    // width: 58%;
     // width: 30%;
   }
 
@@ -1315,10 +1371,10 @@
   }
 
   .orion-button, .orionduo-button, .komet-button {
-    display: flex;
-    float: none;
-    align-items: center;
-    justify-content: center;
+    // display: flex;
+    // float: none;
+    // align-items: center;
+    // justify-content: center;
     // width: 100px;
     // margin-left: auto;
     // margin-right: auto;
@@ -1340,6 +1396,27 @@
 {
   .img-orionduo {
     margin-top: 0%;
+  }
+}
+
+@media screen and (min-width:601px) and (max-width:1000px)
+{
+  .orion-images {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* margin-top: -40%; */
+    margin-left: -29%;
+    width: 140%;
+  }
+
+  .orion-button {
+    margin-top: 120%;
+    margin-right: -40%;
+    display: flex;
+    float: none;
+    justify-content: center;
+    align-items: center;
   }
 }
 
@@ -1379,6 +1456,18 @@
     text-align: left;
   }
 
+  .orion-button {
+    margin-left: 0%;
+    position: relative;
+    margin-top: 18%;
+  }
+
+  .microsoft-logo {
+    margin-top: 20%;
+  }
+  // .small-title, .orion-title {
+  //   text-align: right;
+  // }
 }
 
 // @media screen and (min-width: 576px) and (max-width:600px)
@@ -1394,8 +1483,9 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    margin-left: -20%;
-    margin-top: 50%;
+    margin-left: -5%;
+    width: 90%;
+    margin-top: 80%;
     // margin-right: auto;
     // width: 100%;
   }
@@ -1429,10 +1519,7 @@
 
 @media screen and (max-width: 576px)
 {
-  .komet-images {
-    // display: inline-block;
-    // margin-left: -24%;
-  }
+
 
   .komet-description {
     margin-top: 35%;
@@ -1454,16 +1541,21 @@
 //   //   margin-top: 30%;
 //   // }
 // }
+@media screen and (min-width:1001px) {
+  .orion-button {
+    margin-bottom: 4%;
+    margin-top: 200%;
+  }
+}
 
 @media screen and (min-width:1001px) and (max-width:1104px)
 {
   .orion-images {
     display: flex;
-    justify-content: center;
     align-items: center;
-    margin-left: auto;
-    margin-right: auto;
-    width: 120%;
+    justify-content: center;
+    width: 140%;
+    margin-left: -25%;
   }
 
   .orion-image {
@@ -1472,16 +1564,12 @@
     width: 160%;
   }
 
-  .orion-button {
-    margin-bottom: 4%;
-  }
-
   .orion-bg {
 
   }
 }
 
-@media screen and (min-width:576px) and (max-width:1000px)
+@media screen and (min-width:576px) and (max-width:600px)
 {
   .orion-image {
     // margin-top: 22%;
@@ -1489,14 +1577,17 @@
     // margin-left: -50%;
   }
 
+  .komet-images {
+    // margin-top: 45%;
+  }
+
   .orion-images {
-    // display: flex;
-    // justify-content: center;
-    // align-items: center;
-    // margin-left: auto;
-    // margin-right: auto;
-    // margin-top: 10%;
-    // width: 120%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: -40%;
+    margin-left: -29%;
+    width: 110%;
   }
 }
 
@@ -1524,3 +1615,11 @@
 //     margin-top: 110%;
 //   }
 // }
+
+@media screen and (min-width:467px) and (max-width:575px)
+{
+  .komet-images {
+    margin-top: 49%;
+  }
+}
+

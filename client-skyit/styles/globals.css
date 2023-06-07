@@ -97,6 +97,7 @@ a {
   width: 70%;
   position: absolute;
   top: 18%;
+  text-align: left;
   font-weight: 300;
   font-size: large;
   line-height: 30px;
@@ -235,7 +236,7 @@ a {
 @media screen and (max-width:401px)
 {
   .promise-content > * {
-    font-size: 13px;
+    font-size: 16px;
     margin-left: 3%;
     margin-right: 4%;
   }
@@ -320,6 +321,40 @@ a {
   } */
 /* } */
 
+@media screen and (min-width:601px)
+{
+  .home-pioneering {
+    top: 62%;
+    width: 60%;
+  }
+
+  .home-pioneering-description {
+    top: 70%;
+  }
+
+  .promise-content {
+    top: 83%;
+  }
+}
+
+@media screen and (min-width:601px) and (max-width:693px)
+{
+  .promise-content {
+    top: 82%;
+  }
+
+  .home-pioneering-description {
+    font-size: large;
+  }
+}
+
+@media screen and (min-width:694px) and (max-width:962px)
+{
+  .home-pioneering-description {
+   top:66%;
+  }
+}
+
 @media screen and (max-width:600px)
 {
   .home-pioneering {
@@ -331,7 +366,7 @@ a {
   }
 
   .home-pioneering-description {
-    margin-top: 129%;
+    margin-top: 128%;
     width: 87%;
     font-size: smaller;
     line-height: 1.2em;
@@ -342,7 +377,8 @@ a {
   }
 
   .promise-content > * {
-    margin-top: 138%;
+    margin-top: 90%;
+    width: fit-content;
   }
 
   .promise-button {
@@ -352,4 +388,41 @@ a {
   /* .promise-button {
     margin-top: 175%;
   } */
+}
+
+@media screen and (max-width:281px)
+{
+  .promise-content>* {
+    font-size: 14px;
+  }
+
+  .home-pioneering {
+    margin-top: 210%;
+  }
+
+  .home-pioneering-description {
+    margin-top: 205%;
+  }
+}
+
+@media screen and (min-width:586px) and (max-width:600px)
+{
+  .home-pioneering {
+    width: 60%;
+  }
+}
+
+@media screen and (min-width: 495px) and (max-width:600px)
+{
+  .promise-content>* {
+    margin-top: 65%;
+  }
+
+  .home-pioneering {
+    margin-top: 110%;
+  }
+
+  .home-pioneering-description {
+    margin-top: 105%;
+  }
 }
