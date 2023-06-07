@@ -82,13 +82,13 @@ const OrionCard: React.FC<Props> = ({
                         </Card.Body>
                     </Card>
                     <Card className={styles['right']}>
-                        <motion.div
+                        {/* <motion.div
                            className="box"
                            ref={ref}
                            variants={boxVariants}
                            initial="hidden"
                            animate={control}
-                        >
+                        > */}
                             {/* <Card.Body> */}
                         {/* <Card.Text className={styles['orion-title']}>  
                             ORION
@@ -121,7 +121,7 @@ const OrionCard: React.FC<Props> = ({
                             <Image alt="image" src={orion_phone} className={styles['orion-phone']}/>
                         </div>
                     </Card.Body> */}
-                </motion.div>
+                {/* </motion.div> */}
                     </Card>
                 </CardGroup>
             <div className={styles['microsoft-logo']}>

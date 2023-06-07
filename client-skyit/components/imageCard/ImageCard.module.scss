@@ -35,6 +35,12 @@
 
 }
 
+.orionduo-phone {
+  margin-bottom: 60%;
+  margin-right: 15%;
+  margin-left: 15%;
+}
+
 .komet-phone {
   
 }
@@ -193,7 +199,7 @@
     min-height: 100%;
     position:relative;
     margin-top: -10%;
-    padding-top: 10px;
+    padding-top: 5%;
     padding-bottom: 20%;
     // right: 0%;
 
@@ -1097,7 +1103,7 @@
 @media screen and (max-width:575px) //Orion and Komet title and text need to be center aligned, Komet phone offscreen, white space between Orion and Orion Duo and Orion Duo and Komet, Orion Duo margin-top too large
 {
   .img-orionduo {
-    margin-top: 10%;
+    margin-top: -5%;
   }
 
   .orionduo-bg {

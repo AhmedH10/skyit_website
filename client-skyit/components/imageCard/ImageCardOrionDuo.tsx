@@ -34,12 +34,12 @@ const OrionDuoCard: React.FC<Props> = ({
                 </Card.Body>
 
                 <Card.Body>
-                    <Card.Text className={styles['orionduo-text']}>
-                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu pellentesque viverra gravida
-                    </Card.Text>
+                    <div className={styles['orionduo-phone']}>
+
+                    </div>
                 </Card.Body>
 
-                <Card.Body>
+                <Card.Body style={{paddingBottom: '0%'}}>
                     <div className={styles['orionduo-button']}>
                         <Image 
                             alt="image"
