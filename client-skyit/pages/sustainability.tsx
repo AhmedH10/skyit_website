@@ -62,7 +62,6 @@ const Sustainability: NextPage = () => {
     <div style={{color: "#FFFFFF"}}>
     {/* <Banner {...SusBanner} /> */}
     </div>
-    <Footer/>
     </div>
       <div style={{ backgroundColor: "black" }}>
 
@@ -116,7 +115,6 @@ const Sustainability: NextPage = () => {
             </button>
           </div>
         </div>
-
         <Footer />
       </div>
 
