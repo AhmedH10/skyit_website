@@ -45,13 +45,13 @@ const KometCard: React.FC<Props> = ({
         <div className={styles['komet-bg']}>
             <CardGroup className={styles['home-cards']}>
                     <Card className={styles['left']}>
-                    <motion.div
+                    {/* <motion.div
                         className="box"
                         ref={ref}
                         variants={boxVariants}
                         initial="hidden"
                         animate={control}
-                    >
+                    > */}
                            <div className={styles['komet-images']}>
                             <Image 
                                 alt="image" 
@@ -64,35 +64,35 @@ const KometCard: React.FC<Props> = ({
                                  className={styles['komet-robot']}
                             />
                         </div>
-                    </motion.div>
+                    {/* </motion.div> */}
                     </Card>
                     <Card className={styles['right']}>
                         <Card.Body>
                             <div className={styles['komet-description']}>
 
-                            <motion.div
+                            {/* <motion.div
                                 className="box"
                                 ref={ref}
                                 variants={boxVariants}
                                 initial="hidden"
                                 animate={control}
-                                >
+                                > */}
                                 <Card.Text className={styles['small-title']}>
                                     KOMET
                                 </Card.Text>
-                                </motion.div>
+                                {/* </motion.div> */}
                             
                             </div>
                         </Card.Body>
                         
                     <Card.Body>
-                            <motion.div
+                            {/* <motion.div
                                 className="box"
                                 ref={ref}
                                 variants={boxVariants}
                                 initial="hidden"
                                 animate={control}
-                                >
+                                > */}
 
                                 <div className={styles['komet-button']}>
                                     <Image 
@@ -103,7 +103,7 @@ const KometCard: React.FC<Props> = ({
                                     {/* <button className={styles['komet-actual-button']}>Learn More</button> */}
                                     {/* <button className={styles['komet-actual-button']}>Learn More</button> */}
                                 </div>
-                                </motion.div>
+                                {/* </motion.div> */}
                     </Card.Body>
                     </Card>
                     </CardGroup>
