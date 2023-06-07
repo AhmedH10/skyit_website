@@ -46,6 +46,8 @@ const KometCard: React.FC<Props> = ({
             <div className={styles['komet-title']}>
                 
             </div>
+
+            <div className={styles['komet-ellipse']}>
             <CardGroup className={styles['home-cards']}>
                     <Card className={styles['left']}>
                     {/* <motion.div
@@ -112,6 +114,7 @@ const KometCard: React.FC<Props> = ({
                     </CardGroup>
                 {/* <Footer/> */}
                 <div className={styles['home-footer']}><Footer/></div>
+            </div>
         </div>
         
         
