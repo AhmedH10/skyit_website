@@ -1,6 +1,6 @@
 import type { NextPage } from "next";
 import Head from "next/head";
-import styles from "../components/imageCard/imageCard.module.scss";
+import styles from "../components/imageCard/ImageCard.module.scss";
 import Banner from "../components/shared/banner/Banner-new";
 import BackgroundImage from "../public/assets/blue-star.png";
 import Footer from "../components/shared/footer/Footer";

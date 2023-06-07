@@ -1,7 +1,7 @@
 import type { NextPage } from "next";
 import Head from "next/head";
 import { Card } from "react-bootstrap";
-import styles from "../components/imageCard/imageCard.module.scss";
+import styles from "../components/imageCard/ImageCard.module.scss";
 import Banner from "../components/shared/banner/Banner-new";
 import ServiceCard from "../components/imageCard/ImageCardService";
 import SatelliteCard from "../components/imageCard/ImageCardSatellite";
