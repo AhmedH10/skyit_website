@@ -361,7 +361,7 @@
   }
   
   .orion-button {    
-    margin-top: -5%;
+    margin-top: 80%;
     display: flex;
     float: none;
     justify-content: center;
@@ -936,7 +936,7 @@
     align-content: center;
     justify-content: center;
     margin-left: 5%;
-    // margin-top: 50%;
+    margin-top: 10%;
     // position:absolute;
   }
 
@@ -953,12 +953,13 @@
   }
 
   .orion-button {
-    display: flex;
-    float: none;
-    align-content: center;
-    justify-content: center;
-    margin-top: 60%;
-    position:relative;
+        /* display: flex; */
+        float: right;
+        position: absolute;
+        margin-top: -10%;
+        margin-left: 15%;
+        /* align-items: center; */
+        /* justify-content: center; */
   }
 
   .komet-button {
@@ -1155,10 +1156,10 @@
   }
 
   .orion-button, .orionduo-button, .komet-button {
-    display: flex;
-    float: none;
-    align-items: center;
-    justify-content: center;
+    // display: flex;
+    // float: none;
+    // align-items: center;
+    // justify-content: center;
     // width: 100px;
     // margin-left: auto;
     // margin-right: auto;
