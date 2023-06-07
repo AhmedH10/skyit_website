@@ -1064,7 +1064,7 @@
     position: absolute;
     width: 54%;
     margin-left: -8%;
-    margin-top: 40%;
+    // margin-top: 40%;
   }
 
   .komet-button {
@@ -1244,8 +1244,9 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    margin-left: -20%;
-    margin-top: 10%;
+    margin-left: -5%;
+    width: 90%;
+    margin-top: 80%;
     // margin-right: auto;
     // width: 100%;
   }
@@ -1279,10 +1280,7 @@
 
 @media screen and (max-width: 576px)
 {
-  .komet-images {
-    // display: inline-block;
-    // margin-left: -24%;
-  }
+
 
   .komet-description {
     margin-top: 35%;
@@ -1339,6 +1337,10 @@
     // margin-left: -50%;
   }
 
+  .komet-images {
+    // margin-top: 45%;
+  }
+
   .orion-images {
     // display: flex;
     // justify-content: center;
@@ -1374,3 +1376,10 @@
 //     margin-top: 110%;
 //   }
 // }
+
+@media screen and (min-width:467px) and (max-width:575px)
+{
+  .komet-images {
+    margin-top: 49%;
+  }
+}
