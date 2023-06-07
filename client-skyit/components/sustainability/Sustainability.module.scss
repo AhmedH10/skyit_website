@@ -10,6 +10,7 @@
 
 .right-div {
   max-width: 90%;
+  background-color: transparent;
 }
 
 .title {
@@ -47,4 +48,50 @@
     font-size: 1.8rem;
     margin-bottom: 30%;
   }
+}
+
+.graph-container {
+  position: relative;
+  margin-top: 10%;
+}
+
+.graph-div {
+  position: relative;
+}
+
+.graph-div .question-div {
+  position: absolute;
+  top: 0;
+  right: 0;
+  margin-left: 9rem;
+}
+
+.arrow-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  margin-top: 8%;
+  margin-bottom: 8%;
+}
+
+.centered-wrapper {
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+
+.image-button {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.image-button img {
+  width: 100px;
+  height: 100px;
+}
+
+.arrow-div {
+  background-color: transparent;
 }

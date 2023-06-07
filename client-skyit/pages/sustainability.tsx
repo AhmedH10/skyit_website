@@ -1,4 +1,6 @@
 import {Card} from "react-bootstrap";
+import { useRouter } from "next/router";
+import styles from "../components/sustainability/Sustainability.module.scss"
 import type { NextPage } from "next";
 import Head from "next/head";
 import Banner from "../components/shared/banner/Banner-new";
@@ -7,6 +9,8 @@ import Footer from "../components/shared/footer/Footer";
 import ImageLeft from "../public/assets/sus_left.png";
 import Image from "next/image";
 import RightCard from "../components/sustainability/RightCard";
+import Graph from "../public/assets/graph.png";
+import arrow from "../public/assets/right-chevron-arrow.png"
 
 const SusBanner = {
   background:BackgroundImage,
@@ -34,7 +38,17 @@ const whyProp = {
   text: "SkyIT finds optimal practices that focuses on sustainability, and zero GHG emissions through data-driven solutions."
 }
 
+const CO2Prop = {
+  text: "Which transportation method produces the most CO2?"
+}
+
 const Sustainability: NextPage = () => {
+
+  const handleButtonClick = () => {
+    const router = useRouter();
+    router.push("/sustainability-plus");
+  };
+
   return (
     <>
       <Head>
@@ -42,6 +56,7 @@ const Sustainability: NextPage = () => {
         <meta name="description" content="Desc goes here" />
         <link rel="icon" href="/favicon.ico" />
       </Head>
+
       <div style={{ backgroundColor: "black" }}>
 
         <div style={{color: "#FFFFFF"}}>
@@ -73,7 +88,27 @@ const Sustainability: NextPage = () => {
           </div>
         </div>
 
-        {/* put the graph div (bottom part) here */}
+        <div className={styles["graph-container"]}>
+          <div className={styles["graph-div"]}>
+              <div className={styles["question-div"]}>
+                <RightCard {...CO2Prop}/>
+              </div>
+            <Image alt="image" src={Graph}/>
+          </div>
+        </div>
+
+        <div className={styles["arrow-container"]}>
+          <div className={styles["page1-text"]}>
+            <div className={styles["centered-wrapper"]}>
+              <p style={{color: "#CEE8FF"}}>Page - 1</p>
+            </div>
+          </div>
+          <div className={styles["arrow-div"]}>
+            <button className={styles["image-button"]} onClick={handleButtonClick}>
+              <Image src={arrow} alt="Button Image" style={{backgroundColor: "transparent"}}/>
+            </button>
+          </div>
+        </div>
 
         <Footer />
       </div>
