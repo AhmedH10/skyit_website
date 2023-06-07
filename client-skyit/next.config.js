@@ -1,14 +1,6 @@
 /** @type {import('next').NextConfig} */
-const nextConfig = {
-  reactStrictMode: true,
-  // swcMinify: true,
-}
-
-module.exports = nextConfig
-
 const webpack = require('webpack');
-
-module.exports = {
+const nextConfig = {
   reactStrictMode: true,
   webpack: config => {
     config.plugins.push(
@@ -17,5 +9,10 @@ module.exports = {
       }),
     );
     return config;
-  }
+  },
+  images: {
+    loader: 'akamai',
+    path: '/',
+  },
 }
+module.exports = nextConfig;
