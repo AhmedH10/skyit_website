@@ -72,7 +72,7 @@ const JobCardModal: React.FC<Props> = ({
             </Card.Header>
             {info.map((ele: any, i: any) => {
               return (
-				<div className={styles["border-box"]}>
+				<div className={styles["border-box"]} key={i}>
                 <Card className={styles["posit-job"]} key={i}>
                   <Card.Body style={{ display: "flex", alignItems: "center" }}>
                     <div style={{ flex: 1 }}>
@@ -102,7 +102,7 @@ const JobCardModal: React.FC<Props> = ({
             })}
             {info2.map((ele: any, i: any) => {
               return (
-				<div className={styles["border-box"]}>
+				<div className={styles["border-box"]} key={i}>
                 <Card className={styles["posit-job"]} key={i}>
                   <Card.Body style={{ display: "flex", alignItems: "center" }}>
                     <div style={{ flex: 1 }}>
