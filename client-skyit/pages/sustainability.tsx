@@ -25,7 +25,7 @@ return (
 
     <div className={styles["services-background"]}>
     <div style={{color: "#FFFFFF"}}>
-    <Banner {...SusBanner} />
+    {/* <Banner {...SusBanner} /> */}
     </div>
     <Footer/>
     </div>
