@@ -1,8 +1,9 @@
 import {Card} from "react-bootstrap";
 import { useRouter } from "next/router";
-import styles from "../components/sustainability/Sustainability.module.scss"
+import style from "../components/sustainability/Sustainability.module.scss"
 import type { NextPage } from "next";
 import Head from "next/head";
+import styles from "../components/imageCard/ImageCard.module.scss";
 import Banner from "../components/shared/banner/Banner-new";
 import BackgroundImage from "../public/assets/blue-star.png";
 import Footer from "../components/shared/footer/Footer";
@@ -57,6 +58,12 @@ const Sustainability: NextPage = () => {
         <link rel="icon" href="/favicon.ico" />
       </Head>
 
+    <div className={styles["services-background"]}>
+    <div style={{color: "#FFFFFF"}}>
+    {/* <Banner {...SusBanner} /> */}
+    </div>
+    <Footer/>
+    </div>
       <div style={{ backgroundColor: "black" }}>
 
         <div style={{color: "#FFFFFF"}}>
@@ -88,23 +95,23 @@ const Sustainability: NextPage = () => {
           </div>
         </div>
 
-        <div className={styles["graph-container"]}>
-          <div className={styles["graph-div"]}>
-              <div className={styles["question-div"]}>
+        <div className={style["graph-container"]}>
+          <div className={style["graph-div"]}>
+              <div className={style["question-div"]}>
                 <RightCard {...CO2Prop}/>
               </div>
             <Image alt="image" src={Graph}/>
           </div>
         </div>
 
-        <div className={styles["arrow-container"]}>
-          <div className={styles["page1-text"]}>
-            <div className={styles["centered-wrapper"]}>
+        <div className={style["arrow-container"]}>
+          <div className={style["page1-text"]}>
+            <div className={style["centered-wrapper"]}>
               <p style={{color: "#CEE8FF"}}>Page - 1</p>
             </div>
           </div>
-          <div className={styles["arrow-div"]}>
-            <button className={styles["image-button"]} onClick={handleButtonClick}>
+          <div className={style["arrow-div"]}>
+            <button className={style["image-button"]} onClick={handleButtonClick}>
               <Image src={arrow} alt="Button Image" style={{backgroundColor: "transparent"}}/>
             </button>
           </div>
