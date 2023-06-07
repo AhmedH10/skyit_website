@@ -1,11 +1,18 @@
 import {Card} from "react-bootstrap";
 import type { NextPage } from "next";
 import Head from "next/head";
-import Banner from "../components/shared/nav/Navigation_v2";
+import Banner from "../components/shared/banner/Banner-new";
+import BackgroundImage from "../public/assets/blue-star.png";
 import Footer from "../components/shared/footer/Footer";
 import ImageLeft from "../public/assets/sus_left.png";
 import Image from "next/image";
 import RightCard from "../components/sustainability/RightCard";
+
+const SusBanner = {
+  background:BackgroundImage,
+  title: "Sustainability",
+  text: "Culture and people was found to resonate deepest within the organization, and it is an area we have made solid progress but aspire to do even more.",
+};
 
 const environmentProp = {
   title: "Environmental Stewardship",
@@ -36,15 +43,16 @@ const Sustainability: NextPage = () => {
         <link rel="icon" href="/favicon.ico" />
       </Head>
       <div style={{ backgroundColor: "black" }}>
-        <Banner />
 
-        {/* put the globe div (top part) here */}
+        <div style={{color: "#FFFFFF"}}>
+          <Banner {...SusBanner} />
+        </div>
 
         <div className="mid-container" style={{
             position: "relative",
             display: "grid", 
             gridTemplateColumns: "1fr 1fr",
-            marginTop: "10%"
+            marginTop: "12%",
           }}>
           <div className="left" style={{
               position: "relative",
@@ -54,6 +62,7 @@ const Sustainability: NextPage = () => {
              <Image alt="image" src={ImageLeft} layout="fill" objectFit="cover"/>
           </div>
           <div className="right" style={{
+              position: "relative",
               display: "flex",
               flexDirection: "column",
             }}>

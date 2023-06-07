@@ -6,7 +6,7 @@ import Button from 'react-bootstrap/Button';
 import {motion, useAnimation} from 'framer-motion';
 import { useEffect } from "react";
 import { useInView } from "react-intersection-observer";
-import learnMoreButton from '../../public/assets/learn-more-button.png'
+import learnMoreButton from '../../public/assets/updated_button.png'
 import Footer from "../shared/footer/Footer";
 import KometRobot from "../../public/assets/Komet_Robot.png";
 import KometPhone from "../../public/assets/komet_phone.png";
@@ -37,18 +37,24 @@ const KometCard: React.FC<Props> = ({
         if (inview) {
             control.start("visible")
         } 
+        else {
+            control.start("hidden")
+        }
     }, [control, inview])
     return (    
         <div className={styles['komet-bg']}>
+            <div className={styles['komet-title']}>
+                
+            </div>
             <CardGroup className={styles['home-cards']}>
                     <Card className={styles['left']}>
-                    <motion.div
+                    {/* <motion.div
                         className="box"
                         ref={ref}
                         variants={boxVariants}
                         initial="hidden"
                         animate={control}
-                    >
+                    > */}
                            <div className={styles['komet-images']}>
                             <Image 
                                 alt="image" 
@@ -61,46 +67,46 @@ const KometCard: React.FC<Props> = ({
                                  className={styles['komet-robot']}
                             />
                         </div>
-                    </motion.div>
+                    {/* </motion.div> */}
                     </Card>
                     <Card className={styles['right']}>
-                        <Card.Body>
+                        {/* <Card.Body>
                             <div className={styles['komet-description']}>
 
-                            <motion.div
+                            {/* <motion.div
                                 className="box"
                                 ref={ref}
                                 variants={boxVariants}
                                 initial="hidden"
                                 animate={control}
-                                >
-                                <Card.Text className={styles['small-title']}>
+                                > */}
+                                {/* <Card.Text className={styles['small-title']}>
                                     KOMET
-                                </Card.Text>
-                                </motion.div>
+                                </Card.Text> */}
+                                {/* </motion.div> */}
                             
-                            </div>
-                        </Card.Body>
+                            {/* </div>
+                        </Card.Body> */}
                         
                     <Card.Body>
-                            <motion.div
+                            {/* <motion.div
                                 className="box"
                                 ref={ref}
                                 variants={boxVariants}
                                 initial="hidden"
                                 animate={control}
-                                >
+                                > */}
 
                                 <div className={styles['komet-button']}>
-                                    {/* <Image 
+                                    <Image 
                                       alt="image"
                                       src={ learnMoreButton }
-                                    />   */}
+                                    />  
 
                                     {/* <button className={styles['komet-actual-button']}>Learn More</button> */}
-                                    <button className={styles['komet-actual-button']}>Learn More</button>
+                                    {/* <button className={styles['komet-actual-button']}>Learn More</button> */}
                                 </div>
-                                </motion.div>
+                                {/* </motion.div> */}
                     </Card.Body>
                     </Card>
                     </CardGroup>
