@@ -87,16 +87,17 @@ const OrionCard: React.FC<Props> = ({
                            variants={boxVariants}
                            initial="hidden"
                            animate={control}
-                        ><Card.Body>
+                        >
+                            {/* <Card.Body> */}
                         {/* <Card.Text className={styles['orion-title']}>  
                             ORION
                         </Card.Text> */}
                 
-                    <Card.Text className={styles['text']}>
+                    {/* <Card.Text className={styles['text']}>
                         Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu pellentesque viverra gravida
-                    </Card.Text>
+                    </Card.Text> */}
 
-                </Card.Body>
+                {/* </Card.Body> */}
                     <Card.Body>
                         <div className={styles['orion-button']}>
                           <Image 
