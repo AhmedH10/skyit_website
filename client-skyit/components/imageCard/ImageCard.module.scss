@@ -217,6 +217,7 @@
     background-color: #000000;
     background-image: url('../../public/assets/Ellipse.png');
     background-position: center;
+    background-position-y: 70px;
     background-size: contain;
     background-repeat: no-repeat;
     // border-color: transparent;
@@ -230,10 +231,11 @@
 .komet-bg{
   font-family: Inter;
   background-color: black;
-  background-image: url(../../public/assets/Ellipse.png);
+  background-image: url('../../public/assets/Ellipse.png'), url('../../public/assets/Blue\ NewComet\ 2\ \(1\).png');
   background-repeat: no-repeat;
   background-size: contain;
   background-position: center;
+  background-position-y: -155px;
   // background-position: top;
   min-height: 100%;
   min-width: 100%;
@@ -972,14 +974,18 @@
     position:absolute;
     margin-top: -110%;
   }
+
   .komet-bg {
-    background: url('../../public/assets/komet_mobile_bg.png');
-    background-size:cover;
-    background-repeat: no-repeat;
-    margin-right: 70%;
-    margin-top: -46%;
-    // position: relative;
+    background-image: url('../../public/assets/Ellipse.png'), url('../../public/assets/Blue\ NewComet\ 1.png');
   }
+  // .komet-bg {
+  //   background: url('../../public/assets/komet_mobile_bg.png');
+  //   background-size:cover;
+  //   background-repeat: no-repeat;
+  //   margin-right: 70%;
+  //   margin-top: -46%;
+  //   // position: relative;
+  // }
 
   // .small-title
   // {
