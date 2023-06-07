@@ -352,12 +352,16 @@
 }
 
 .img-orionduo {
-    height: 70%;
-    width: 70%;
-    margin-top: 1%;   
-    display: inline-flex;
-    justify-content: center;
-    align-items: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+    // height: 70%;
+    // width: 70%;
+    // margin-top: 1%;   
+    // display: inline-flex;
+    // justify-content: center;
+    // align-items: center;
     // margin-left: auto;
 }
 
@@ -1224,6 +1228,7 @@
 
   .komet-bg {
     background-image: url('../../public/assets/Ellipse.png'), url('../../public/assets/Blue\ NewComet\ 1.png');
+    background-position-y: -200px;
   }
   // .komet-bg {
   //   background: url('../../public/assets/komet_mobile_bg.png');
@@ -1626,3 +1631,16 @@
   }
 }
 
+@media screen and (max-width:467px)
+{
+  .komet-images {
+    margin-top: 28%;
+  }
+}
+
+@media screen and (max-width:437px)
+{
+  .komet-bg {
+    background-position-y: -190px;
+  }
+}
