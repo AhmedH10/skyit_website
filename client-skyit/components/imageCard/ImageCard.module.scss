@@ -121,7 +121,7 @@
     background-position: center;
     // background-image: url('../../public/assets/Ellipse.png');
     // background-position: center;
-    background-position-y: 450px;
+    background-position-y: 300px;
     background-position-x: -168px;
     // background-size: contain;
     // background-repeat: no-repeat;
@@ -1511,8 +1511,12 @@
 
 }
 
-@media screen and (min-width: 575px) and (max-width:861px) //orion robot and phone not on same line
+@media screen and (min-width: 601px) and (max-width:886px) //orion robot and phone not on same line
 {
+  .orionduo-komet-bg{
+    background-position-y: 300px;
+    background-position-x: -110px;
+  }
   .orion-images {
     // width: 58%;
   }
