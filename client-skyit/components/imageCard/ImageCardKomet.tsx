@@ -63,7 +63,7 @@ const KometCard: React.FC<Props> = ({
                         animate={control}
                     > */}
                            <div className={styles['komet-images']}>
-                            <Image 
+                            {/* <Image 
                                 alt="image" 
                                 src={KometPhone}
                                 className={styles['komet-phone']}
@@ -72,7 +72,7 @@ const KometCard: React.FC<Props> = ({
                                  alt="image" 
                                  src={KometRobot}
                                  className={styles['komet-robot']}
-                            />
+                            /> */}
                         </div>
                     {/* </motion.div> */}
                     </Card>
