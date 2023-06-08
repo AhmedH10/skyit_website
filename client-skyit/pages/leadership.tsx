@@ -77,7 +77,7 @@ const Leadership: NextPage = () => {
         {/*
         <div className={styles["leadership-bottom"]} style={{color: "#FFFFFF"}}>
           <div className={styles.bottomContainer}>*/}
-            <h1 className={`${styles.textCenter}`}>Meet the Team</h1>
+            <h1 className={styles.textCenter}>Meet the Team</h1>
             {/*<h2 className={`${styles.textCenter} ${styles.text}`}>Professional leaders providing reliable innovating solutions</h2>*/}
             <div className={styles.row}>
               {people.map((person, index) => (
