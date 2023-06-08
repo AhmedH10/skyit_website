@@ -56,14 +56,14 @@
 	height: 190px;
 	left: 258px;
 	top: 500px;
-	
-	p {	
+
+	p {
 		font-style: normal;
 		font-weight: 400;
 		font-size: 16px;
 		line-height: 19px;
 		z-index: 1;
-	}	
+	}
 }
 
 .JoinContentTitle {
@@ -74,6 +74,9 @@
 	z-index: 1;
 }
 
+.join-now-button {
+
+}
 
 .JoinContentDescript {
 	z-index: 1;
@@ -88,16 +91,16 @@
 		height: 500px;
 		padding: 15px;
 	}
-	
+
 	.JoinContentDescript {
 		width: 350px;
 		height: auto;
 	}
-	
+
 	.blob {
 		left: -50px;
 	}
-	
+
 	.vector {
 		transform: scale(0.95);
 	}
@@ -109,28 +112,28 @@
 		left: 0px;
 		width: 100%;
 	}
-	
+
 	.JoinContentDescript {
 		width: 100%;
 		height: auto;
 	}
 }
 
-@media (max-width: 450px){
+@media (max-width: 450px) {
 	.vector {
 		transform: scale(0.75);
 	}
-	
+
 	.blob {
 		left: -55px;
 	}
 }
 
-@media (max-width: 320px){
+@media (max-width: 320px) {
 	.vector {
 		transform: scale(0.65);
 	}
-	
+
 	.blob {
 		left: -45px;
 	}
@@ -148,25 +151,25 @@
 
 .WorkWithUs {
 	height: auto;
-	
+
 	margin-top: 20vh;
 	margin-bottom: 10vh;
 	z-index: 6;
 	padding: 50px;
-	
+
 	display: grid;
 	grid-template-columns: 60% 40%;
-	grid-template-areas: 
+	grid-template-areas:
 		"WorkWithUs Ori";
 	justify-content: stretch;
-		
-	
-	
+
+
+
 	h3 {
 		position: relative;
 		z-index: 6;
 	}
-	
+
 	p {
 		position: relative;
 		z-index: 6;
@@ -214,35 +217,35 @@
 	width: 500px;
 }
 
-@media (max-width: 950px){
+@media (max-width: 950px) {
 	.WorkWithUs {
 		display: grid;
 		grid-template-rows: 50%;
 		grid-template-columns: 100%;
-		grid-template-areas: 
-			"WorkWithUs" 
+		grid-template-areas:
+			"WorkWithUs"
 			"Ori";
 		margin-top: 200px;
 		margin-bottom: 50px;
 		padding: 5px;
 	}
-	
+
 	.WhyWork {
 		width: 450px;
 		margin: 0 auto;
-		
+
 		h3 {
 			position: relative;
 			margin: 0 auto;
 			z-index: 6;
 		}
-		
+
 		p {
 			position: relative;
 			z-index: 6;
 		}
 	}
-	
+
 	.WhyWork::before {
 		content: url(../../public/assets/moon.png);
 		position: absolute;
@@ -251,7 +254,7 @@
 		bottom: -5px;
 		margin: 0px;
 	}
-	
+
 	/*
 	.MoonStyle {
 		height: 388.38px;
@@ -259,12 +262,12 @@
 		left: 2%;
 		transform: translate(-2%, 0);
 	*/
-	
+
 	.WorkWithEle {
 		height: auto;
 		width: 100%;
 	}
-	
+
 	.OriImage {
 		margin: 0 auto;
 		display: block;
@@ -273,11 +276,11 @@
 		text-align: center;
 		align-self: center;
 		bottom: 0;
-	}	
+	}
 }
 
 @media (max-width: 350px) {
-	
+
 	.WhyWork {
 		width: 95%;
 		padding: 0;
@@ -285,7 +288,7 @@
 		right: 0;
 		margin-bottom: 0px;
 	}
-	
+
 	.WorkWithUs {
 		display: block;
 		margin-bottom: 250px;
@@ -295,13 +298,13 @@
 		width: 100%;
 		position: static;
 	}
-	
+
 	.OriImage {
 		margin: 0 auto;
 		left: 0px;
 		top: 0px;
 	}
-	
+
 	.WorkWithEle {
 		width: 100%;
 		left: 0px;
@@ -312,12 +315,13 @@
 		margin-left: auto;
 		margin-right: auto;
 		position: static;
+
 		p {
 			width: 100%;
 			height: auto;
 		}
 	}
-	
+
 	.MoonStyle {
 		right: 0px;
 		padding: 0px;
@@ -328,6 +332,69 @@
 	}
 }
 
+.wrapper {
+	width: 100vw;
+	height: auto;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.accordion {
+	margin: 0 20% 0 20%;
+}
+
+.title {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	cursor: pointer;
+}
+
+.content {
+	max-height: 0;
+	overflow: hidden;
+	transition: all 0.5s cubic-bezier(0, 1, 0, 1);
+}
+
+.show {
+	max-height: 9999px;
+	overflow: hidden;
+	transition: all 0.5s cubic-bezier(1, 0, 1, 0);
+}
+
+
+.job-desc {
+	margin: 2.5em;
+	padding: 2em;
+	background: linear-gradient(rgb(0, 0, 0), rgb(0, 0, 0)) padding-box,
+		linear-gradient(to bottom right, rgba(255, 255, 255, 0.708), rgba(9, 64, 16, 0.601)) border-box;
+	border-radius: 12px;
+	border: 2px solid transparent;
+	box-shadow: 0 10px 10px #182e589f;
+
+}
+
+@media screen and (max-width: 1000px) {
+	.job-desc {
+		font-size: 16px;
+	}
+}
+
+@media screen and (max-width: 600px) {
+
+	.job-desc,
+	.job-desc p {
+		font-size: 14px;
+	}
+
+	footer .btn-about {
+		font-size: 14px;
+	}
+}
+
+
+
 .CareerFlex {
 	/*
 	display: flex;
@@ -336,7 +403,7 @@
 	justify-content: flex-end;
 	*/
 	height: auto;
-	float: right;	
+	float: right;
 }
 
 .CareerList {
@@ -345,7 +412,7 @@
 	align-items: flex-start;
 	flex-wrap: nowrap;
 	padding: 0 0 100px 0;
-	gap: 20px;	
+	gap: 20px;
 	margin-right: 30px;
 
 	width: auto;
@@ -383,64 +450,64 @@
 }
 
 .positions-templ {
-    max-width: 100%;
-    height: auto;
-    margin: 5% 10% 0% 10%;
-    padding: 2%;
+	max-width: 100%;
+	height: auto;
+	margin: 5% 10% 0% 10%;
+	padding: 2%;
 }
 
 .PositionsAlignRight {
 	display: flex;
 	flex-direction: row-reverse;
 	justify-content: flex-start;
-	
-	
-	.PositionAlignChild{
+
+
+	.PositionAlignChild {
 		display: inline-block;
 	}
 }
 
 .contact {
-    max-width: 100%;
-    height: auto;
-    margin: 0% 10% 0% 10%;
-    
+	max-width: 100%;
+	height: auto;
+	margin: 0% 10% 0% 10%;
 }
 
 .positions-subtempl {
-    max-width: 100%;
-    height: auto;
-    margin: 0% 10% 0% 10%;
-    padding: 2%;
+	max-width: 100%;
+	height: auto;
+	margin: 0% 10% 0% 10%;
+	padding: 2%;
 }
+
 .posit-left {
-    max-width: 33%;
-    background-color: transparent;
-    border-color: transparent;
+	max-width: 33%;
+	background-color: transparent;
+	border-color: transparent;
 }
 
 .posit-right {
-    max-width: 67%;
-    background-color: transparent;
-    color: $black;
-    // padding-left: 10%;
-    // padding-top: 2%;
-    border-color: transparent;
+	max-width: 67%;
+	background-color: transparent;
+	color: $black;
+	// padding-left: 10%;
+	// padding-top: 2%;
+	border-color: transparent;
 	margin-left: auto;
 }
 
 .posit-area {
-    border-color: transparent;
-    background-color: transparent;
-    width: 100%;
-    margin-bottom: 3%;
+	border-color: transparent;
+	background-color: transparent;
+	width: 100%;
+	margin-bottom: 3%;
 }
 
 .pos-are {
-    border-bottom: 1px solid $white;
-    letter-spacing: 0.001em;
-    line-height: 30px;
-    margin-top: 1%;
+	border-bottom: 1px solid $white;
+	letter-spacing: 0.001em;
+	line-height: 30px;
+	margin-top: 1%;
 	color: $white;
 }
 
@@ -464,77 +531,77 @@
 	background-image: linear-gradient(to right, #c9c8cb,#574678, #88c19b), linear-gradient(90deg, #c9c8cb,#574678, #88c19b);
   }
 
-
-
 .black-text {
 	color: $black !important;
 }
 
 .form {
-    min-width: 60%;
-    background-color: transparent;
-    color: $white;
-    border-color: transparent;
+	min-width: 60%;
+	background-color: transparent;
+	color: $white;
+	border-color: transparent;
 }
 
-.data{
-    min-width: 40%;
-    background-color: transparent;
-    color: $white;
-    padding-left: 10%;
-    padding-top: 2%;
-    border-color: transparent;
+.data {
+	min-width: 40%;
+	background-color: transparent;
+	color: $white;
+	padding-left: 10%;
+	padding-top: 2%;
+	border-color: transparent;
 }
 
 .get {
-    width: 60%;
-    padding-bottom: 2%;
+	width: 60%;
+	padding-bottom: 2%;
 }
 
-.btn-send{
-    background-color: $greyBackground;
-    border-radius: 1px;
-    color: $goldSolid;
-    font-style: normal;
-    font-weight: 510;
-    font-size: 16px;
-    line-height: 19px;
-    display: flex;
-    align-items: center;
-    letter-spacing: 0.1px;
+.btn-send {
+	background-color: $greyBackground;
+	border-radius: 1px;
+	color: $goldSolid;
+	font-style: normal;
+	font-weight: 510;
+	font-size: 16px;
+	line-height: 19px;
+	display: flex;
+	align-items: center;
+	letter-spacing: 0.1px;
 }
 
-.btn-about{
-    /*background: linear-gradient(149.27deg, #DEBF1A 7.29%, #F2E28A 42.76%, #CDB016 67.39%, #EDDA75 94.05%);*/
-	background: linear-gradient(149.27deg, #B1B1B1 7.29%, #E5E5E5 42.76%, #B1B1B1 67.39%, #E5E5E5 94.05%);
-    border-radius: 1px;
-    color: $black;
-    font-style: normal;
-    font-weight: 510;
-    font-size: 16px;
-    line-height: 19px;
-    display: flex;
-    align-items: center;
-    letter-spacing: 0.1px;
+.btn-about {
+	/*background: linear-gradient(149.27deg, #DEBF1A 7.29%, #F2E28A 42.76%, #CDB016 67.39%, #EDDA75 94.05%);*/
+	background: linear-gradient(180deg, #0E0F0F 0%, #010D12 100%) padding-box,
+		linear-gradient(to right, rgb(189, 189, 189), rgb(17, 54, 37)) border-box;
+	border: 1px solid transparent;
+	border-radius: 20px;
+	color: rgba(255, 255, 255, 0.856);
+	font-style: normal;
+	font-weight: 510;
+	font-size: 20px;
+	line-height: 19px;
+	width: 15vw;
+	text-align: center;
+	letter-spacing: 0.1px;
 }
 
 .b-center {
-    width: 100%;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
 }
 
 .job-modal {
 	background: $navBlack;
-    color: $white;
-    min-width: 100%;
+	color: $white;
+	min-width: 100%;
 }
 
 .title-gradient {
-    font-size: 45px;
-    font-weight: bold;
+	font-size: 45px;
+	font-weight: bold;
 	color: $white;
 }
 
@@ -542,21 +609,21 @@
 
 @media (max-width:991px) {
 
-    .posit-left {
-        max-width: 40%;
-    }
-	
+	.posit-left {
+		max-width: 40%;
+	}
+
 	.contact {
 		max-width: 100%;
 		height: auto;
-		margin: 0% 5px 0% 5px;		
+		margin: 0% 5px 0% 5px;
 	}
-		
+
 	.form {
 		min-width: 100%;
 		padding-left: 0;
 	}
-	
+
 	.data {
 		min-width: 100%;
 		padding-left: 15px;
@@ -568,13 +635,13 @@
 
 @media (max-width:760px) {
 
-    .posit-left {
-        max-width: 100%;
-    }
+	.posit-left {
+		max-width: 100%;
+	}
 
-    .posit-right {
-        max-width: 100%;
-    }
+	.posit-right {
+		max-width: 100%;
+	}
 
 
 }
@@ -586,16 +653,17 @@
 	}
 
 }
+
 @media (max-width: 450px) {
 
 	.CareerList {
 		padding: 0px;
 	}
-	
+
 	.CareerCard {
 		height: auto;
 	}
-	
+
 	.contact {
 		margin: 0 5px;
 	}
@@ -604,6 +672,7 @@
 .job-card-list {
 	list-style-type: "-";
 	list-style-position: outside;
+	margin: 2em
 }
 
 .job-card-list li {
@@ -615,13 +684,14 @@
 	min-width: 950px;
 	height: 1935.76px;
 	position: absolute;
-	bottom: 0;	
+	bottom: 0;
 	z-index: 0;
 }
 
 .footer-in-front {
 	position: relative;
 	z-index: 20;
+
 }
 
 @media screen and (max-width:400px)
@@ -643,4 +713,5 @@
 	.OpenPositions {
 		margin-top: 10%;
 	}
+
 }

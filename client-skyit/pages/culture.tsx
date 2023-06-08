@@ -21,7 +21,7 @@ import TeamImage6 from "../public/assets/culture-team-image6.png";
 import TeamImage7 from "../public/assets/culture-team-image7.png";
 import TeamImage8 from "../public/assets/culture-team-image8.png";
 import Footer from "../components/shared/footer/Footer"
-import styles from "../components/imageCard/imageCard.module.scss";
+import styles from "../components/imageCard/ImageCard.module.scss";
 
 const CultureBanner = {
   background: BannerImage,
