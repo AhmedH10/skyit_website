@@ -10,6 +10,7 @@ import learnMoreButton from '../../public/assets/updated_button.png'
 import Footer from "../shared/footer/Footer";
 import KometRobot from "../../public/assets/Komet_Robot.png";
 import KometPhone from "../../public/assets/komet_phone.png";
+import KometTitle from "../../public/assets/image 24.png";
 import Head from "next/head";
 
 interface Props {
@@ -45,7 +46,10 @@ const KometCard: React.FC<Props> = ({
         <>
         {/* <div className={styles['komet-bg']}> */}
             <div className={styles['komet-title']}>
-                
+                <Image 
+                    src={KometTitle}
+                    alt="title"
+                />
             </div>
 
             <div className={styles['komet-ellipse']}>
