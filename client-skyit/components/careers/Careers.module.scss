@@ -1,19 +1,10 @@
 @import "/styles/variables.scss";
-@font-face {
-	font-family: Inter;
-	src: url('https://fonts.googleapis.com/css?family=Inter');
-	} 
 
-@font-face {
-	font-family: Inter;
-	src: url("https://fonts.googleapis.com/css?family=Inter");
-}
 .CareersPage {
 	background: $navBlack;
 	color: $white;
 	//font-family: Arial;
 	overflow-x: hidden;
-	font-family: Inter;
 	overflow-y: hidden;
 	position: relative;
 }
@@ -74,9 +65,7 @@
 	z-index: 1;
 }
 
-.join-now-button {
-
-}
+.join-now-button {}
 
 .JoinContentDescript {
 	z-index: 1;
@@ -142,10 +131,10 @@
 .OpenPositions {
 	padding-left: 30px;
 	padding-bottom: 250px;
-	// padding-top: 50px;
+	padding-top: 50px;
 	z-index: 2;
 	position: relative;
-	background-color: rgb(2, 0, 0);
+	background-color: rgb(0, 0, 0);
 }
 
 
@@ -363,6 +352,26 @@
 	transition: all 0.5s cubic-bezier(1, 0, 1, 0);
 }
 
+// .accordion {
+// 	width: 100%;
+// 	margin-top: 2%;
+
+// 	background: transparent
+// }
+
+// .accordion-item {
+// 	background: linear-gradient(180deg, #0E0F0F 0%, #010D12 100%) padding-box,
+// 		linear-gradient(to right, rgb(189, 189, 189), rgb(17, 54, 37)) border-box;
+// 	border: 1px solid transparent;
+// 	color: rgba(255, 255, 255, 0.90);
+
+// }
+
+// .accordion-header-card {
+// 	color: black;
+// 	border: none;
+// }
+
 
 .job-desc {
 	margin: 2.5em;
@@ -375,9 +384,22 @@
 
 }
 
+
+.inner-job-title {
+	font-weight: bold;
+	text-align: center;
+}
+
 @media screen and (max-width: 1000px) {
 	.job-desc {
 		font-size: 16px;
+	}
+	.job-title {
+		font-size: 26px;
+	}
+	.inner-job-title {
+		font-size: 30px;
+		margin-bottom: 1em;
 	}
 }
 
@@ -386,6 +408,16 @@
 	.job-desc,
 	.job-desc p {
 		font-size: 14px;
+	}
+
+	.job-title {
+		font-size: 20px;
+
+	}
+
+	.inner-job-title {
+		font-size: 24px;
+		margin-bottom: 1em;
 	}
 
 	footer .btn-about {
@@ -418,23 +450,23 @@
 	width: auto;
 }
 
-// .CareerCard {
-// 	width: 45vw;
-// 	min-width: 300px;
-// 	max-width: 781px;
-// 	height: 100px;
-// 	padding: 20px;
+.CareerCard {
+	width: 45vw;
+	min-width: 300px;
+	max-width: 781px;
+	height: 150px;
+	padding: 20px;
 
-// 	background: $black;
-// 	box-shadow: inset 0px 4px 4px rgba(0, 0, 0, 0.25);
-// 	color: $white;
-// 	justify-content: flex-start;
-// 	align-items: baseline;
+	background: $white;
+	box-shadow: inset 0px 4px 4px rgba(0, 0, 0, 0.25);
+	color: $black;
+	justify-content: flex-start;
+	align-items: baseline;
 
-// 	/* Inside auto layout */
-// 	flex: none;
-// 	flex-grow: 0;
-// }
+	/* Inside auto layout */
+	flex: none;
+	flex-grow: 0;
+}
 
 .PositionsTitle {
 	font-size: 30px;
@@ -510,26 +542,6 @@
 	margin-top: 1%;
 	color: $white;
 }
-
-.posit-job{
-    width: 100%;
-    background:black;
-	box-shadow: inset 0px 4px 4px rgba(0, 0, 0, 0.25);
-	color: white;
-    border-radius: 20px;
-	text-align: center;
-	
-
-}
-.border-box {
-	margin-top: 2%;
-	margin-bottom: 5%;
-	border: 1px solid transparent;
-	border-radius: 16px;
-	background-clip: padding-box, border-box;
-	background-origin: padding-box, border-box;
-	background-image: linear-gradient(to right, #c9c8cb,#574678, #88c19b), linear-gradient(90deg, #c9c8cb,#574678, #88c19b);
-  }
 
 .black-text {
 	color: $black !important;
@@ -691,27 +703,4 @@
 .footer-in-front {
 	position: relative;
 	z-index: 20;
-
-}
-
-@media screen and (max-width:400px)
-{
-	.PositionsTitle {
-		margin-top: 40%;
-	}
-}
-
-@media screen and (max-width:264px)
-{
-	.OpenPositions {
-		font-size: large;
-	}
-}
-
-@media screen and (min-width:601px) and (max-width:650px)
-{
-	.OpenPositions {
-		margin-top: 10%;
-	}
-
 }
