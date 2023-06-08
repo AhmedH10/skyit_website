@@ -10,6 +10,7 @@ import learnMoreButton from '../../public/assets/updated_button.png'
 import Footer from "../shared/footer/Footer";
 import KometRobot from "../../public/assets/Komet_Robot.png";
 import KometPhone from "../../public/assets/komet_phone.png";
+import KometTitle from "../../public/assets/image 17.png";
 import Head from "next/head";
 
 interface Props {
@@ -42,10 +43,16 @@ const KometCard: React.FC<Props> = ({
         }
     }, [control, inview])
     return (    
-        <div className={styles['komet-bg']}>
+        <>
+        {/* <div className={styles['komet-bg']}> */}
             <div className={styles['komet-title']}>
-                
+                <Image 
+                    src={KometTitle}
+                    alt="title"
+                />
             </div>
+
+            <div className={styles['komet-ellipse']}>
             <CardGroup className={styles['home-cards']}>
                     <Card className={styles['left']}>
                     {/* <motion.div
@@ -56,7 +63,7 @@ const KometCard: React.FC<Props> = ({
                         animate={control}
                     > */}
                            <div className={styles['komet-images']}>
-                            <Image 
+                            {/* <Image 
                                 alt="image" 
                                 src={KometPhone}
                                 className={styles['komet-phone']}
@@ -65,7 +72,7 @@ const KometCard: React.FC<Props> = ({
                                  alt="image" 
                                  src={KometRobot}
                                  className={styles['komet-robot']}
-                            />
+                            /> */}
                         </div>
                     {/* </motion.div> */}
                     </Card>
@@ -112,8 +119,9 @@ const KometCard: React.FC<Props> = ({
                     </CardGroup>
                 {/* <Footer/> */}
                 <div className={styles['home-footer']}><Footer/></div>
-        </div>
-        
+            </div>
+        {/* </div> */}
+        </>
         
     );
 };

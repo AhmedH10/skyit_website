@@ -21,18 +21,19 @@ const OrionDuoCard: React.FC<Props> = ({
     // image,
 }) => {
     return (
-        <div className={styles['orionduo-bg']}>
-            <CardGroup>
+        <>
+        {/* <div className={styles['orionduo-bg']}> */}
+            <div className={styles['img-orionduo']}>
+                <Image 
+                    alt="image"
+                    src={ OrionDuo}
+                />
+            </div>
+            <div className={styles['orionduo-ellipse']}>
+            <CardGroup className={styles['home-cards']}>
             <Card className={styles['orion-duo-card']}>
-                <Card.Body>
-                    <div className={styles['img-orionduo']}>
-                        <Image 
-                            alt="image"
-                            src={ OrionDuo}
-                            />
-                    </div>
-                </Card.Body>
-
+                {/* <Card.Body>
+                </Card.Body> */}
                 <Card.Body>
                     <div className={styles['orionduo-phone']}>
 
@@ -51,7 +52,9 @@ const OrionDuoCard: React.FC<Props> = ({
                 </Card.Body>
             </Card>
             </CardGroup>
-        </div>
+            </div>
+        {/* </div> */}
+        </>
     );
 };
 
