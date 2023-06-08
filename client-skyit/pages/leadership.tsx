@@ -81,8 +81,7 @@ const Leadership: NextPage = () => {
             {/*<h2 className={`${styles.textCenter} ${styles.text}`}>Professional leaders providing reliable innovating solutions</h2>*/}
             <div className={styles.row}>
               {people.map((person, index) => (
-              <Figure key={index} {...person}
-              isImgLeft={index % 2 === 0} />
+              <Figure key={index} {...person} />
               ))}
             </div>
             <div className={styles["background-img"]}>

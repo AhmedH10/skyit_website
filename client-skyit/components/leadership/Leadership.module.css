@@ -91,20 +91,6 @@
     }
   }
 
-  .text1 {
-    font-family: Inter;
-    text-align: center;
-    color: #06DEAA;
-    font-size: 1rem;
-    padding-bottom: 10px;
-  }
-
-  .text2 {
-    font-family: Inter;
-    color: white;
-    font-size: 0.8rem;
-  }
-
   .containerFluid {
     background-color: black; /* Black background color for footer */
     max-width: 100%;
