@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
-import JobCardModal from "./JobCardModal.tsx";
 import styles from "./Careers.module.scss";
+// import JobCardModal from "./JobCardModal.tsx";
+import JobCardAccordion from "./JobCardAccordion"
 
 // {
 // 	JobTitle: string,
@@ -619,10 +620,15 @@ const OpenPositions = () => {
 		<>
 			<div className={styles.OpenPositions}>
 				<h3 className={styles.PositionsTitle}>Open Positions:</h3>
-				<JobCardModal info={ITProps} info2={ITProps2} area={"Engineering"} arrowVis={arrowShow} showArrow={handleArrowShow} hideArrow={handleArrowHide}/>
+				<JobCardAccordion info={ITProps} info2={ITProps2} area={"Engineering"} />
+				<JobCardAccordion info={SalesProps} info2={[]} area={"Sales/Marketing"}  />
+				<JobCardAccordion info={GraphicProps} info2={GraphicProps2} area={"Graphic Design"} />
+				<JobCardAccordion info={AdminProps} info2={AdminProps2} area={"Administrative"} />
+
+				{/* <JobCardModal info={ITProps} info2={ITProps2} area={"Engineering"} arrowVis={arrowShow} showArrow={handleArrowShow} hideArrow={handleArrowHide}/>
 				<JobCardModal info={SalesProps} info2={[]} area={"Sales/Marketing"} arrowVis={arrowShow} showArrow={handleArrowShow} hideArrow={handleArrowHide} />
 				<JobCardModal info={GraphicProps} info2={GraphicProps2} area={"Graphic Design"} arrowVis={arrowShow} showArrow={handleArrowShow} hideArrow={handleArrowHide} />
-				<JobCardModal info={AdminProps} info2={AdminProps2} area={"Administrative"} arrowVis={arrowShow} showArrow={handleArrowShow} hideArrow={handleArrowHide} />
+				<JobCardModal info={AdminProps} info2={AdminProps2} area={"Administrative"} arrowVis={arrowShow} showArrow={handleArrowShow} hideArrow={handleArrowHide} /> */}
 			</div>
 		</>
 	);
