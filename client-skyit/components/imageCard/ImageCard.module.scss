@@ -82,6 +82,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
+  padding-top: 10px;
 }
 
 .komet-actual-button {
@@ -103,12 +104,33 @@
   margin-bottom: 3%;
 }
 
+.orionduo-komet-bg {
+  font-family: Inter;
+    background-color: #000000;
+    background-image: url('../../public/assets/Blue\ NewComet\ 2\ \(1\).png');
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    // background-image: url('../../public/assets/Ellipse.png');
+    // background-position: center;
+    // background-position-y: 70px;
+    // background-size: contain;
+    // background-repeat: no-repeat;
+    // border-color: transparent;
+    // min-width: 100%;
+    // min-height: 100%;
+    // margin-top: -5%;
+    // margin-bottom: 44%;
+    // padding-bottom: 10px;
+    // position: relative;
+}
+
 .komet-images {
   margin-left: 10%;
-  margin-top: 15px;
+  // margin-top: 15px;
   width: 95%;
-  display: inline;
-  position: relative;
+  display: inline-block;
+  // position: relative;
 }
 
 .orion-images {
@@ -253,13 +275,13 @@
 }
 
 .komet-bg{
-  font-family: Inter;
-  background-color: black;
+  // font-family: Inter;
+  // background-color: black;
   background-image: /*url('../../public/assets/Ellipse.png'),*/ url('../../public/assets/Blue\ NewComet\ 2\ \(1\).png');
   background-repeat: no-repeat;
   background-size: contain;
   background-position: center;
-  background-position-y: -80px;
+  background-position-y: -500px;
   background-position-x: -30px;
   // background-position: top;
   min-height: 100%;
@@ -364,6 +386,7 @@
   align-items: center;
   justify-content: center;
   position: relative;
+  padding-top: 10px;
     // height: 70%;
     // width: 70%;
     // margin-top: 1%;   
@@ -1125,19 +1148,38 @@
 
 }
 
-@media screen and (max-width:1014px) //Komet Phone and robot not on same line
+@media screen and (max-width:410px) //Komet Phone and robot not on same line
 {
-
+  .komet-images {
+    margin-top: 40%;
+  }
 }
 
-@media screen and (max-width:961px) //pioneering desc overlaps title
+@media screen and (min-width:304px) and (max-width:600px) //pioneering desc overlaps title
 {
-
+  .komet-button {
+    // display: flex;
+    float: right;
+    /* align-items: center; */
+    /* justify-content: center; */
+    /* align-items: center; */
+    /* justify-content: center; */
+    // position: absolute;
+    margin-right: -48%;
+    margin-top: 85%;
+  }
 }
 
-@media screen and (max-width:442px)
+@media screen and (max-width:303px)
 {
   //edit orion-image and orion-images here.
+
+  .komet-button {
+    margin-right: -39%;
+    margin-top: 85%;
+    float: right;
+
+  }
 }
 
 @media screen and (max-width:600px)
@@ -1216,13 +1258,17 @@
         /* justify-content: center; */
   }
 
-  .komet-button {
-    display: flex;
-    float: none;
-    align-content: center;
-    justify-content: center;
-    position: relative;
-  }
+  // .komet-button {
+  //   // display: flex;
+  //   float: right;
+  //   /* align-items: center; */
+  //   /* justify-content: center; */
+  //   /* align-items: center; */
+  //   /* justify-content: center; */
+  //   // position: absolute;
+  //   margin-right: -48%;
+  //   margin-top: 85%;
+  // }
 
   .orion-images {
     display: inline-block;
@@ -1300,11 +1346,11 @@
   }
 
   .komet-button {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    // position: absolute;
-    margin-top: 145%;
+    // display: flex;
+    // align-items: center;
+    // justify-content: center;
+    // // position: absolute;
+    // margin-top: 145%;
   }
 
   // .orion-image {

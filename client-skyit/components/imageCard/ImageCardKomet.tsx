@@ -42,7 +42,8 @@ const KometCard: React.FC<Props> = ({
         }
     }, [control, inview])
     return (    
-        <div className={styles['komet-bg']}>
+        <>
+        {/* <div className={styles['komet-bg']}> */}
             <div className={styles['komet-title']}>
                 
             </div>
@@ -115,8 +116,8 @@ const KometCard: React.FC<Props> = ({
                 {/* <Footer/> */}
                 <div className={styles['home-footer']}><Footer/></div>
             </div>
-        </div>
-        
+        {/* </div> */}
+        </>
         
     );
 };
