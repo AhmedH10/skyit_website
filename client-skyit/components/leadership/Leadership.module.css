@@ -1,6 +1,6 @@
-/* Author Melody and Edited by Ahmed H and Labib B
-   Leadership.module.css */
+/* Authors Melody and Ahmed H and Labib B Edited by Ahmed H and Labib B*/
 
+   @import "/styles/variable.scss";
    @font-face {
     font-family: Inter;
     src: url('https://fonts.googleapis.com/css?family=Inter');
