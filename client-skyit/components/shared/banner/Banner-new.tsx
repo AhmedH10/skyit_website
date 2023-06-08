@@ -9,10 +9,10 @@ import Link from "next/link";
 import Navigation from "../nav/Navigation_v2";
 
 interface Props {
-  background: any;
-  title: string;
-  text: string;
-  subtitle: string;
+  background?: any;
+  title?: string;
+  text?: string;
+  subtitle?: string;
 }
 
 const Banner: FC<Props> = ({ background, title, text, subtitle}) => {
