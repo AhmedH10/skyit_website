@@ -45,11 +45,6 @@ const CO2Prop = {
 
 const Sustainability: NextPage = () => {
 
-  const handleButtonClick = () => {
-    const router = useRouter();
-    router.push("/sustainability-plus");
-  };
-
   return (
     <>
       <Head>
@@ -110,7 +105,7 @@ const Sustainability: NextPage = () => {
             </div>
           </div>
           <div className={style["arrow-div"]}>
-            <button className={style["image-button"]} onClick={handleButtonClick}>
+            <button className={style["image-button"]} >
               <Image src={arrow} alt="Button Image" style={{backgroundColor: "transparent"}}/>
             </button>
           </div>
