@@ -23,10 +23,10 @@ const ServiceCard: React.FC<Props> = ({ title, text, image }) => {
       </Card>
           </Col>
           <Col sm={12} md={6}>
-            <Card className={styles["left-consult"]}>
+            <Card className={styles["plane-text"]}>
               <Card.Body>
-              <Card.Text className={`${styles['small-title']} ${styles['mobile-title']}`}>{title}</Card.Text>
-            <Card.Text className={`${styles['intr-text']} ${styles['mobile-text']}`}>{text}</Card.Text>
+              <Card.Text className={styles['small-title'] }>{title}</Card.Text>
+            <Card.Text className={styles['intr-text']}>{text}</Card.Text>
               </Card.Body>
             </Card>
           </Col>
