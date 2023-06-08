@@ -207,6 +207,7 @@
     right: 0;
     left: 0;
     text-align: center;
+    text-shadow: 0px 5px 12px #48A7FF;
   }
 
   @media (max-width: 700px){

@@ -11,7 +11,7 @@ import ImageLeft from "../public/assets/sus_left.png";
 import Image from "next/image";
 import RightCard from "../components/sustainability/RightCard";
 import Graph from "../public/assets/graph.png";
-import arrow from "../public/assets/right-chevron-arrow.png"
+import arrow from "../public/assets/left-chevron-arrow.png"
 
 const SusBanner = {
   background:BackgroundImage,
