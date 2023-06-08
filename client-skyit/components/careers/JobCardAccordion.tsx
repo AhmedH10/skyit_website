@@ -1,0 +1,147 @@
+import React, { useState } from 'react';
+import styles from "./Careers.module.scss";
+import { Button } from 'react-bootstrap';
+
+
+
+interface Props {
+    info: any;
+    info2: any;
+    area: string;
+}
+
+
+
+const Test: React.FC<Props> = ({ info, info2, area }) => {
+    const [selected, setSelected] = useState<null | boolean>(null);
+
+    const toggle = (i: any) => {
+        if (selected === i) {
+            return setSelected(null)
+        }
+
+        return setSelected(i)
+    }
+
+    return (
+        <div className={styles['wrapper']}>
+            <div className={styles['accordion']}>
+                <header>
+                    <h1>{`${area} (${info.length + info2.length})`}</h1>
+                </header>
+                {info.map((ele: any, i: any) => {
+                    return (
+                        <>
+                            <section className={styles["job-desc"]} key={i}>
+
+                                <div className={styles['title']} onClick={() => toggle(i)}>
+                                    <div>
+                                        <h1 className="">{ele.JobTitle}</h1>
+                                        {ele.Location + " - " + ele.JobType}
+                                    </div>
+                                    <h1>{selected === i ? '-' : '+'}</h1>
+                                </div>
+
+                                <div className={selected === i ? styles['show'] : styles['content']}>
+                                    <hr />
+                                    <header>
+                                        <h1 className="fw-bold text-center">{ele.JobTitle}</h1>
+
+                                        <h5 className="fw-bold">Job Description:</h5>
+                                        <p className="m-4">{ele.Descript}</p>
+                                    </header>
+
+                                    <article>
+                                        <h5 className="fw-bold">
+                                            To support your success we will be providing you
+                                            with:
+                                        </h5>
+                                        <ul className={styles["job-card-list"]}>
+                                            {ele.SupportList.map((item: any, i: any) => {
+                                                return <li key={i}>{item}</li>;
+                                            })}
+                                        </ul>
+                                    </article>
+
+                                    <article>
+                                        <p className="m-4">
+                                            The culture you will be a part of at SkyIT is
+                                            unmatched. We embrace diverse, skilled, and talented
+                                            team members like yourself who take pride in
+                                            delivering excellent results.
+                                        </p>
+                                    </article>
+
+                                    <article>
+                                        <h5 className="fw-bold">Day in the life:</h5>
+                                        <ul className={styles["job-card-list"]}>
+                                            {ele.DayInLife.map((item: any, i: any) => {
+                                                return <li key={i}>{item}</li>;
+                                            })}
+                                        </ul>
+                                    </article>
+
+                                    <article>
+                                        <h5 className="fw-bold">What we are looking for:</h5>
+                                        <ul className={styles["job-card-list"]}>
+                                            {ele.WhatWeLook.map((item: any, i: any) => {
+                                                return <li key={i}>{item}</li>;
+                                            })}
+                                        </ul>
+                                    </article>
+
+                                    <article>
+                                        <h5 className="fw-bold">Key Details</h5>
+                                        <ul className="list-unstyled">
+                                            <li>Job Type: {ele.JobType}</li>
+                                            <li>Salary: {ele.Salary}</li>
+                                            <li>Location: {ele.Location}</li>
+                                        </ul>
+                                    </article>
+
+                                    <article>
+                                        <h5>
+                                            You are a key player in our company as you help us
+                                            accomplish and expand our mission to impact the
+                                            Fleet Industry in not only Canada but all over the
+                                            world!
+                                        </h5>
+                                        <h5 className="mb-4">
+                                            For YOU, even Space is NOT the limit!
+                                        </h5>
+                                        {ele.Note.length! ? (
+                                            <>
+                                                <h5>Note:</h5>
+                                                {ele.Note}
+                                            </>
+                                        ) : null}
+                                    </article>
+
+                                    <hr />
+
+                                    <footer className="d-flex flex-column align-items-center">
+                                        <p>
+                                            If you have what it takes to make a difference send
+                                            your resume to admin@skyit.services
+                                        </p>
+                                        {/*<p>Send your resume to admin@skyit.services</p>*/}
+                                        <Button
+                                            variant=""
+                                            href="mailto:admin@skyit.services?subject=Job Application"
+                                            className={styles["btn-about"]}
+                                        >
+                                            Apply Now
+                                        </Button>
+                                    </footer>
+                                </div>
+                            </section>
+                        </>
+
+                    );
+                })}
+            </div>
+        </div>
+    )
+}
+
+export default Test

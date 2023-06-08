@@ -34,8 +34,10 @@ const Home: NextPage = () => {
 
       <div className={styles['hidden-sections']}>
         <OrionCard/>
-        <OrionDuoCard/>
-        <KometCard/>
+        <div className={styles['orionduo-komet-bg']}>
+          <OrionDuoCard/>
+          <KometCard/>
+        </div>
       </div>
     </div>
       </>

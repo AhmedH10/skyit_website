@@ -6,7 +6,7 @@ import Banner from "../components/shared/banner/Banner-new";
 import ServiceCard from "../components/imageCard/ImageCardService";
 import SatelliteCard from "../components/imageCard/ImageCardSatellite";
 import SateCard from "../components/imageCard/ImageCardSate";
-import BackgroundImage from "../public/assets/star-service.png";
+import BackgroundImage from "../public/assets/pilot.png";
 import counsultingImage from '../public/assets/HugePlane.png';
 import satellite1 from '../public/assets/satellite.png';
 import satellite2 from '../public/assets/satellite2.png';
@@ -22,6 +22,7 @@ const ServicesBanner = {
     background:BackgroundImage,
     shape:"",
     title: "Services",
+    subtitle:"Fleet Management Consulting",
     text: "SkyIT offers innovative aviation services for Greenhouse Gas Management of fleet using machine learning.",
     button: ""
   };
@@ -32,14 +33,14 @@ const ServicesBanner = {
   }
 
   const Satellite1 = {
-    title: "Flight School Services ",
-    text: "SkyIT applies industry standard training to our Flight Schools.",
+    title: "IT Services ",
+    text: "Fleet Services utilize Clean Technologies for asset management and emissions reduction while streaming your operations.",
     image: satellite1,
   }
 
   const Satellite2 = {
-    title: "IT Services ",
-    text: "Fleet Services utilize Clean Technologies for asset management and emissions reduction while streaming your operations.",
+    title: "Flight School Services ",
+    text: "SkyIT applies industry standard training to our Flight Schools.",
     image: satellite2,
   }
 
@@ -65,7 +66,7 @@ return (
 
     <div className={styles["services-background"]}>
     <div style={{color: "#FFFFFF"}}>
-    {/* <Banner {...ServicesBanner} /> */}
+    <Banner {...ServicesBanner} />
     </div>
     <ServiceCard {...CardPlane} />
     <SatelliteCard {...Satellite2} />
