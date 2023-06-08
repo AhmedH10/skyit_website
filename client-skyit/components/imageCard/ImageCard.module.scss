@@ -438,8 +438,8 @@
   }
 
   .komet-button {
-     margin-top: 218%;
-     margin-left: -78%;
+     margin-top: 150%;
+     margin-left: -120%;
     display: flex;
     float: none;
     justify-content: center;
@@ -1193,7 +1193,15 @@
   }
 }
 
-@media screen and (min-width:304px) and (max-width:600px) //pioneering desc overlaps title
+@media screen and (min-width:577px) and (max-width:956px)
+{
+  .komet-button {
+    margin-top: 99%;
+    margin-left: -55%;
+  }
+}
+
+@media screen and (min-width:345px) and (max-width:576px) //pioneering desc overlaps title
 {
   .komet-button {
     // display: flex;
@@ -1203,12 +1211,12 @@
     /* align-items: center; */
     /* justify-content: center; */
     // position: absolute;
-    margin-right: -48%;
-    margin-top: 85%;
+    margin-right: -64%;
+    margin-top: 25%;
   }
 }
 
-@media screen and (max-width:303px)
+@media screen and (max-width:304px)
 {
   //edit orion-image and orion-images here.
 
@@ -1412,9 +1420,17 @@
 
 }
 
-@media screen and (max-width:507px) //promises don't fit entire screen width
+@media screen and (min-width:305px) and (max-width:345px) //promises don't fit entire screen width
 {
-
+  .komet-button {
+        float: right;
+    /* align-items: center; */
+    /* justify-content: center; */
+    /* align-items: center; */
+    /* justify-content: center; */
+    margin-right: -60%;
+    margin-top: 25%;
+  }
 }
 
 @media screen and (max-width: 694px) //Pioneering Aviation Technology of the Future font should be a bit smaller
