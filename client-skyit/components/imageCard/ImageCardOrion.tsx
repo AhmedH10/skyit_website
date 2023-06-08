@@ -7,11 +7,13 @@ import {motion, useAnimation} from 'framer-motion';
 import { useEffect } from "react";
 import { useInView } from "react-intersection-observer";
 import Button from 'react-bootstrap/Button';
-import learnMoreButton from '../../public/assets/learn-more-button.png'
+import learnMoreButton from '../../public/assets/updated_button.png'
 import microsoft from '../../public/assets/microsoft_notice.png';
 import orion from "../../public/assets/orion.png";
-import orion_phone from "../../public/assets/orion_phone.png";
+import orion_phone from "../../public/assets/Orion_phone.png";
 import Orion_Robot from "../../public/assets/Orion-Robot.png";
+import orion_font from "../../public/assets/Orion_Font.png";
+import transparent_phone from "../../public/assets/Transparent Phone Mockup.png"
 import Head from 'next/head';
 
 const boxVariants = {
@@ -46,6 +48,9 @@ const OrionCard: React.FC<Props> = ({
         if (inview) {
             control.start("visible")
         }
+        else{
+            control.start("hidden")
+        }
     }, [control, inview])
     
     return (
@@ -54,43 +59,46 @@ const OrionCard: React.FC<Props> = ({
             {/* <Card.Text className={styles['orion-title']}>
                 {servicesTitle}  
             </Card.Text> */}
+            <div className={styles['orion-title']}>
+                <Image 
+                    src={orion_font}
+                    alt='Image'
+                />
+            </div>
             <CardGroup className={styles['home-cards']}>
                     <Card className={styles['left']}>
                          <Card.Body>
                                 {/** orion goes here*/}
-                                <div className={styles['orion-image']}>
+                                {/* <div className={styles['orion-image']}>
                                     <Image 
                                         alt="image"
                                         src={ orion } 
                                         />
-                                </div>
+                                </div> */}
+                            <div className={styles['orion-images']}>
+                                {/* <Image alt="image" src={orion_phone} className={styles['orion-phone']}/>
+                                <Image alt="image" src={Orion_Robot} className={styles['orion-robot']}/> */}
+                            </div>
                         </Card.Body>
                     </Card>
                     <Card className={styles['right']}>
-                        <motion.div
+                        {/* <motion.div
                            className="box"
                            ref={ref}
                            variants={boxVariants}
                            initial="hidden"
                            animate={control}
-                        ><Card.Body>
-                        <Card.Text style={{marginTop: '140px'}} className={styles['small-title']}>  
+                        > */}
+                            {/* <Card.Body> */}
+                        {/* <Card.Text className={styles['orion-title']}>  
                             ORION
-                        </Card.Text>
+                        </Card.Text> */}
                 
-                    <Card.Text className={styles['text']}>
+                    {/* <Card.Text className={styles['text']}>
                         Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu pellentesque viverra gravida
-                    </Card.Text>
+                    </Card.Text> */}
 
-                </Card.Body>
-                <Card.Body>     
-                    <div className={styles['microsoft-logo']}>
-                        <Image 
-                            alt="image"
-                            src={ microsoft }
-                        />
-                    </div>
-                </Card.Body>
+                {/* </Card.Body> */}
                     <Card.Body>
                         <div className={styles['orion-button']}>
                           <Image 
@@ -99,15 +107,29 @@ const OrionCard: React.FC<Props> = ({
                             />
                         </div>
                     </Card.Body>
-                    <Card.Body>
+                    {/* <Card.Body>     
+                    <div className={styles['microsoft-logo']}>
+                        <Image 
+                            alt="image"
+                            src={ microsoft }
+                        />
+                    </div>
+                </Card.Body> */}
+                    {/* <Card.Body>
                         <div className={styles['orion-images']}>
                             <Image alt="image" src={Orion_Robot} className={styles['orion-robot']}/>
                             <Image alt="image" src={orion_phone} className={styles['orion-phone']}/>
                         </div>
-                    </Card.Body>
-                </motion.div>
+                    </Card.Body> */}
+                {/* </motion.div> */}
                     </Card>
                 </CardGroup>
+            <div className={styles['microsoft-logo']}>
+                    <Image 
+                        alt="image"
+                        src={ microsoft }
+                    />
+            </div>
         </div>
         </>
     );

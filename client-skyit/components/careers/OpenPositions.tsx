@@ -624,11 +624,6 @@ const OpenPositions = () => {
 				<JobCardAccordion info={SalesProps} info2={[]} area={"Sales/Marketing"}  />
 				<JobCardAccordion info={GraphicProps} info2={GraphicProps2} area={"Graphic Design"} />
 				<JobCardAccordion info={AdminProps} info2={AdminProps2} area={"Administrative"} />
-
-				{/* <JobCardModal info={ITProps} info2={ITProps2} area={"Engineering"} arrowVis={arrowShow} showArrow={handleArrowShow} hideArrow={handleArrowHide}/>
-				<JobCardModal info={SalesProps} info2={[]} area={"Sales/Marketing"} arrowVis={arrowShow} showArrow={handleArrowShow} hideArrow={handleArrowHide} />
-				<JobCardModal info={GraphicProps} info2={GraphicProps2} area={"Graphic Design"} arrowVis={arrowShow} showArrow={handleArrowShow} hideArrow={handleArrowHide} />
-				<JobCardModal info={AdminProps} info2={AdminProps2} area={"Administrative"} arrowVis={arrowShow} showArrow={handleArrowShow} hideArrow={handleArrowHide} /> */}
 			</div>
 		</>
 	);

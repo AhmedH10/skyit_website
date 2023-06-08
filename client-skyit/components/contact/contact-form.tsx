@@ -1,6 +1,6 @@
 import React from "react";
 import styles from "../contact/Contact.module.scss";
-import { Button, Form, FloatingLabel,Container,Row,Col} from "react-bootstrap";
+import { Button, Form, FloatingLabel, Container, Row, Col } from "react-bootstrap";
 import { FaYoutube, FaInstagram, FaLinkedin, FaFacebook } from "react-icons/fa";
 import Footer from "../shared/footer/Footer";
 import Image from "next/image";
@@ -11,169 +11,182 @@ import SubmitButton from "../../public/assets/Submit-Button.svg";
 const ContactForm = () => {
   return (
     <>
-      
+
       <div className={styles["stars-background"]}>
-      <h2 className="text-center">WE'D LOVE TO HEAR FROM YOU</h2>
+        <h2 className={styles["title"]}>We&apos;d love to hear from you!</h2>
         <div className={styles["contact-grid"]}>
-          <div 
-          
+          <div
+
           //className={styles["contact-form"]}
           >
             <Container
-            
+
             >
-            <Form
-              action="mailto:admin@skyit.services?subject=Contact Us"
-              method="post"
-              encType="text/plain"
-             style={{width:"100%"}}
-            
-            >
-              <Form.Group
-                className="mt-5"
+              <Form
+                action="mailto:admin@skyit.services?subject=Contact Us"
+                method="post"
+                encType="text/plain"
+                style={{ width: "100%" }}
 
               >
-                
-<FloatingLabel
-        controlId="floatingInput"
-        label="Your Name"
-        className="mb-3 text-white"
-        style={{ fontSize: "120%" }}
-      >
-         <Form.Control
-              size="lg"
-                  name="name"
-                  type="text"
-                  placeholder="Your Name"
-                  required
-                  style={{
-                    backgroundColor: "transparent",
-                    color: "white",
-                    border: "none",
-                    borderBottom: "1px solid white",
-                    borderRadius:"0%",
-                    marginBottom:"8%",
-                  
-                  }}
-                />
-              </FloatingLabel> 
+                <Form.Group
+                  className="mt-5"
+
+                >
+
+                  <FloatingLabel
+                    controlId="floatingInput"
+                    label="Your Name"
+                    className="mb-3 text-white"
+                    style={{ fontSize: "120%" }}
+                  >
+                    <Form.Control
+                      size="lg"
+                      name="name"
+                      type="text"
+                      placeholder="Your Name"
+                      required
+                      style={{
+                        backgroundColor: "transparent",
+                        color: "white",
+                        border: "none",
+                        borderBottom: "1px solid white",
+                        borderRadius: "0%",
+                        // marginBottom: "8%",
+
+                      }}
+                    />
+                  </FloatingLabel>
 
 
 
 
-               </Form.Group>
+                </Form.Group>
 
 
 
-              <Form.Group className="mb-3">
-                
-              <FloatingLabel  
-              controlId="floatingInput"
-        label="Your Email Address"
-        className="mb-3 text-white"
-         style={{ fontSize: "120%" }}
-        >
+                <Form.Group className="mb-3">
 
-<Form.Control
-                 size="lg"
-                  name="mail"
-                  type="email"
-                  placeholder="Your Email Address"
-                  required
-                  style={{
-                    backgroundColor: "transparent",
-                    color: "white",
-                    border: "none",
-                    borderBottom: "1px solid white",
-                    borderRadius:"0%",
-                    marginBottom:"8%"
-                   
-                  }}
-                />
-                </FloatingLabel>
-      
- <FloatingLabel
-        controlId="floatingInput"
-        label="Message"
-        className="mb-3 text-white"
-        style={{ fontSize: "120%" }}
-      >
+                  <FloatingLabel
+                    controlId="floatingInput"
+                    label="Your Email Address"
+                    className="mb-3 text-white"
+                    style={{ fontSize: "120%" }}
+                  >
 
- <Form.Control
-                 size="lg"
-                  name="message"
-                  as="textarea"
-                  placeholder="Message"
-                  style={{
-                    backgroundColor: "grey",
-                    color: "white",
-                    border: "none",
-                    borderBottom: "1px solid white",
-                    //borderRadius:"0%",
-                    borderTopRightRadius:"",
-                    borderTopLeftRadius:"",
-                    borderBottomLeftRadius:"",
-                    borderBottomRightRadius:"",
-                    marginBottom:"12%",
-                    height:"300px"
-                  }}
-                  
-                />
-              </FloatingLabel>
+                    <Form.Control
+                      size="lg"
+                      name="mail"
+                      type="email"
+                      placeholder="Your Email Address"
+                      required
+                      style={{
+                        backgroundColor: "transparent",
+                        color: "white",
+                        border: "none",
+                        borderBottom: "1px solid white",
+                        borderRadius: "0%",
+                        // marginBottom: "8%"
+                      }}
+                    />
+                  </FloatingLabel>
 
-              </Form.Group>
-               
+                  <FloatingLabel
+                    controlId="floatingInput"
+                    label="Message"
+                    className="mb-3 text-white"
+                    style={{ fontSize: "120%" }}
+                  >
 
-              <div className="buttonContainer text-center">
-              <Button className="btn " variant="" type="submit" style={{width:"25%",backgroundColor:"#C3D0EF", fontSize:"1.8rem", fontWeight:"bold", marginBottom:"12%", padding:"1%", borderRadius:"18px", filter:"drop-shadow(0 2mm 4mm #1E90FF)"}}>
-                Send
-              </Button>
-              </div>
-            </Form>
+                    <Form.Control
+                      size="lg"
+                      name="message"
+                      as="textarea"
+                      placeholder="Message"
+                      style={{
+                        backgroundColor: "rgb(98,117,109,1)",
+                        color: "white",
+                        border: "none",
+                        borderBottom: "1px solid white",
+                        //borderRadius:"0%",
+                        borderTopRightRadius: "",
+                        borderTopLeftRadius: "",
+                        borderBottomLeftRadius: "",
+                        borderBottomRightRadius: "",
+                        marginBottom: "12%",
+                        height: "200px"
+                      }}
+
+                    />
+                  </FloatingLabel>
+
+                </Form.Group>
+
+
+                <div className="buttonContainer text-center">
+                  <Button 
+                    className="btn " 
+                    variant="" type="submit" 
+                    style={{ 
+                      border: "1.4px solid rgba( 255, 255, 255, 0.18 )",                     
+                      boxShadow: "0 8px 32px 0 rgba( 31, 38, 135, 0.37 )",
+                      background: "linear-gradient(to right, gray, black)",
+                      width: "40%", 
+                      fontSize: "1.8rem", 
+                      fontWeight: "bold", 
+                      color: "white",
+                      marginBottom: "12%", 
+                      borderRadius: "20px", 
+                    }}
+                  >
+                    Send
+                  </Button>
+                </div>
+              </Form>
             </Container>
           </div>
 
 
-          <Row className="d-flex justify-content-center align-items-center" style={{marginBottom:"7%"}}>
+          <Row className="d-flex justify-content-center align-items-center" style={{ marginBottom: "7%" }}>
             <Col xs={6} className="text-white text-center">
-              <div style={{marginLeft:"25%", fontSize:"170%"}}>
+              <div style={{ marginLeft: "25%", fontSize: "170%" }}>
                 <div >
                   <h4>Address:</h4>
                 </div>
                 <div>
-                      330-5th Ave SW, 18 Floor 
+                  330-5th Ave SW, 18 Floor
                 </div>
                 <div>Calgary, AB T2P 0L4</div>
-                </div>
+              </div>
             </Col>
             <Col xs={6} className="text-white text-center">
-              <div style={{marginRight:"25%", fontSize:"170%"}}>
-<div>
-  <h4>Buisness Hours:</h4>
-</div>
-<div>
-Monday-Friday
-</div>
-<div>
-8:30AM-5:30PM
-</div>
-</div>
+              <div style={{ marginRight: "25%", fontSize: "170%" }}>
+                <div>
+                  <h4>Buisness Hours:</h4>
+                </div>
+                <div>
+                  Monday-Friday
+                </div>
+                <div>
+                  8:30AM-5:30PM
+                </div>
+              </div>
             </Col>
           </Row>
-    
-    <Row>
-      <Col xs={12} className="text-white text-center">
-        <div style={{ fontSize:"180%",marginBottom:"2%"}}>Email: admin@gbcsgroup.com</div>
-      </Col>
-    </Row>
 
-    <Row>
-      <Col xs={12}  className="d-flex justify-content-center align-items-center">
-   <FaFacebook style={{color:"white", marginRight:"2%", fontSize:"350%", borderRadius:"none"}}></FaFacebook>
-   <FaInstagram style={{color:"white" , marginRight:"2%", fontSize:"350%"}}></FaInstagram>
-   <FaLinkedin style={{color:"white",fontSize:"350%"}}></FaLinkedin>
-      </Col>
-    </Row>
+          <Row>
+            <Col xs={12} className="text-white text-center">
+              <div style={{ fontSize: "180%", marginBottom: "2%" }}>Email: admin@gbcsgroup.com</div>
+            </Col>
+          </Row>
+
+          <Row>
+            <Col xs={12} className="d-flex justify-content-center align-items-center">
+              <FaFacebook style={{ color: "white", marginRight: "2%", fontSize: "350%", borderRadius: "none" }}></FaFacebook>
+              <FaInstagram style={{ color: "white", marginRight: "2%", fontSize: "350%" }}></FaInstagram>
+              <FaLinkedin style={{ color: "white", fontSize: "350%" }}></FaLinkedin>
+            </Col>
+          </Row>
 
 
           {/* <div className={styles["contact-info"]}>
@@ -214,7 +227,7 @@ Monday-Friday
               </a>
             </div>
           </div> */}
-       </div>
+        </div>
 
         <Footer />
       </div>

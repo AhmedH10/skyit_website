@@ -8,37 +8,30 @@ interface Props {
   image1: any;
   image2: any;
   image3: any;
-  image4: any;
   title: string;
   text: string;
 }
 
-const LeadershipCard: FC<Props> = ({ image1, image2, image3, image4, title, text }) => {
+const LeadershipCard: FC<Props> = ({ image1, image2, image3, title, text }) => {
   return (
     <>
-      
-    
-      <div className={styles["leadership-body"]}>
-        <h2 className={styles["leadership-title"]}>{title}</h2>
-        <div className={styles["image-container"]}>
-          <div className={styles["image-left"]}>
-            <Image alt="Binary" src={image1} />
+      <Card className={styles["lead-body"]}>
+        
+          <div className={styles["globe"]}>
+            <Image alt="image" src={image1}></Image>
+              <div className={styles["rectangle"]}>
+                <Image alt="image" src={image2} />
+                  <div className={styles["info"]}>
+                    <h1 className={styles["title"]}>{title}</h1>
+                    <p className={styles["text"]}>{text}</p>
+                  </div>
+              </div>
           </div>
-          <div className={styles["image-text-overlay"]}>
-            <h2 className={styles["leadership-text"]}>{text}</h2>
+          <div className={styles["curve1"]}>
+            <Image className={styles["glow1"]} alt="image" src={image3} />
           </div>
-          <div className={styles["image-middle"]}>
-            <Image alt="Ellipse" src={image2} />
-          </div>
-          <div className={styles["image-right"]}>
-            <Image alt="GridText" src={image3} />
-          </div>
-        </div>
-        <div className={styles["image-bottom"]}>
-          <Image className={styles["image4"]} alt="Aurora" src={image4} />
-        </div>
 
-      </div>
+      </Card>
     </>
   );
 };

@@ -1,4 +1,4 @@
-/* Author Melody and Edited by Ahmed H
+/* Author Melody and Edited by Ahmed H and Labib B
    Leadership.module.css */
 
    @font-face {
@@ -6,75 +6,81 @@
     src: url('https://fonts.googleapis.com/css?family=Inter');
    }
 
-.footerRow {
+  .footerRow {
     display: flex;
     align-items: center;
     justify-content: space-between;
   }
 
-  .container {
+  .body {
     background-color: black;
+    z-index: 0;
+  }
+
+  .topContainer {
     color: white;
     width: 100%;
     max-width: 100%;
-    margin: auto;
-    padding-top: 100px;
+  }
+
+  .bottomContainer {
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+    width: 100%;
+    max-width: 100%;
+    margin-top: -125vw;
+    margin-bottom: 20vw;
+    z-index: 1;
   }
 
   .textCenter {
-    text-align: center;
-    padding-top: 15px;
-    padding-right: 5px;
-    padding-bottom: 10px;
-    font-style: italic;
+    text-shadow: 0 4px 10px rgba(4, 164, 237, 1);
   }
 
-  .text {
-    color: #ffc107;
-    font-size: 1.5rem;
-    font-weight: bold;
+  @media (min-width: 701px) {
+    .text {
+      color: white;
+      margin-bottom: 25vh;
+    }
+
+    .textCenter {
+      text-align: center;
+      margin-top: 8vh;
+      z-index: inherit;
+    }
+  }
+
+  @media (max-width: 700px) {
+    .textCenter {
+      text-align: center; /* Horizontal centering */
+      display: flex;
+      justify-content: center;
+      align-items: center; /* Vertical centering */
+      width: 50vw;
+      font-size: 1.2rem;
+      margin-bottom: 1rem;
+    }
+
+    .text {
+      color: white;
+      font-size: 0.6rem;
+    }
   }
 
   .text1 {
-    color: #ffc107;
-    font-size: 1.2rem;
-    padding-top: 10px;
+    color: white;
+    font-size: 1rem;
     padding-bottom: 10px;
-    font-weight: bold;
   }
 
   .text2 {
-    color: #ffc107;
-    font-size: 1rem;
-    padding-bottom: 20px;
+    color: white;
+    font-size: 1.8rem;
   }
-
-  .row {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    margin-bottom: 3em;
-    margin-top: 55px;
-    max-width: 100%;
-    color: #ffc107;
-  }
-
-.row > * {
-  flex: 0 0 50%;
-  padding-left: 8px;
-  box-sizing: border-box;
-  text-align: center;
-}
-
-.imgFluid {
-    box-shadow: 0px 8px 15px 0px rgb(4, 164, 237);
-  }
-  .imgFluid {
-    width: 250px;
-    height: auto;
-    border-radius: 50%;
-  }
-
+  
   .containerFluid {
     background-color: black; /* Black background color for footer */
     max-width: 100%;
@@ -85,217 +91,144 @@
     justify-content: flex-end;
   }
 
-  /*styles for top part of leadership page*/
+  /* layout for desktop */
 
-  .leadership-body {
-    background-color: black;
+  .row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 3em;
+    margin-top: 55px;
     max-width: 100%;
-    max-height: 100%;
-    margin-bottom: -98%;
-    margin-top: 22rem;
-  }
-
-  .leadership-title {
-    font-size: 4rem !important;
-    text-align: center;
-    margin-top: 50rem;
-    margin-left: 11rem;
-    font-family: 'Inter';
-    font-style: normal;
-    font-weight: 700;
-    line-height: 98.52%;
-    text-align: center;
-    color: #CEE8FF;
-    text-shadow: 0px 0px 11.2935px #48A7FF;
     z-index: 1;
   }
 
-  @media (min-width: 300px) and (max-width: 422px) {
-    .leadership-title {
-      position: absolute;
-      font-size: 1.5rem !important;
-      top: -20rem;
-      left: -9rem;
-    }
-
-    .leadership-body {
-      margin-bottom: 0%;
-    }
+  .row > * {
+    flex: 0 0 50%;
+    padding-left: 8px;
+    box-sizing: border-box;
+    text-align: center;
   }
 
-  @media (min-width: 423px) and (max-width: 500px) {
-    .leadership-title {
-      position: absolute;
-      font-size: 2.2rem !important;
-      top: -14rem;
-      left: -9.5rem;
-    }
-
-    .leadership-body {
-      margin-bottom: -10%;
-    }
+  .desktopFigureImg {
+    width: 16rem;
   }
 
-  @media (min-width: 501px) and (max-width: 699px) {
-    .leadership-title {
-      position: absolute;
-      font-size: 2.6rem !important;
-      top: -20rem;
-      left: -6.5rem;
-    }
+  /* layout for mobile */
 
-    .leadership-body {
-      margin-bottom: -40%;
-    }
-}
+  .col {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+  }
 
-@media (min-width: 700px) and (max-width: 899px){
+  .mobileImgFluid {
+    border-radius: 50%;
+    margin-left: 0rem;
+  }
 
-  .leadership-title {
-      position: absolute;
-      font-size: 2.8rem !important;
-      top: -8rem !important;
-      left: -6rem;
-    }
+  .mobileFigureImg {
+    margin-left: 0;
+  }
 
-  .leadership-text {
-    font-size: 1.3rem;
-    margin-top: 70% !important;
-    text-align: left;
-    font-family: 'Inter';
-    text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
-
-  .Navigation{
-    position: relative;
-    z-index: 9999; /* Set a high z-index value to ensure it's above all layers */
+  .mobileFigureContent {
+    display: flex;
     width: 100%;
+    height: auto;
   }
 
-  .leadership-body {
-    margin-bottom: -110%;
+  .mobileCaptionContainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 180px;
+    margin-left: 10px;
   }
-}
-}
+  
+  .imgLeft {
+    order: 0;
+  }
+  
+  .imgRight {
+    order: 1;
+    padding-left: 3rem;
+  }  
 
-@media (min-width: 899.1px) {
+  .mobileText1 {
+    font-size: 0.8em;
+    color: white;
+  }
 
-  .leadership-title {
-      position: absolute;
-      font-size: 4rem !important;
-      top: 3rem;
-      left: -9rem;
-    }
+  .mobileText2 {
+    font-size: 0.6em;
+    color: white;
+  }
 
-  .leadership-text {
+  /*styles for top part of leadership page*/
+  
+  .lead-body {
     background-color: black;
-    font-family: Inter;
-    /* margin-top: 6%; */
     max-width: 100%;
     max-height: 100%;
-    margin-bottom: -75%;
-  }
-
-  .leadership-bottom {
-    font-family: Inter;
-  }
-  
-  .leadership-title {
-    font-size: 2.5rem;
-    text-align: center;
-    margin-bottom: 1rem;
-    z-index: 1;
-    margin-top: 5rem;
-    text-shadow: 1px 1px #48A7FF;
-  }
-
-  .leadership-team {
-    text-align: center;
-    padding-top: 15px;
-    padding-right: 5px;
-    padding-bottom: 10px;
-    font-size: 1.5rem;
-    color: white;
-    font-weight: bold;
-    letter-spacing: 0.06rem;
-    filter: drop-shadow(0 2mm 4mm #1E90FF);
-    font-weight:600;
-    text-shadow: 1px 1px #48A7FF;
-  }
-  
-  .leadership-text {
-    font-size: 1.3rem;
-    margin-top: 60% !important;
-    text-align: left;
-    font-family: 'Inter';
-    text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
-  }
-
-  .leadership-body {
-    margin-bottom: -120%;
-  }
-}
-
-@media (min-width: 1100px) {
-
-  .leadership-title {
-      position: absolute;
-      font-size: 5rem !important;
-      top: 10rem;
-      left: -7rem;
-    }
-  }
-
-@media (min-width: 1200px) {
-
-    .leadership-title {
-        position: absolute;
-        font-size: 5rem !important;
-        top: 19rem;
-        left: -7rem;
-      }
-    }
-
-  .leadership-text {
-    font-size: 1.9rem;
-    font-weight: 400;
-    margin-top: 52rem;
-    text-align: left;
-    font-family: 'Inter';
-    text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
-  }
-
-  .leadership-body .image-text-overlay {
-    position: absolute;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    width: 90%;
-    z-index: 1;
-  }
-
-  .image-container {
+    z-index: 0;
     display: flex;
-    justify-content: center;
+    flex-direction: column;
     align-items: center;
   }
 
-  .image-container .image-middle {
-    position: absolute;
-  }
-
-  .image-container .image-right {
-    position: relative;
-    top: -3vw;
-  }
-
-  .image-container .image-left {
-    position: relative;
-    top: 2vw;
-  }
-
-  .image-bottom {
+  .globe {
     position: relative;
     display: flex;
+    flex-direction: column;
     justify-content: center;
-    top: -60vw;
+    align-items: center;
+    width: 100%;
+    margin-top: 10%;
+  }
+
+  .rectangle {
+    position: absolute;
+    bottom: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .info {
+    position: absolute;
+    bottom: 0;
+  }
+
+  .title {
+    position: relative;
+    right: 0;
+    left: 0;
+    text-align: center;
+  }
+
+  @media (max-width: 700px){
+
+    .title{
+      margin-bottom: 2rem;
+    }
+
+    .text {
+      text-align: left;
+      margin-left: 3rem;
+      margin-right: 3rem;
+    }
+  }
+
+  @media (min-width: 701px){
+
+    .title{
+      margin-bottom: 2rem;
+    }
+
+    .text {
+      text-align: left;
+    }
   }

@@ -1,5 +1,5 @@
-import React from 'react';
 import styles from './Leadership.module.css';
+import React, { useEffect, useState } from 'react';
 
 interface FigureProps {
   imageUrl: string;
@@ -9,13 +9,19 @@ interface FigureProps {
 }
 
 const Figure: React.FC<FigureProps> = ({ imageUrl, altText, name, description }) => {
+
   return (
-    <figure className={styles.col}>
-      <img className={`${styles.figureImg} ${styles.imgFluid}`} src={imageUrl} alt={altText} />
-      <figcaption className={`${styles.figureCaption} ${styles.textWarning} ${styles.text1} ${styles.fwBold}`}>{name}</figcaption>
-      <figcaption className={`${styles.figureCaption} ${styles.textWarning} ${styles.text2}`}>{description}</figcaption>
+    <figure className={styles.row}>
+      <div className={styles.imageContainer}>
+        <img className={`${styles.desktopFigureImg} ${styles.bigImgFluid}`} src={imageUrl} alt={altText} />
+        <div className={styles.desktopCaptionContainer}>
+          <figcaption className={`${styles.desktopFigureCaption} ${styles.textWarning} ${styles.text1} ${styles.fwBold}`}>{name}</figcaption>
+          <figcaption className={`${styles.desktopFigureCaption} ${styles.textWarning} ${styles.text2}`}>{description}</figcaption>
+        </div>
+        </div>
     </figure>
   );
+  
 };
 
 export default Figure;

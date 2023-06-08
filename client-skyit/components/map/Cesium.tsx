@@ -1,11 +1,11 @@
 import { Viewer, Entity, PointGraphics, EntityDescription, BillboardGraphics, ShadowMap, Globe, Clock, ImageryLayer, CameraFlyHome, Camera, CameraFlyTo} from 'resium'
 import { JulianDate, ClockRange, ClockStep, ImageryProvider, createWorldImagery, Ion, IonImageryProvider, createWorldTerrainAsync, Timeline, destroyObject, ClockViewModel } from 'cesium';
 import { Cartesian3, createWorldTerrain, IonResource, CesiumTerrainProvider } from "cesium";
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useState, useRef } from 'react';
 import axios from 'axios';
 import Navigation from '../shared/nav/Navigation_v2-homepage';
 import Footer from '../shared/footer/Footer-home';
-import styles from "../../components/imageCard/ImageCard.module.scss";
+// import styles from "../../styles/globals.css";
 
 const terrainProvider = createWorldTerrain({
   // requestWaterMask : true,
@@ -15,8 +15,25 @@ const terrainProvider = createWorldTerrain({
 const ionImageryProvider = new IonImageryProvider({ assetId: 3812 });
 
 export default function Cesium() {
-    const [openskyData, setOpenSkyData] = useState([]);
-    // const [reducedData, setReducedData] = useState<null | []>([]);
+    const [openskyData, setOpenSkyData] = useState([]);    // const [reducedData, setReducedData] = useState<null | []>([]);
+    const [windowSize, setWindowSize] = useState([window.innerWidth, window.innerHeight])
+
+    useEffect(()=>{
+      // const handleWindowSize = () => {setWindowSize([window.innerWidth, window.innerHeight])}
+
+      // window.addEventListener('resize', handleWindowSize)
+    })
+
+    const returnPromisesTitle = () => {
+
+      if (windowSize[0] < 600)
+      {
+        return "Our Promise"
+      }
+      else {
+        return "SkyIT Promise"
+      }
+    }
 
     useEffect(() => {
         const asyncFunction = async() =>{
@@ -30,7 +47,13 @@ export default function Cesium() {
                 return error;
             }
         }
+
+       const windowHeight = () => {
+        const handleWindowSize = () => {setWindowSize([window.innerWidth, window.innerHeight])}
+        window.addEventListener('resize', handleWindowSize)
+      }
         asyncFunction();
+        windowHeight();
         
       }, []);  
 
@@ -83,18 +106,18 @@ export default function Cesium() {
           <Navigation />
         </div>
         <div className='home-pioneering-container'>
-        <span className='home-pioneering'>PIONEERING AVIATION TECHNOLOGY OF THE FUTURE</span>
+        <span className='home-pioneering'>Pioneering Aviation Technology of the Future</span>
         <span className='home-pioneering-description'>SkyIT is a Tech company that provides Reliable, Innovating, and Technological services to help the aviation fleet industry overcome modern challenges.</span>
         </div>
 
         <div className='promise-container'>
-          <span className='promise-title'>SkyIT’s Promise</span>
+          {/* <span className='promise-title'>{returnPromisesTitle()}</span> */}
           <div className='promise-content'>
-            <span className='promise-content1'>RELIABLE.</span>
-            <span className='promise-content2'>TECHNOLOGICAL.</span>
-            <span className='promise-content3'>INNOVATING.</span>
+            <span className='promise-content1'>Reliable.</span>
+            <span className='promise-content2'>Technological.</span>
+            <span className='promise-content3'>Innovating.</span>
           </div>
-          <button className='promise-button'>Learn More</button>
+          {/* <button className='promise-button'>Learn More</button> */}
         </div>
         <div className='globe-cover'></div>
         {/* <Camera 

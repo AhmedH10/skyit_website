@@ -7,6 +7,7 @@ import KometCard from '../components/imageCard/ImageCardKomet';
 import OrionDuoCard from '../components/imageCard/ImageCardOrionDuo';
 import PioneerCard from '../components/imageCard/ImageCardPioneer';
 import ValuesCard from '../components/imageCard/ImageCardPromises';
+import styles from "../components/imageCard/ImageCard.module.scss";
 
 
 const Cesium = dynamic(
@@ -30,9 +31,14 @@ const Home: NextPage = () => {
         <link rel="icon" href="/favicon.ico" />
       </Head>
       <Cesium />
-      <OrionCard/>
-      <OrionDuoCard/>
-      <KometCard/>
+
+      <div className={styles['hidden-sections']}>
+        <OrionCard/>
+        <div className={styles['orionduo-komet-bg']}>
+          <OrionDuoCard/>
+          <KometCard/>
+        </div>
+      </div>
     </div>
       </>
   )
