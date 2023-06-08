@@ -18,7 +18,7 @@ const ServiceCard: React.FC<Props> = ({ title, text, image }) => {
         <Col sm={12} md={6}>
           <Card className={styles["right-consult"]}>
         <div>
-          <Image alt="image" src={image} />
+          <Image alt="image" src={image} className={styles["sate-white"]}/>
         </div>
       </Card>
           </Col>
