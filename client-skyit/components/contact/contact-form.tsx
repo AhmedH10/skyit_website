@@ -13,7 +13,7 @@ const ContactForm = () => {
     <>
 
       <div className={styles["stars-background"]}>
-        <h2 className={styles["title"]}>We'd love to hear from you!</h2>
+        <h2 className={styles["title"]}>We&apos;d love to hear from you!</h2>
         <div className={styles["contact-grid"]}>
           <div
 

@@ -3,8 +3,8 @@ import Card from 'react-bootstrap/Card';
 import CardGroup from 'react-bootstrap/CardGroup';
 import Image from "next/image";
 import Button from 'react-bootstrap/Button';
-import learnMoreButton from '../../public/assets/learn-more-button.png';
-import OrionDuo from "../../public/assets/Orion_Duo_title.png";
+import learnMoreButton from '../../public/assets/updated_button.png';
+import OrionDuo from "../../public/assets/Orion Duo.png";
 import Head from "next/head";
 
 interface Props {
@@ -33,19 +33,19 @@ const OrionDuoCard: React.FC<Props> = ({
                     </div>
                 </Card.Body>
 
-                {/* <Card.Body>
-                    <Card.Text className={styles['orionduo-text']}>
-                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu pellentesque viverra gravida
-                    </Card.Text>
-                </Card.Body> */}
-
                 <Card.Body>
+                    <div className={styles['orionduo-phone']}>
+
+                    </div>
+                </Card.Body>
+
+                <Card.Body style={{paddingBottom: '0%'}}>
                     <div className={styles['orionduo-button']}>
-                        {/* <Image 
+                        <Image 
                             alt="image"
                             src={ learnMoreButton }
-                            /> */}
-                            <button className={styles['orion-duo-actual-button']}>Learn More</button>
+                            />
+                            {/* <button className={styles['orion-duo-actual-button']}>Learn More</button> */}
                     </div>
                                 
                 </Card.Body>

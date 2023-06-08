@@ -1,14 +1,15 @@
 import type { NextPage } from "next";
 import Head from "next/head";
 import { Card } from "react-bootstrap";
-import styles from "../components/imageCard/imageCard.module.scss";
-import CounsultingCard from "../components/imageCard/ImageCardCounsulting";
-import Banner from "../components/shared/banner/Banner";
-import BackgroundImage from "../public/assets/sust-counter.jpg";
-import CardImage from "../public/assets/consulting_services.png";
-import BannerButton from "../public/assets/Button-V2.svg";
-import learnMoreButton from '../public/assets/learn-more-button.svg'
-import counsultingImage from '../public/assets/triangle.png';
+import styles from "../components/imageCard/ImageCard.module.scss";
+import Banner from "../components/shared/banner/Banner-new";
+import ServiceCard from "../components/imageCard/ImageCardService";
+import SatelliteCard from "../components/imageCard/ImageCardSatellite";
+import SateCard from "../components/imageCard/ImageCardSate";
+import BackgroundImage from "../public/assets/star-service.png";
+import counsultingImage from '../public/assets/HugePlane.png';
+import satellite1 from '../public/assets/satellite.png';
+import satellite2 from '../public/assets/satellite2.png';
 import Footer from "../components/shared/footer/Footer";
 import Work1 from '../public/assets/WESTJET.png'
 import Work2 from '../public/assets/SCHLUMB.png'
@@ -19,17 +20,29 @@ import WorkedCard from '../components/imageCard/ImageCardWorked';
 
 const ServicesBanner = {
     background:BackgroundImage,
-    shape:CardImage,
-    title: "Airline and Aerospace Services",
-    text: "Here at the Global Business Consulting Services Group, we offer .... Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean nulla donec in mauris maecenas at. Faucibus mattis orci, senectus dictum.",
-    button: BannerButton
+    shape:"",
+    title: "Services",
+    text: "SkyIT offers innovative aviation services for Greenhouse Gas Management of fleet using machine learning.",
+    button: ""
   };
-  const CardTwoProps = {
-    title: "Consulting",
-    text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu pellentesque viverra gravida. Rhoncus, egestas egestas et elit donec orci.",
-    buttontext: learnMoreButton,
+  const CardPlane = {
+    title: "Airline Services",
+    text: "SkyIT connects pilots with trusted airlines through online application services.",
     image: counsultingImage,
   }
+
+  const Satellite1 = {
+    title: "Flight School Services ",
+    text: "SkyIT applies industry standard training to our Flight Schools.",
+    image: satellite1,
+  }
+
+  const Satellite2 = {
+    title: "IT Services ",
+    text: "Fleet Services utilize Clean Technologies for asset management and emissions reduction while streaming your operations.",
+    image: satellite2,
+  }
+
   const CardThreeProps = {
     title: "Who We Worked With",
     image1: Work1,
@@ -52,11 +65,12 @@ return (
 
     <div className={styles["services-background"]}>
     <div style={{color: "#FFFFFF"}}>
-    <Banner {...ServicesBanner} />
+    {/* <Banner {...ServicesBanner} /> */}
     </div>
-    <CounsultingCard {...CardTwoProps} />
-    <CounsultingCard {...CardTwoProps} />
-    <CounsultingCard {...CardTwoProps} />
+    <ServiceCard {...CardPlane} />
+    <SatelliteCard {...Satellite2} />
+    <SateCard {...Satellite1} />
+    
     <Card className={styles["servicesStars"]}>
     <WorkedCard {...CardThreeProps} />
     </Card>
