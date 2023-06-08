@@ -902,11 +902,27 @@
   font-weight: 400;
 }
 
-.button-card {
-  background-color: transparent;
-  display: flex;
-  justify-content: center;
-  align-items: center;
+.button.btn {
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+@media (max-width: 600px) {
+  .button.btn {
+    font-size: 12px;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 900px) {
+  .button.btn {
+    font-size: 14px;
+  }
+}
+
+@media (min-width: 901px) {
+  .button.btn {
+    font-size: 1px;
+  }
 }
 
 /*--- end of community ---*/
