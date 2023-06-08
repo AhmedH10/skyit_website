@@ -22,16 +22,16 @@ const TopProp = {
 
 const Leadership: NextPage = () => {
   const people = [{
-    imageUrl: "https://www.linkpicture.com/q/Ellipse-25_1.png",
-    altText: "Free Stock Image of Flower",
-    name: "Shahab Seyedi",
-    description: "Executive Director(SkyIT Ltd)",
-  },
-  {
     imageUrl: "https://www.linkpicture.com/q/Ellipse-16_2.png",
     altText: "Free Stock Image of Flower",
     name: "Hiba Badran",
     description: "President and CEO",
+  },
+  {
+    imageUrl: "https://www.linkpicture.com/q/Ellipse-25_2.png",
+    altText: "Free Stock Image of Flower",
+    name: "Shahab Seyedi",
+    description: "Executive Director(SkyIT Ltd)",
   },
   {
     imageUrl: "https://www.linkpicture.com/q/Ellipse-17_1.png",
