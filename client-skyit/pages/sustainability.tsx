@@ -9,6 +9,7 @@ import Footer from "../components/shared/footer/Footer";
 const SusBanner = {
     background:BackgroundImage,
     title: "Sustainability",
+    subtitle:"",
     text: "Culture and people was found to resonate deepest within the organization, and it is an area we have made solid progress but aspire to do even more.",
   };
   
