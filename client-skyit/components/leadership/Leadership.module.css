@@ -207,7 +207,9 @@
     right: 0;
     left: 0;
     text-align: center;
-    text-shadow: 0px 5px 12px #48A7FF;
+    font-family: Inter;
+    color: #CEE8FF;
+    text-shadow: 0px 0px 11.2935px #48A7FF;
   }
 
   @media (max-width: 700px){
