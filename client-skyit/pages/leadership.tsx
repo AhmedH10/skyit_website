@@ -8,7 +8,7 @@ import LeadershipCard from "../components/leadership/LeadershipCard";
 import globe from "../public/assets/lead_globe.png";
 import curve from "../public/assets/glow.png";
 import rectangle from "../public/assets/rectangle.png";
-import Glow from "../public/assets/Glow.png";
+import glow from "../public/assets/Glow.png";
 import Banner from "../components/shared/nav/Navigation_v2";
 import Footer from "../components/shared/footer/Footer";
 
@@ -85,7 +85,7 @@ const Leadership: NextPage = () => {
               ))}
             </div>
             <div className={styles["background-img"]}>
-              <Image className={styles["image5"]} alt="Glow" src={Glow} />
+              <Image className={styles["image5"]} alt="Glow" src={glow} />
             </div>
             {/*<div className={styles.footerRow}>
             <img className={styles.logo} src="https://www.gbcsgroup.com/_next/static/media/gbcs_trspt.fe722cfe.png?imwidth=128" alt="Owner Company" />
