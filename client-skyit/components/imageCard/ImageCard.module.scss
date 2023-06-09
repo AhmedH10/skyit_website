@@ -48,7 +48,7 @@
 }
 
 .komet-ellipse {
-  background-image: url('../../public/assets/large_ellipse.png');
+  background-image: url('../../public/assets/Ellipse.png');
   background-repeat: no-repeat;
   background-size: contain;
   background-position: center;
@@ -1231,6 +1231,18 @@
 
 @media screen and (max-width:600px)
 {
+
+  .orionduo-ellipse {
+
+  }
+
+  .orionduo-bg {
+
+  }
+
+  .komet-ellipse {
+    // background-image: url('../../public/assets/Ellipse.png');
+  }
 
   .small-title {      //mobile
     font-size: 100%;
