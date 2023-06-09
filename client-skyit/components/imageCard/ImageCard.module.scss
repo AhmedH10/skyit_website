@@ -1243,18 +1243,23 @@
   }
 }
 
-@media screen and (min-width:345px) and (max-width:576px) //pioneering desc overlaps title
+@media screen and (min-width:411px) and (max-width:576px) //pioneering desc overlaps title
 {
   .komet-button {
-    // display: flex;
-    // float: right;
+    display: flex;
+    float: right;
     // /* align-items: center; */
     // /* justify-content: center; */
     // /* align-items: center; */
     // /* justify-content: center; */
-    // // position: absolute;
-    // margin-right: -64%;
-    // margin-top: 25%;
+    position: relative;
+    margin-right: -64%;
+    margin-top: -10%;
+  }
+
+  .komet-images {
+    width: 70%;
+    margin-top: -15%;
   }
 }
 
