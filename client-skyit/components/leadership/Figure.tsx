@@ -21,7 +21,7 @@ const Figure: React.FC<FigureProps> = ({ imageUrl, altText, name, description })
         </div>
     </figure>
   );
-  
+
 };
 
 export default Figure;
