@@ -34,7 +34,7 @@
 }
 
 .orionduo-ellipse {
-  background-image: url('../../public/assets/Home\ Page\ Design1.png');
+  background-image: url('../../public/assets/orion_duo_ellipse_large\(3\).png');
   background-repeat: no-repeat;
   background-size: contain;
   background-position: center;
@@ -1796,4 +1796,9 @@
   .komet-bg {
     background-position-y: -190px;
   }
+}
+
+@media screen and (max-width:884px)
+{
+  
 }
