@@ -1,0 +1,41 @@
+@font-face {
+ font-family: Inter;
+ src: url('https://fonts.googleapis.com/css?family=Inter');
+}
+
+.body {
+  font-family: Inter;
+  background-color: black;
+}
+
+.planet {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.image {
+  z-index: 0;
+}
+
+.title {
+  display: flex;
+  text-align: center;
+  color: #CEE8FF;
+  text-shadow: 0px 0px 11.2935px #48A7FF;
+  margin-top: 4rem;
+  position: absolute;
+  top: 20rem;
+  left: 34rem;
+  z-index: 1;
+}
+
+.text {
+  text-align: center;
+  display: flex;
+  align-items: center;
+  position: absolute;
+  top: 29rem;
+  left: 14rem;
+  z-index: 1;
+}

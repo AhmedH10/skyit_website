@@ -1,16 +1,5 @@
 @import "/styles/variables.scss";
 
-.contact-banner {
-  background-color: black;
-}
-
-.stars-background {
-  background-color: #0f0505;
-  // background-image: url(../../public/assets/mars.png);
-  background-repeat: no-repeat;
-  background-position: top;
-  background-size: 100% auto;
-
   .title {
     color: #CEE8FF;
     padding: 5em 2em 0em 2em;
@@ -21,9 +10,13 @@
 
     text-shadow: 0px 4px 11.29px #48A7FF
   }
+// }
+
+.Nav{
+  position: relative;
+  width: 100%;
+  z-index: 99999;
 }
-
-
 .contact-form {
   grid-area: form;
   font-size: 20px;
@@ -113,4 +106,10 @@
   .contact-info {
     margin: 0;
   }
+}
+
+.wholeDivBackground{
+  background-color: black;
+  background-image: url('../../public/assets/ContactUsGlobe.svg');
+  z-index: 9999;
 }
