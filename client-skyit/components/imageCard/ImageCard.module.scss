@@ -164,7 +164,7 @@
 .komet-images {
   margin-left: 10%;
   // margin-top: 15px;
-  width: 95%;
+  width: 125%;
   display: inline-block;
   // position: relative;
 }
@@ -1435,7 +1435,7 @@
     align-items: center;
     justify-content: center;
     position: absolute;
-    width: 54%;
+    width: 60%;
     margin-left: -8%;
     // margin-top: 40%;
   }
@@ -1654,8 +1654,8 @@
     justify-content: center;
     align-items: center;
     margin-left: -5%;
-    width: 90%;
-    margin-top: 80%;
+    width: 120%;
+    // margin-top: 80%;
     // margin-right: auto;
     // width: 100%;
   }
@@ -1789,14 +1789,14 @@
 @media screen and (min-width:467px) and (max-width:575px)
 {
   .komet-images {
-    margin-top: 49%;
+    // margin-top: 49%;
   }
 }
 
 @media screen and (max-width:467px)
 {
   .komet-images {
-    margin-top: 28%;
+    // margin-top: 28%;
   }
 }
 
