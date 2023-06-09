@@ -2,6 +2,7 @@ import React from "react";
 import { FC } from "react";
 import styles from "../sustainability-plus/sustainplus.module.scss";
 import { Card } from "react-bootstrap";
+import Head from "next/head";
 
 interface Props {
   title?: any;
@@ -11,6 +12,9 @@ interface Props {
 const BoxCard: FC<Props> = ({ title, text }) => {
   return (
     <>   
+    <Head>
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter"/>
+    </Head>
       <Card className={styles["box-card"]}>
         <div className={styles["title-div"]}>
           <h2 className={styles["title"]}>{title}</h2>
