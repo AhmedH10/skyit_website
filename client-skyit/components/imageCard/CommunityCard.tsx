@@ -18,18 +18,21 @@ const CommunityCard: FC<Props> = ({ image1, image2, title, text}) => {
        <>
          <div className={styles["community-body"]}>
             <Banner {...Banner} />
-            <h2 className={styles["community-title"]}>{title}</h2>
-            <div className={styles["image-container"]}>
+            
+            {/*<div className={styles["image-container"]}>
                <div className={styles["image-middle"]}>
                   <Image alt="Eclipse" src={image2} />
                </div>
                <div className={styles["image-middle2"]}>
                   <Image alt="Eclipse" src={image1} />
                </div>
-            </div>
+    </div>*/}
+
             <div className={styles["image-text-overlay"]}>
-               <h2 className={styles["community-text"]}>{text}</h2>
+               <h2 className={styles["community-title"]}>{title}</h2>
+               <h2 className={styles["community-text"]}>SkyIT offers reliable, innovative aviation fleet services overcome modern challenges.</h2>
             </div>
+
          </div>
        </> 
     )

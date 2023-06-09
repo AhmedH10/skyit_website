@@ -824,13 +824,33 @@
 
 .community-body{
   background-color:black;
+  background-image: url(../../public/assets/MapConnections4.png);
+    background-repeat: no-repeat;
+    background-position: top;
+    background-size: 340% 520%;
+    background-position-y: -1000px;
+    
 }
 
 .community-title {
-  font-size: 3.5rem;
-  text-align: center;
-  margin-top: 8vw;
-  z-index: 1;
+  color: #CEE8FF;
+    padding: 2em 2em 0em 2em;
+    font-weight: 700;
+    font-size: 3em;
+    text-align: center;
+    color: #CEE8FF;
+    text-shadow: 0px 4px 11.29px #48A7FF;
+    margin-bottom: 2%;
+}
+
+.image-text-overlay {
+  position: relative;
+  top: 120px;
+  margin-top: 50%;
+  margin-bottom:35%;
+  margin-left: 15%;
+  margin-right: 15%;
+
 }
 
 .community-text {
@@ -861,6 +881,71 @@
   position: absolute;
   top: 20vw;
 }
+
+@media (min-width:320px) {
+  .community-body {
+    background-size: 335% 290%;
+      background-position-y: -450px;
+  }
+
+    .image-text-overlay {
+      margin-left: 10%;
+        margin-right: 10%;
+        margin-bottom: 45%;
+    }
+}
+
+@media (min-width:481px) {
+  .image-text-overlay {
+      margin-left: 8%;
+      margin-right: 8%;
+      margin-bottom: 35%;
+    }
+}
+@media (min-width:641px) {
+  .community-body {
+      background-size: 340% 250%;
+      background-position-y: -460px;
+      
+    }
+
+        .community-text {
+          margin-left: 0rem;
+            margin-right: 0rem;
+            font-size: 1.5rem;
+        }
+}
+@media (min-width:767px) {
+  .community-body {
+      background-size: 340% 260%;
+      background-position-y: -550px;
+    }
+
+        .image-text-overlay {
+          margin-bottom: 20%;
+        }
+}
+@media (min-width:961px) {}
+@media (min-width:1025px) {
+  .image-text-overlay {
+      margin-bottom: 18%;
+    }
+}
+@media (min-width:1281px) {
+  .community-body {
+      
+      background-position-y: -700px;
+    }
+}
+
+@media (min-width:1600px) {
+  .community-body {
+  background-size: 340% 280%;
+      background-position-y: -950px;
+    }
+}
+
+@media screen and (max-width: 584px) {}
 
 @media screen and (max-width:700px) {
 
