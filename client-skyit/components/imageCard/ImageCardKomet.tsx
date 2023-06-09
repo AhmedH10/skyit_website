@@ -12,6 +12,7 @@ import fillerText from "../../public/assets/Group 411 (1).png";
 import KometRobot from "../../public/assets/Komet_Robot.png";
 import KometPhone from "../../public/assets/komet_phone.png";
 import KometTitle from "../../public/assets/image 17.png";
+import komet_phone from "../../public/assets/Translucent_Ipad_screen__6_-removebg-preview.png"
 import Head from "next/head";
 
 interface Props {
@@ -64,7 +65,11 @@ const KometCard: React.FC<Props> = ({
                         animate={control}
                     > */}
                            <div className={styles['komet-images']}>
-                            {/* <Image 
+                            {
+                                <Image 
+                                    alt="image"
+                                    src={komet_phone}/>
+                            /* <Image 
                                 alt="image" 
                                 src={KometPhone}
                                 className={styles['komet-phone']}
