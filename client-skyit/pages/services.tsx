@@ -71,19 +71,23 @@ return (
         <link rel="icon" href="/favicon.ico" />
     </Head>
     <div style={{ color: '#FFFFFF', background: 'black' }}>
+      
     <div className={styles["services-background"]}>
     
     <Banner {...ServicesBanner} />
-    </div>
-    <ServiceCard {...CardPlane} />
-    <SatelliteCard {...Satellite2} />
-    <SateCard {...Satellite1} />
-    <SatelliteCard {...Glow} />
+    
+        <div className={styles["cards-container"]}>
+        <ServiceCard {...CardPlane} />
+        <SatelliteCard {...Satellite2} />
+        <SateCard {...Satellite1} />
+        <SatelliteCard {...Glow} />
+      </div>
     
     <Card className={styles["servicesStars"]}>
     <WorkedCard {...CardThreeProps} />
     </Card>
     <Footer/>
+    </div>
     </div>
 
 </>
