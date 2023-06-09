@@ -28,8 +28,12 @@ const Contact: NextPage = () => {
         <link rel="icon" href="/favicon.ico" />
       </Head>
       <div className={styles['wholeDivBackground']}>
-        <ContactBanner />
-        <ContactForm />
+      <ContactBanner />
+          <div className = {styles['backgroundImage']}>
+            <div className={styles['Form']}>
+              <ContactForm />
+            </div>
+          </div>
       </div>
     </>
   );
