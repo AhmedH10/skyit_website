@@ -70,9 +70,9 @@ return (
         <meta name="description" content="Desc goes here" />
         <link rel="icon" href="/favicon.ico" />
     </Head>
-
+    <div style={{ color: '#FFFFFF', background: 'black' }}>
     <div className={styles["services-background"]}>
-    <div style={{color: "#FFFFFF"}}>
+    
     <Banner {...ServicesBanner} />
     </div>
     <ServiceCard {...CardPlane} />
