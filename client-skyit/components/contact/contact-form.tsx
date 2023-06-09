@@ -17,7 +17,6 @@ const ContactForm = () => {
         <div className={styles["contact-grid"]}>
           <div
 
-          //className={styles["contact-form"]}
           >
             <Container
 

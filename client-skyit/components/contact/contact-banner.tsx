@@ -7,13 +7,8 @@ import Navigation_v2 from "../../components/shared/nav/Navigation_v2";
 const ContactBanner = () => {
   return (
     <>
-      <div className={styles["contact-banner"]}>
-        {/* <Navigation /> */}
-        <div style={{ backgroundColor: "black", height: "1px" }}></div> {/* Black color row */}
-        
+      <div className={styles['Nav']}>
           <Navigation_v2 />
-        
-        
       </div>
     </>
   );
