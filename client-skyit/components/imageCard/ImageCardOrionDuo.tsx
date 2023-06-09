@@ -5,7 +5,7 @@ import Image from "next/image";
 import Button from 'react-bootstrap/Button';
 import learnMoreButton from '../../public/assets/updated_button.png';
 import OrionDuo from "../../public/assets/Orion Duo (1).png";
-import orionduo_tablet from "../../public/assets/Group 402 (1).png";
+import orionduo_tablet from "../../public/assets/Group 404.png";
 import Head from "next/head";
 
 interface Props {
