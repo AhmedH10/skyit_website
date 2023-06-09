@@ -5,6 +5,7 @@ import Image from "next/image";
 import Button from 'react-bootstrap/Button';
 import learnMoreButton from '../../public/assets/updated_button.png';
 import OrionDuo from "../../public/assets/Orion Duo (1).png";
+import orionduo_tablet from "../../public/assets/Group 402 (1).png";
 import Head from "next/head";
 
 interface Props {
@@ -36,7 +37,13 @@ const OrionDuoCard: React.FC<Props> = ({
                 </Card.Body> */}
                 <Card.Body>
                     <div className={styles['orionduo-phone']}>
+                        <Image src={orionduo_tablet} alt="image" />
+                    </div>
+                </Card.Body>
 
+                <Card.Body>
+                    <div className={styles['orionduo-filler-text']}>
+                        
                     </div>
                 </Card.Body>
 

@@ -42,7 +42,11 @@
 }
 
 .orionduo-phone {
-  margin-bottom: 60%;
+  // margin-top: 30%;
+  justify-content: center;
+  align-items: center;
+  // position: absolute;
+  display: flex;
   // margin-right: 15%;
   // margin-left: 15%;
 }
@@ -120,7 +124,9 @@
 }
 
 .orionduo-filler-text {
-
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .komet-filler-text {
@@ -412,6 +418,7 @@
   justify-content: center;
   position: relative;
   padding-top: 10px;
+  margin-bottom: 5%;
     // height: 70%;
     // width: 70%;
     // margin-top: 1%;   
