@@ -10,6 +10,7 @@ import BackgroundImage from "../public/assets/pilot.png";
 import counsultingImage from '../public/assets/HugePlane.png';
 import satellite1 from '../public/assets/satellite.png';
 import satellite2 from '../public/assets/satellite2.png';
+import glow from '../public/assets/glow-service.png';
 import Footer from "../components/shared/footer/Footer";
 import Work1 from '../public/assets/westj.png'
 import Work2 from '../public/assets/schlum.png'
@@ -44,6 +45,12 @@ const ServicesBanner = {
     image: satellite2,
   }
 
+  const Glow = {
+    title: "",
+    text: "",
+    image: glow,
+  }
+
   const CardThreeProps = {
     title: "Who We Worked With",
     image1: Work1,
@@ -71,6 +78,7 @@ return (
     <ServiceCard {...CardPlane} />
     <SatelliteCard {...Satellite2} />
     <SateCard {...Satellite1} />
+    <SatelliteCard {...Glow} />
     
     <Card className={styles["servicesStars"]}>
     <WorkedCard {...CardThreeProps} />
