@@ -1807,7 +1807,9 @@
   }
 }
 
-@media screen and (max-width:884px)
+@media screen and (max-width:410px)
 {
-  //comet tail doesn't shine on button
+  .komet-images {
+    margin-top: 0%;
+  }
 }
