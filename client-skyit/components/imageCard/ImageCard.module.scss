@@ -1366,13 +1366,17 @@
   // }
 
   .orion-images {
-    display: inline-block;
-    width: 68%;
+    // display: inline-block;
+    // width: 68%;
+    margin-left: -5%;
+    width: 38%;
+    margin-top: -23%;
+    display: flex;
     justify-content: center;
     align-items: center;
-    margin-right: -13%;
+    // margin-right: -13%;
     position:absolute;
-    margin-top: -110%;
+    // margin-top: -110%;
   }
 
   .komet-bg {
@@ -1431,12 +1435,12 @@
   
 
   .komet-images {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    position: absolute;
-    width: 60%;
-    margin-left: -8%;
+    // display: flex;
+    // align-items: center;
+    // justify-content: center;
+    // position: absolute;
+    // width: 60%;
+    // margin-left: -8%;
     // margin-top: 40%;
   }
 
@@ -1487,6 +1491,16 @@
     margin-top: -5%;
   }
 
+  .komet-images {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    width: 60%;
+    margin-left: -8%;
+    // margin-top: 40%;
+  }
+
   .orionduo-bg {
     // margin-top: -5%;
     // margin-bottom: 45%;
@@ -1503,9 +1517,9 @@
 
 
   .komet-images {
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    // display: flex;
+    // justify-content: center;
+    // align-items: center;
     // width: 59%;
     // margin-left: auto;
     // margin-right: auto;
@@ -1513,10 +1527,10 @@
   }
 
   .orion-images {
-    margin-left: -5%;
-    width: 38%;
-    margin-top: -20%;
-    display: flex;
+    // margin-left: -5%;
+    // width: 38%;
+    // margin-top: -20%;
+    // display: flex;
   }
 
   .orion-image {
@@ -1650,11 +1664,11 @@
 @media screen and (min-width: 576px) and (max-width:1014px)
 {
   .komet-images {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin-left: -5%;
-    width: 120%;
+    // display: flex;
+    // justify-content: center;
+    // align-items: center;
+    // margin-left: -5%;
+    // width: 120%;
     // margin-top: 80%;
     // margin-right: auto;
     // width: 100%;
