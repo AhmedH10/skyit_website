@@ -8,6 +8,7 @@ import { useEffect } from "react";
 import { useInView } from "react-intersection-observer";
 import learnMoreButton from '../../public/assets/updated_button.png'
 import Footer from "../shared/footer/Footer";
+import fillerText from "../../public/assets/Group 411 (1).png";
 import KometRobot from "../../public/assets/Komet_Robot.png";
 import KometPhone from "../../public/assets/komet_phone.png";
 import KometTitle from "../../public/assets/image 17.png";

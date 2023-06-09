@@ -13,6 +13,7 @@ import orion from "../../public/assets/orion.png";
 import orion_phone from "../../public/assets/Orion_phone.png";
 import Orion_Robot from "../../public/assets/Orion-Robot.png";
 import orion_font from "../../public/assets/Orion_Font.png";
+import fillerText from "../../public/assets/Group 411 (1).png";
 import transparent_phone from "../../public/assets/Translucent Phone Mockup (4).png"
 import Head from 'next/head';
 
