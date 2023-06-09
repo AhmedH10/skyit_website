@@ -3,6 +3,7 @@ import React from "react";
 import styles from "./sus-plus.module.css";
 import Navigation_v2 from "../shared/nav/Navigation_v2";
 import Image from "next/image";
+import susPlusBanner from "../../public/assets/Group 412.png"
 
 interface Props {
   image: any;
