@@ -73,15 +73,17 @@ return (
     <div style={{ color: '#FFFFFF', background: 'black' }}>
       
     <div className={styles["services-background"]}>
-    
+    <ServiceCard {...CardPlane} />
     <Banner {...ServicesBanner} />
     
-        <div className={styles["cards-container"]}>
-        <ServiceCard {...CardPlane} />
-        <SatelliteCard {...Satellite2} />
-        <SateCard {...Satellite1} />
-        <SatelliteCard {...Glow} />
-      </div>
+    
+
+      
+      <ServiceCard {...CardPlane} />
+      <SatelliteCard {...Satellite2} />
+      <SateCard {...Satellite1} />
+      {/* <SatelliteCard {...Glow} />  */}
+   
     
     <Card className={styles["servicesStars"]}>
     <WorkedCard {...CardThreeProps} />
