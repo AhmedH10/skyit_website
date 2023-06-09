@@ -9,7 +9,7 @@ import globe from "../public/assets/lead_globe.png";
 import curve from "../public/assets/glow.png";
 import rectangle from "../public/assets/rectangle.png";
 import glow from "../public/assets/glow.png";
-import Banner from "../components/shared/nav/Navigation_v2";
+import Navigation_v2 from "../components/shared/nav/Navigation_v2";
 import Footer from "../components/shared/footer/Footer";
 
 const TopProp = {
@@ -66,7 +66,7 @@ const Leadership: NextPage = () => {
         <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter"/>
       </Head>
       <div className={styles.body}>
-        <Banner {...Banner} />
+        <Navigation_v2/>
         {/*upper-half part of leadership page*/}
         <div className={styles.topContainer}>
           <LeadershipCard {...TopProp} />
