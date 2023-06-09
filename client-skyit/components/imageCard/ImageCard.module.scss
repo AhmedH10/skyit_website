@@ -120,11 +120,16 @@
 }
 
 .orion-filler-text {
-
+  margin-top: 30%;
+  position: absolute;
+  // display: flex;
+  margin-left: -30%;
 }
 
-.orionduo-filler-text {
+.orionduo-filler-text 
+{
   display: flex;
+  position: relative;
   justify-content: center;
   align-items: center;
 }

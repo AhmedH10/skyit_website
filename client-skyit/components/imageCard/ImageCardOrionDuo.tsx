@@ -41,7 +41,7 @@ const OrionDuoCard: React.FC<Props> = ({
                         <Image src={orionduo_tablet} alt="image" />
                     </div>
                 </Card.Body>
-
+{/* 
                 <Card.Body>
                     <div className={styles['orionduo-filler-text']}>
                         <Image 
@@ -49,7 +49,7 @@ const OrionDuoCard: React.FC<Props> = ({
                             src={fillerText}
                             />
                     </div>
-                </Card.Body>
+                </Card.Body> */}
 
                 <Card.Body style={{paddingBottom: '0%'}}>
                     <div className={styles['orionduo-button']}>
