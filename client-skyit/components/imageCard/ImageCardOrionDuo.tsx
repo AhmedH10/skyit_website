@@ -4,7 +4,7 @@ import CardGroup from 'react-bootstrap/CardGroup';
 import Image from "next/image";
 import Button from 'react-bootstrap/Button';
 import learnMoreButton from '../../public/assets/updated_button.png';
-import OrionDuo from "../../public/assets/Orion Duo.png";
+import OrionDuo from "../../public/assets/Orion Duo (1).png";
 import Head from "next/head";
 
 interface Props {
