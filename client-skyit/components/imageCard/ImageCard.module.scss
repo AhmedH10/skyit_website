@@ -263,7 +263,9 @@
     font-family: Inter;
     background-color: #000000;
     background-image: url('../../public/assets/large_ellipse.png'), url('../../public/assets/Orion_Image_Flipped.png');
+    // background-position-y: -20px;
     background-position: center;
+    background-position-y: 25px;
     background-size: contain;
     background-repeat: no-repeat;
     min-width: 100%;
@@ -1285,6 +1287,8 @@
 
   .orion-bg {
     background-color: black;
+    background-position-y: 0px;
+    background-image: url('../../public/assets/Ellipse.png'), url('../../public/assets/Orion_Image_Flipped.png');
   }
 
   .orionduo-bg {
