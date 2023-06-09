@@ -11,11 +11,11 @@ import counsultingImage from '../public/assets/HugePlane.png';
 import satellite1 from '../public/assets/satellite.png';
 import satellite2 from '../public/assets/satellite2.png';
 import Footer from "../components/shared/footer/Footer";
-import Work1 from '../public/assets/westjet.png'
-import Work2 from '../public/assets/schlumb.png'
+import Work1 from '../public/assets/westj.png'
+import Work2 from '../public/assets/schlum.png'
 import Work3 from '../public/assets/acto.png'
-import Work4 from '../public/assets/fednav.png'
-import Work5 from '../public/assets/fmt.png'
+import Work4 from '../public/assets/fed.png'
+import Work5 from '../public/assets/fmtt.png'
 import WorkedCard from '../components/imageCard/ImageCardWorked';
 
 const ServicesBanner = {
