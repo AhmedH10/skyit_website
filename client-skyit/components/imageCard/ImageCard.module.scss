@@ -34,7 +34,7 @@
 }
 
 .orionduo-ellipse {
-  background-image: url('../../public/assets/orion_duo_ellipse_large.png');
+  background-image: url('../../public/assets/Home\ Page\ Design1.png');
   background-repeat: no-repeat;
   background-size: contain;
   background-position: center;
@@ -46,6 +46,8 @@
   // margin-right: 15%;
   // margin-left: 15%;
 }
+
+
 
 .komet-ellipse {
   background-image: url('../../public/assets/Ellipse.png');
@@ -111,6 +113,18 @@
 .orion-duo-card {
   // margin-top: 4%;
   // margin-bottom: 3%;
+}
+
+.orion-filler-text {
+
+}
+
+.orionduo-filler-text {
+
+}
+
+.komet-filler-text {
+
 }
 
 .orionduo-komet-bg {
@@ -237,7 +251,7 @@
 .orion-bg {
     font-family: Inter;
     background-color: #000000;
-    background-image: url('../../public/assets/large_ellipse.png'), url('../../public/assets/Orion_Image_Flipped.png');
+    background-image: url('../../public/assets/Ellipse.png'), url('../../public/assets/Orion_Image_Flipped.png');
     background-position: center;
     background-size: contain;
     background-repeat: no-repeat;
@@ -1233,7 +1247,7 @@
 {
 
   .orionduo-ellipse {
-
+    
   }
 
   .orionduo-bg {
