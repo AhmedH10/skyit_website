@@ -6,7 +6,10 @@
   src: url('https://fonts.googleapis.com/css?family=Inter');
 }
 
-
+.nav{
+  position: relative;
+  z-index: 9999999;
+}
 
 .hidden-sections {
   visibility: hidden;

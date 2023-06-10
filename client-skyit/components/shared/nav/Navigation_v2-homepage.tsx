@@ -37,7 +37,8 @@ const Navigation = () => {
                 <Navbar.Collapse id="basic-navbar-nav" className={`${styles['home-nav-items-wrapper']} ${isCollapsed ? 'show' : ''}`}>
                     <Nav className={styles["rightDiv"]}>
                         <Nav.Link className={styles['nav-link-home']} href="/">Home</Nav.Link>
-                        <Nav.Link className={styles['nav-link-home']} href="/culture">Our Culture</Nav.Link>
+                        <Nav.Link className={styles['nav-link-home']} href="/sustainability">Sustainability</Nav.Link>
+                        <Nav.Link className={styles['nav-link-home']} href="/sustainability-plus">Sustainability+</Nav.Link>
                         <Nav.Link className={styles['nav-link-home']} href="/leadership">Leadership</Nav.Link>
                         <Nav.Link className={styles['nav-link-home']} href="/services">Airline Services</Nav.Link>
                         <Nav.Link className={styles['nav-link-home']} href="/careers">Careers</Nav.Link>
