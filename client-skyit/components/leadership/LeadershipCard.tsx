@@ -15,7 +15,6 @@ const LeadershipCard: FC<Props> = ({ image1, image2, image3, title, text }) => {
   return (
     <>
       <Card className={styles["lead-body"]}>
-
           <div className={styles["globe"]}>
             <Image alt="image" src={image1}></Image>
               <div className={styles["rectangle"]}>
@@ -29,7 +28,6 @@ const LeadershipCard: FC<Props> = ({ image1, image2, image3, title, text }) => {
           <div className={styles["curve1"]}>
             <Image className={styles["glow1"]} alt="image" src={image3} />
           </div>
-
       </Card>
     </>
   );
