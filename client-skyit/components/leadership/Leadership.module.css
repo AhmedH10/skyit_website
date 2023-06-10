@@ -15,7 +15,6 @@
     color: white;
     width: 100%;
     max-width: 100%;
-    z-index: -999999;
   }
 
   .bottomContainer {
@@ -99,7 +98,7 @@
     margin-bottom: 3em;
     margin-top: 55px;
     max-width: 100%;
-    z-index: -1;
+    z-index: 1;
   }
 
   .row > * {
@@ -174,14 +173,10 @@
     background-color: black;
     max-width: 100%;
     max-height: 100%;
-    z-index: -1;
+    z-index: 0;
     display: flex;
     flex-direction: column;
     align-items: center;
-  }
-
-  .lowerHalf{
-    z-index: -99999;
   }
 
   .image-left {
@@ -206,7 +201,6 @@
 
     .footer {
       margin-top: -25%;
-      z-index: -1;
     }
   }
 
@@ -355,14 +349,3 @@
       margin-left: 70px;
     }
   }
-
-  .Nav{
-    display: block;
-    position: relative;
-    z-index: 99999;
-  }
-/*
-  .globe{
-    position: relative;
-    z-index: -1;
-  } */
