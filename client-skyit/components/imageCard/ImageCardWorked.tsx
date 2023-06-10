@@ -48,19 +48,21 @@ const WorkedCard: FC<Props> = ({
     <Card className={styles["work-card"]}>
       <h1 className={styles["work-header"]}>{title}</h1>
       <Row>
-        <Col xxl={4} md={6}>
-          <WorkHowCard {...{ image: image1}} />
-        </Col>
-        <Col xxl={4} md={6}>
+        <Col xxl={4} md={4} sm={4} xs ={4}>
           <WorkHowCard {...{ image: image2}} />
         </Col>
-        <Col xxl={4} md={6}>
-          <WorkHowCard {...{ image: image3 }} />
-        </Col>
-        <Col xxl={4} md={6}>
+        <Col xxl={4} md={4} sm={4} xs ={4}>
           <WorkHowCard {...{ image: image4 }} />
         </Col>
-        <Col xxl={4} md={6}>
+        <Col xxl={4} md={4} sm={4} xs ={4}>
+          <WorkHowCard {...{ image: image1}} />
+        </Col>
+        
+        <Col xxl={4} md={4} sm={4} xs ={4}>
+          <WorkHowCard {...{ image: image3 }} />
+        </Col>
+        
+        <Col xxl={4} md={4} sm={4} xs ={4}>
           <WorkHowCard {...{ image: image5}} />
         </Col>
       </Row>

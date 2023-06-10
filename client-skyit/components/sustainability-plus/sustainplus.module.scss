@@ -8,6 +8,7 @@
     position: relative;
     width: 100%;
     height: 100%;
+    margin-top: 10%;
   }
 
   .info-div {
@@ -200,4 +201,9 @@
   
   .arrow-div {
     background-color: transparent;
+  }
+
+  .nav{
+    position: relative;
+    z-index: 999999;
   }

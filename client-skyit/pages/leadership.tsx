@@ -66,13 +66,15 @@ const Leadership: NextPage = () => {
         <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter"/>
       </Head>
       <div className={styles.body}>
-        <Navigation_v2/>
+        <div className={styles['Nav']}>
+          <Navigation_v2/>
         {/*upper-half part of leadership page*/}
         <div className={styles.topContainer}>
           <LeadershipCard {...TopProp} />
         </div>
         {/*lower-half part of leadership page*/}
-            <h1 className={styles.textCenter}>Meet the Team</h1>
+        <div className={styles['lowerHalf']}>
+          <h1 className={styles.textCenter}>Meet the Team</h1>
             <div className={styles.row}>
               {people.map((person, index) => (
               <Figure key={index} {...person} />))}
@@ -80,8 +82,10 @@ const Leadership: NextPage = () => {
             <div className={styles["background-img"]}>
               <Image className={styles["image5"]} alt="A Glowing Image" src={glow} />
             </div>
+        </div>
         <div className={styles['footer']}>
           <Footer />
+        </div>
         </div>
       </div>
     </>

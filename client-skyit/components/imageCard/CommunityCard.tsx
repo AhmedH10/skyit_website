@@ -17,9 +17,11 @@ const CommunityCard: FC<Props> = ({ image1, image2, title, text}) => {
     return(
        <>
          <div className={styles["community-body"]}>
+
             <Banner {...Banner} />
             
             {/*<div className={styles["image-container"]}>
+
                <div className={styles["image-middle"]}>
                   <Image alt="Eclipse" src={image2} />
                </div>
