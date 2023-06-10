@@ -426,7 +426,7 @@
 
 
 .services-background {
-    background-color:$navBlack ;
+    background-color:black ;
     // margin-right:15%;
     // flex-wrap: wrap;
   }
@@ -605,14 +605,20 @@
     margin-top: 0px;
 }
 .servicesStars{
-    background: url(../../public/assets/stars.svg);
-    background-position: bottom;
-    background-repeat: no-repeat;
-    //background-size: max(100vw, 1920px) auto;
     min-width: 100%;
     padding: 0;
-    background-color: $navBlack;
-  }
+    background-color: black;
+}
+.glow-container {
+  margin-top: -20%;
+}
+
+.glow-image {
+  transform: scaleX(2) translate(120px, 20px);;
+}
+
+
+
 // Worked
 .work-card {
     position: relative;

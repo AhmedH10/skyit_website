@@ -12,9 +12,10 @@ interface Props {
   background: any;
   title: string;
   text: string;
+  subtitle: string;
 }
 
-const Banner: FC<Props> = ({ background, title, text}) => {
+const Banner: FC<Props> = ({ background, title, text, subtitle}) => {
   return (
     <>
         <div className={styles["nav"]}>
@@ -29,8 +30,8 @@ const Banner: FC<Props> = ({ background, title, text}) => {
         <div className={styles["banner-overlay"]}>
           <Card.ImgOverlay className={styles["banner-text"]}>
           <h1 className={styles["banner-title"]}>{title}</h1>
-
-            <h4 className={styles["banner-description"]}>{text}</h4>
+          <h4>{subtitle}</h4>
+          <h4 className={styles["banner-description"]}>{text}</h4>
             
           </Card.ImgOverlay>
         </div>
