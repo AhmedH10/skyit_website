@@ -5,7 +5,7 @@ import type { NextPage } from "next";
 import Head from "next/head";
 import styles from "../components/imageCard/ImageCard.module.scss";
 import Banner from "../components/shared/banner/Banner-new";
-import BackgroundImage from "../public/assets/blue-star.png";
+import BackgroundImage from "../public/assets/sus_image.png";
 import Footer from "../components/shared/footer/Footer";
 import ImageLeft from "../public/assets/sus_left.png";
 import Image from "next/image";
@@ -54,10 +54,10 @@ const Sustainability: NextPage = () => {
       </Head>
 
     <div className={styles["services-background"]}>
-    <div style={{color: "#FFFFFF"}}>
+  
     {/* <Banner {...SusBanner} /> */}
     </div>
-    </div>
+  
       <div style={{ backgroundColor: "black" }}>
 
         <div style={{color: "#FFFFFF"}}>
