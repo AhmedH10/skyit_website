@@ -1,7 +1,9 @@
 @import "/styles/variables.scss";
 
 .nav {
-  z-index: 1;
+  display: block;
+  position: relative;
+  z-index: 999999;
 }
 
 .banner {

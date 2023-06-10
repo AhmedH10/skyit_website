@@ -41,8 +41,9 @@ const SustainabilityPlus: NextPage = () => {
       </Head>
 
       <div className={style["sustainplus-container"]}>
-
-        <Banner />
+        <div className={style['nav']}>
+          <Banner />
+        </div>
 
         {/*top section*/}
         <div className={style["top-container"]}>
