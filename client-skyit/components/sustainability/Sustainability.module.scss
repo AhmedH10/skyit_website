@@ -109,3 +109,10 @@
     margin-bottom: 20%;
   }
 }
+
+@media screen and (max-width:600px)
+{
+  .right-div {
+    margin-bottom: -30%;
+  }
+}
