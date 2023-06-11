@@ -68,23 +68,27 @@ const Services: NextPage = () => {
         <title>Services</title>
         <meta name="description" content="Desc goes here" />
         <link rel="icon" href="/favicon.ico" />
-        <link href="https://fonts.googleapis.com/css?family=Inter" rel='stylesheet'/>
-        
+        <link
+          href="https://fonts.googleapis.com/css?family=Inter"
+          rel="stylesheet"
+        />
       </Head>
       <div
         style={{ color: "#FFFFFF", background: "black", overflowX: "hidden" }}
       >
         <div className={styles["services-background"]}>
           <Banner {...ServicesBanner} />
+          <div className={styles["services-airs"]}>
           <ServiceCard {...CardPlane} />
           <SatelliteCard {...Satellite2} />
           <SateCard {...Satellite1} />
+          </div>
 
           <div className={styles["glow-container"]}>
-  <div className={styles["glow-image"]}>
-    <Image alt="glow" src={glow} />
-  </div>
-</div>
+            <div className={styles["glow-image"]}>
+              <Image alt="glow" src={glow} />
+            </div>
+          </div>
           <Card className={styles["servicesStars"]}>
             <WorkedCard {...CardThreeProps} />
           </Card>
