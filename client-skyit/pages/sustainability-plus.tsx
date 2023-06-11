@@ -7,6 +7,7 @@ import Footer from "../components/shared/footer/Footer";
 import flower from "../public/assets/Flower.png";
 import Box from "../components/sustainability-plus/BoxCard";
 import arrow from "../public/assets/right-chevron-arrow.png";
+import susPlusBanner from "../public/assets/Group 412.png";
 import globe from "../public/assets/sustainplus-globe.png";
 
 const infoProp = {
@@ -40,12 +41,13 @@ const SustainabilityPlus: NextPage = () => {
       </Head>
 
       <div className={style["sustainplus-container"]}>
-
-        <Banner />
+        <div className={style['nav']}>
+          <Banner />
+        </div>
 
         {/*top section*/}
         <div className={style["top-container"]}>
-          <Image alt="image" src={globe}/>
+          <Image alt="image" src={susPlusBanner}/>
           <div className={style["info-div"]}>
             <Box {...infoProp}/>
           </div>

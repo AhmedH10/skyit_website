@@ -8,27 +8,25 @@ import Banner from "../components/shared/banner/Banner";
 import BannerBackground from "../public/assets/contact-bg.svg";
 import BannerShape from "../public/assets/contact-background.png";
 import BannerButton from "../public/assets/Button-V3.svg";
-
-const BannerContent = {
-  background: BannerBackground,
-  shape: BannerShape,
-  title: "It All Starts Here!",
-  text: "Here at the Global Business Consult Services Group, we offer .... Lorem ipsum dolor sit amet, consectetur adipscing elit. Aenean nulla donec in mauris maecenas at. Faucibus mattis orci, senectus dictum.",
-  button: BannerButton,
-};
+import styles from "../components/contact/Contact.module.scss";
 
 const Contact: NextPage = () => {
   return (
     <>
+
       <Head>
         <title>Contact-us</title>
         <meta name="description" content="contact information page" />
         <link rel="icon" href="/favicon.ico" />
       </Head>
-      <div style={{ color: "#1E1E1E" }}>
+      <div className={styles['wholeDivBackground']}>
         <ContactBanner />
+          <div className = {styles['backgroundImage']}>
+            <div className={styles['Form']}>
+              <ContactForm />
+            </div>
+          </div>
       </div>
-      <ContactForm />
     </>
   );
 };

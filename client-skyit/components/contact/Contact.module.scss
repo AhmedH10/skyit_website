@@ -1,29 +1,28 @@
 @import "/styles/variables.scss";
 
-.contact-banner {
-  background-color: black;
-}
-
-.stars-background {
-  background-color: #0f0505;
-  // background-image: url(../../public/assets/mars.png);
-  background-repeat: no-repeat;
-  background-position: top;
-  background-size: 100% auto;
-
   .title {
-    color: #CEE8FF;
-    padding: 5em 2em 0em 2em;
-    font-weight: 700;
-    font-size: 1.8em;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 96px;
+    line-height: 98.52%;
+    /* identical to box height, or 21px */
+    
     text-align: center;
+    
     color: #CEE8FF;
-
-    text-shadow: 0px 4px 11.29px #48A7FF
+    
+    text-shadow: 0px 4px 11.29px #48A7FF;
+    padding-top: 15rem;
+    padding-bottom: 2.5rem;
   }
+// }
+
+.Nav{
+  position: relative;
+  // width: 100%;
+  z-index: 99999;
 }
-
-
 .contact-form {
   grid-area: form;
   font-size: 20px;
@@ -112,5 +111,64 @@
 
   .contact-info {
     margin: 0;
+  }
+}
+
+.wholeDivBackground{
+  background-color: black;
+  // background-image: url('../../public/assets/CUAirplane.svg');
+  // background-repeat: no-repeat;
+  // width: 100%;
+  // height: 100%;
+}
+
+.backgroundImage{
+  background: linear-gradient(179.89deg, #000000 3.1%, rgba(0, 0, 0, 0) 99.9%), url('../../public/assets/CUAirplane.svg');
+  border-radius: 174.5px;
+  background-repeat: no-repeat;
+  background-size: 100% auto;
+  background-position: center center;
+  margin-top: -90rem;
+  
+}
+
+.Form{
+  padding-top: 150rem;
+}
+
+
+@media screen and (max-width: 1310px){
+  .backgroundImage{
+    margin-top: -90rem;
+  }
+  .Form{
+    padding-top: 110rem;
+  }
+  .title{
+    padding-top: 25rem;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 21px;
+    line-height: 98.52%;
+    padding-bottom: 0rem;
+  }
+}
+
+@media screen and (max-width: 600px){
+  .backgroundImage{
+    margin-top: -85rem;
+  }
+  .Form{
+    padding-top: 90rem;
+  }
+  .title{
+    padding-top: 20rem;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 21px;
+    line-height: 98.52%;
+    padding-bottom: 0rem;
   }
 }
