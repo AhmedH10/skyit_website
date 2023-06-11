@@ -35,10 +35,14 @@
 
 .banner-text {
   top: 10%;
-  left: min(5vw, 100px);
+  // left: min(5vw, 100px);
   font-style: normal;
+  display: flex;
   align-items: center;
   text-align: center;
+  margin-right: auto;
+  margin-left: auto;
+  flex-direction: column;
   // button:focus {
   //   box-shadow: none !important;
   // }
@@ -115,7 +119,7 @@
   }
 
   .banner-text {
-    left: 10vw;
+    // left: 10vw;
     //top: -25px;
   }
 }
@@ -152,7 +156,7 @@
   }
 
   .banner-text {
-    left: 10vw;
+    // left: 10vw;
     //top: -25px;
   }
 }
@@ -187,8 +191,8 @@
   }
 
   .banner-text {
-    left: 10vw;
-    margin-top: -25%;
+    // left: 10vw;
+    margin-top: -28%;
     //top: -25px;
   }
 }
