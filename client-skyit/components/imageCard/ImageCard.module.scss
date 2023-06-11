@@ -427,6 +427,7 @@
 
 .services-background {
     background-color:black ;
+    font-family: Inter;
     // margin-right:15%;
     // flex-wrap: wrap;
   }
@@ -1757,5 +1758,17 @@
 {
   .komet-bg {
     background-position-y: -190px;
+  }
+}
+
+@media screen and (max-width:901px)
+{
+  .counsulting-cards {
+    margin-top: 30%;
+  }
+
+  .right-consult {
+    // width: 58%;
+    // margin-left: 25%;
   }
 }

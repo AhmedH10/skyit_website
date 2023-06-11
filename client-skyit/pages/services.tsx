@@ -68,6 +68,8 @@ const Services: NextPage = () => {
         <title>Services</title>
         <meta name="description" content="Desc goes here" />
         <link rel="icon" href="/favicon.ico" />
+        <link href="https://fonts.googleapis.com/css?family=Inter" rel='stylesheet'/>
+        
       </Head>
       <div
         style={{ color: "#FFFFFF", background: "black", overflowX: "hidden" }}
