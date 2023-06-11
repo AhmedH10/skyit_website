@@ -40,7 +40,7 @@ const whyProp = {
 }
 
 const CO2Prop = {
-  text: "Which transportation method produces the most CO2?"
+  title: "Which transportation method produces the most CO2?"
 }
 
 const Sustainability: NextPage = () => {
