@@ -38,7 +38,7 @@
   left: min(5vw, 100px);
   font-style: normal;
   align-items: center;
-  
+  text-align: center;
   // button:focus {
   //   box-shadow: none !important;
   // }
@@ -50,6 +50,9 @@
   font-size: 75px;
   text-align: center;
   color: rgb(226, 235, 242);
+  display: flex;
+  justify-content: center;
+  align-items: center;
   text-shadow: 2px 2px #48A7FF;
 }
 
@@ -57,6 +60,10 @@
   font-weight: 400;
   font-size: 24px;
   line-height: 1.2em;
+  // position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .start-here-button {
@@ -188,8 +195,7 @@
 
 @media screen and (max-width:387px)
 {
-  .banner-description {
-    // width: 
-    margin-right: 0%;
+  .banner-text {
+    // margin-right: 20%;
   }
 }
