@@ -15,6 +15,8 @@ import MeetTheTeamCard from "../components/imageCard/MeetTheTeamCard";
 import TeamImage1 from "../public/assets/culture-team-image1.png";
 import TeamImage2 from "../public/assets/culture-team-image2.png";
 import TeamImage3 from "../public/assets/culture-team-image3.png";
+
+
 import TeamImage4 from "../public/assets/culture-team-image4.png";
 import TeamImage5 from "../public/assets/culture-team-image5.png";
 import TeamImage6 from "../public/assets/culture-team-image6.png";

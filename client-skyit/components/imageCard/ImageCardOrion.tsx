@@ -10,10 +10,11 @@ import Button from 'react-bootstrap/Button';
 import learnMoreButton from '../../public/assets/updated_button.png'
 import microsoft from '../../public/assets/microsoft_notice.png';
 import orion from "../../public/assets/orion.png";
-import orion_phone from "../../public/assets/Orion_phone.png";
+// import orion_phone from "../../public/assets/Orion_phone.png";
 import Orion_Robot from "../../public/assets/Orion-Robot.png";
 import orion_font from "../../public/assets/Orion_Font.png";
-import transparent_phone from "../../public/assets/Transparent Phone Mockup.png"
+import fillerText from "../../public/assets/Group 411 (1).png";
+import orion_phone from "../../public/assets/Orion_Phone__2_-removebg-preview.png"
 import Head from 'next/head';
 
 const boxVariants = {
@@ -76,6 +77,10 @@ const OrionCard: React.FC<Props> = ({
                                         />
                                 </div> */}
                             <div className={styles['orion-images']}>
+                                <Image
+                                    src={orion_phone}
+                                    alt="phone"
+                                />
                                 {/* <Image alt="image" src={orion_phone} className={styles['orion-phone']}/>
                                 <Image alt="image" src={Orion_Robot} className={styles['orion-robot']}/> */}
                             </div>
@@ -99,6 +104,15 @@ const OrionCard: React.FC<Props> = ({
                     </Card.Text> */}
 
                 {/* </Card.Body> */}
+
+                    {/* <Card.Body>
+                        <div className={styles['orion-filler-text']}>
+                            <Image
+                                src={fillerText}
+                                alt="Image"
+                            />
+                        </div>
+                    </Card.Body> */}
                     <Card.Body>
                         <div className={styles['orion-button']}>
                           <Image 
@@ -115,12 +129,6 @@ const OrionCard: React.FC<Props> = ({
                         />
                     </div>
                 </Card.Body> */}
-                    {/* <Card.Body>
-                        <div className={styles['orion-images']}>
-                            <Image alt="image" src={Orion_Robot} className={styles['orion-robot']}/>
-                            <Image alt="image" src={orion_phone} className={styles['orion-phone']}/>
-                        </div>
-                    </Card.Body> */}
                 {/* </motion.div> */}
                     </Card>
                 </CardGroup>
