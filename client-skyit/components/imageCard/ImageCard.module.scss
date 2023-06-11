@@ -639,9 +639,11 @@
   }
   
   .work-header {
-    font-weight: 700;
-    font-size: 40px;
+    font-weight: bold;
+    font-size: 25px;
     line-height: 50px;
+    display: flex;
+    justify-content: center;
     align-items: center;
     letter-spacing: 0.001em;
     color: #d5e5f3;
@@ -1770,5 +1772,13 @@
   .right-consult {
     // width: 58%;
     // margin-left: 25%;
+  }
+}
+
+@media screen and (max-width:309px)
+{
+  .work-header {
+    font-size: 18px;
+    line-height: normal;
   }
 }
