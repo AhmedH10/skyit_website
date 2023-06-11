@@ -1,5 +1,10 @@
 @import "/styles/variables.scss";
 
+@font-face {
+  font-family: Inter;
+  src: url("https://fonts.googleapis.com/css?family=Inter");
+}
+
 .nav {
   display: block;
   position: relative;
@@ -20,6 +25,7 @@
 }
 
 .banner-overlay {
+  font-family: Inter;
   position: absolute;
   top: 400px;
   left: 10vw;
