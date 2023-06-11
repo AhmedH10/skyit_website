@@ -3,8 +3,7 @@ import Head from "next/head";
 import React, {useState} from "react";
 import Navigation_v2 from '../components/shared/nav/Navigation_v2';
 import Image from 'next/image';
-import CommunityCard from "../components/imageCard/CommunityCard";
-import Binary from "../public/assets/Binary_Ring.png";
+import Map from "../public/assets/map.png";
 import Eclipse from "../public/assets/Ellipse.png";
 import Footer from "../components/shared/footer/Footer";
 import { Color } from "cesium";
@@ -17,16 +16,16 @@ import { log } from "console";
 import EmpowerCard from "../components/imageCard/EmpowerCard";
 import button from "../public/assets/join-now-button.png"
 import InfoCard from "../components/imageCard/InfoCard"
+import Banner from "../components/shared/nav/Navigation_v2";
+import styles from "../components/imageCard/ImageCard.module.scss";
+import Box from "../components/sustainability-plus/BoxCard"
+import { relative } from "path";
 
 const Community: NextPage=()=>{
 
-  const LeadershipProp = {
-    image1: Binary,
-    image2: Eclipse,
-    image3:"",
-    image4:"",
+  const communityProp = {
     title: "Our Community",
-    text: "Empowered Futures is our Charity organization under the umbrella of GBCS Group. The mission of Empowered Futures is to empower young adults through 1 on 1 mentorship and build confident, resilient, and emotionally intelligent leaders. Join us in supporting this vital cause, fighting against depression, and making a positive impact on the world. Together, let's empower future generations. Learn how you can help enrich their lives today.",
+    text: "SkyIT offers reliable, innovative aviation fleet services overcome modern challenges.",
   };
 
   const cardOneProps = {
@@ -52,8 +51,20 @@ const Community: NextPage=()=>{
         <link rel="icon" href="/favicon.ico" />
       </Head>
           
-      <div style={{backgroundColor: "black"}}>
-        <CommunityCard {...LeadershipProp}></CommunityCard>
+      <div style={{
+          backgroundColor: "black",
+        }}>
+        <Banner/>
+        {/*top section*/}
+        <div className={styles["top-container"]}>
+          <div className={styles["map-div"]}>
+            <Image alt="image" src={Map} objectFit="cover"/>
+          </div>
+          <div className={styles["info-div"]}>
+            <Box {...communityProp}/>
+          </div>
+        </div>
+
         <EmpowerCard {...cardOneProps}></EmpowerCard>
         <CarouselC {...cardTwoProps}></CarouselC>
         <InfoCard {...cardThreeProps}></InfoCard>
