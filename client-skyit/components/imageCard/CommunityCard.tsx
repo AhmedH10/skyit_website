@@ -39,5 +39,3 @@ const CommunityCard: FC<Props> = ({ image1, image2, title, text}) => {
        </> 
     )
 }
-
-export default CommunityCard;

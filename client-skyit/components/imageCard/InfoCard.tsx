@@ -27,7 +27,7 @@ const EmpowerCard: React.FC<Props> = ({ text, button }) => {
                             boxShadow: "0 8px 32px 0 rgba( 31, 38, 135, 0.37 )",
                             background: "linear-gradient(to right, gray, black)",
                             width: "150px", 
-                            fontSize: "1.5rem", 
+                            fontSize: "medium", 
                             fontWeight: "500", 
                             color: "white",
                             marginBottom: "15%", 

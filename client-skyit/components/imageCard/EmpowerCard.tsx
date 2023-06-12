@@ -14,12 +14,14 @@ const EmpowerCard: React.FC<Props> = ({ astro, logo }) => {
         <>
             <CardGroup className={styles['templ']}>
                 <Card className={styles['empower-card']}>
+                    {/*
                     <Card className={styles['astronaut']}>
                         <Image 
                         alt="image"
                         src={ astro }
                         />
                     </Card>
+                    */}
                     <Card className={styles['empower-logo']}>
                         <Image className={styles['right-pic']}
                         alt="image"
