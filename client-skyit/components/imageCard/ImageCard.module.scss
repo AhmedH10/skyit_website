@@ -645,7 +645,7 @@
 }
 
 .glow-image {
-  transform: scaleX(2) translate(120px, 20px);;
+  transform: scaleX(2) translate(80px, 20px);;
 }
 
 
@@ -1265,8 +1265,9 @@
 
   .plane-text{
     .small-title{
-      padding-left: 25%;
+      padding-left: 40%;
       margin-top: -20%;
+      min-width: 300px;
     }
     .intr-text{
       width: 200px;
@@ -1278,12 +1279,14 @@
   }
 
   .sate-text{
+    margin-left: -10%;
     .small-title{
       margin-top: 50%;
       margin-left: 15%;
+      min-width: 300px;
     }
     .intr-text{
-      max-width: 150px;
+      max-width: 200px;
       margin-left: 15%;
       margin-top: 5%;
       text-align: left;
@@ -1295,12 +1298,12 @@
   .sate-text2{
     .small-title{
       margin-top: 0%;
-      margin-left: 90%;
+      margin-left: 80%;
       min-width: 200px;
     }
     .intr-text{
       max-width: 150px;
-      margin-left:  50%;
+      margin-left:  10%;
       margin-top: -5%;
       min-width: 200px;
       text-align: right;
