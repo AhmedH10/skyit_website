@@ -50,6 +50,7 @@ const Community: NextPage=()=>{
         <title>Communities</title>
         <meta name="description" content="Desc goes here" />
         <link rel="icon" href="/favicon.ico" />
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter"/>
       </Head>
           
       <div style={{backgroundColor: "black"}}>
