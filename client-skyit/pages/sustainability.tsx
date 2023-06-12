@@ -40,7 +40,7 @@ const whyProp = {
 }
 
 const CO2Prop = {
-  text: "Which transportation method produces the most CO2?"
+  title: "Which transportation method produces the most CO2?"
 }
 
 const Sustainability: NextPage = () => {
@@ -51,6 +51,7 @@ const Sustainability: NextPage = () => {
         <title>Sustainability</title>
         <meta name="description" content="Desc goes here" />
         <link rel="icon" href="/favicon.ico" />
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter" />
       </Head>
 
     <div className={styles["services-background"]}>
