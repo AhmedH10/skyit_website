@@ -1,0 +1,107 @@
+@import "/styles/variables.scss";
+
+@font-face {
+  font-family: Inter;
+  src: url("https://fonts.googleapis.com/css?family=Inter");
+}
+
+.nav {
+  display: block;
+  position: relative;
+  z-index: 999999;
+}
+
+.banner {
+  background-color: black;
+  position: relative;
+  border: none;
+  // overflow: hidden;
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+
+  .background-wrapper {
+    
+    height: 100%; /* Added */
+    width: 100%;  /* Added */
+    //     height: 100%;
+    // width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+}
+
+.banner-overlay {
+  font-family: Inter;  
+  position: absolute;
+  bottom: 0;
+  margin-bottom: 15%;
+  width: 100%;
+  justify-content: center;
+}
+
+.banner-text {
+
+  // left: min(5vw, 100px);
+  font-style: normal;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  flex-direction: column;
+  // button:focus {
+  //   box-shadow: none !important;
+  // }
+}
+
+.banner-title {
+  font-weight: 700;
+  color: white;
+  text-align: center;
+  color: rgb(226, 235, 242);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-shadow: 0px 3px 10px #48A7FF;
+}
+
+@media (min-width: 769px) {
+  .banner-title {
+    font-size: 76px;
+  }
+}
+
+@media (max-width: 768px) {
+  .banner-title {
+    font-size: 21px;
+    font-weight: 400;
+  }
+}
+
+.banner-description {
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 1.2em;
+  // position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.start-here-button {
+  background-color: transparent;
+  border: none;
+  padding: 0;
+}
+
+.start-here-button:hover {
+  background-color: transparent;
+  border: none;
+}
+
+.start-here-button:focus {
+  background-color: transparent;
+  border: none;
+  box-shadow: none;
+  outline: none;
+}
