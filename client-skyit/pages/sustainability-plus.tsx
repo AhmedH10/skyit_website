@@ -1,6 +1,7 @@
 import type { NextPage } from "next";
 import Image from "next/image"
 import Head from "next/head";
+import { useRouter } from "next/router";
 import style from "../components/sustainability-plus/sustainplus.module.scss";
 import Banner from "../components/shared/nav/Navigation_v2";
 import Footer from "../components/shared/footer/Footer";
@@ -31,6 +32,8 @@ const missionProp = {
 }
 
 const SustainabilityPlus: NextPage = () => {
+
+  const router = useRouter();
 
   return (
     <>
@@ -72,7 +75,7 @@ const SustainabilityPlus: NextPage = () => {
         {/*bottom section*/}
         <div className={style["arrow-container"]}>
           <div className={style["arrow-div"]}>
-            <button className={style["image-button"]} >
+            <button className={style["image-button"]} onClick={() => router.push("/sustainability")}>
               <Image src={arrow} alt="Button Image" style={{backgroundColor: "transparent"}}/>
             </button>
           </div>
