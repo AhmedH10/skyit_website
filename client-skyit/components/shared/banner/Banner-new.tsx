@@ -25,21 +25,16 @@ const Banner: FC<Props> = ({ background, title, text, subtitle}) => {
         
 
         <div className={styles["background-wrapper"]}>
-        <Image className={styles["banner-bg"]} alt="banner-background" src={background} layout="fill" style={{ width: '100%' }} />
-
+          <Image className = {styles["banner-bg"]} alt="banner-background" src={background} layout="fill"></Image>
         </div>
         <div className={styles["banner-overlay"]}>
-          <div className={styles["banner-text"]}>
+          <Card.ImgOverlay className={styles["banner-text"]}>
           <h1 className={styles["banner-title"]}>{title}</h1>
-          <h1 className={styles["banner-subtitle"]}>{subtitle}</h1>
-            <h4 className={styles["banner-description"]}>{text}</h4>
+          <h4>{subtitle}</h4>
+          <h4 className={styles["banner-description"]}>{text}</h4>
             
-          </div>
+          </Card.ImgOverlay>
         </div>
-        
-          
-            
-          
       </Card>
     </>
   );

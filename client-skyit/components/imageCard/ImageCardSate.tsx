@@ -13,26 +13,37 @@ interface Props {
 const ServiceCard: React.FC<Props> = ({ title, text, image }) => {
   return (
     <div>
-      <CardGroup className={styles["counsulting-cards"]}>
+      <div className={styles["counsulting-cards"]}>
         <Row>
-        <Col sm={12} md={6}>
-          <Card className={styles["right-consult"]}>
-        <div>
-          <Image alt="image" src={image} className={styles["yellow-sate"]}/>
-        </div>
-      </Card>
+          <Col sm={12} md={6}>
+            <Card className={styles["right-consult"]}>
+              <div>
+                <Image
+                  alt="image"
+                  src={image}
+                  className={styles["yellow-sate"]}
+                />
+              </div>
+            </Card>
           </Col>
           <Col sm={12} md={6}>
             <Card className={styles["sate-text2"]}>
               <Card.Body>
-              <Card.Text className={`${styles['small-title']} ${styles['mobile-title']}`}>{title}</Card.Text>
-            <Card.Text className={`${styles['intr-text']} ${styles['mobile-text']}`}>{text}</Card.Text>
+                <Card.Text
+                  className={`${styles["small-title"]} ${styles["mobile-title"]}`}
+                >
+                  {title}
+                </Card.Text>
+                <Card.Text
+                  className={`${styles["intr-text"]} ${styles["mobile-text"]}`}
+                >
+                  {text}
+                </Card.Text>
               </Card.Body>
             </Card>
           </Col>
-          
         </Row>
-      </CardGroup>
+      </div>
     </div>
   );
 };
