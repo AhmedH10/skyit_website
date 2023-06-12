@@ -21,10 +21,11 @@
 
 .banner-overlay {
   position: absolute;
-  top: 400px;
+  margin-top: 10%;
   left: 10vw;
   width: 1050px;
   min-width: 375px;
+  
 }
 
 .banner-text {
@@ -153,6 +154,8 @@
   }
   
   .banner-overlay {
+    margin-top: 0%;
+    margin-left: -5%;
     position: absolute;
     top: 200px;
     left: 10vw;
