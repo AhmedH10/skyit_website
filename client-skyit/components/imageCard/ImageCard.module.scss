@@ -652,14 +652,17 @@
 
 // Worked
 .work-card {
+    
     position: relative;
     max-width: 100%;
-    width: auto;
+    width: 100%;
     height: auto;
     border-color: transparent;
     border: none;
     background-color: transparent;
-    padding: 4.5vh 8.28vw;
+    padding-bottom: 5%;
+    margin-top: -20%;
+    margin-left: 8%;
   }
   
   .workbackground {
@@ -669,6 +672,7 @@
   }
   
   .work-header {
+    margin-left: -5%;
     font-weight: bold;
     font-size: 25px;
     line-height: 50px;
@@ -680,13 +684,7 @@
     text-shadow: 0px 4px 11.29px #48A7FF;
        
   }
-  .workImage {
-    margin: auto;
-    width: auto;
-    height: auto;
-    object-fit: none;
-    
-  }
+  
   
 
 .culture-background {
@@ -800,7 +798,64 @@
 //   outline: none;
 // }
 
+// services
 
+.counsulting-cards {
+  margin-top: 30%;
+}
+
+
+.rotate-plane{
+  transform: scale(1.3) rotate(40deg) ;
+  overflow: hidden;
+}
+
+.sate-white{
+  transform: scale(1.0);
+  
+}
+.yellow-sate{
+  transform: scale(1.1) translate(-140px, 20px);;
+}
+
+.plane-text{
+  .small-title{
+    padding-right: 25%;
+  }
+  .intr-text{
+    
+    margin-right: 10%;
+    margin-top: 10%;
+    text-align: center;
+    font-weight: 200;
+  }
+}
+
+.sate-text{
+  .small-title{
+    padding-right: 25%;
+  }
+  .intr-text{
+    margin-right: 10%;
+    margin-top: 10%;
+    text-align: center;
+    font-weight: 200;
+  }
+  
+}
+
+.sate-text2{
+  .small-title{
+    padding-right: 25%;
+  }
+  .intr-text{
+    margin-right: 10%;
+    margin-top: 10%;
+    text-align: center;
+    font-weight: 200;
+  }
+  
+}
 
 //mission
 
@@ -1176,7 +1231,21 @@
 }
 
 @media screen and (max-width:600px) {
-
+  .work-card{
+    margin-left: 0;
+  }
+  .work-header {
+    margin-left: 0%;
+       
+  }
+  
+  .workImage {
+    margin: auto;
+    width: auto;
+    height: auto;
+    
+    
+  }
   .services-airs{
     margin-top: 40%;
     
@@ -1223,21 +1292,21 @@
     
   }
 
-    .sate-text2{
-      .small-title{
-        margin-top: -50%;
-        margin-left: 90%;
-        min-width: 200px;
-      }
-      .intr-text{
-        max-width: 150px;
-        margin-left:  50%;
-        margin-top: -5%;
-        min-width: 200px;
-        text-align: right;
-      }
-     
+  .sate-text2{
+    .small-title{
+      margin-top: 0%;
+      margin-left: 90%;
+      min-width: 200px;
     }
+    .intr-text{
+      max-width: 150px;
+      margin-left:  50%;
+      margin-top: -5%;
+      min-width: 200px;
+      text-align: right;
+    }
+    
+  }
     .pioneer-bg {
         //background: linear-gradient(180deg, #FDFEFF 4.69%, #2E5193 58.85%, #00255C 100%);
         background: linear-gradient(180deg, #FDFEFF 0.69%, #2E5193 45%, #00255C 95%);
@@ -2001,14 +2070,9 @@
 
 @media screen and (min-width:901px)
 {
-  .counsulting-cards {
-    margin-top: 30%;
-  }
+  
 
-  .right-consult {
-    // width: 58%;
-    // margin-left: 25%;
-  }
+ 
   
   .komet-images {
     // margin-top: -10%;
