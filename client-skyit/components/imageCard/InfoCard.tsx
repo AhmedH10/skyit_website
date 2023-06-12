@@ -33,6 +33,7 @@ const EmpowerCard: React.FC<Props> = ({ text, button }) => {
                             marginBottom: "15%", 
                             marginTop: "5%",
                             borderRadius: "10px",
+                            fontFamily: "Inter"
                             }}
                             >
                             Join Now
