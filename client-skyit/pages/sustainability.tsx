@@ -12,7 +12,7 @@ import Image from "next/image";
 import RightCard from "../components/sustainability/RightCard";
 import Graph from "../public/assets/graph.png";
 import arrow from "../public/assets/left-chevron-arrow.png"
-import BoxCard from "../components/sustainability-plus/BoxCard";
+import TitleCard from "../components/sustainability/TitleCard";
 
 const SusBanner = {
   background:BackgroundImage,
@@ -85,6 +85,7 @@ const Sustainability: NextPage = () => {
               display: "flex",
               flexDirection: "column",
             }}>
+               <TitleCard {...SusBanner}/>
             <RightCard {...environmentProp}/>
             <RightCard {...conductProp}/>
             <RightCard {...healthProp}/>
