@@ -97,16 +97,16 @@ const ContactForm = () => {
                     style={{ fontSize: "120%" }}
                   >
 
-                    <Form.Control
+                    <Form.Control className={styles.message}
                       size="lg"
                       name="message"
                       as="textarea"
                       placeholder="Message"
                       style={{
-                        backgroundColor: "rgb(98,117,109,1)",
+                        background: "linear-gradient(180deg, rgba(72, 167, 255, 0.2) 0%, rgba(12, 255, 255, 0.2) 100%)",
                         color: "white",
-                        border: "none",
-                        borderBottom: "1px solid white",
+                        border: "",
+                        borderBottom: "",
                         //borderRadius:"0%",
                         borderTopRightRadius: "",
                         borderTopLeftRadius: "",
@@ -123,19 +123,19 @@ const ContactForm = () => {
 
 
                 <div className="buttonContainer text-center">
-                  <Button 
-                    className="btn " 
-                    variant="" type="submit" 
-                    style={{ 
-                      border: "1.4px solid rgba( 255, 255, 255, 0.18 )",                     
+                  <Button
+                    className="btn "
+                    variant="" type="submit"
+                    style={{
+                      border: "1.4px solid rgba( 255, 255, 255, 0.18 )",
                       boxShadow: "0 8px 32px 0 rgba( 31, 38, 135, 0.37 )",
                       background: "linear-gradient(to right, gray, black)",
-                      width: "40%", 
-                      fontSize: "1.8rem", 
-                      fontWeight: "bold", 
+                      width: "40%",
+                      fontSize: "1.8rem",
+                      fontWeight: "bold",
                       color: "white",
-                      marginBottom: "12%", 
-                      borderRadius: "20px", 
+                      marginBottom: "12%",
+                      borderRadius: "20px",
                     }}
                   >
                     Send

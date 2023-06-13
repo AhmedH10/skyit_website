@@ -7,11 +7,11 @@
     font-size: 96px;
     line-height: 98.52%;
     /* identical to box height, or 21px */
-    
+
     text-align: center;
-    
+
     color: #CEE8FF;
-    
+
     text-shadow: 0px 4px 11.29px #48A7FF;
     padding-top: 15rem;
     padding-bottom: 2.5rem;
@@ -36,7 +36,7 @@
     padding: 0;
     width: 10%;
     height: 50px;
-    
+
   }
 
   button:hover {
@@ -70,7 +70,6 @@
   }
 }
 
-
 .contact-grid {
   display: grid;
   grid-template-areas: "0 0 0 form 0 contact";
@@ -87,8 +86,6 @@
   width: 30%;
   margin-right: 10px;
 }
-
-
 
 .form-control-inline {
   display: inline-block;
@@ -129,7 +126,7 @@
   background-size: 100% auto;
   background-position: center center;
   margin-top: -90rem;
-  
+
 }
 
 .Form{
