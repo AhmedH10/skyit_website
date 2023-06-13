@@ -2,7 +2,7 @@ import type { NextPage } from "next";
 import Head from "next/head";
 import { Card } from "react-bootstrap";
 import styles from "../components/imageCard/ImageCard.module.scss";
-import Banner from "../components/shared/banner/Banner-new";
+import Banner from "../components/shared/banner/ServiceBanner";
 import ServiceCard from "../components/imageCard/ImageCardService";
 import SatelliteCard from "../components/imageCard/ImageCardSatellite";
 import SateCard from "../components/imageCard/ImageCardSate";
@@ -19,6 +19,7 @@ import Work4 from "../public/assets/fed.png";
 import Work5 from "../public/assets/fmtt.png";
 import WorkedCard from "../components/imageCard/ImageCardWorked";
 import Image from "next/image";
+import Navigation from "../components/shared/nav/Navigation_v2";
 
 const ServicesBanner = {
   background: BackgroundImage,
@@ -74,8 +75,9 @@ const Services: NextPage = () => {
         />
       </Head>
       <div
-        style={{ color: "#FFFFFF", background: "black", overflowX: "hidden" }}
+        style={{ color: "#FFFFFF", background: "black", overflow: "hidden" }}
       >
+        <Navigation/>
         <div className={styles["services-background"]}>
           <Banner {...ServicesBanner} />
           <div className={styles["services-airs"]}>
