@@ -164,3 +164,26 @@
     margin-bottom: -30%;
   }
 }
+
+@media screen and (max-width:294px)
+{
+  .question-div .title {
+    font-size: x-small;
+  }
+
+  .title {
+    font-size: x-small;
+  }
+  
+  .text {
+    font-size: xx-small;
+  }
+
+  .page-title {
+    font-size: 1rem;
+  }
+
+  .page-title-desc {
+    font-size: x-small;
+  }
+}
