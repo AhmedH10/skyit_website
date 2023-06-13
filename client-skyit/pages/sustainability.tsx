@@ -8,6 +8,7 @@ import Banner from "../components/shared/banner/Banner-new";
 import BackgroundImage from "../public/assets/sus_image.png";
 import Footer from "../components/shared/footer/Footer";
 import ImageLeft from "../public/assets/sus_left.png";
+// import topVine from "../public/assets/vine 8.png";
 import Image from "next/image";
 import RightCard from "../components/sustainability/RightCard";
 import Graph from "../public/assets/graph.png";
@@ -80,6 +81,7 @@ const Sustainability: NextPage = () => {
               height: "100%"
             }}>
              <Image alt="image" src={ImageLeft} layout="fill" objectFit="cover"/>
+             {/* <Image alt="image" src={topVine} layout="fill" objectFit="cover"/> */}
           </div>
           <div className="right" style={{
               position: "relative",
