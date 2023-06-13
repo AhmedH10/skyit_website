@@ -22,9 +22,9 @@ interface Props {
         <h1 className={styles['page-title']}>
         {title}
         </h1>
-        <div className={styles['page-title-desc']}>
+        <p className={styles['page-title-desc']}>
           {text}
-        </div>
+        </p>
       </Card>
 
     </>)
