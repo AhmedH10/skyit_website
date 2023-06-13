@@ -168,9 +168,8 @@
 @media screen and (max-width:294px)
 {
   .question-div .title {
-    font-size: x-small;
+    font-size: small;
   }
-
   .title {
     font-size: x-small;
   }
@@ -184,6 +183,13 @@
   }
 
   .page-title-desc {
+    font-size: x-small;
+  }
+}
+
+@media screen and (max-width:258px)
+{
+  .question-div .title {
     font-size: x-small;
   }
 }
