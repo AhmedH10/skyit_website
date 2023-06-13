@@ -377,7 +377,7 @@ a {
   }
 
   .promise-content > * {
-    margin-top: 90%;
+    margin-top: 145%;
     width: fit-content;
   }
 
@@ -393,7 +393,10 @@ a {
 @media screen and (max-width:281px)
 {
   .promise-content>* {
-    font-size: 14px;
+    font-size: 12px;
+    margin-left: 5%;
+    margin-right: 5%;
+    margin-top: 310%;
   }
 
   .home-pioneering {
@@ -415,7 +418,7 @@ a {
 @media screen and (min-width: 495px) and (max-width:600px)
 {
   .promise-content>* {
-    margin-top: 65%;
+    margin-top: 114%;
   }
 
   .home-pioneering {
