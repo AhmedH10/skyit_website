@@ -67,6 +67,7 @@ const Sustainability: NextPage = () => {
         <div style={{color: "#FFFFFF"}}>
           <Banner {...SusBanner} />
         </div>
+        <TitleCard {...SusBanner}/>
         <div className="mid-container" style={{
             position: "relative",
             display: "grid", 
@@ -85,7 +86,6 @@ const Sustainability: NextPage = () => {
               display: "flex",
               flexDirection: "column",
             }}>
-               <TitleCard {...SusBanner}/>
             <RightCard {...environmentProp}/>
             <RightCard {...conductProp}/>
             <RightCard {...healthProp}/>
