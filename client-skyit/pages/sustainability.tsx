@@ -12,6 +12,7 @@ import Image from "next/image";
 import RightCard from "../components/sustainability/RightCard";
 import Graph from "../public/assets/graph.png";
 import arrow from "../public/assets/left-chevron-arrow.png"
+import BoxCard from "../components/sustainability-plus/BoxCard";
 
 const SusBanner = {
   background:BackgroundImage,
@@ -66,7 +67,6 @@ const Sustainability: NextPage = () => {
         <div style={{color: "#FFFFFF"}}>
           <Banner {...SusBanner} />
         </div>
-
         <div className="mid-container" style={{
             position: "relative",
             display: "grid", 
