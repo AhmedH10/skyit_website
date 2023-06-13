@@ -19,9 +19,9 @@ interface Props {
      </Head>
     
     <Card className={styles['title-div']}>
-        <div className={styles['page-title']}>
-          {title}
-        </div>
+        <h1 className={styles['page-title']}>
+        {title}
+        </h1>
         <div className={styles['page-title-desc']}>
           {text}
         </div>
