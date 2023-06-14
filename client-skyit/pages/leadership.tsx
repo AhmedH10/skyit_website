@@ -58,7 +58,7 @@ const Leadership: NextPage = () => {
         <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter"/>
       </Head>
 
-      <div className={styles.body}>
+      <div className={styles.body} style={{overflow: "hidden"}}>
 
         <Navigation_v2/>
         {/*upper-half part of leadership page*/}
