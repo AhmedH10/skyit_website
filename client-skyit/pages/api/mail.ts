@@ -24,7 +24,7 @@ export default async function handler(
   const body = JSON.parse(req.body);
 
   const msg = {
-    to: 'peiminqi@gmail.com', 
+    to: 'tirekatwillio@skyit.services', 
     from: 'tirekatwillio@skyit.services', 
     subject: 'New Message from Contact Form',
     text: `
