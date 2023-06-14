@@ -89,7 +89,6 @@ const Leadership: NextPage = () => {
               <Image className={styles["image5"]} alt="A Glowing Image" src={glow} />
             </div>
         </div>
-
         <div className={styles['footer']}>
           <Footer />
         </div>
