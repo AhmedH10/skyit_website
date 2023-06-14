@@ -249,7 +249,7 @@ a {
   }
 }
 
-@media screen and (min-width:402px) and (max-width:603px) /*promises don't fit entire screen width*/
+@media screen and (min-width:401px) and (max-width:603px) /*promises don't fit entire screen width*/
 {
   .promise-content > * {
     font-size: 18px;
@@ -269,6 +269,7 @@ a {
   .home-pioneering {
     font-size: 24px;
     width: 75%;
+    line-height: 2rem;
   }
 }
 
@@ -282,12 +283,13 @@ a {
 @media screen and (max-width:348px)
 {
   .home-pioneering-description {
-    margin-top: 10%;
+    /* margin-top: 10%; */
   }
 
   .home-pioneering {
-    font-size: 20px;
-    width: 88%;
+    /* font-size: 20px;
+    width: 88%; */
+    line-height: 1.5rem;
   }
 }
 
@@ -357,16 +359,16 @@ a {
 
 @media screen and (max-width:600px)
 {
-  .home-pioneering {
-    /* margin-top: 205%; */
+  /* .home-pioneering {
+    margin-top: 230%;
     width: 65%;
     /* margin-bottom: -10%; */
-    font-size: 18px;
+    /* font-size: 18px;
     line-height: 1.2em;
-  }
+  } */
 
-  .home-pioneering-description {
-    margin-top: 128%;
+  /* .home-pioneering-description {
+    margin-top: 220%;
     width: 87%;
     font-size: smaller;
     line-height: 1.2em;
@@ -377,9 +379,8 @@ a {
   }
 
   .promise-content > * {
-    margin-top: 145%;
-    width: fit-content;
-  }
+    /* margin-top: 180%; */
+    /* width: fit-content} */
 
   .promise-button {
     visibility: hidden;
@@ -401,6 +402,7 @@ a {
     margin-top: 330%;
     font-size: 15px;
     width: 80%;
+    line-height: 1.2rem;
   }
 
   .promise-content>* {
@@ -416,15 +418,16 @@ a {
     font-size: 12px;
     margin-left: 5%;
     margin-right: 5%;
-    margin-top: 310%;
+    margin-top: 325%;
   }
 
   .home-pioneering {
     margin-top: 320%;
+    font-size: 18px;
   }
 
   .home-pioneering-description {
-    margin-top: 310%;
+    margin-top: 320%;
   }
 }
 
@@ -435,17 +438,41 @@ a {
   }
 }
 
-@media screen and (min-width: 495px) and (max-width:600px)
+@media screen and (min-width:507px) and (max-width:601px)
 {
-  .promise-content>* {
-    margin-top: 114%;
+  .home-pioneering-description {
+    margin-top: 136%;
   }
 
   .home-pioneering {
-    margin-top: 148%;
+    margin-top: 138%;
+  }
+
+  .promise-content>* {
+    margin-top: 158%;
+  }
+}
+
+@media screen and (min-width: 281px) and (max-width:507px)
+{
+  .promise-content>* {
+    margin-top: 158%;
+    /* font-size: 16px; */
+  }
+
+  .home-pioneering {
+    margin-top: 189%;
+    font-size: large;
   }
 
   .home-pioneering-description {
-    margin-top: 148%;
+    margin-top: 180%;
+  }
+}
+
+@media screen and (min-width:351px) and (max-width:694px)
+{
+  .home-pioneering {
+    line-height: 1.4rem;
   }
 }
