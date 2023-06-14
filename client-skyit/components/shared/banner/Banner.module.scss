@@ -12,6 +12,7 @@
 }
 
 .banner {
+  background-color: black;
   position: relative;
   border: none;
   // overflow: hidden;
@@ -22,7 +23,7 @@
   overflow-x: hidden;
 
   .background-wrapper {
-    
+    background-color: black;
 
     height: 100vh; /* Added */
     width: 100vw;  /* Added */
@@ -30,12 +31,11 @@
   // width: 100%;
   margin: 0;
   padding: 0;
-  overflow-x: hidden;
-    object-fit: cover; /* Added */
   }
 }
 
 .banner-overlay {
+  background-color: black;
   font-family: Inter;
   position: absolute;
   margin-top: 10%;
