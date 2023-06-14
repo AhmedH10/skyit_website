@@ -1,6 +1,13 @@
 import React from "react";
 import styles from "../contact/Contact.module.scss";
-import { Button, Form, FloatingLabel, Container, Row, Col } from "react-bootstrap";
+import {
+  Button,
+  Form,
+  FloatingLabel,
+  Container,
+  Row,
+  Col,
+} from "react-bootstrap";
 import { FaYoutube, FaInstagram, FaLinkedin, FaFacebook } from "react-icons/fa";
 import Footer from "../shared/footer/Footer";
 import Image from "next/image";
@@ -11,28 +18,49 @@ import SubmitButton from "../../public/assets/Submit-Button.svg";
 const ContactForm = () => {
   return (
     <>
-
       <div className={styles["stars-background"]}>
         <h2 className={styles["title"]}>We&apos;d love to hear from you!</h2>
         <div className={styles["contact-grid"]}>
-          <div
-
-          >
-            <Container
-
-            >
+          <div>
+            <Container>
               <Form
-                action="mailto:admin@skyit.services?subject=Contact Us"
-                method="post"
-                encType="text/plain"
-                style={{ width: "100%" }}
+                onSubmit={async (event) => {
+                  event.preventDefault();
 
+                  const form = event.target as HTMLFormElement;
+                  const data = {
+                    name: (
+                      form.elements.namedItem("name") as HTMLInputElement
+                    ).value.toString(),
+                    email: (
+                      form.elements.namedItem("mail") as HTMLInputElement
+                    ).value.toString(),
+                    message: (
+                      form.elements.namedItem("message") as HTMLTextAreaElement
+                    ).value.toString(),
+                  };
+
+                  try {
+                    const response = await fetch(
+                      "http://localhost:3000/api/mail",
+                      {
+                        method: "POST",
+                        body: JSON.stringify(data),
+                      }
+                    );
+
+                    if (response.ok) {
+                      console.log("Email sent successfully.");
+                    } else {
+                      const errorData = await response.json();
+                      console.error("Error sending email:", errorData.errors);
+                    }
+                  } catch (error) {
+                    console.error("Error sending email:", error);
+                  }
+                }}
               >
-                <Form.Group
-                  className="mt-5"
-
-                >
-
+                <Form.Group className="mt-5">
                   <FloatingLabel
                     controlId="floatingInput"
                     label="Your Name"
@@ -52,27 +80,18 @@ const ContactForm = () => {
                         borderBottom: "1px solid white",
                         borderRadius: "0%",
                         // marginBottom: "8%",
-
                       }}
                     />
                   </FloatingLabel>
-
-
-
-
                 </Form.Group>
 
-
-
                 <Form.Group className="mb-3">
-
                   <FloatingLabel
                     controlId="floatingInput"
                     label="Your Email Address"
                     className="mb-3 text-white"
                     style={{ fontSize: "120%" }}
                   >
-
                     <Form.Control
                       size="lg"
                       name="mail"
@@ -96,8 +115,7 @@ const ContactForm = () => {
                     className="mb-3 text-white"
                     style={{ fontSize: "120%" }}
                   >
-
-                    <Form.Control className={styles.message}
+                    <Form.Control
                       size="lg"
                       name="message"
                       as="textarea"
@@ -113,19 +131,17 @@ const ContactForm = () => {
                         borderBottomLeftRadius: "",
                         borderBottomRightRadius: "",
                         marginBottom: "12%",
-                        height: "200px"
+                        height: "200px",
                       }}
-
                     />
                   </FloatingLabel>
-
                 </Form.Group>
-
 
                 <div className="buttonContainer text-center">
                   <Button
                     className="btn "
-                    variant="" type="submit"
+                    variant=""
+                    type="submit"
                     style={{
                       border: "1.4px solid rgba( 255, 255, 255, 0.18 )",
                       boxShadow: "0 8px 32px 0 rgba( 31, 38, 135, 0.37 )",
@@ -145,16 +161,16 @@ const ContactForm = () => {
             </Container>
           </div>
 
-
-          <Row className="d-flex justify-content-center align-items-center" style={{ marginBottom: "7%" }}>
+          <Row
+            className="d-flex justify-content-center align-items-center"
+            style={{ marginBottom: "7%" }}
+          >
             <Col xs={6} className="text-white text-center">
               <div style={{ marginLeft: "25%", fontSize: "170%" }}>
-                <div >
+                <div>
                   <h4>Address:</h4>
                 </div>
-                <div>
-                  330-5th Ave SW, 18 Floor
-                </div>
+                <div>330-5th Ave SW, 18 Floor</div>
                 <div>Calgary, AB T2P 0L4</div>
               </div>
             </Col>
@@ -163,30 +179,41 @@ const ContactForm = () => {
                 <div>
                   <h4>Buisness Hours:</h4>
                 </div>
-                <div>
-                  Monday-Friday
-                </div>
-                <div>
-                  8:30AM-5:30PM
-                </div>
+                <div>Monday-Friday</div>
+                <div>8:30AM-5:30PM</div>
               </div>
             </Col>
           </Row>
 
           <Row>
             <Col xs={12} className="text-white text-center">
-              <div style={{ fontSize: "180%", marginBottom: "2%" }}>Email: admin@gbcsgroup.com</div>
+              <div style={{ fontSize: "180%", marginBottom: "2%" }}>
+                Email: admin@gbcsgroup.com
+              </div>
             </Col>
           </Row>
 
           <Row>
-            <Col xs={12} className="d-flex justify-content-center align-items-center">
-              <FaFacebook style={{ color: "white", marginRight: "2%", fontSize: "350%", borderRadius: "none" }}></FaFacebook>
-              <FaInstagram style={{ color: "white", marginRight: "2%", fontSize: "350%" }}></FaInstagram>
-              <FaLinkedin style={{ color: "white", fontSize: "350%" }}></FaLinkedin>
+            <Col
+              xs={12}
+              className="d-flex justify-content-center align-items-center"
+            >
+              <FaFacebook
+                style={{
+                  color: "white",
+                  marginRight: "2%",
+                  fontSize: "350%",
+                  borderRadius: "none",
+                }}
+              ></FaFacebook>
+              <FaInstagram
+                style={{ color: "white", marginRight: "2%", fontSize: "350%" }}
+              ></FaInstagram>
+              <FaLinkedin
+                style={{ color: "white", fontSize: "350%" }}
+              ></FaLinkedin>
             </Col>
           </Row>
-
 
           {/* <div className={styles["contact-info"]}>
             <h3>Address:</h3>
