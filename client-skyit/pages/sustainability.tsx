@@ -8,10 +8,12 @@ import Banner from "../components/shared/banner/Banner-new";
 import BackgroundImage from "../public/assets/sus_image.png";
 import Footer from "../components/shared/footer/Footer";
 import ImageLeft from "../public/assets/sus_left.png";
+// import topVine from "../public/assets/vine 8.png";
 import Image from "next/image";
 import RightCard from "../components/sustainability/RightCard";
 import Graph from "../public/assets/graph.png";
 import arrow from "../public/assets/left-chevron-arrow.png"
+import TitleCard from "../components/sustainability/TitleCard";
 
 const SusBanner = {
   background:BackgroundImage,
@@ -40,10 +42,12 @@ const whyProp = {
 }
 
 const CO2Prop = {
-  text: "Which transportation method produces the most CO2?"
+  title: "Which transportation method produces the most CO2?"
 }
 
 const Sustainability: NextPage = () => {
+
+  const router = useRouter();
 
   return (
     <>
@@ -51,6 +55,7 @@ const Sustainability: NextPage = () => {
         <title>Sustainability</title>
         <meta name="description" content="Desc goes here" />
         <link rel="icon" href="/favicon.ico" />
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter" />
       </Head>
 
     <div className={styles["services-background"]}>
@@ -64,7 +69,10 @@ const Sustainability: NextPage = () => {
           <Banner {...SusBanner} />
         </div>
 
-        <div className="mid-container" style={{
+        
+        <div className={styles['title-vine']}>
+            <TitleCard {...SusBanner}/>
+          <div className="mid-container" style={{
             position: "relative",
             display: "grid", 
             gridTemplateColumns: "1fr 1fr",
@@ -76,6 +84,7 @@ const Sustainability: NextPage = () => {
               height: "100%"
             }}>
              <Image alt="image" src={ImageLeft} layout="fill" objectFit="cover"/>
+             {/* <Image alt="image" src={topVine} layout="fill" objectFit="cover"/> */}
           </div>
           <div className="right" style={{
               position: "relative",
@@ -87,6 +96,7 @@ const Sustainability: NextPage = () => {
             <RightCard {...healthProp}/>
             <RightCard {...whyProp}/>
           </div>
+        </div>
         </div>
 
         <div className={style["graph-container"]}>
@@ -105,9 +115,9 @@ const Sustainability: NextPage = () => {
             </div>
           </div>
           <div className={style["arrow-div"]}>
-            <button className={style["image-button"]} >
-              <Image src={arrow} alt="Button Image" style={{backgroundColor: "transparent"}}/>
-            </button>
+          <button className={style["image-button"]} onClick={() => router.push("/sustainability-plus")} style={{ cursor: 'pointer' }}>
+            <Image src={arrow} alt="Button Image" style={{backgroundColor: "transparent"}}/>
+          </button>
           </div>
         </div>
         <Footer />
