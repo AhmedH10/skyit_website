@@ -1,7 +1,13 @@
 import type { NextApiRequest, NextApiResponse } from 'next'
 import sgMail from '@sendgrid/mail';
 
-sgMail.setApiKey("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");
+const SENDGRID_API_KEY = process.env.SENDGRID_API_KEY;
+
+if (!SENDGRID_API_KEY) {
+  throw new Error("Please define the SENDGRID_API_KEY environment variable");
+}
+
+sgMail.setApiKey(SENDGRID_API_KEY);
 
 
 
@@ -18,7 +24,7 @@ export default async function handler(
   const body = JSON.parse(req.body);
 
   const msg = {
-    to: 'tirekatwillio@skyit.services', 
+    to: 'peiminqi@gmail.com', 
     from: 'tirekatwillio@skyit.services', 
     subject: 'New Message from Contact Form',
     text: `
