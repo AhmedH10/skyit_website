@@ -28,12 +28,12 @@ const Banner: FC<Props> = ({ background, title, text, subtitle}) => {
           <Image className = {styles["banner-bg"]} alt="banner-background" src={background} layout="fill"></Image>
         </div>
         <div className={styles["banner-overlay"]}>
-          <Card.ImgOverlay className={styles["banner-text"]}>
+          {/* <Card.ImgOverlay className={styles["banner-text"]}>
           <h1 className={styles["banner-title"]}>{title}</h1>
           <h4>{subtitle}</h4>
           <h4 className={styles["banner-description"]}>{text}</h4>
             
-          </Card.ImgOverlay>
+          </Card.ImgOverlay> */}
         </div>
       </Card>
     </>
