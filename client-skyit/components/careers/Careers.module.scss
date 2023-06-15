@@ -1,7 +1,7 @@
 @import "/styles/variables.scss";
 
 .CareersPage {
-	background: $navBlack;
+	background-color: black;
 	color: $white;
 	//font-family: Arial;
 	overflow-x: hidden;
@@ -713,4 +713,5 @@
 .footer-in-front {
 	position: relative;
 	z-index: 20;
+	margin-top: -14rem;
 }
