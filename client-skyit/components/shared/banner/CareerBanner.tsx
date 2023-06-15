@@ -20,7 +20,9 @@ const Banner: FC<Props> = ({ background, /*shape,*/ title, text /*button*/ }) =>
   return (
     <>
       <Card className={styles["banner"]}>
-
+        <div className={styles["nav"]}>
+            <Navigation />
+        </div>
         <div className={styles["background-wrapper"]}>
           <Image className = {styles["banner-bg"]} alt="banner-background" src={background}></Image>
         </div>

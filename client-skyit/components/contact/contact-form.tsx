@@ -29,10 +29,12 @@ const ContactForm = () => {
 
                   const form = event.target as HTMLFormElement;
                   const data = {
-                    name: (form.elements.namedItem("name") as HTMLInputElement)
-                      .value.toString(),
-                    email: (form.elements.namedItem("mail") as HTMLInputElement)
-                      .value.toString(),
+                    name: (
+                      form.elements.namedItem("name") as HTMLInputElement
+                    ).value.toString(),
+                    email: (
+                      form.elements.namedItem("mail") as HTMLInputElement
+                    ).value.toString(),
                     message: (
                       form.elements.namedItem("message") as HTMLTextAreaElement
                     ).value.toString(),
@@ -51,7 +53,7 @@ const ContactForm = () => {
                       console.log("Email sent successfully.");
                     } else {
                       const errorData = await response.json();
-    console.error("Error sending email:", errorData.errors);
+                      console.error("Error sending email:", errorData.errors);
                     }
                   } catch (error) {
                     console.error("Error sending email:", error);
