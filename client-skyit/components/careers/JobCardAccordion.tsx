@@ -27,7 +27,7 @@ const Test: React.FC<Props> = ({ info, info2, area }) => {
         <div className={styles['wrapper']}>
             <div className={styles['accordion']}>
                 <header>
-                    <h1>{`${area} (${info.length + info2.length})`}</h1>
+                  <div className={styles.border}></div>
                 </header>
                 {info.map((ele: any, i: any) => {
                     return (

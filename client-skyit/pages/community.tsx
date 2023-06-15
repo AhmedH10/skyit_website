@@ -56,7 +56,9 @@ const Community: NextPage=()=>{
       <div style={{
           backgroundColor: "black",
         }}>
-        <Banner/>
+          <div className={styles['nav']}>
+            <Banner/>
+          </div>
         {/*top section*/}
         <div className={styles["top-container"]}>
           <div className={styles["map-div"]}>

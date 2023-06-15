@@ -22,7 +22,7 @@
   padding: 0;
 
   .background-wrapper {
-    
+
     height: 100%; /* Added */
     width: 100%;  /* Added */
     //     height: 100%;
@@ -33,7 +33,7 @@
 }
 
 .banner-overlay {
-  font-family: Inter;  
+  font-family: Inter;
   position: absolute;
   bottom: 0;
   margin-bottom: 15%;
@@ -63,6 +63,7 @@
   justify-content: center;
   align-items: center;
   text-shadow: 0px 3px 10px #48A7FF;
+  margin-bottom: -10rem;
 }
 
 @media (min-width: 769px) {
