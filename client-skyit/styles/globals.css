@@ -255,6 +255,7 @@ a {
     font-size: 18px;
     margin-left: 5%;
     margin-right: 5%;
+    margin-top: 140%;
   }
 
   .promise-container{
@@ -449,7 +450,7 @@ a {
   }
 
   .promise-content>* {
-    margin-top: 158%;
+    margin-top: 110%;
   }
 }
 
