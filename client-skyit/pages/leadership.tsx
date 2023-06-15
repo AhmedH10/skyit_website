@@ -59,8 +59,9 @@ const Leadership: NextPage = () => {
       </Head>
 
       <div className={styles.body} style={{overflow: "hidden"}}>
-
-        <Navigation_v2/>
+        <div className={styles['Nav']}>
+          <Navigation_v2/>
+        </div>
         {/*upper-half part of leadership page*/}
         <div className={styles["top-container"]}>
           <div className={styles["plane-div"]}>
