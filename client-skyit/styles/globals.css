@@ -269,7 +269,7 @@ a {
   .home-pioneering {
     font-size: 24px;
     width: 75%;
-    line-height: 2rem;
+    line-height: 1.5rem;
   }
 }
 
@@ -394,12 +394,12 @@ a {
 @media screen and (max-width:251px)
 {
   .home-pioneering-description {
-    margin-top: 318%;
+    margin-top: 250%;
     font-size: x-small;
   }
 
   .home-pioneering {
-    margin-top: 330%;
+    margin-top: 255%;
     font-size: 15px;
     width: 80%;
     line-height: 1.2rem;
@@ -422,12 +422,12 @@ a {
   }
 
   .home-pioneering {
-    margin-top: 320%;
+    margin-top: 190%;
     font-size: 18px;
   }
 
   .home-pioneering-description {
-    margin-top: 320%;
+    margin-top: 200%;
   }
 }
 
@@ -441,11 +441,11 @@ a {
 @media screen and (min-width:507px) and (max-width:601px)
 {
   .home-pioneering-description {
-    margin-top: 136%;
+    margin-top: 105%;
   }
 
   .home-pioneering {
-    margin-top: 138%;
+    margin-top: 105%;
   }
 
   .promise-content>* {
@@ -453,7 +453,18 @@ a {
   }
 }
 
-@media screen and (min-width: 281px) and (max-width:507px)
+@media screen and (min-width:402px) and (max-width:507px)
+{
+  .home-pioneering {
+    margin-top: 150%;
+  }
+
+  .home-pioneering-description {
+     margin-top: 150%;
+  }
+}
+
+@media screen and (min-width: 281px) and (max-width:402px)
 {
   .promise-content>* {
     margin-top: 158%;
@@ -470,9 +481,27 @@ a {
   }
 }
 
-@media screen and (min-width:351px) and (max-width:694px)
+@media screen and (min-width:403px) and (max-width:694px)
 {
   .home-pioneering {
-    line-height: 1.4rem;
+    line-height: 2rem;
+  }
+}
+
+@media screen and (max-width:213px)
+{
+  .home-pioneering {
+    margin-top: 280%;
+  }
+
+  .home-pioneering-description {
+    margin-top: 270%;
+  }
+}
+
+@media screen and (min-width:281px) and (max-width:285px)
+{
+  .home-pioneering {
+    width: 80%;
   }
 }
