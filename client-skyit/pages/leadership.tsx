@@ -6,9 +6,9 @@ import styles from '../components/leadership/Leadership.module.css';
 import Figure from '../components/leadership/Figure';
 import LeadershipCard from "../components/leadership/LeadershipCard";
 import planes from "../public/assets/airshow.png";
-import curve from "../public/assets/glow.png";
 import rectangle from "../public/assets/rectangle.png";
 import glow from "../public/assets/glow.png";
+import reverseGlow from "../public/assets/reverse_glow.png";
 import Navigation_v2 from "../components/shared/nav/Navigation_v2";
 import Footer from "../components/shared/footer/Footer";
 
@@ -75,7 +75,7 @@ const Leadership: NextPage = () => {
             </p>
           </div>
           <div className={styles["curve1"]}>
-            <Image className={styles["glow1"]} alt="image" src={curve} />
+            <Image className={styles["glow1"]} alt="image" src={reverseGlow} />
           </div>
         </div>
 
