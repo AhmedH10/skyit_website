@@ -124,8 +124,26 @@
     }
   }
 
-  @media (max-width: 768px) {
+  @media (max-width:295px)
+  {
+    .mission-div .text {
+      width: 40%;
+      // margin: auto;
+    }
+  }
 
+  @media (min-width:295px) and (max-width:768px)
+  {
+    .mission-div .text {
+      width: 30%;
+      // margin: auto;
+    }
+  }
+  @media (max-width: 768px) {
+    
+    .mission-div .text {
+      margin: auto;
+    }
     .flower-div {
       margin-left: -5rem;
     }
@@ -212,4 +230,22 @@
   .nav{
     position: relative;
     z-index: 999999;
+  }
+
+  .mission-div .text {
+    margin-top: 1%;
+  }
+
+  @media screen and (max-width:243px)
+  {
+    .mission-div {
+      margin-top: 49%;
+    }
+  }
+
+  @media screen and (max-width:160px)
+  {
+    .mission-div {
+      margin-top: 70%;
+    }
   }
