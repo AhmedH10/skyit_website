@@ -168,7 +168,7 @@ const ContactForm = () => {
             <Col xs={6} className="text-white text-center">
               <div style={{ marginLeft: "25%", fontSize: "170%" }}>
                 <div>
-                  <h4>Address:</h4>
+                  <h4 className={styles.address}>Address:</h4>
                 </div>
                 <div>330-5th Ave SW, 18 Floor</div>
                 <div>Calgary, AB T2P 0L4</div>
@@ -177,7 +177,7 @@ const ContactForm = () => {
             <Col xs={6} className="text-white text-center">
               <div style={{ marginRight: "25%", fontSize: "170%" }}>
                 <div>
-                  <h4>Buisness Hours:</h4>
+                  <h4 className={styles.hours}>Buisness Hours:</h4>
                 </div>
                 <div>Monday-Friday</div>
                 <div>8:30AM-5:30PM</div>
@@ -188,7 +188,8 @@ const ContactForm = () => {
           <Row>
             <Col xs={12} className="text-white text-center">
               <div style={{ fontSize: "180%", marginBottom: "2%" }}>
-                Email: admin@gbcsgroup.com
+                <h4 className={styles.email}>Email:&nbsp;</h4>
+                admin@gbcsgroup.com
               </div>
             </Col>
           </Row>

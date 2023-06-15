@@ -92,6 +92,19 @@
   width: 70%;
 }
 
+.address {
+  font-weight: bold;
+}
+
+.hours {
+  font-weight: bold;
+}
+
+.email {
+  display: inline-block;
+  font-weight: bold;
+}
+
 @media (max-width: 990px) {
   .stars-background {
     h2 {
