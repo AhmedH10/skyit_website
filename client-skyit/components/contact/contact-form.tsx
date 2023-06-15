@@ -40,7 +40,7 @@ const ContactForm = () => {
 
                   try {
                     const response = await fetch(
-                      "http://localhost:3000/api/mail",
+                      "/api/mail",
                       {
                         method: "POST",
                         body: JSON.stringify(data),
