@@ -26,8 +26,8 @@ const BannerServices: FC<Props> = ({
   return (
     <>
       <Card className={styles["bannerServices"]}>
-        <Navigation/>
         <div className={styles["overlayServices"]}>
+          <Navigation/>
           <div className={styles["bannerServices-text"]}>
             <Card.Title className={styles["bannerServices-title"]}>{title}</Card.Title>
             <Card.Text className={styles["bannerServices-desc"]}>
