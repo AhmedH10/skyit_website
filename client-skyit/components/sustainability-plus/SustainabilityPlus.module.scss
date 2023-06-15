@@ -11,14 +11,6 @@
     width: 100%;
 }
 
-.background-image{
-    background: url('../../public/assets/Group 412.png');
-    background-repeat: no-repeat;
-    background-size: 100% auto;
-    background-position: center center;
-}
-
-
 .text{
     padding: 25rem 0;
 }
@@ -26,7 +18,7 @@
     font-family: 'Inter';
     font-style: normal;
     font-weight: 700;
-    font-size: xx-large;
+    font-size: large;
     line-height: 98.52%;
     /* identical to box height, or 21px */
 
@@ -35,7 +27,8 @@
     color: #CEE8FF;
 
     text-shadow: 0px 0px 11.2935px #48A7FF;
-    padding: 1rem;
+    padding: 0rem;
+    margin: 0;
 }
 
 .subtitle{
@@ -48,10 +41,10 @@
 
 
     color: #FFFFFF;
-    padding: 1rem;
-    max-width: 600px;
-    margin: auto;
-    text-align: center;
+    padding: 2rem;
+    max-width: 100%;
+    margin: 0;
+    text-align: left;
 }
 
 @media screen and (max-width: 800px){
