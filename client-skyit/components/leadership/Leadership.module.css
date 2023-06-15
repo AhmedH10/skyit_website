@@ -179,3 +179,8 @@
     font-size: small;
   }
 }
+
+.Nav{
+  position: relative;
+  z-index: 9999999;
+}
