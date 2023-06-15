@@ -132,6 +132,7 @@
     justify-content: center;
     font-weight: bold;
     align-items: center;
+    font-size: 2rem;
     font-family: 'Inter';
     position: relative;
     z-index: 0;
