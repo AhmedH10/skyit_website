@@ -256,7 +256,7 @@ a {
     font-size: 18px;
     margin-left: 5%;
     margin-right: 5%;
-    margin-top: 140%;
+    margin-top: -410%;
   }
 
   .promise-container{
@@ -337,14 +337,14 @@ a {
   }
 
   .promise-content {
-    top: 83%;
+    top: 40%;
   }
 }
 
 @media screen and (min-width:601px) and (max-width:693px)
 {
   .promise-content {
-    top: 82%;
+    top: 32%;
   }
 
   .home-pioneering-description {
@@ -410,7 +410,7 @@ a {
   .promise-content>* {
     font-size: x-small;
     margin-right: 4.5%;
-    margin-top: 240%;
+    margin-top: -800%;
   }
 }
 
@@ -420,7 +420,7 @@ a {
     font-size: 12px;
     margin-left: 5%;
     margin-right: 5%;
-    margin-top: 110%;
+    margin-top: -600%;
   }
 
   .home-pioneering {
@@ -451,7 +451,7 @@ a {
   }
 
   .promise-content>* {
-    margin-top: 110%;
+    margin-top: -380%;
   }
 }
 
@@ -469,7 +469,7 @@ a {
 @media screen and (min-width: 281px) and (max-width:402px)
 {
   .promise-content>* {
-    margin-top: 158%;
+    margin-top: -600%;
     /* font-size: 16px; */
   }
 
