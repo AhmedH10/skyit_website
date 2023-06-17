@@ -471,6 +471,14 @@ a {
   .promise-content {
     top: 50%;
   }
+
+  .home-pioneering {
+    top: 20%;
+  }
+
+  .home-pioneering-description{
+    top: 30%;
+  }
 }
 
 @media screen and (min-width:1315px)
@@ -522,7 +530,7 @@ a {
   }
 }
 
-@media screen and (min-width:992px) and (max-width:1315px) and (orientation:portrait)
+/* @media screen and (min-width:992px) and (max-width:1315px) and (orientation:portrait)
 {
   .home-pioneering {
     margin-top: 20%;
@@ -531,16 +539,16 @@ a {
   .home-pioneering-description {
     margin-top: 20%;
   }
-}
+} */
 
-@media screen and (orientation:landscape) and (max-width:601px)
+/* @media screen and (orientation:landscape) and (max-width:601px)
 {
   .promise-content>*{
     margin-top: -150%;
   }
-}
+} */
 
-@media screen and (orientation:landscape)
+@media only screen and (orientation:landscape) and (max-height: 575.98px) 
 {
   .home-pioneering {
     top: 10%;
@@ -555,7 +563,7 @@ a {
   } */
 }
 
-@media screen and (orientation:landscape) and (min-width:1315px)
+@media only screen and (orientation:landscape) and (min-width:1315px) and (max-height: 575.98px) 
 {
   .home-pioneering {
     top: 20%;
@@ -570,7 +578,7 @@ a {
   }
 }
 
-@media screen and (orientation:landscape) and (min-width:992px) and (max-width:1315px)
+/* @media only screen and (orientation:landscape) and (min-width:992px) and (max-width:1315px) and (max-height: 575.98px) 
 {
   .home-pioneering {
     top: 24%;
@@ -583,16 +591,16 @@ a {
   .promise-content>*{
     margin-top: 18%;
   }
-}
+} */
 
-@media screen and (orientation:landscape) and (min-width:601px) and (max-width:992px)
+@media only screen and (orientation:landscape) and (min-width:601px) and (max-width:992px) and (max-height: 575.98px) 
 {
   .promise-content>*{
     margin-top: 45%;
   }
 } 
 
-@media screen and (orientation:landscape) and (min-width:533px) and (max-width:601px)
+@media only screen and (orientation:landscape) and (min-width:533px) and (max-width:601px) and (max-height: 575.98px) 
 {
   .promise-content>*{
     margin-top: -110%;
@@ -600,14 +608,14 @@ a {
 }
 
 
-@media screen and (orientation:landscape) and (max-width:399px)
+@media only screen and (orientation:landscape) and (max-width:399px) and (max-height: 575.98px) 
 {
   .promise-content>* {
     margin-top: -180%;
   }
 }
 
-@media screen and (orientation:landscape) and (min-width:481px)
+@media only screen and (orientation:landscape) and (min-width:481px) and (max-height: 575.98px) 
 {
   .home-pioneering-description {
     margin-top: 10%;
