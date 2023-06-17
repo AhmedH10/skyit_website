@@ -250,7 +250,7 @@ a {
   }
 }
 
-@media screen and (min-width:401px) and (max-width:603px) /*promises don't fit entire screen width*/
+@media screen and (min-width:401px) and (max-width:507px) /*promises don't fit entire screen width*/
 {
   .promise-content > * {
     font-size: 18px;
@@ -451,7 +451,7 @@ a {
   }
 
   .promise-content>* {
-    margin-top: -380%;
+    margin-top: -330%;
   }
 }
 
@@ -466,10 +466,17 @@ a {
   }
 }
 
+@media screen and (min-width:992px)
+{
+  .promise-content {
+    top: 50%;
+  }
+}
+
 @media screen and (min-width: 281px) and (max-width:402px)
 {
   .promise-content>* {
-    margin-top: -600%;
+    margin-top: -500%;
     /* font-size: 16px; */
   }
 
