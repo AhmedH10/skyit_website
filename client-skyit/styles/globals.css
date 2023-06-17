@@ -522,7 +522,7 @@ a {
   }
 }
 
-@media screen and (min-width:992px) and (max-width:1315px)
+@media screen and (min-width:992px) and (max-width:1315px) and (orientation:portrait)
 {
   .home-pioneering {
     margin-top: 20%;
@@ -573,7 +573,7 @@ a {
 @media screen and (orientation:landscape) and (min-width:992px) and (max-width:1315px)
 {
   .home-pioneering {
-    top: 1%;
+    top: 24%;
   }
   
   .home-pioneering-description {
