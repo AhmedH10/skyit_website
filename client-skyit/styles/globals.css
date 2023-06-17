@@ -473,6 +473,13 @@ a {
   }
 }
 
+@media screen and (min-width:1315px)
+{
+  .promise-content {
+    top: 40%;
+  }
+}
+
 @media screen and (min-width: 281px) and (max-width:402px)
 {
   .promise-content>* {
