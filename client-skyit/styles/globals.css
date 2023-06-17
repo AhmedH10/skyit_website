@@ -530,7 +530,7 @@ a {
   }
 }
 
-/* @media screen and (min-width:992px) and (max-width:1315px) and (orientation:portrait)
+@media screen and (min-width:992px) and (max-width:1315px) and (orientation:portrait) and (max-height: 575.98px) 
 {
   .home-pioneering {
     margin-top: 20%;
@@ -539,9 +539,9 @@ a {
   .home-pioneering-description {
     margin-top: 20%;
   }
-} */
+}
 
-/* @media screen and (orientation:landscape) and (max-width:601px)
+/* @media screen and (orientation:landscape) and (max-width:601px) and (max-height: 575.98px) 
 {
   .promise-content>*{
     margin-top: -150%;
@@ -596,7 +596,7 @@ a {
 @media only screen and (orientation:landscape) and (min-width:601px) and (max-width:992px) and (max-height: 575.98px) 
 {
   .promise-content>*{
-    margin-top: 45%;
+    margin-top: 40%;
   }
 } 
 
@@ -607,13 +607,66 @@ a {
   }
 }
 
+@media only screen and (orientation:landscape) and (min-width:992px) and (max-height:575.98px)
+{
+  .home-pioneering {
+    top: 30%;
+  }
+}
 
-@media only screen and (orientation:landscape) and (max-width:399px) and (max-height: 575.98px) 
+@media only screen and (orientation:landscape) and (min-width:1315px) and (max-height:575.98px)
+{
+  .home-pioneering {
+    top: 15%;
+  }
+}
+
+@media only screen and (orientation:landscape) and (max-width:533px) and (max-height:575.98px)
+{
+  .promise-content>*{
+    margin-top: -160%;
+  }
+}
+
+@media screen and (max-width:382px) and (max-height:575.98px)
+{
+  .promise-content>*{
+    margin-top: -250%;
+  }
+}
+
+/* @media screen and (max-width:200px) and (max-height:575.98px)
+{
+  .promise-content>*{
+    margin-top:-200%;
+  }
+} */
+
+@media only screen and (orientation:landscape) and (min-width:1315px) and (max-height:575.98px)
+{
+  .home-pioneering-description{
+    top: 8%;
+  }
+}
+
+
+@media only screen and (orientation:landscape) and (min-width:992px) and (max-width:1315px) and (max-height:575.98px)
+{
+  .home-pioneering-description {
+    top: 29%;
+  }
+
+  .promise-content>*{
+    margin-top:19%;
+  }
+}
+
+/* @media only screen and (orientation:landscape) and (max-width:399px) and (max-height: 575.98px) 
 {
   .promise-content>* {
     margin-top: -180%;
   }
-}
+} */
 
 @media only screen and (orientation:landscape) and (min-width:481px) and (max-height: 575.98px) 
 {
