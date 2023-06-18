@@ -57,9 +57,8 @@ const Leadership: NextPage = () => {
         <link rel="icon" href="/favicon.ico" />
         <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter"/>
       </Head>
-
-      <div className={styles.body} style={{overflow: "hidden"}}>
-        <div className={styles['Nav']}>
+      <div className={styles.body}>
+        <div className={styles.nav}>
           <Navigation_v2/>
         </div>
         {/*upper-half part of leadership page*/}
@@ -79,7 +78,6 @@ const Leadership: NextPage = () => {
             <Image className={styles["glow1"]} alt="image" src={reverseGlow} />
           </div>
         </div>
-
         {/*lower-half part of leadership page*/}
         <div className={styles['lowerHalf']}>
           <h1 className={styles.textCenter}>Meet the Team</h1>
@@ -91,11 +89,9 @@ const Leadership: NextPage = () => {
               <Image className={styles["image5"]} alt="A Glowing Image" src={glow} />
             </div>
         </div>
-
         <div className={styles['footer']}>
           <Footer />
         </div>
-
       </div>
     </>
   );
