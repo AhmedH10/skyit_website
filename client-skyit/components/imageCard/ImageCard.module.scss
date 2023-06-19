@@ -108,7 +108,7 @@
   align-items: center;
   justify-content: center;
   background: transparent;
-  padding-top: 10px;
+  padding-top: 10%;
 }
 
 .komet-actual-button {
@@ -435,7 +435,6 @@
   align-items: center;
   justify-content: center;
   position: relative;
-  padding-top: 10px;
   margin-bottom: 5%;
     // height: 70%;
     // width: 70%;
@@ -2057,5 +2056,29 @@
 {
   .komet-images {
     margin-left: -10%;
+  }
+}
+
+@media screen and (min-width:601px)
+{
+  .orionduo-ellipse {
+    background-image: url('../../public/assets/Home\ Page\ Design1\ \(1\).png');
+  }
+ 
+}
+
+@media screen and (max-width:309px)
+{
+  .orionduo-komet-bg {
+    background-position-y: 250px;
+    background-position-x: -30px;
+  }
+}
+
+@media screen and (min-width:207px) and (max-width:309px)
+{
+  .orionduo-komet-bg {
+    background-position-y: 250px;
+    background-position-x: -30px;
   }
 }
