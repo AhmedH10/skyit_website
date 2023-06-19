@@ -1341,6 +1341,10 @@
     width: 68%;
   }
 
+  .komet-ellipse {
+    background-position-y: 0px;
+  }
+
   .komet-button {
     margin-top: -120%;
     float: right;
@@ -2090,10 +2094,17 @@
   }
 }
 
-@media screen and (max-width:600px)
+@media screen and (max-width:601px)
 {
   .komet-ellipse {
     background-image: url('../../public/assets/Ellipse\ 7158.png');
+    // background-position-y: 0px;
+  }
+}
+
+@media screen and (min-width:411px) and (max-width:601px)
+{
+  .komet-ellipse {
     background-position-y: -30px;
   }
 }
