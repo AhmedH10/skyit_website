@@ -48,6 +48,7 @@ const ContactForm = () => {
                     );
 
                     if (response.ok) {
+                      alert("Message sent successfully.");
                       console.log("Email sent successfully.");
                     } else {
                       const errorData = await response.json();
