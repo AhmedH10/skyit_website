@@ -16,7 +16,6 @@
   .nav {
     position: relative;
     z-index: 1;
-    margin-bottom: 115px;
   }
 
   .bottomContainer {
@@ -243,6 +242,7 @@
   }
 
   @media (min-width: 900px) and (max-width: 999px) {
+
     .title {
       font-size: 3.3rem;
     }
@@ -254,6 +254,18 @@
 
     .textCenter {
       font-size: 3.4rem;
+    }
+  }
+
+  @media (min-width: 992px) and (max-width: 1318px) {
+    .nav {
+      margin-bottom: 7rem;
+    }
+  }
+
+  @media (min-width: 1319px) {
+    .nav {
+      margin-bottom: 1rem;
     }
   }
 
