@@ -35,10 +35,6 @@ const Careers: NextPage = () => {
 				<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter"/>
 			</Head>
 			<div className={styles.CareersPage}>
-			<div className={styles["nav"]}>
-          <Navigation />
-
-        </div>
 				<div style={{ color: "#FFFFFF" }}>
 					<Banner {...BannerContent} />
 				</div>

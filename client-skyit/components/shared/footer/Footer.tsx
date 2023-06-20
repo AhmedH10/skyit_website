@@ -1,7 +1,8 @@
 import styles from "../footer/Footer.module.scss";
 import Nav from 'react-bootstrap/Nav';
 import Image from "next/image";
-import logo from "../../../public/assets/GBCS-Logo.png"
+import logo from "../../../public/assets/White-SkyIT-logo.png"
+import { FaYoutube, FaInstagram, FaLinkedin, FaEnvelope } from "react-icons/fa";
 
 const Footer = () => {
   return (
@@ -10,13 +11,23 @@ const Footer = () => {
         <hr className={styles['footer-line']}></hr>
         <div className={styles['image']}>
           <Image
-            className = {styles['gbcsLogo']}
+            className = {styles['skyItLogo']}
             src= { logo }
             alt="navbar"
+         
           />
         </div>
-        <h3 className={styles["text-top"]}>SkyIT is a Proud Subsidiary of GBCS Group Ltd</h3>
-        <Nav className={styles["footer"]}>
+
+<div className={styles["icons"]}>
+  <FaYoutube style={{marginRight:"5%"}}></FaYoutube>
+  <FaInstagram style={{marginRight:"5%"}}></FaInstagram>
+  <FaLinkedin style={{marginRight:"5%"}}></FaLinkedin>
+  <FaEnvelope style={{marginRight:"0%"}}></FaEnvelope>
+</div>
+
+        <h3 className={styles["text-top"]}>SkyIT is a Proud Subsidiary of GBCS Group</h3>
+
+        {/*<Nav className={styles["footer"]}>
             <Nav.Link className={styles['nav-link']} href="/">Home</Nav.Link>
             <Nav.Link className={styles['nav-link']} href="/sustainability">Sustainability</Nav.Link>
             <Nav.Link className={styles['nav-link']} href="/sustainability-plus">Sustainability+</Nav.Link>
@@ -25,8 +36,17 @@ const Footer = () => {
             <Nav.Link className={styles['nav-link']} href="/careers">Careers</Nav.Link>
             <Nav.Link className={styles['nav-link']} href="/community">Community</Nav.Link>
             <Nav.Link className={styles['nav-link']} href="/contact-us">Contact Us</Nav.Link>
-        </Nav>
-        <h3 className={styles["text-bottom"]}>SkyIT 2023 - Powered by GBCS Group LTD.</h3>
+  </Nav>*/}
+
+        {/*<h3 className={styles["text-bottom"]}>SkyIT 2023 - Powered by GBCS Group LTD.</h3>*/}
+        <h3 className={styles["text-bottom"]}>
+          <ul>
+            <li>Privacy</li>
+            <li>Legal</li>
+            <li>Careers</li>
+            <li>Contact</li>
+          </ul>
+          </h3>
       </div>
     </>
   );

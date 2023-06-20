@@ -9,11 +9,13 @@ import flower from "../public/assets/Flower.png";
 import Box from "../components/sustainability-plus/BoxCard";
 import arrow from "../public/assets/right-chevron-arrow.png";
 import susPlusBanner from "../public/assets/Group 412.png";
-import globe from "../public/assets/sustainplus-globe.png";
+import globe from "../public/assets/stone_globe.png";
+import asteroid from "../public/assets/Asteroid.png";
+import BannerSustainability from "../components/sustainability-plus/BannerSustainabilityPlus";
 
 const infoProp = {
   title: "Sustainability +",
-  text: "The focus areas of our responsibility framework go hand in hand with the vision and purpose of our leadership."
+  subtitle: "The focus areas of our responsibility framework go hand in hand with the vision and purpose of our leadership."
 }
 
 const valueProp = {
@@ -22,7 +24,7 @@ const valueProp = {
 }
 
 const coreProp = {
-  title: "Prop",
+  title: "Core",
   text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
 }
 
@@ -43,16 +45,16 @@ const SustainabilityPlus: NextPage = () => {
         <link rel="icon" href="/favicon.ico" />
       </Head>
 
-      <div className={style["sustainplus-container"]}>
+      <div className={style["sustainplus-container"]} style={{overflow: "hidden"}}>
         <div className={style['nav']}>
           <Banner />
         </div>
 
         {/*top section*/}
         <div className={style["top-container"]}>
-          <Image alt="image" src={susPlusBanner}/>
-          <div className={style["info-div"]}>
-            <Box {...infoProp}/>
+          <Image alt="image" src={globe}/>
+          <div className={style["info-container"]}>
+            <BannerSustainability {...infoProp} />
           </div>
         </div>
 
@@ -70,6 +72,9 @@ const SustainabilityPlus: NextPage = () => {
           <div className={style["mission-div"]}>
             <Box {...missionProp} />
           </div>
+          <div className={style["asteroid-div"]}>
+            <Image alt="image" src={asteroid} />
+          </div>
         </div>
 
         {/*bottom section*/}
@@ -79,9 +84,9 @@ const SustainabilityPlus: NextPage = () => {
               <Image src={arrow} alt="Button Image" style={{backgroundColor: "transparent"}}/>
             </button>
           </div>
-          <div className={style["page1-text"]}>
+          <div className={style["page2-text"]}>
             <div className={style["centered-wrapper"]}>
-              <p style={{color: "#CEE8FF"}}>Page - 2</p>
+              <p style={{color: "#CEE8FF"}}>Page 2</p>
             </div>
           </div>
         </div>

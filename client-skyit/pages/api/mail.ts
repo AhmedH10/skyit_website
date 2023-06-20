@@ -49,9 +49,11 @@ export default async function handler(
   const body = req.body;
 
   const msg = {
+
     to: '', 
     from: 'gbcstwillio@skyit.services', 
     subject: `New Message from Contact Form, Subject : ${body.name}`,
+
     text: `
       You have a new message from ${body.name} (${body.email}):
       ${body.message}
