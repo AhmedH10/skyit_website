@@ -40,7 +40,7 @@ const ContactForm = () => {
 
                   try {
                     const response = await fetch(
-                      "/api/mail",
+                      "https://gbcsmails-miqipei.vercel.app/api/mail",
                       {
                         method: "POST",
                         body: JSON.stringify(data),
