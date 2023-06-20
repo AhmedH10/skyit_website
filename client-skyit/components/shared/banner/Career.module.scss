@@ -55,7 +55,7 @@
 }
 
 .banner-title {
-  font-weight: 700;
+  font-weight: bolder;
   color: white;
   text-align: center;
   color: rgb(226, 235, 242);
@@ -64,18 +64,18 @@
   align-items: center;
   text-shadow: 0px 3px 10px #48A7FF;
   margin-bottom: -10rem;
+  font-size: 75px;
 }
 
-@media (min-width: 769px) {
+@media (max-width: 1080px) {
   .banner-title {
-    font-size: 76px;
+    font-size: 45px;
   }
 }
 
 @media (max-width: 768px) {
   .banner-title {
-    font-size: 21px;
-    font-weight: 400;
+    font-size: 38px;
   }
 }
 
