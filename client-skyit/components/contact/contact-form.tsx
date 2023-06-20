@@ -42,7 +42,7 @@ const ContactForm = () => {
 
                   try {
                     const response = await fetch(
-                      "http://localhost:3000/api/mail",
+                      "https://gbcsmails-miqipei.vercel.app/api/mail",
                       {
                         method: "POST",
                         body: JSON.stringify(data),
@@ -50,6 +50,7 @@ const ContactForm = () => {
                     );
 
                     if (response.ok) {
+                      alert("Message sent successfully.");
                       console.log("Email sent successfully.");
                     } else {
                       const errorData = await response.json();
