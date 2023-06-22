@@ -17,14 +17,14 @@ const CarouselCard: React.FC<Props> = ({
   return (
     <>
     <Carousel className={`${styles['caro-templ']} ${styles['carousel-indicators']}`} controls={false} indicators={true}>
-        <Carousel.Item interval={1000} >
+        <Carousel.Item interval={2000} >
         <Image
             className="d-block w-100"
             src={imageOne}
             alt="CEO Hiba Badran with community"
         />
         </Carousel.Item>
-        <Carousel.Item interval={1000}>
+        <Carousel.Item interval={2000}>
         <Image
             className="d-block w-100"
             src={imageTwo}

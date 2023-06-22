@@ -926,16 +926,6 @@
 
 //community
 
-.community-body{
-  background-color:black;
-  background-image: url(../../public/assets/MapConnections4.png);
-    background-repeat: no-repeat;
-    background-position: top;
-    background-size: 340% 520%;
-    background-position-y: -1000px;
-    
-}
-
 .community-title {
   color: #CEE8FF;
     padding: 2em 2em 0em 2em;
@@ -989,11 +979,6 @@
   margin-bottom: 10%;
 }
 
-.image-container .image-middle2 {
-  position: absolute;
-  top: 20vw;
-}
-
 @media screen and (max-width:700px) {
 
   .community-title {
@@ -1019,10 +1004,9 @@
 
 .caro-templ {
   position: relative;
-  width: 90%;
-  margin: 0% 2% 10% 5%;
+  width: 100%;
   padding: 10%;
-  filter: drop-shadow(0em 0em 2em #0CFFFF);
+  filter: drop-shadow(0em 0em 4vh #0CFFFF);
   img{
       border-radius: 10%;
   }
@@ -1038,7 +1022,7 @@
   position: relative;
   max-width: 100%;
   height: auto;
-  margin: 0% 20% 0% 20%;
+  margin: 0% 12% 0% 12%;
   padding: 2%;
 }
 
