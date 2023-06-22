@@ -16,6 +16,7 @@
 }
 .title{
     font-family: 'Inter';
+    font-size: 21px !important;
     font-style: normal;
     font-weight: 700;
     font-size: large;
@@ -50,7 +51,7 @@
 @media screen and (max-width: 800px){
     // .background-image{
     //     background-size: contain;
-    // }    
+    // }
     .text{
         padding: 0;
         padding-top: 10rem;
@@ -68,5 +69,3 @@
         font-size: small;
     }
 }
-
-
