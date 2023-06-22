@@ -76,6 +76,9 @@
     box-sizing: border-box;
     text-align: center;
   }
+  .row > * img {
+    object-fit: cover;
+  }
   @media (max-width: 768px){
     .desktopFigureImg {
       width: 8rem;
