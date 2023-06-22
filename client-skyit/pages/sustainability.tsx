@@ -4,19 +4,19 @@ import style from "../components/sustainability/Sustainability.module.scss"
 import type { NextPage } from "next";
 import Head from "next/head";
 import styles from "../components/imageCard/ImageCard.module.scss";
-import Banner from "../components/shared/banner/Banner-new";
+import Nav from "../components/shared/nav/Navigation_v2";
 import BackgroundImage from "../public/assets/sus_image.png";
 import Footer from "../components/shared/footer/Footer";
 import ImageLeft from "../public/assets/sus_left.png";
 // import topVine from "../public/assets/vine 8.png";
 import Image from "next/image";
 import RightCard from "../components/sustainability/RightCard";
-import Graph from "../public/assets/graph.png";
+import carbon from "../public/assets/CO2.png";
 import arrow from "../public/assets/left-chevron-arrow.png"
 import TitleCard from "../components/sustainability/TitleCard";
+import Planet from "../public/assets/sus_image.png";
 
 const SusBanner = {
-  background:BackgroundImage,
   title: "Sustainability",
   text: "Culture and people was found to resonate deepest within the organization, and it is an area we have made solid progress but aspire to do even more.",
 };
@@ -41,10 +41,6 @@ const whyProp = {
   text: "SkyIT finds optimal practices that focuses on sustainability, and zero GHG emissions through data-driven solutions."
 }
 
-const CO2Prop = {
-  title: "Which transportation method produces the most CO2?"
-}
-
 const Sustainability: NextPage = () => {
 
   const router = useRouter();
@@ -58,60 +54,59 @@ const Sustainability: NextPage = () => {
         <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter" />
       </Head>
 
-    <div className={styles["services-background"]}>
-  
-    {/* <Banner {...SusBanner} /> */}
-    </div>
-  
       <div style={{ backgroundColor: "black" }}>
-
-        <div style={{color: "#FFFFFF"}}>
-          <Banner {...SusBanner} />
+        <div className={style['nav']}>
+          <Nav/>
         </div>
-
-        
-        <div className={styles['title-vine']}>
-            <TitleCard {...SusBanner}/>
-          <div className="mid-container" style={{
-            position: "relative",
-            display: "grid", 
-            gridTemplateColumns: "1fr 1fr",
-            marginTop: "12%",
-          }}>
-          <div className="left" style={{
+        <div className={style['left-part']}>
+          <Image alt="image" src={Planet}/>
+          <div className={styles['title-vine']}>
+              <TitleCard {...SusBanner}/>
+            <div className="mid-container" style={{
               position: "relative",
-              width: "100%",
-              height: "100%"
+              display: "grid", 
+              gridTemplateColumns: "1fr 1fr",
+              marginTop: "12%",
             }}>
-             <Image alt="image" src={ImageLeft} layout="fill" objectFit="cover"/>
-             {/* <Image alt="image" src={topVine} layout="fill" objectFit="cover"/> */}
-          </div>
-          <div className="right" style={{
-              position: "relative",
-              display: "flex",
-              flexDirection: "column",
-            }}>
-            <RightCard {...environmentProp}/>
-            <RightCard {...conductProp}/>
-            <RightCard {...healthProp}/>
-            <RightCard {...whyProp}/>
+            <div className="left" style={{
+                position: "relative",
+                width: "100%",
+                height: "100%"
+              }}>
+              {/*<Image alt="image" src={ImageLeft} layout="fill"/>*/}
+              {/* <Image alt="image" src={topVine} layout="fill" objectFit="cover"/> */}
+            </div>
+            <div className="right" style={{
+                position: "relative",
+                display: "flex",
+                flexDirection: "column",
+              }}>
+              <RightCard {...environmentProp}/>
+              <RightCard {...conductProp}/>
+              <RightCard {...healthProp}/>
+              <RightCard {...whyProp}/>
+            </div>
           </div>
         </div>
         </div>
 
         <div className={style["graph-container"]}>
-          <div className={style["graph-div"]}>
-              <div className={style["question-div"]}>
-                <RightCard {...CO2Prop}/>
-              </div>
-            <Image alt="image" src={Graph}/>
+          <p style={{textAlign: 'center', color: '#00CF9D'}}>Live Carbon Clock</p>
+          <div className={style["carbon-div"]}>
+            <p className={style["graph-text"]} style={{fontWeight: '500', fontSize: '16px'}}>CO2 EMISSIONS (TONNES/SEC)</p>
+            <p className={style["graph-text"]} style={{fontWeight: '900', fontSize: '21px'}}>1,337</p>
+            <p className={style["graph-text"]} style={{fontWeight: '500', fontSize: '16px'}}>TIME UNTIL CO2 BUDGET DEPLETED</p>
+            <p className={style["graph-text"]} style={{fontWeight: '900', fontSize: '21px'}}>23&nbsp;&nbsp;&nbsp;10&nbsp;&nbsp;&nbsp;14&nbsp;&nbsp;&nbsp;9&nbsp;&nbsp;&nbsp;31&nbsp;&nbsp;&nbsp;7&nbsp;&nbsp;&nbsp;06</p>
+            <p className={style["graph-text"]} style={{fontWeight: '500', fontSize: '16px'}}>Years  Months  Days  Hrs  Min  Sec  m/s</p>
+            <p className={style["graph-text"]} style={{fontWeight: '500', fontSize: '16px'}}>CO2 BUDGET LEFT</p>
+            <p className={style["graph-text"]} style={{fontWeight: '900', fontSize: '21px'}}>1,007,415,460,066</p>
           </div>
         </div>
 
         <div className={style["arrow-container"]}>
           <div className={style["page1-text"]}>
             <div className={style["centered-wrapper"]}>
-              <p style={{color: "#CEE8FF"}}>Page - 1</p>
+              <p style={{color: "#CEE8FF"}}>Page 1</p>
             </div>
           </div>
           <div className={style["arrow-div"]}>
