@@ -6,26 +6,32 @@ import { FaYoutube, FaInstagram, FaLinkedin, FaEnvelope } from "react-icons/fa";
 
 const Footer = () => {
   return (
-      <>
+    <>
       <div className={styles['wholeDiv']}>
         <hr className={styles['footer-line']}></hr>
         <div className={styles['image']}>
           <Image
-            className = {styles['skyItLogo']}
-            src= { logo }
+            className={styles['skyItLogo']}
+            src={logo}
             alt="navbar"
-         
+
           />
         </div>
 
-<div className={styles["icons"]}>
-  <FaYoutube style={{marginRight:"5%"}}></FaYoutube>
-  <FaInstagram style={{marginRight:"5%"}}></FaInstagram>
-  <FaLinkedin style={{marginRight:"5%"}}></FaLinkedin>
-  <FaEnvelope style={{marginRight:"0%"}}></FaEnvelope>
-</div>
+        <div className={styles['footer-text']}>
+          <h4 className={styles['footer-top']}>PIONEERING AVIATION TECHNOLOGY OF THE FUTURE</h4>
+          <h5 className={styles['footer-bottom']}>SkyIT is a Proud Subsidiary of GBCS Group</h5>
+        </div>
 
-        <h3 className={styles["text-top"]}>SkyIT is a Proud Subsidiary of GBCS Group</h3>
+
+
+        <div className={styles["icons"]}>
+          <FaYoutube style={{ marginRight: "5%" }}></FaYoutube>
+          <FaInstagram style={{ marginRight: "5%" }}></FaInstagram>
+          <FaLinkedin style={{ marginRight: "5%" }}></FaLinkedin>
+          <FaEnvelope style={{ marginRight: "0%" }}></FaEnvelope>
+        </div>
+
 
         {/*<Nav className={styles["footer"]}>
             <Nav.Link className={styles['nav-link']} href="/">Home</Nav.Link>
@@ -46,7 +52,7 @@ const Footer = () => {
             <li>Careers</li>
             <li>Contact</li>
           </ul>
-          </h3>
+        </h3>
       </div>
     </>
   );
