@@ -978,6 +978,13 @@
   font-family: Inter;
 }
 
+.bg_globe {
+  background-image: url(../../public/assets/comm_globe.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center top;
+}
+
 .community-title {
   margin-bottom: 10%;
 }
@@ -1001,7 +1008,7 @@
     font-weight: 400;
     margin-top: auto;
     margin-bottom: 2rem;
-    tex-align: center;
+    text-align: center;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -1010,36 +1017,35 @@
   }
 }
 
+.caro-templ {
+  position: relative;
+  width: 90%;
+  margin: 0% 2% 10% 5%;
+  padding: 10%;
+  filter: drop-shadow(0em 0em 2em #0CFFFF);
+  img{
+      border-radius: 10%;
+  }
+}
+
+.carousel-indicators button {
+  width: 10px;
+  border-radius: 50%;
+  height: 10px;
+}                                                  
+
 .templ {
+  position: relative;
   max-width: 100%;
   height: auto;
   margin: 0% 20% 0% 20%;
   padding: 2%;
 }
 
-.caro-templ {
-  max-width: 885px;
-  margin: 0% auto 5% auto;
-  img{
-      border-radius: 10%;
-  }
-}
-
-.templ .empower-card {
+.empower-card {
   background-color: #000000;
   position: relative;
-  width: 100%;
-  max-width: 100%;
-}
-
-.astronaut {
-  background-color: transparent;
-  position: absolute;
-  bottom: 10vw;
-  width: 5rem;
-  min-width: 5rem;
-  left: 95%;
-  z-index: 1;
+  justify-content: center;
 }
 
 .empower-logo {

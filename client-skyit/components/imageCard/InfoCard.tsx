@@ -13,30 +13,14 @@ interface Props{
 const EmpowerCard: React.FC<Props> = ({ text, button }) => {
     return (
         <>
-            <CardGroup className={styles['templ']}>
-                <Card className={styles['info-card']}>
-                    <Card className={styles['text-card']}>
+            <CardGroup className={styles['templ']} style={{margin: '10%'}}>
+                <Card className={styles['info-card']} style={{background: 'transparent', border: 'none'}}>
+                    <Card className={styles['text-card']} >
                         <p>{text}</p>
                     </Card>
                     <div className="buttonContainer text-center">
-                        <Button 
-                            className="btn " 
-                            variant="" type="submit" 
-                            style={{ 
-                            border: "1.4px solid rgba( 255, 255, 255, 0.18 )",                     
-                            boxShadow: "0 8px 32px 0 rgba( 31, 38, 135, 0.37 )",
-                            background: "linear-gradient(to right, gray, black)",
-                            width: "150px", 
-                            fontSize: "medium", 
-                            fontWeight: "500", 
-                            color: "white",
-                            marginBottom: "15%", 
-                            marginTop: "5%",
-                            borderRadius: "10px",
-                            fontFamily: "Inter"
-                            }}
-                            >
-                            Join Now
+                        <Button className="btn " style={{background: 'transparent', border: 'none'}}>
+                            <img src='https://www.linkpicture.com/q/button_12.png' alt="Button Image" />
                         </Button>
                     </div>
                 </Card>

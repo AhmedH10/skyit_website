@@ -5,7 +5,7 @@ import CardGroup from 'react-bootstrap/CardGroup';
 import Image from "next/image";
 
 interface Props{
-    astro: any,
+    astro?: any,
     logo: any,
 }
 
