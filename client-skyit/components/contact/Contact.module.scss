@@ -1,20 +1,19 @@
 @import "/styles/variables.scss";
 
+@font-face {
+ font-family: 'Inter';
+ src: url('https://fonts.googleapis.com/css?family=Inter');
+}
+
   .title {
-    font-family: 'Inter';
-    font-style: normal;
-    font-weight: 400;
-    font-size: 96px;
-    line-height: 98.52%;
-    /* identical to box height, or 21px */
-
-    text-align: center;
-
     color: #CEE8FF;
-
-    text-shadow: 0px 4px 11.29px #48A7FF;
+    text-align: center;
+    text-shadow: 0px 4px 11.27px #48A7FF;
+    font-family: Inter;
+    font-weight: 700;
+    line-height: 98.523%;
     padding-top: 15rem;
-    padding-bottom: 2.5rem;
+    //padding-bottom: 2.5rem;
   }
 // }
 
@@ -133,13 +132,11 @@
 }
 
 .backgroundImage{
-  background: linear-gradient(179.89deg, #000000 3.1%, rgba(0, 0, 0, 0) 99.9%), url('../../public/assets/CUAirplane.svg');
-  border-radius: 174.5px;
+  background: url('../../public/assets/Plane.png');
+  //border-radius: 174.5px;
   background-repeat: no-repeat;
-  background-size: 100% auto;
-  background-position: center center;
-  margin-top: -90rem;
-
+  background-size: 50% auto;
+  background-position: center;
 }
 
 .Form{
@@ -148,13 +145,13 @@
 
 
 @media screen and (max-width: 1310px){
-  .backgroundImage{
+  /*.backgroundImage{
     margin-top: -90rem;
-  }
+  }*/
   .Form{
     padding-top: 110rem;
   }
-  .title{
+  /*.title{
     padding-top: 25rem;
     font-family: 'Inter';
     font-style: normal;
@@ -162,17 +159,174 @@
     font-size: 21px;
     line-height: 98.52%;
     padding-bottom: 0rem;
+  }*/
+}
+
+@media (min-width: 300px) and (max-width: 389px) {
+  .backgroundImage {
+    background-size: 90%;
+    margin-top: -87rem;
+  }
+
+  .title {
+    font-size: 21px;
+    margin-top: 4rem;
+    margin-left: -2rem;
   }
 }
 
-@media screen and (max-width: 600px){
-  .backgroundImage{
+@media (min-width: 390px) and (max-width: 499px) {
+  .backgroundImage {
+    background-size: 90%;
     margin-top: -85rem;
   }
+
+  .title {
+    font-size: 21px;
+    margin-top: 8rem;
+    margin-left: -2rem;
+  }
+}
+
+@media (min-width: 500px) and (max-width: 599px) {
+  .backgroundImage {
+    background-size: 80%;
+    margin-top: -84rem;
+  }
+
+  .title {
+    font-size: 21px;
+    margin-top: 6rem;
+    margin-left: -2rem;
+  }
+}
+
+@media (min-width: 600px) and (max-width: 699px) {
+  .backgroundImage {
+    background-size: 80%;
+    margin-top: -85rem;
+  }
+
+  .title {
+    font-size: 21px;
+    margin-top: -9rem;
+    margin-left: -2rem;
+  }
+}
+
+@media (min-width: 700px) and (max-width: 799px) {
+  .backgroundImage {
+    background-size: 80%;
+    margin-top: -86rem;
+  }
+
+  .title {
+    font-size: 21px;
+    margin-top: -2rem;
+    margin-left: -2rem;
+  }
+}
+
+@media (min-width: 800px) and (max-width: 899px) {
+  .backgroundImage {
+    background-size: 80%;
+    margin-top: -88rem;
+  }
+
+  .title {
+    font-size: 21px;
+    margin-top: 3rem;
+    margin-left: -2rem;
+  }
+}
+
+@media (min-width: 900px) and (max-width: 991px) {
+  .backgroundImage {
+    background-size: 75%;
+    margin-top: -90rem;
+  }
+
+  .title {
+    font-size: 21px;
+    margin-top: 8rem;
+    margin-left: -2rem;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1099px) {
+  .backgroundImage {
+    background-size: 60%;
+    margin-top: -78rem;
+  }
+
+  .title {
+    font-size: 21px;
+    margin-top: 4rem;
+    margin-left: -2rem;
+  }
+}
+
+@media (min-width: 1100px) and (max-width: 1318px) {
+  .backgroundImage {
+    margin-top: -79rem;
+  }
+
+  .title {
+    font-size: 41px;
+    margin-top: -1rem;
+    margin-left: -2rem;
+  }
+}
+
+@media (min-width: 1319px) {
+  .backgroundImage {
+    margin-top: -100rem;
+  }
+
+  .title {
+    font-size: 51px;
+    margin-top: -20rem;
+    margin-left: -2rem;
+  }
+}
+/*@media (min-width: 300px) and (max-width: 389px) {
+  .backgroundImage {
+    margin-top: -87rem;
+  }
+
+  .title {
+    font-size: 25px;
+    margin-top: 4rem;
+    margin-left: -2rem;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 900px) {
+  .backgroundImage {
+    margin-top: -87rem;
+  }
+
+  .title{
+    font-size: 41px;
+    margin-top: 2rem;
+    margin-left: -2rem;
+  }
+}
+
+@media (min-width: 901px) {
+  .title{
+    font-size: 57px;
+  }
+}*/
+
+@media screen and (max-width: 600px){
+  /*.backgroundImage{
+    margin-top: -85rem;
+  }*/
   .Form{
     padding-top: 90rem;
   }
-  .title{
+  /*.title{
     padding-top: 20rem;
     font-family: 'Inter';
     font-style: normal;
@@ -180,5 +334,5 @@
     font-size: 21px;
     line-height: 98.52%;
     padding-bottom: 0rem;
-  }
+  }*/
 }
