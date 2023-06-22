@@ -12,13 +12,10 @@ interface Props {
 
 const LeadershipCard: FC<Props> = ({ image1, image2, title, text }) => {
   return (
-    <>
+  <>
       <Card className={styles["lead-body"]}>
-
-         
-
       </Card>
-    </>
+  </>
   );
 };
 

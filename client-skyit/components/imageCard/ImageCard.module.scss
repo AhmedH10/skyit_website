@@ -108,7 +108,7 @@
   align-items: center;
   justify-content: center;
   background: transparent;
-  padding-top: 10px;
+  padding-top: 10%;
 }
 
 .komet-actual-button {
@@ -344,7 +344,7 @@
   align-self: baseline;
   margin-top: 10%;
   // margin-bottom: -11px;
-  padding-bottom: 0.5rem;
+  // padding-bottom: 0.5rem;
 }
 
 .home-cards {
@@ -435,7 +435,6 @@
   align-items: center;
   justify-content: center;
   position: relative;
-  padding-top: 10px;
   margin-bottom: 5%;
     // height: 70%;
     // width: 70%;
@@ -1342,6 +1341,10 @@
     width: 68%;
   }
 
+  .komet-ellipse {
+    background-position-y: 0px;
+  }
+
   .komet-button {
     margin-top: -120%;
     float: right;
@@ -2057,5 +2060,51 @@
 {
   .komet-images {
     margin-left: -10%;
+  }
+}
+
+@media screen and (min-width:601px)
+{
+  .orionduo-ellipse {
+    background-image: url('../../public/assets/Home\ Page\ Design1\ \(1\).png');
+  }
+ 
+}
+
+@media screen and (max-width:309px)
+{
+  .orionduo-komet-bg {
+    background-position-y: 250px;
+    background-position-x: -30px;
+  }
+}
+
+@media screen and (min-width:207px) and (max-width:309px)
+{
+  .orionduo-komet-bg {
+    background-position-y: 250px;
+    background-position-x: -30px;
+  }
+}
+
+@media screen and (max-width:411px)
+{
+  .komet-images {
+    margin-right: 10%;
+  }
+}
+
+@media screen and (max-width:601px)
+{
+  .komet-ellipse {
+    background-image: url('../../public/assets/Ellipse\ 7158.png');
+    // background-position-y: 0px;
+  }
+}
+
+@media screen and (min-width:411px) and (max-width:601px)
+{
+  .komet-ellipse {
+    background-position-y: -30px;
   }
 }

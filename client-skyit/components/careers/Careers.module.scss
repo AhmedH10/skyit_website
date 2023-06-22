@@ -1,7 +1,11 @@
 @import "/styles/variables.scss";
 
+.divider {
+	height: 10px;
+}
+
 .CareersPage {
-	background: $navBlack;
+	background-color: black;
 	color: $white;
 	//font-family: Arial;
 	overflow-x: hidden;
@@ -65,7 +69,6 @@
 	z-index: 1;
 }
 
-.join-now-button {}
 
 .JoinContentDescript {
 	z-index: 1;
@@ -127,16 +130,6 @@
 		left: -45px;
 	}
 }
-
-.OpenPositions {
-	padding-left: 30px;
-	padding-bottom: 250px;
-	padding-top: 50px;
-	z-index: 2;
-	position: relative;
-	background-color: rgb(0, 0, 0);
-}
-
 
 .WorkWithUs {
 	height: auto;
@@ -323,14 +316,10 @@
 
 .wrapper {
 	width: 100vw;
-	height: auto;
-	display: flex;
-	justify-content: center;
-	align-items: center;
 }
 
 .accordion {
-	margin: 0 9% 0 1%;
+	height: 100%;
 }
 
 .title {
@@ -339,6 +328,10 @@
 	align-items: center;
 	cursor: pointer;
 	text-align: center;
+}
+
+.jobtitle {
+	font-size: 2em;
 }
 
 .content {
@@ -380,7 +373,7 @@
 	background: linear-gradient(rgb(0, 0, 0), rgb(0, 0, 0)) padding-box,
 		linear-gradient(to bottom right, rgba(255, 255, 255, 0.708), rgba(9, 64, 16, 0.601)) border-box;
 	border-radius: 12px;
-	border: 2px solid transparent;
+	border: 1px solid transparent;
 	box-shadow: 0 10px 10px #182e589f;
 
 }
@@ -395,7 +388,7 @@
 	.job-desc {
 		font-size: 16px;
 	}
-	.job-title {
+	.jobtitle {
 		font-size: 26px;
 	}
 	.inner-job-title {
@@ -411,13 +404,13 @@
 		font-size: 14px;
 	}
 
-	.job-title {
-		font-size: 20px;
-
+	.jobtitle {
+		font-size: 16px;
+		font-weight: bold
 	}
 
 	.inner-job-title {
-		font-size: 24px;
+		font-size: 20px;
 		margin-bottom: 1em;
 	}
 
@@ -469,19 +462,21 @@
 	flex-grow: 0;
 }
 
+.OpenPositions {
+	margin-bottom: 20em;
+}
+
 .PositionsTitle {
 	font-size: 30px;
 	font-weight: bold;
 	text-align: center;
 	color: #CEE8FF;
 	text-shadow: 0px 0px 11.2935px #48A7FF;
-	margin-top: -5rem;
 }
 
 .border {
 	border: 1px solid #FFFFFF;
-	margin-top: 5rem;
-	margin-bottom: 5rem;
+	margin: 5em 5em 5em 5em;
 }
 
 .BottomRow {
@@ -713,4 +708,5 @@
 .footer-in-front {
 	position: relative;
 	z-index: 20;
+	margin-top: -14rem;
 }

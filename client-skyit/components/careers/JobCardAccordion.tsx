@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import styles from "./Careers.module.scss";
 import { Button } from 'react-bootstrap';
+import {MdOutlineKeyboardArrowUp, MdOutlineKeyboardArrowDown} from 'react-icons/md'
 
 
 
@@ -12,7 +13,7 @@ interface Props {
 
 
 
-const Test: React.FC<Props> = ({ info, info2, area }) => {
+const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
     const [selected, setSelected] = useState<null | boolean>(null);
 
     const toggle = (i: any) => {
@@ -36,16 +37,17 @@ const Test: React.FC<Props> = ({ info, info2, area }) => {
 
                                 <div className={styles['title']} onClick={() => toggle(i)}>
                                     <div>
-                                        <h1 className="">{ele.JobTitle}</h1>
+                                        <h1 className={styles['jobtitle']}>{ele.JobTitle}</h1>
                                         {ele.Location + " - " + ele.JobType}
                                     </div>
-                                    <h1>{selected === i ? '-' : '+'}</h1>
+                                    <h1>{selected === i ? <MdOutlineKeyboardArrowDown></MdOutlineKeyboardArrowDown> : <MdOutlineKeyboardArrowUp></MdOutlineKeyboardArrowUp>}</h1>
                                 </div>
 
                                 <div className={selected === i ? styles['show'] : styles['content']}>
-                                    <hr />
+                                <hr />
+
                                     <header>
-                                        <h1 className="fw-bold text-center">{ele.JobTitle}</h1>
+                                        <h1 className={styles['inner-job-title']}>{ele.JobTitle}</h1>
 
                                         <h5 className="fw-bold">Job Description:</h5>
                                         <p className="m-4">{ele.Descript}</p>
@@ -141,7 +143,8 @@ const Test: React.FC<Props> = ({ info, info2, area }) => {
                 })}
             </div>
         </div>
+        
     )
 }
 
-export default Test
+export default JobCardAccordion

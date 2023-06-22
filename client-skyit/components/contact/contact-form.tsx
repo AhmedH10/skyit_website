@@ -42,7 +42,7 @@ const ContactForm = () => {
 
                   try {
                     const response = await fetch(
-                      "http://localhost:3000/api/mail",
+                      "https://gbcsmails-miqipei.vercel.app/api/mail",
                       {
                         method: "POST",
                         body: JSON.stringify(data),
@@ -50,6 +50,7 @@ const ContactForm = () => {
                     );
 
                     if (response.ok) {
+                      alert("Message sent successfully.");
                       console.log("Email sent successfully.");
                     } else {
                       const errorData = await response.json();
@@ -121,10 +122,10 @@ const ContactForm = () => {
                       as="textarea"
                       placeholder="Message"
                       style={{
-                        backgroundColor: "rgb(98,117,109,1)",
+                        background: "linear-gradient(180deg, rgba(72, 167, 255, 0.2) 0%, rgba(12, 255, 255, 0.2) 100%)",
                         color: "white",
-                        border: "none",
-                        borderBottom: "1px solid white",
+                        border: "",
+                        borderBottom: "",
                         //borderRadius:"0%",
                         borderTopRightRadius: "",
                         borderTopLeftRadius: "",
@@ -168,7 +169,7 @@ const ContactForm = () => {
             <Col xs={6} className="text-white text-center">
               <div style={{ marginLeft: "25%", fontSize: "170%" }}>
                 <div>
-                  <h4>Address:</h4>
+                  <h4 className={styles.address}>Address:</h4>
                 </div>
                 <div>330-5th Ave SW, 18 Floor</div>
                 <div>Calgary, AB T2P 0L4</div>
@@ -177,7 +178,7 @@ const ContactForm = () => {
             <Col xs={6} className="text-white text-center">
               <div style={{ marginRight: "25%", fontSize: "170%" }}>
                 <div>
-                  <h4>Buisness Hours:</h4>
+                  <h4 className={styles.hours}>Buisness Hours:</h4>
                 </div>
                 <div>Monday-Friday</div>
                 <div>8:30AM-5:30PM</div>
@@ -188,7 +189,8 @@ const ContactForm = () => {
           <Row>
             <Col xs={12} className="text-white text-center">
               <div style={{ fontSize: "180%", marginBottom: "2%" }}>
-                Email: admin@gbcsgroup.com
+                <h4 className={styles.email}>Email:&nbsp;</h4>
+                admin@gbcsgroup.com
               </div>
             </Col>
           </Row>
