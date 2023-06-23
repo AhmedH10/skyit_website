@@ -880,6 +880,7 @@
   font-family: Inter;
   height: 100%;
   width: 100%;
+  text-shadow: 0px 1px 1px #d5d8dc;
 }
 .offer-text {
   font-size: 2rem;
@@ -1257,7 +1258,7 @@
     margin: 0;
   }
   .hand-text{
-    margin-top: 15%;
+    margin-top: -5%;
     margin-left: 5%;
     max-width: 400px;
   }
@@ -1277,7 +1278,7 @@
     
   }
   .services-airs{
-    margin-top: 30%;
+    margin-top: -30%;
     
   }
   .rotate-plane{
@@ -1302,6 +1303,7 @@
       padding-left: 30%;
       margin-top: -20%;
       min-width: 300px;
+      font-size: larger;
     }
     .intr-text{
       width: 200px;
@@ -1309,22 +1311,25 @@
       margin-top: -5%;
       text-align: right;
       font-weight: 200;
+      font-size: larger;
     }
   }
 
   .sate-text{
-    margin-left: -10%;
+    margin-left: -20%;
     .small-title{
-      margin-top: 50%;
+      margin-top: 30%;
       margin-left: 15%;
       min-width: 300px;
+      font-size: larger;
     }
     .intr-text{
       max-width: 200px;
       margin-left: 15%;
-      margin-top: 5%;
+      margin-top: -2%;
       text-align: left;
       font-weight: 200;
+      font-size: larger;
     }
     
   }
@@ -1334,6 +1339,7 @@
       margin-top: 0%;
       margin-left: 80%;
       min-width: 200px;
+      font-size: larger;
     }
     .intr-text{
       max-width: 150px;
@@ -1341,6 +1347,7 @@
       margin-top: -5%;
       min-width: 200px;
       text-align: right;
+      font-size: larger;
     }
     
   }
