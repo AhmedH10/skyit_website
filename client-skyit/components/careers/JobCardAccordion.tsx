@@ -2,8 +2,10 @@ import React, { useState } from 'react';
 import styles from "./Careers.module.scss";
 import { Button } from 'react-bootstrap';
 import {MdOutlineKeyboardArrowUp, MdOutlineKeyboardArrowDown} from 'react-icons/md'
-
-
+import Image from "next/image";
+import Rect from "../../public/assets/Rect332.png";
+import Here from "../../public/assets/Vector1.png";
+import Time from "../../public/assets/Vector2.png";
 
 interface Props {
     info: any;
@@ -29,6 +31,7 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
             <div className={styles['accordion']}>
                 <header>
                   <div className={styles.border}></div>
+                  <h1 className={styles.numbers}>{`${area} (${info.length})`}</h1>
                 </header>
                 {info.map((ele: any, i: any) => {
                     return (
@@ -38,7 +41,12 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                 <div className={styles['title']} onClick={() => toggle(i)}>
                                     <div>
                                         <h1 className={styles['jobtitle']}>{ele.JobTitle}</h1>
-                                        {ele.Location + " - " + ele.JobType}
+                                        <div className={styles.jobLocType}>
+                                          <Image className={styles.here} src={Here} alt="Location of Job" />
+                                          <div className={styles.jobLoc}>{ele.Location}</div>
+                                          <Image className={styles.time} src={Time} alt="Format of Job" />
+                                          <div className={styles.jobType}>{ele.JobType}</div>
+                                        </div>
                                     </div>
                                     <h1>{selected === i ? <MdOutlineKeyboardArrowDown></MdOutlineKeyboardArrowDown> : <MdOutlineKeyboardArrowUp></MdOutlineKeyboardArrowUp>}</h1>
                                 </div>
@@ -143,7 +151,7 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                 })}
             </div>
         </div>
-        
+
     )
 }
 

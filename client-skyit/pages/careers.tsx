@@ -20,7 +20,7 @@ import Banner from "../components/shared/banner/CareerBanner"
 const BannerContent = {
 	background: BannerBackground,
 	shape: BannerShape,
-	title: "Come Work For Us",
+	title: "Come Work With Us",
 	//button: BannerButton
 };
 

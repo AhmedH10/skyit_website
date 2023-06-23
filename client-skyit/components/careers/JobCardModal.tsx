@@ -63,7 +63,7 @@ const JobCardModal: React.FC<Props> = ({
   return (
     <>
       <CardGroup className={styles["positions-subtempl"]}>
-	  
+
         <Card className={styles["posit-right"]}>
           <Card className={styles["posit-area"]}>
             <Card.Header as="h4" className={styles["pos-are"]}>
@@ -113,6 +113,7 @@ const JobCardModal: React.FC<Props> = ({
                         <Card.Text className={`mb-0 ${styles["white-text"]}`}>
                           {ele.Location} - {ele.JobType}
                         </Card.Text>
+                        <Image src={Rect} alt="" />
                       </div>
                     </div>
                     <div>
