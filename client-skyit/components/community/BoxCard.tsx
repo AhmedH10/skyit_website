@@ -15,7 +15,7 @@ const BoxCard: FC<Props> = ({ title, text }) => {
     <Head>
       <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter"/>
     </Head>
-      <Card className={styles["box-card"]} style={{marginTop: '5%'}}>
+      <Card className={styles["box-card"]} style={{marginTop: '8%'}}>
         <div className={styles["title-div"]} >
           <h2 className={styles["title"]}>{title}</h2>
         </div>
