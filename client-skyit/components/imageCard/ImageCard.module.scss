@@ -1246,7 +1246,7 @@
 
   .star-background{
  
-    background-image: url('../../public/assets/service-star.png');
+    background-image: url('../../public/assets/service-bg.png');
     overflow: hidden;
     background-size: cover;
     
@@ -1256,11 +1256,26 @@
   }
   .hand-banner{
     margin: 0;
+    transform: scale(1.15) translate(-30px, -50px);
   }
   .hand-text{
-    margin-top: -5%;
-    margin-left: 5%;
+    margin-top: -15%;
+    margin-left: 20%;
     max-width: 400px;
+    text-align: left;
+  }
+  .service-title{
+    font-size: 110%;
+    margin-left: -30%;
+  }
+  .offer-title{
+    font-size: 110%;
+  }
+  .offer-text{
+    margin-top: -1%;
+    font-size: 110%;
+    max-width: 350px;
+    line-height: 1.5;
   }
   .work-card{
     margin-left: 0;
@@ -1281,13 +1296,18 @@
     margin-top: -30%;
     
   }
+
+  .counsulting-cards {
+    margin-top: 20%;
+  }
   .rotate-plane{
     transform: scale(1.5) translate(-10px, -50px) ;
     overflow: hidden;
   }
 
   .sate-white{
-    transform: scale(1);
+    transform: scale(1.0);
+    
     
   }
   .yellow-sate{
@@ -1295,23 +1315,30 @@
   }
 
   .consulting-cards{
-    margin-top: 40%;
+    margin-top: 10%;
+  }
+
+  .right-consult {
+    margin-top: 15%;
+  
   }
 
   .plane-text{
     .small-title{
-      padding-left: 30%;
+      padding-left: 50%;
       margin-top: -20%;
-      min-width: 300px;
       font-size: larger;
+      min-width: 300px;
     }
     .intr-text{
       width: 200px;
-      margin-left: 15%;
+      margin-left: 20%;
       margin-top: -5%;
       text-align: right;
       font-weight: 200;
       font-size: larger;
+      min-width: 300px;
+      
     }
   }
 
