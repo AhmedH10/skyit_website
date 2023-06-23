@@ -113,7 +113,6 @@ const JobCardModal: React.FC<Props> = ({
                         <Card.Text className={`mb-0 ${styles["white-text"]}`}>
                           {ele.Location} - {ele.JobType}
                         </Card.Text>
-                        <Image src={Rect} alt="" />
                       </div>
                     </div>
                     <div>
