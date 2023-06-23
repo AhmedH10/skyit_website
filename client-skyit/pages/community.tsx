@@ -18,7 +18,7 @@ import button from "../public/assets/join-now-button.png"
 import InfoCard from "../components/imageCard/InfoCard"
 import Banner from "../components/shared/nav/Navigation_v2";
 import styles from "../components/imageCard/ImageCard.module.scss";
-import Box from "../components/sustainability-plus/BoxCard"
+import Box from "../components/community/BoxCard"
 import { relative } from "path";
 
 const Community: NextPage=()=>{

@@ -20,7 +20,7 @@ const BoxCard: FC<Props> = ({ title, text }) => {
           <h2 className={styles["title"]}>{title}</h2>
         </div>
         <div className={styles["text-div"]}>
-          <p className={styles["text"]} style={{margin: '0 20% 10% 20%'}}>{text}</p>
+          <p className={styles["text"]}>{text}</p>
         </div>
       </Card>
     </>
