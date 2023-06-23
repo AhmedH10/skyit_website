@@ -1,15 +1,16 @@
 import type { NextPage } from "next";
 import Head from "next/head";
 import { Card } from "react-bootstrap";
+import hand from "../public/assets/hand.png";
 import styles from "../components/imageCard/ImageCard.module.scss";
 import Banner from "../components/shared/banner/ServiceBanner";
 import ServiceCard from "../components/imageCard/ImageCardService";
 import SatelliteCard from "../components/imageCard/ImageCardSatellite";
 import SateCard from "../components/imageCard/ImageCardSate";
 import BackgroundImage from "../public/assets/pilot.png";
-import counsultingImage from "../public/assets/HugePlane.png";
-import satellite1 from "../public/assets/satellite.png";
-import satellite2 from "../public/assets/satellite2.png";
+import counsultingImage from "../public/assets/BluePlane.png";
+import satellite1 from "../public/assets/BigSate.png";
+import satellite2 from "../public/assets/BigBallKomet.png";
 import glow from "../public/assets/glow-service.png";
 import Footer from "../components/shared/footer/Footer";
 import Work1 from "../public/assets/westj.png";
@@ -77,26 +78,36 @@ const Services: NextPage = () => {
       <div
         style={{ color: "#FFFFFF", background: "black", overflow: "hidden" }}
       >
-        <div className={styles['nav']}>
-          <Navigation/>
+        
+
+        <div className={styles["star-background"]}>
+        <div className={styles["nav"]}>
+          <Navigation />
         </div>
-
-        <div className={styles["services-background"]}>
-          <Banner {...ServicesBanner} />
-          <div className={styles["services-airs"]}>
-          <ServiceCard {...CardPlane} />
-          <SatelliteCard {...Satellite2} />
-          <SateCard {...Satellite1} />
-          </div>
-
-          <div className={styles["glow-container"]}>
-            <div className={styles["glow-image"]}>
-              <Image alt="glow" src={glow} />
+          {/* <Banner {...ServicesBanner} /> */}
+          <div className={styles["hand-banner"]}>
+            <Image alt="image" src={hand} className={styles["robot-hand"]} />
+            <div className={styles["hand-text"]}>
+              <h1 className={styles["service-title"]}>Services</h1>
+              <h4 className={styles["offer-title"]}>Fleet Management Consulting</h4>
+              <h4 className={styles["offer-text"]}>
+                SkyIT offers innovative aviation services for Greenhouse Gas
+                Management of fleet using machine learning.
+              </h4 >
             </div>
           </div>
+
+          <div className={styles["services-airs"]}>
+            <ServiceCard {...CardPlane} />
+            <SatelliteCard {...Satellite2} />
+            <SateCard {...Satellite1} />
+          </div>
+
+          <div className={styles["partner"]}>
           <Card className={styles["servicesStars"]}>
             <WorkedCard {...CardThreeProps} />
           </Card>
+          </div>
           <Footer />
         </div>
       </div>

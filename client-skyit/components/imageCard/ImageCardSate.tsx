@@ -13,7 +13,7 @@ interface Props {
 const ServiceCard: React.FC<Props> = ({ title, text, image }) => {
   return (
     <div>
-      <div className={styles["counsulting-cards"]}>
+      <div className={styles["consulting-cards"]}>
         <Row>
           <Col sm={12} md={6}>
             <Card className={styles["right-consult"]}>
