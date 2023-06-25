@@ -41,10 +41,20 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                 <div className={styles['title']} onClick={() => toggle(i)}>
                                     <div>
                                         <h1 className={styles['jobtitle']}>{ele.JobTitle}</h1>
+                                        <div className={styles.borImg}>
+                                          <Image width={200} height={85} src={Rect} alt="Border Image"/>
+                                        </div>
                                         <div className={styles.jobLocType}>
-                                          <Image className={styles.here} src={Here} alt="Location of Job" />
+                                          <div className={styles.here}>
+                                            <Image src={Here} alt="Location of Job" />
+                                          </div>
                                           <div className={styles.jobLoc}>{ele.Location}</div>
-                                          <Image className={styles.time} src={Time} alt="Format of Job" />
+                                          <div className={styles.borImg1}>
+                                            <Image width={160} height={90} src={Rect} alt="Border Image"/>
+                                          </div>
+                                          <div className={styles.time}>
+                                            <Image src={Time} alt="Format of Job" />
+                                          </div>
                                           <div className={styles.jobType}>{ele.JobType}</div>
                                         </div>
                                     </div>
@@ -129,12 +139,12 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
 
                                     <hr />
 
-                                    <footer className="d-flex flex-column align-items-center">
+                                    {/*<footer className="d-flex flex-column align-items-center">
                                         <p>
                                             If you have what it takes to make a difference send
                                             your resume to admin@skyit.services
                                         </p>
-                                        {/*<p>Send your resume to admin@skyit.services</p>*/}
+                                        {/*<p>Send your resume to admin@skyit.services</p>
                                         <Button
                                             variant=""
                                             href="mailto:admin@skyit.services?subject=Job Application"
@@ -142,7 +152,7 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                         >
                                             Apply Now
                                         </Button>
-                                    </footer>
+                                    </footer>*/}
                                 </div>
                             </section>
                         </>

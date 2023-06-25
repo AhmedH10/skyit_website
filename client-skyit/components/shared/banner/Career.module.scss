@@ -36,7 +36,7 @@
   font-family: Inter;
   position: absolute;
   bottom: 0;
-  margin-bottom: 15%;
+  //margin-bottom: 5%;
   width: 100%;
   justify-content: center;
 }
@@ -62,7 +62,6 @@
   justify-content: center;
   color: #CEE8FF;
 	text-shadow: 0px 0px 11.2935px #48A7FF;
-  margin-bottom: -10rem;
 }
 
 @media (min-width: 200px) and (max-width: 499px) {
@@ -73,13 +72,14 @@
 
 @media (min-width: 500px) and (max-width: 899px) {
 	.banner-title {
-		font-size: 51px;
+		font-size: 41px;
 	}
 }
 
 @media (min-width: 900px) {
 	.banner-title {
 		font-size: 81px;
+    margin-bottom: 1rem;
 	}
 }
 
