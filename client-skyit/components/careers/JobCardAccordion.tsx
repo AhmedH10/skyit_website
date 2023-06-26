@@ -110,14 +110,14 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                         </ul>
                                     </article>
 
-                                    <article>
+                                    {/*<article>
                                         <h5 className="fw-bold">Key Details</h5>
                                         <ul className="list-unstyled">
                                             <li>Job Type: {ele.JobType}</li>
                                             <li>Salary: {ele.Salary}</li>
                                             <li>Location: {ele.Location}</li>
                                         </ul>
-                                    </article>
+                                    </article>*/}
 
                                     <article>
                                         <h5>
@@ -137,8 +137,6 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                         ) : null}
                                     </article>
 
-                                    <hr />
-
                                     {/*<footer className="d-flex flex-column align-items-center">
                                         <p>
                                             If you have what it takes to make a difference send
@@ -153,7 +151,12 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                             Apply Now
                                         </Button>
                                     </footer>*/}
-                                </div>
+                                    <div className="buttonContainer text-center">
+                                      <Button className="btn" variant="" type="submit" style={{ border: "none", background: "none", padding: 0,  height: '50'}}>
+                                      <img src="https://www.linkpicture.com/q/ApplyN_2.png" style={{maxWidth: '40%', maxHeight: '50%' }} />
+                                      </Button>
+                                      </div>
+                                  </div>
                             </section>
                         </>
 

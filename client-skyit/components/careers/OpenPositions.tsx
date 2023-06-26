@@ -95,7 +95,7 @@ const ITProps = [
 		JobType: "Part-time",
 		Salary: "$18.00-$30.00/hour",
 		Location: "Calgary/Remote",
-		Note: ""
+		Note: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu."
 	},
 	{
 		JobTitle: "Backend Developer (Django Rest)",
@@ -123,7 +123,7 @@ const ITProps = [
 		JobType: "Part-time",
 		Salary: "$16.00-$30.00/hour",
 		Location: "Calgary/Remote",
-		Note: ""
+		Note: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu."
 	},
 	{
 		JobTitle: "Machine Learning Engineer",
@@ -154,7 +154,7 @@ const ITProps = [
 		JobType: "Part-time",
 		Salary: "$18.00-$30.00/hour",
 		Location: "Calgary/Remote",
-		Note: ""
+		Note: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu."
 	},
 	{
 		JobTitle: "Backend Developer (ASP.Net Core)",
@@ -183,7 +183,7 @@ const ITProps = [
 		JobType: "Part-time",
 		Salary: "$16.00-$25.00/hour",
 		Location: "Calgary/Remote",
-		Note: ""
+		Note: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu."
 	},
 	{
 		JobTitle: "Full Stack Developer (Angular ASP.NET Core)",
@@ -213,7 +213,7 @@ const ITProps = [
 		JobType: "Part-time",
 		Salary: "$15.00-$30.00/hour",
 		Location: "Calgary/Remote",
-		Note: ""
+		Note: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu."
 	},
 	{
 		JobTitle: "Front End Developer (React)",
@@ -246,7 +246,7 @@ const ITProps = [
 		JobType: "Part-time",
 		Salary: "$16.00-$30.00/hour",
 		Location: "Calgary/Remote",
-		Note: ""
+		Note: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu."
 	},
 	{
 		JobTitle: "Fleet Analyst",
@@ -279,7 +279,7 @@ const ITProps = [
 		JobType: "Part-time",
 		Salary: "$15.00-$22.00/hour",
 		Location: "Calgary/Remote",
-		Note: ""
+		Note: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu."
 	}
 ];
 
@@ -340,7 +340,7 @@ const AdminProps = [
 		JobType: "Part-time",
 		Salary: "$15.00 – $22.00 per/hour",
 		Location: "Calgary/Remote",
-		Note: ""
+		Note: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu."
 	},
 	{
 		JobTitle: "Human Resource Assistant",
@@ -368,7 +368,7 @@ const AdminProps = [
 		JobType: "Part-time",
 		Salary: "$15.00 – $20.00/hour",
 		Location: "Calgary/Remote",
-		Note: ""
+		Note: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu."
 	},
 	{
 		JobTitle: "Financial/Risk Analyst",
@@ -396,7 +396,7 @@ const AdminProps = [
 		JobType: "Part-time",
 		Salary: "$15.00 – $20.00 per/hour",
 		Location: "Calgary/Remote",
-		Note: ""
+		Note: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu."
 	},
 	{
 		JobTitle: "Law Assistant",
@@ -423,7 +423,7 @@ const AdminProps = [
 		JobType: "Part-time",
 		Salary: "$18.00 – $30.00/hour",
 		Location: "Calgary/Remote",
-		Note: ""
+		Note: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu."
 	},
 	{
 		JobTitle: "RFP Proposal and Report Writer",
@@ -448,7 +448,7 @@ const AdminProps = [
 		JobType: "Part-time",
 		Salary: "$15.00-$20.00/hour",
 		Location: "Calgary/Remote",
-		Note: ""
+		Note: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu."
 	}
 ];
 
@@ -490,7 +490,7 @@ const GraphicProps = [
 		JobType: "Part-time",
 		Salary: "$20.00-$30.00/hour",
 		Location: "Calgary/Remote",
-		Note: ""
+		Note: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu."
 	}
 ];
 
@@ -542,7 +542,7 @@ const SalesProps = [
 		JobType: "Full-time",
 		Salary: "$20.00 – $40.00/hour + Commission",
 		Location: "Calgary/Remote",
-		Note: ""
+		Note: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu."
 	},
 	{
 		JobTitle: "Software Sales Associate",
@@ -570,7 +570,7 @@ const SalesProps = [
 		JobType: "Full-time",
 		Salary: "Commission only",
 		Location: "Calgary/Remote",
-		Note: ""
+		Note: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu."
 	},
 	{
 		JobTitle: "Sales & Marketing Associate",
@@ -599,7 +599,7 @@ const SalesProps = [
 		JobType: "Full-time",
 		Salary: "$18.50 – $25.00/hour + Commission",
 		Location: "Calgary/Remote",
-		Note: ""
+		Note: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu."
 	}
 ];
 

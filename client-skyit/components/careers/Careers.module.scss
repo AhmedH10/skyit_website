@@ -6,6 +6,7 @@
 
 .CareersPage {
 	background-color: black;
+	background-image: url(../../public/assets/careersbg.png);
 	color: $white;
 	//font-family: Arial;
 	overflow-x: hidden;
@@ -546,6 +547,38 @@
 	backdrop-filter: blur(20px);*/
 }
 
+/*@media (min-width: 320px) and (max-width: 445px) {
+
+	.jobLoc, .jobType {
+	  font-size: 0.7rem;
+		text-align: center;
+	  margin-top: 0.7rem !important;
+	}
+
+	.time, .here {
+		width: 1.3rem !important;
+		margin-top: 0.5rem !important;
+	}
+
+	.jobLoc {
+		margin-top: 1.2rem !important;
+		margin-left: 0rem !important;
+	}
+
+	.time {
+		margin-top: 0rem !important;
+	}
+
+	.borImg {
+		width: 150px;
+		margin-top: -0.5rem;
+	}
+
+	.borImg1 {
+		width: 120px !important;
+	}
+}*/
+
 .jobLoc {
 	margin-left: 0.7rem;
 	margin-right: 1rem;
@@ -662,35 +695,6 @@
 	padding-bottom: 2%;
 }
 
-.btn-send {
-	background-color: $greyBackground;
-	border-radius: 1px;
-	color: $goldSolid;
-	font-style: normal;
-	font-weight: 510;
-	font-size: 16px;
-	line-height: 19px;
-	display: flex;
-	align-items: center;
-	letter-spacing: 0.1px;
-}
-
-.btn-about {
-	/*background: linear-gradient(149.27deg, #DEBF1A 7.29%, #F2E28A 42.76%, #CDB016 67.39%, #EDDA75 94.05%);*/
-	background: linear-gradient(180deg, #0E0F0F 0%, #010D12 100%) padding-box,
-		linear-gradient(to right, rgb(189, 189, 189), rgb(17, 54, 37)) border-box;
-	border: 1px solid transparent;
-	border-radius: 20px;
-	color: rgba(255, 255, 255, 0.856);
-	font-style: normal;
-	font-weight: 510;
-	font-size: 20px;
-	line-height: 19px;
-	width: 15vw;
-	text-align: center;
-	letter-spacing: 0.1px;
-}
-
 .b-center {
 	width: 100%;
 	display: flex;
@@ -795,6 +799,7 @@
 }
 
 .footer-in-front {
+	background-color: black;
 	position: relative;
 	z-index: 20;
 	margin-top: -14rem;

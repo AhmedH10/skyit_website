@@ -32,6 +32,13 @@
   }
 }
 
+@media (min-width: 1600px) {
+  .background-wrapper {
+    display: flex;
+    justify-content: center;
+  }
+}
+
 .banner-overlay {
   font-family: Inter;
   position: absolute;
