@@ -7,14 +7,14 @@ import {motion, useAnimation} from 'framer-motion';
 import { useEffect } from "react";
 import { useInView } from "react-intersection-observer";
 import Button from 'react-bootstrap/Button';
-import learnMoreButton from '../../public/assets/updated_button.png'
+import learnMoreButton from '../../public/assets/Vector.png'
 import microsoft from '../../public/assets/microsoft_notice.png';
 import orion from "../../public/assets/orion.png";
 // import orion_phone from "../../public/assets/Orion_phone.png";
 import Orion_Robot from "../../public/assets/Orion-Robot.png";
 import orion_font from "../../public/assets/Orion_Font.png";
 import fillerText from "../../public/assets/Group 411 (1).png";
-import orion_phone from "../../public/assets/Group 468.png";
+import orion_phone from "../../public/assets/Group 494.png";
 import Head from 'next/head';
 
 const boxVariants = {
@@ -29,7 +29,7 @@ const microsoftVariant = {
 interface Props {
     // servicesTitle: any;
     // title: any;
-    // text: any;
+    text: any;
     // buttontext: any;
     // image: any;
 }
@@ -37,7 +37,7 @@ interface Props {
 const OrionCard: React.FC<Props> = ({
     // servicesTitle,
     // title,
-    // text,
+    text
     // buttontext,
     // image,
     
@@ -94,16 +94,17 @@ const OrionCard: React.FC<Props> = ({
                            initial="hidden"
                            animate={control}
                         > */}
-                            {/* <Card.Body> */}
+                    <Card.Body>
                         {/* <Card.Text className={styles['orion-title']}>  
                             ORION
                         </Card.Text> */}
                 
-                    {/* <Card.Text className={styles['text']}>
-                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu pellentesque viverra gravida
-                    </Card.Text> */}
+                    <Card.Text className={styles['text']}>
+                        {text}
+                        {/* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu pellentesque viverra gravida */}
+                    </Card.Text>
 
-                {/* </Card.Body> */}
+                </Card.Body>
 
                     {/* <Card.Body>
                         <div className={styles['orion-filler-text']}>
