@@ -1544,7 +1544,7 @@
 
   .orionduo-komet-bg {
     background-image: url('../../public/assets/Blue\ NewComet\ 1.png');
-    background-position-x: 80px;
+    background-position-x: 50px;
     background-position-y: 610px;
   }
 
@@ -2374,4 +2374,12 @@
   //   background-position-y: 500px;
 
   // }
+}
+
+@media screen and (max-width:330px)
+{
+  .orion-bg .text {
+    margin-right: -10%;
+    margin-left: -9%;
+  }
 }
