@@ -106,9 +106,10 @@ a {
   width: 70%;
   position: absolute;
   top: 22%;
+  font-size: 14px;
   /* filter: drop-shadow(0 0 0.75rem white); */
   text-align: left;
-  font-weight: 300;
+  font-weight: medium;
   font-size: large;
   line-height: 30px;
   visibility: hidden;
@@ -319,7 +320,7 @@ a {
   .home-pioneering-description {
     /* margin-top: 136%; */
     width: 80%;
-    font-size: smaller;
+    font-size: 14px;
     line-height: 1.2em;
   }
   
