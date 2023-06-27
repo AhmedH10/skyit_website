@@ -45,14 +45,14 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                         </div>
                                         <div className={styles.jobLocType}>
                                           <div className={styles.here}>
-                                            <Image src={Here} alt="Location of Job" />
+                                            <Image width={16} height={20} src={Here} alt="Location of Job" />
                                           </div>
                                           <div className={styles.jobLoc}>{ele.Location}</div>
                                           <div className={styles.borImg1}>
                                             <Image width={160} height={90} src={Rect} alt="Border Image"/>
                                           </div>
                                           <div className={styles.time}>
-                                            <Image src={Time} alt="Format of Job" />
+                                            <Image width={16} height={18} src={Time} alt="Format of Job" />
                                           </div>
                                           <div className={styles.jobType}>{ele.JobType}</div>
                                         </div>

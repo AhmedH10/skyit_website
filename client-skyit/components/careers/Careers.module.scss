@@ -524,30 +524,40 @@
 	}
 }
 
-@media screen and (max-width: 470px) {
-	.job-desc {
-		width: 25rem;
+@media (min-width: 425px) and (max-width: 600px) {
+	.jobLoc {
+		margin-top: 0.9rem !important;
+		margin-left: 0.2rem !important;
+	}
+
+	.jobType {
+		margin-top: 1rem !important;
+		margin-left: 0.4rem !important;
+	}
+
+	.here {
+		margin-top: 0.83rem !important;
+		margin-left: -0.5rem !important;
+	}
+
+	.time {
+		margin-top: 0.95rem !important;
+		margin-left: -6.8rem !important;
+	}
+
+	.borImg {
+		width: 10rem;
+	}
+
+	.borImg1 {
+		width: 7.5rem;
+		margin-top: -0.2rem !important;
 	}
 }
 
-@media (max-width: 450px) {
+@media (min-width: 380px) and (max-width: 424px) {
 	.job-desc {
-		width: 400px;
-		margin-left: 1rem;
-	}
-}
-
-@media (max-width: 424px) {
-	.job-desc {
-		width: 380px;
-		margin-left: 0.8rem;
-	}
-}
-
-@media (max-width: 400px) {
-	.job-desc {
-		width: 360px;
-		margin-left: 0.7rem;
+		width: 20rem !important;
 	}
 
 	.jobLoc, .jobType {
@@ -555,30 +565,203 @@
 	}
 
 	.jobLoc {
-		margin-top: 0.7rem !important;
-		margin-right: 1rem !important;
+		margin-top: 1.2rem !important;
+		margin-left: 0rem !important;
 	}
 
 	.jobType {
-		margin-top: 0.7rem !important;
+		margin-top: 1.3rem !important;
+		margin-left: 0rem !important;
 	}
 
 	.here {
-		margin-top: 0.45rem;
+		margin-top: 1.1rem !important;
+		margin-left: -0.8rem;
 	}
 
 	.time {
-		margin-top: 0.45rem;
-		margin-left: -7rem !important;
+		margin-top: 1.3rem !important;
+		margin-left: -6.5rem !important;
 	}
 
 	.borImg {
-		width: 11rem;
+		width: 9rem;
+		margin-top: -1rem;
 	}
 
 	.borImg1 {
+		width: 7rem;
+		margin-top: 0.3rem !important;
+	}
+}
+
+@media (min-width: 346px) and (max-width: 379px) {
+	.job-desc {
+		width: 18rem !important;
+	}
+
+	.jobLoc, .jobType {
+		font-size: 0.6rem;
+	}
+
+	.jobLoc {
+		margin-top: 1.6rem !important;
+		margin-right: 0.5rem !important;
+		margin-left: 0.2rem !important;
+	}
+
+	.jobType {
+		margin-top: 1.6rem !important;
+		margin-left: 0.4rem !important;
+	}
+
+	.here {
+		margin-top: 1.5rem !important;
+		margin-left: -0.5rem !important;
+	}
+
+	.time {
+		margin-top: 1.4rem !important;
+		margin-left: -6.5rem !important;
+	}
+
+	.borImg {
 		width: 8rem;
-		margin-top: -0.6rem !important;
+	}
+
+	.borImg1 {
+		width: 7rem;
+		margin-top: 0.4rem !important;
+	}
+}
+
+@media (min-width: 313px) and (max-width: 345px) {
+	.job-desc {
+		width: 16rem !important;
+	}
+
+	.jobLoc, .jobType {
+		font-size: 0.6rem;
+	}
+
+	.jobLoc {
+		margin-top: 1.7rem !important;
+		margin-right: 0.5rem !important;
+		margin-left: 0rem !important;
+	}
+
+	.jobType {
+		white-space: nowrap;
+		margin-top: 1.7rem !important;
+		margin-left: 0rem !important;
+	}
+
+	.here {
+		margin-top: 1.59rem !important;
+		margin-left: -1.2rem !important;
+	}
+
+	.time {
+		margin-top: 1.7rem !important;
+		margin-left: -5.7rem !important;
+	}
+
+	.borImg {
+		width: 7.5rem;
+		margin-left: -1.7rem !important;
+	}
+
+	.borImg1 {
+		width: 6rem;
+		margin-top: 0.8rem !important;
+		margin-left: 0.3rem !important;
+	}
+}
+
+@media (min-width: 300px) and (max-width: 312px) {
+	.job-desc {
+		width: 14.5rem !important;
+	}
+
+	.jobLoc, .jobType {
+		font-size: 0.6rem;
+	}
+
+	.jobLoc {
+		margin-top: 1.7rem !important;
+		margin-right: 0.5rem !important;
+		margin-left: 0rem !important;
+	}
+
+	.jobType {
+		white-space: nowrap;
+		margin-top: 1.7rem !important;
+		margin-left: 0rem !important;
+	}
+
+	.here {
+		margin-top: 1.59rem !important;
+		margin-left: -1.2rem !important;
+	}
+
+	.time {
+		margin-top: 1.7rem !important;
+		margin-left: -5.7rem !important;
+	}
+
+	.borImg {
+		width: 7.5rem;
+		margin-left: -1.7rem !important;
+	}
+
+	.borImg1 {
+		width: 6rem;
+		margin-top: 0.8rem !important;
+		margin-left: 0.3rem !important;
+	}
+}
+
+@media (min-width: 269px) and (max-width: 299px) {
+	.job-desc {
+		width: 14.3rem !important;
+		margin-left: 1rem;
+	}
+
+	.jobLoc, .jobType {
+		font-size: 0.6rem;
+	}
+
+	.jobLoc {
+		margin-top: 1.7rem !important;
+		margin-right: 0.5rem !important;
+		margin-left: 0rem !important;
+	}
+
+	.jobType {
+		white-space: nowrap;
+		margin-top: 1.7rem !important;
+		margin-left: 0rem !important;
+	}
+
+	.here {
+		margin-top: 1.59rem !important;
+		margin-left: -1.2rem !important;
+	}
+
+	.time {
+		margin-top: 1.7rem !important;
+		margin-left: -5.7rem !important;
+	}
+
+	.borImg {
+		width: 7.5rem;
+		margin-left: -1.7rem !important;
+	}
+
+	.borImg1 {
+		width: 6rem;
+		margin-top: 0.8rem !important;
+		margin-left: 0.3rem !important;
 	}
 }
 
@@ -598,44 +781,12 @@
 .jobLocType {
 	display: flex;
 	justify-content: flex-start;
-	/*border: solid;
-	width: 190px;
-	border-radius: 100px;
-	box-shadow: 0px 4px 24px -1px rgba(0, 0, 0, 0.20);
-	backdrop-filter: blur(20px);*/
 }
 
-/*@media (min-width: 320px) and (max-width: 445px) {
-
-	.jobLoc, .jobType {
-	  font-size: 0.7rem;
-		text-align: center;
-	  margin-top: 0.7rem !important;
-	}
-
-	.time, .here {
-		width: 1.3rem !important;
-		margin-top: 0.5rem !important;
-	}
-
-	.jobLoc {
-		margin-top: 1.2rem !important;
-		margin-left: 0rem !important;
-	}
-
-	.time {
-		margin-top: 0rem !important;
-	}
-
-	.borImg {
-		width: 150px;
-		margin-top: -0.5rem;
-	}
-
-	.borImg1 {
-		width: 120px !important;
-	}
-}*/
+.jobLoc, .jobType {
+	position: relative;
+	z-index: 1;
+}
 
 .jobLoc {
 	margin-left: 0.7rem;
@@ -649,8 +800,18 @@
 	margin-top: 0.3rem;
 }
 
+.here {
+	margin-top: 0.3rem;
+}
+
+.here, .time {
+	position: relative;
+	z-index: 1;
+}
+
 .time {
-	margin-left: -9rem;
+	margin-top: 0.4rem;
+	margin-left: -8.8rem;
 }
 
 @media (max-width: 446px) {
