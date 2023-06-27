@@ -524,6 +524,64 @@
 	}
 }
 
+@media screen and (max-width: 470px) {
+	.job-desc {
+		width: 25rem;
+	}
+}
+
+@media (max-width: 450px) {
+	.job-desc {
+		width: 400px;
+		margin-left: 1rem;
+	}
+}
+
+@media (max-width: 424px) {
+	.job-desc {
+		width: 380px;
+		margin-left: 0.8rem;
+	}
+}
+
+@media (max-width: 400px) {
+	.job-desc {
+		width: 360px;
+		margin-left: 0.7rem;
+	}
+
+	.jobLoc, .jobType {
+		font-size: 0.8rem;
+	}
+
+	.jobLoc {
+		margin-top: 0.7rem !important;
+		margin-right: 1rem !important;
+	}
+
+	.jobType {
+		margin-top: 0.7rem !important;
+	}
+
+	.here {
+		margin-top: 0.45rem;
+	}
+
+	.time {
+		margin-top: 0.45rem;
+		margin-left: -7rem !important;
+	}
+
+	.borImg {
+		width: 11rem;
+	}
+
+	.borImg1 {
+		width: 8rem;
+		margin-top: -0.6rem !important;
+	}
+}
+
 .borImg {
 	display: flex;
 	justify-content: flex-start;

@@ -37,9 +37,8 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                     return (
                         <>
                             <section className={styles["job-desc"]} key={i}>
-
                                 <div className={styles['title']} onClick={() => toggle(i)}>
-                                    <div>
+                                    <div className={styles.jobContainer}>
                                         <h1 className={styles['jobtitle']}>{ele.JobTitle}</h1>
                                         <div className={styles.borImg}>
                                           <Image width={200} height={85} src={Rect} alt="Border Image"/>
