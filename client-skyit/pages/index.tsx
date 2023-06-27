@@ -17,6 +17,7 @@ const Cesium = dynamic(
 
 
 const Home: NextPage = () => {
+  let text="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu pellentesque viverra gravida"
   return (
     <>
     <div>
@@ -31,12 +32,11 @@ const Home: NextPage = () => {
         <link rel="icon" href="/favicon.ico" />
       </Head>
       <Cesium />
-
       <div className={styles['hidden-sections']}>
-        <OrionCard/>
+        <OrionCard text={text}/>
         <div className={styles['orionduo-komet-bg']}>
-          <OrionDuoCard/>
-          <KometCard/>
+          <OrionDuoCard text={text}/>
+          <KometCard text={text}/>
         </div>
       </div>
     </div>
