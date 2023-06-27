@@ -1467,8 +1467,8 @@
   //edit orion-image and orion-images here.
 
   .komet-button {
-    margin-right: -39%;
-    margin-top: 25%;
+    // margin-right: -39%;
+    margin-top: -3%;
     float: right;
 
   }
@@ -1564,7 +1564,7 @@
         /* display: flex; */
         // float: right;
         // position: absolute;
-        margin-top: -10%;
+        // margin-top: -10%;
         // margin-left: 15%;
         /* align-items: center; */
         /* justify-content: center; */
@@ -1684,10 +1684,11 @@
 
 }
 
-@media screen and (min-width:305px) and (max-width:345px) //promises don't fit entire screen width
+@media screen and (min-width:306px) and (max-width:345px) //promises don't fit entire screen width
 {
   .komet-button {
         float: right;
+        margin-top: -14%;
     /* align-items: center; */
     /* justify-content: center; */
     /* align-items: center; */
@@ -1797,9 +1798,8 @@
 
   .orion-button {
     position: absolute;
-      margin-top: 2%!important;
-      margin-left: -100%;
-  
+    margin-top: 10% !important;
+    margin-left: -90%;
   }
 
 
@@ -2225,7 +2225,7 @@
 @media screen and (max-width:476px)
 {
   .orionduo-button {
-    margin-top: -30%;
+    margin-top: -25%;
   }
 
   .orionduo-komet-bg {
@@ -2283,7 +2283,7 @@
   // }
 
   .orionduo-button {
-    margin-top: -30%;
+    margin-top: -22%;
   }
 
   // .orion-button {
