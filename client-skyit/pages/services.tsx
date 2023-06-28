@@ -8,10 +8,9 @@ import ServiceCard from "../components/imageCard/ImageCardService";
 import SatelliteCard from "../components/imageCard/ImageCardSatellite";
 import SateCard from "../components/imageCard/ImageCardSate";
 import BackgroundImage from "../public/assets/pilot.png";
-import counsultingImage from "../public/assets/BluePlane.png";
-import satellite1 from "../public/assets/BigSate.png";
-import satellite2 from "../public/assets/BigBallKomet.png";
-import glow from "../public/assets/glow-service.png";
+import counsultingImage from "../public/assets/BlueBall.png";
+import satellite1 from "../public/assets/KometGroup.png";
+import satellite2 from "../public/assets/BluePlane.png";
 import Footer from "../components/shared/footer/Footer";
 import Work1 from "../public/assets/westj.png";
 import Work2 from "../public/assets/schlum.png";
@@ -31,28 +30,23 @@ const ServicesBanner = {
   button: "",
 };
 const CardPlane = {
-  title: "Airline Services",
+  title: "Orion",
   text: "SkyIT connects pilots with trusted airlines through online application services.",
   image: counsultingImage,
 };
 
 const Satellite1 = {
-  title: "IT Services ",
+  title: "Komet ",
   text: "Fleet Services utilize Clean Technologies for asset management and emissions reduction while streaming your operations.",
   image: satellite1,
 };
 
 const Satellite2 = {
-  title: "Flight School Services ",
+  title: "Orion Duo",
   text: "SkyIT applies industry standard training to our Flight Schools.",
   image: satellite2,
 };
 
-const Glow = {
-  title: "",
-  text: "",
-  image: glow,
-};
 
 const CardThreeProps = {
   title: "Who We Worked With",
@@ -98,6 +92,7 @@ const Services: NextPage = () => {
           </div>
 
           <div className={styles["services-airs"]}>
+            
             <ServiceCard {...CardPlane} />
             <SatelliteCard {...Satellite2} />
             <SateCard {...Satellite1} />
