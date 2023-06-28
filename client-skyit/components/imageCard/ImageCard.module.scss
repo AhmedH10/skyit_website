@@ -1226,8 +1226,10 @@
 @media screen and (max-width:600px) {
   .komet-logo{
     margin-left: 20%;
-    margin-top: 30%;
-    box-sizing: border-box;
+    margin-top: 20%;
+    transform: translateY(120%);
+    overflow-y: visible;
+
   }
   .service-title{
     font-size: 2em;
@@ -1250,7 +1252,7 @@
  
     background-image: url('../../public/assets/service-bkg.png');
     overflow: hidden;
-    background-size: contain;
+    background-size: cover;
     
    }
   .nav{
