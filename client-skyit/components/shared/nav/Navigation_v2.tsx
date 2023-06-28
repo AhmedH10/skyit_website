@@ -15,24 +15,24 @@ const Navigation = () => {
     const handleToggle = () => {
       setIsCollapsed(!isCollapsed);
 
-      let rootElement = document.querySelector(':root')
+      let rootElement = document.getElementsByTagName("html")
 
       if(!isCollapsed)
       {
         console.log(rootElement)
-        if (rootElement!==null)
+        if (rootElement[0] !==null)
         {
 
         
-            rootElement.style.overflowY = "hidden";
+            rootElement[0].style.overflowY = "hidden";
         // let rootElement = document.querySelector(':root')
         }
         
       }
 
       else {
-        if(rootElement!==null)
-            rootElement.style.overflowY = "visible";
+        if(rootElement[0]!==null)
+            rootElement[0].style.overflowY = "visible";
       }
     };
 
