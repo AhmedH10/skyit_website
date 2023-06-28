@@ -6,18 +6,18 @@ import Button from 'react-bootstrap/Button';
 import {motion, useAnimation} from 'framer-motion';
 import { useEffect } from "react";
 import { useInView } from "react-intersection-observer";
-import learnMoreButton from '../../public/assets/updated_button.png'
+import learnMoreButton from '../../public/assets/Vector (1).png'
 import Footer from "../shared/footer/Footer";
 import fillerText from "../../public/assets/Group 411 (1).png";
 import KometRobot from "../../public/assets/Komet_Robot.png";
 import KometPhone from "../../public/assets/komet_phone.png";
 import KometTitle from "../../public/assets/image 17.png";
-import komet_phone from "../../public/assets/Group 470 (1).png"
+import komet_phone from "../../public/assets/Group 495.png"
 import Head from "next/head";
 
 interface Props {
     // title: any;
-    // text: any;
+    text: any;
     // buttontext: any;
     // image: any;
 }
@@ -29,7 +29,7 @@ const boxVariants = {
 
 const KometCard: React.FC<Props> = ({
     // title,
-    // text,
+    text
     // buttontext,
     // image,
 }) => {
@@ -100,6 +100,15 @@ const KometCard: React.FC<Props> = ({
                             
                             {/* </div>
                         </Card.Body> */}
+
+                  <Card.Body>
+                
+                    <Card.Text className={styles['text']}>
+                        {text}
+                        {/* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu pellentesque viverra gravida */}
+                    </Card.Text>
+
+                </Card.Body>
                         
                     <Card.Body>
                             {/* <motion.div
@@ -114,6 +123,7 @@ const KometCard: React.FC<Props> = ({
                                     <Image 
                                       alt="image"
                                       src={ learnMoreButton }
+                        
                                     />  
 
                                     {/* <button className={styles['komet-actual-button']}>Learn More</button> */}
