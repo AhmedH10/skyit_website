@@ -4,7 +4,6 @@ import Image from "next/image";
 import Head from "next/head";
 import styles from '../components/leadership/Leadership.module.css';
 import Figure from '../components/leadership/Figure';
-import LeadershipCard from "../components/leadership/LeadershipCard";
 import planes from "../public/assets/airshow.png";
 import rectangle from "../public/assets/rectangle.png";
 import glow from "../public/assets/glow.png";
@@ -14,37 +13,37 @@ import Footer from "../components/shared/footer/Footer";
 
 const Leadership: NextPage = () => {
   const people = [{
-    imageUrl: "https://www.linkpicture.com/q/Ellipse-16_6.png",
+    imageUrl: "https://www.linkpicture.com/q/Group-524.png",
     altText: "CEO Hiba Badran Photo",
     name: "Hiba Badran",
     description: "President and CEO",
   },
   {
-    imageUrl: "https://www.linkpicture.com/q/Ellipse-25_5.png",
+    imageUrl: "https://www.linkpicture.com/q/Group-523_2.png",
     altText: "Shahab's Photo",
     name: "Shahab Seyedi",
     description: "Executive Director(SkyIT Ltd)",
   },
   {
-    imageUrl: "https://www.linkpicture.com/q/Ellipse-17_4.png",
+    imageUrl: "https://www.linkpicture.com/q/Group-521_1.png",
     altText: "Vice President Lydia Pelchat Photo",
     name: "Lydia Pelchat",
     description: "Vice President of Fleet Operations",
   },
   {
-    imageUrl: "https://www.linkpicture.com/q/Ellipse-18_4.png",
+    imageUrl: "https://www.linkpicture.com/q/Group-522_1.png",
     altText: "Kai Badran Photo",
     name: "Kai Badran",
     description: "Aukai FleetGuru",
   },
   {
-    imageUrl: "https://www.linkpicture.com/q/Ellipse-19_4.png",
+    imageUrl: "https://www.linkpicture.com/q/Group-525.png",
     altText: "Loka Badran Photo",
     name: "Loka Badran",
     description: "Lokomotive FleetGuru",
   },
   {
-    imageUrl: "https://www.linkpicture.com/q/Ellipse-20_5.png",
+    imageUrl: "https://www.linkpicture.com/q/Group-526.png",
     altText: "Ori Badran Photo",
     name: "Ori Badran",
     description: "Orion FleetGuru",
