@@ -54,7 +54,8 @@ const WorkedCard: FC<Props> = ({
         <Col xxl={2} md={2} sm={4} xs ={4}>
           <WorkHowCard {...{ image: image4 }} />
         </Col>
-        <Col xxl={2} md={2} sm={4} xs ={4}>
+        
+        <Col xxl={2} md={2} sm={4} xs ={4} style={{ marginTop: '5px' }}>
           <WorkHowCard {...{ image: image1}} />
         </Col>
       </Row>
