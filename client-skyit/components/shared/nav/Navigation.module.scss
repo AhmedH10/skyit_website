@@ -288,6 +288,12 @@
     top: 0rem;
     }
 
+    .home-nav-items-wrapper .rightDiv {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
     .home-nav-items-wrapper .rightDiv >* {
      margin-right: 10px;
     }
