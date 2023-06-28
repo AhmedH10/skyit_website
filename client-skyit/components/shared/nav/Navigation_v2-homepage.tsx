@@ -17,8 +17,12 @@ const Navigation = () => {
       {
         console.log(rootElement)
         if (rootElement!==null)
+        {
+
+        
             rootElement.style.overflowY = "hidden";
         // let rootElement = document.querySelector(':root')
+        }
         
       }
 
