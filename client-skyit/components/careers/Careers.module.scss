@@ -371,11 +371,10 @@
 .job-desc {
 	margin: 2.5em;
 	padding: 2em;
-	background: linear-gradient(rgb(0, 0, 0), rgb(0, 0, 0)) padding-box,
-		linear-gradient(to bottom right, rgba(255, 255, 255, 0.708), rgba(9, 64, 16, 0.601)) border-box;
-	border-radius: 12px;
-	border: 1px solid transparent;
-	box-shadow: 0 10px 10px #182e589f;
+	border-radius: 10px;
+	background: linear-gradient(153deg, #06120F 0%, #000 100%);
+	box-shadow: 0px 4px 24px -1px rgba(0, 0, 0, 0.20);
+	backdrop-filter: blur(20px);;
 }
 
 
@@ -786,6 +785,7 @@
 .jobLoc, .jobType {
 	position: relative;
 	z-index: 1;
+	white-space: nowrap;
 }
 
 .jobLoc {
@@ -801,7 +801,7 @@
 }
 
 .here {
-	margin-top: 0.3rem;
+	margin-top: 0.4rem;
 }
 
 .here, .time {
@@ -810,14 +810,62 @@
 }
 
 .time {
-	margin-top: 0.4rem;
-	margin-left: -8.8rem;
+	margin-top: 0.5rem;
+	margin-left: -8rem;
 }
 
 @media (max-width: 446px) {
 	.here, .time {
 		width: 1.8rem;
 	}
+}
+
+.salary, .skill, .skill1, .skill2 {
+	white-space: nowrap;
+}
+
+.salary {
+	margin-left: 3rem;
+}
+
+.rect {
+	position: fixed;
+	top: 4.3rem;
+	left: 20.2rem;
+}
+
+.skill {
+	margin-left: 3rem;
+}
+
+.rect1 {
+	position: fixed;
+	top: 3.5rem;
+	left: 32.2rem;
+}
+
+.skill1 {
+	margin-left: 3rem;
+}
+
+.rect2 {
+	position: fixed;
+	top: 3.5rem;
+	left: 36.95rem;
+}
+
+.skill2 {
+	margin-left: 3rem;
+}
+
+.rect3 {
+	position: fixed;
+	top: 3.5rem;
+	left: 41.7rem;
+}
+
+.btn {
+	margin-top: 3rem;
 }
 
 .BottomRow {

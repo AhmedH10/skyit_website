@@ -6,14 +6,14 @@ import Image from "next/image";
 import Rect from "../../public/assets/Rect332.png";
 import Here from "../../public/assets/Vector1.png";
 import Time from "../../public/assets/Vector2.png";
+import Rect1 from "../../public/assets/Rect1.png";
+import Rect2 from "../../public/assets/Rect2.png";
 
 interface Props {
     info: any;
     info2: any;
     area: string;
 }
-
-
 
 const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
     const [selected, setSelected] = useState<null | boolean>(null);
@@ -55,18 +55,34 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                             <Image width={16} height={18} src={Time} alt="Format of Job" />
                                           </div>
                                           <div className={styles.jobType}>{ele.JobType}</div>
+                                          <div className={styles.rect}>
+                                            <Image width={250} height={100} src={Rect1} alt="Format of Job" />
+                                          </div>
+                                          <div className={styles.salary}>{ele.Salary}</div>
+                                          <div className={styles.rect1}>
+                                            <Image width={140} height={130} src={Rect2} alt="Format of Job" />
+                                          </div>
+                                          <div className={styles.skill}>{ele.Skill}</div>
+                                          <div className={styles.rect2}>
+                                            <Image width={140} height={130} src={Rect2} alt="Format of Job" />
+                                          </div>
+                                          <div className={styles.skill1}>{ele.Skill}</div>
+                                          <div className={styles.rect3}>
+                                            <Image width={140} height={130} src={Rect2} alt="Format of Job" />
+                                          </div>
+                                          <div className={styles.skill2}>{ele.Skill}</div>
                                         </div>
                                     </div>
                                     <h1>{selected === i ? <MdOutlineKeyboardArrowDown></MdOutlineKeyboardArrowDown> : <MdOutlineKeyboardArrowUp></MdOutlineKeyboardArrowUp>}</h1>
                                 </div>
 
                                 <div className={selected === i ? styles['show'] : styles['content']}>
-                                <hr />
+                                {/*<hr />*/}
 
                                     <header>
-                                        <h1 className={styles['inner-job-title']}>{ele.JobTitle}</h1>
+                                        {/*<h1 className={styles['inner-job-title']}>{ele.JobTitle}</h1>*/}
 
-                                        <h5 className="fw-bold">Job Description:</h5>
+                                        <h5 className="fw-bold mt-3">Job Description:</h5>
                                         <p className="m-4">{ele.Descript}</p>
                                     </header>
 
@@ -150,9 +166,9 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                             Apply Now
                                         </Button>
                                     </footer>*/}
-                                    <div className="buttonContainer text-center">
+                                    <div className="text-center">
                                       <Button className="btn" variant="" type="submit" style={{ border: "none", background: "none", padding: 0,  height: '50'}}>
-                                      <img src="https://www.linkpicture.com/q/ApplyN_2.png" style={{maxWidth: '40%', maxHeight: '50%' }} />
+                                      <img className={styles.btn} src="https://www.linkpicture.com/q/ApplyN_2.png" style={{maxWidth: '40%', maxHeight: '50%' }} />
                                       </Button>
                                       </div>
                                   </div>
