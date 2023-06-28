@@ -8,9 +8,10 @@ interface Props {
   title: any;
   text: any;
   image: any;
+  image2: any;
 }
 
-const ServiceCard: React.FC<Props> = ({ title, text, image }) => {
+const ServiceCard: React.FC<Props> = ({ title, text, image,image2 }) => {
   return (
     <div>
       <div className={styles["consulting-cards"]}>
@@ -23,6 +24,13 @@ const ServiceCard: React.FC<Props> = ({ title, text, image }) => {
                   src={image}
                   className={styles["yellow-sate"]}
                 />
+                <div className={styles["komet-logo"]}>
+                <Image
+                  alt="image"
+                  src={image2}
+                  
+                />
+                </div>
               </div>
             </Card>
           </Col>

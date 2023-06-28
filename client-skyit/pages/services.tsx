@@ -9,7 +9,8 @@ import SatelliteCard from "../components/imageCard/ImageCardSatellite";
 import SateCard from "../components/imageCard/ImageCardSate";
 import BackgroundImage from "../public/assets/pilot.png";
 import counsultingImage from "../public/assets/BlueBall.png";
-import satellite1 from "../public/assets/KometGroup.png";
+import satellite1 from "../public/assets/KometSate.png";
+import kometlogo from "../public/assets/kometlogo.png";
 import satellite2 from "../public/assets/BluePlane.png";
 import Footer from "../components/shared/footer/Footer";
 import Work1 from "../public/assets/westj.png";
@@ -39,6 +40,7 @@ const Satellite1 = {
   title: "Komet ",
   text: "Fleet Services utilize Clean Technologies for asset management and emissions reduction while streaming your operations.",
   image: satellite1,
+  image2: kometlogo,
 };
 
 const Satellite2 = {
