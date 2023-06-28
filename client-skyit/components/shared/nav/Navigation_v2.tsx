@@ -16,15 +16,21 @@ const Navigation = () => {
       setIsCollapsed(!isCollapsed);
 
       let rootElement = document.getElementsByTagName("html")
+    //   let overlayScroll = document.getElementsByClassName("home-overlay")
+
+    // let overlayScroll = document.querySelectorAll<HTMLElement>('.home-overlay')
 
       if(!isCollapsed)
       {
         console.log(rootElement)
+        // console.log(overlayScroll)
         if (rootElement[0] !==null)
         {
 
         
             rootElement[0].style.overflowY = "hidden";
+            // overlayScroll.item(0).style.overflow="auto";
+            // overlayScroll[0].setAttribute("overflowY", "auto");
         // let rootElement = document.querySelector(':root')
         }
         
@@ -33,6 +39,8 @@ const Navigation = () => {
       else {
         if(rootElement[0]!==null)
             rootElement[0].style.overflowY = "visible";
+            // overlayScroll.item(0).style.overflow="hidden";
+            // overlayScroll[0].setAttribute("overflowY", "hidden");
       }
     };
 
