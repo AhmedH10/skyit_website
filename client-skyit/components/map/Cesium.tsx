@@ -1,7 +1,7 @@
 import { Viewer, Entity, PointGraphics, EntityDescription, BillboardGraphics, ShadowMap, Globe, Clock, ImageryLayer, CameraFlyHome, Camera, CameraFlyTo} from 'resium'
 import { JulianDate, ClockRange, ClockStep, ImageryProvider, createWorldImagery, Ion, IonImageryProvider, createWorldTerrainAsync, Timeline, destroyObject, ClockViewModel } from 'cesium';
 import { Cartesian3, createWorldTerrain, IonResource, CesiumTerrainProvider } from "cesium";
-import { useEffect, useMemo, useState, useRef } from 'react';
+import { useEffect, useMemo, useState, useRef, SetStateAction } from 'react';
 import axios from 'axios';
 import Navigation from '../shared/nav/Navigation_v2-homepage';
 import Footer from '../shared/footer/Footer-home';
@@ -39,7 +39,7 @@ export default function Cesium() {
         const asyncFunction = async() =>{
             try {
                 await axios.get('https://opensky-network.org/api/states/all')
-                    .then(res => {
+                    .then((res: { data: { states: SetStateAction<never[]>; }; }) => {
                         setOpenSkyData(res.data.states);
                     });
                     
@@ -80,14 +80,7 @@ export default function Cesium() {
       <>
       <div className='credit-display' id='2'>1</div>
       <Viewer 
-      style={{
-          position: "relative",
-          height: "200vh",
-          top: 0,
-          left: 0,
-          right: 0,
-          bottom: 0,
-        }} 
+      className='viewer'
         
         timeline={false}
         fullscreenButton={false}

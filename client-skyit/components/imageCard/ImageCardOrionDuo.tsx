@@ -3,7 +3,7 @@ import Card from 'react-bootstrap/Card';
 import CardGroup from 'react-bootstrap/CardGroup';
 import Image from "next/image";
 import Button from 'react-bootstrap/Button';
-import learnMoreButton from '../../public/assets/updated_button.png';
+import learnMoreButton from '../../public/assets/Vector (1).png'
 import OrionDuo from "../../public/assets/Orion Duo (1).png";
 import orionduo_tablet from "../../public/assets/Group 404.png";
 import fillerText from "../../public/assets/Group 411 (1).png";
@@ -11,14 +11,14 @@ import Head from "next/head";
 
 interface Props {
     // title: any;
-    // text: any;
+    text: any;
     // buttontext: any;
     // image: any;
 }
 
 const OrionDuoCard: React.FC<Props> = ({
     // title,
-    // text,
+    text
     // buttontext,
     // image,
 }) => {
@@ -41,15 +41,15 @@ const OrionDuoCard: React.FC<Props> = ({
                         <Image src={orionduo_tablet} alt="image" />
                     </div>
                 </Card.Body>
-{/* 
-                <Card.Body>
-                    <div className={styles['orionduo-filler-text']}>
-                        <Image 
-                            alt="image"
-                            src={fillerText}
-                            />
-                    </div>
-                </Card.Body> */}
+
+                {/* <Card.Body> */}
+                    {/* <div className={styles['orionduo-text']}> */}
+                        <Card.Text className={styles['orionduo-text']}>
+                            {text}
+                        {/* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu pellentesque viverra gravida */}
+                        </Card.Text>
+                    {/* </div> */}
+                {/* </Card.Body> */}
 
                 <Card.Body style={{paddingBottom: '0%'}}>
                     <div className={styles['orionduo-button']}>
