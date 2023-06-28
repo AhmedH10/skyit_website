@@ -1162,7 +1162,7 @@
   .komet-logo{
     margin-left: 20%;
     margin-top: 20%;
-    transform: translateY(230%);
+    transform: translateY(180%);
     overflow-y: visible;
 
   }
@@ -1198,7 +1198,7 @@
     transform: scale(1.15) translate(-20px, -40px);
   }
   .hand-text{
-    margin-top: -10%;
+    margin-top: 0%;
     margin-left: 20%;
     max-width: 400px;
     text-align: left;
@@ -1276,9 +1276,9 @@
 
   .plane-text{
     .small-title{
-      padding-left: 80%;
+      padding-left: 90%;
       margin-top: -20%;
-      font-size: larger;
+      font-size: 100%;
       min-width: 300px;
     }
     .intr-text{
@@ -1288,27 +1288,27 @@
       margin-top: -5%;
       text-align: right;
       font-weight: 200;
-      font-size: larger;
+      font-size: 100%;
       min-width: 300px;
       
     }
   }
 
   .sate-text{
-    margin-left: -20%;
+    margin-left: -25%;
     .small-title{
       margin-top: 30%;
       margin-left: 15%;
       min-width: 300px;
-      font-size: larger;
+      font-size: 100%;
     }
     .intr-text{
-      max-width: 200px;
+      min-width: 250px;
       margin-left: 15%;
       margin-top: -2%;
       text-align: left;
       font-weight: 200;
-      font-size: larger;
+      font-size: 100%;
     }
     
   }
@@ -1316,9 +1316,9 @@
   .sate-text2{
     .small-title{
       margin-top: -10%;
-      margin-left: 90%;
+      margin-left: 105%;
       min-width: 200px;
-      font-size: larger;
+      font-size: 100%;
     }
     .intr-text{
       max-width: 150px;
@@ -1326,7 +1326,7 @@
       margin-top: -5%;
       min-width: 200px;
       text-align: right;
-      font-size: larger;
+      font-size: 100%;
     }
     
   }
