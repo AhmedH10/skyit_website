@@ -22,7 +22,9 @@
 
 .star-background{
  
- background-color:black;
+  background-image: url('../../public/assets/service-bkg.png');
+  background-repeat: no-repeat;
+  background-size: cover;
  
 }
  
@@ -1251,24 +1253,23 @@
   }
   .hand-banner{
     margin: 0;
-    transform: scale(1.15) translate(-30px, -50px);
+    transform: scale(1.15) translate(-20px, -40px);
   }
   .hand-text{
-    margin-top: 5%;
+    margin-top: 10px;
     margin-left: 20%;
     max-width: 400px;
     text-align: left;
   }
   .service-title{
     font-size: 110%;
-    margin-left: -30%;
   }
   .offer-title{
-    font-size: 110%;
+    font-size: 90%;
   }
   .offer-text{
     margin-top: -1%;
-    font-size: 110%;
+    font-size: 90%;
     max-width: 350px;
     line-height: 1.5;
   }
