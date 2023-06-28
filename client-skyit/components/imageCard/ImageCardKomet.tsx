@@ -123,6 +123,7 @@ const KometCard: React.FC<Props> = ({
                                     <Image 
                                       alt="image"
                                       src={ learnMoreButton }
+                        
                                     />  
 
                                     {/* <button className={styles['komet-actual-button']}>Learn More</button> */}

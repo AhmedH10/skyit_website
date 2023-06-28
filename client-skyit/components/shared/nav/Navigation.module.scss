@@ -280,3 +280,37 @@
       margin-top: 4rem;
     }
   }
+
+  @media screen and (min-width:992px) and (max-width:1315px)
+  {
+    .home-nav-items-wrapper {
+    left: 35%;
+    top: 0rem;
+    }
+
+    .home-nav-items-wrapper .rightDiv >* {
+     margin-right: 10px;
+    }
+
+    .home-nav-items-wrapper .rightDiv:first-child {
+      // margin-left: 20px;
+    }
+
+
+  }
+
+
+  @media screen and (min-width:1316px) and (max-width:1386px)
+  {
+    .home-nav-items-wrapper .rightDiv .nav-link-home:last-child {
+      margin-right: 0px;
+      // padding-right: 0px;
+    }
+
+    .navWhole {
+      // width: 130%;
+      justify-content:left;
+    }
+
+  }
+  
