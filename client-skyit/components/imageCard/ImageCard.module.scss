@@ -942,51 +942,6 @@
 
 //community
 
-.community-body{
-  background-color:black;
-  background-image: url(../../public/assets/MapConnections4.png);
-    background-repeat: no-repeat;
-    background-position: top;
-    background-size: 340% 520%;
-    background-position-y: -1000px;
-    
-}
-
-.community-title {
-  color: #CEE8FF;
-    padding: 2em 2em 0em 2em;
-    font-weight: 700;
-    font-size: 3em;
-    text-align: center;
-    color: #CEE8FF;
-    text-shadow: 0px 4px 11.29px #48A7FF;
-    margin-bottom: 2%;
-}
-
-.image-text-overlay {
-  position: relative;
-  top: 120px;
-  font-family: Inter;
-  margin-top: 50%;
-  margin-bottom:35%;
-  margin-left: 15%;
-  margin-right: 15%;
-
-}
-
-.community-text {
-  font-size: 2rem;
-  font-weight: 400;
-  margin-top: auto;
-  margin-bottom: 2rem;
-  text-align: center;
-  display: flex;
-  flex-direction: column;
-  font-family: Inter;
-  height: 100%;
-  width: 100%;
-}
-
 .info-div {
   display: flex;
   justify-content: center;
@@ -994,68 +949,10 @@
   font-family: Inter;
 }
 
-.community-title {
-  margin-bottom: 10%;
-}
-
-.image-container .image-middle2 {
-  position: absolute;
-  top: 20vw;
-}
-
-@media screen and (max-width:700px) {
-
-  .community-title {
-    font-size: 21px;
-    text-align: center;
-    margin-top: 8vw;
-    z-index: 1;
-  }
-  
-  .community-text {
-    font-size: 16px;
-    font-weight: 400;
-    margin-top: auto;
-    margin-bottom: 2rem;
-    tex-align: center;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin-left: 2rem;
-    margin-right: 2rem;
-  }
-}
-
-.templ {
-  max-width: 100%;
-  height: auto;
-  margin: 0% 20% 0% 20%;
-  padding: 2%;
-}
-
-.caro-templ {
-  max-width: 885px;
-  margin: 0% auto 5% auto;
-  img{
-      border-radius: 10%;
-  }
-}
-
-.templ .empower-card {
+.empower-card {
   background-color: #000000;
   position: relative;
-  width: 100%;
-  max-width: 100%;
-}
-
-.astronaut {
-  background-color: transparent;
-  position: absolute;
-  bottom: 10vw;
-  width: 5rem;
-  min-width: 5rem;
-  left: 95%;
-  z-index: 1;
+  justify-content: center;
 }
 
 .empower-logo {
@@ -1075,38 +972,66 @@
   font-size: large;
 }
 
+.bg_globe {
+  background-image: url(../../public/assets/comm_globe.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center bottom;
+}
+
 @media (max-width: 768px){
+  .templ {
+    position: relative;
+    max-width: 100%;
+    height: auto;
+    margin: 10% 15% 0% 15%;
+    padding: 0%;
+  }
+  .caro-templ {
+    position: relative;
+    width: 100%;
+    padding: 10%;
+    filter: drop-shadow(0em 0em 4vh #0CFFFF);
+    img{
+        border-radius: 10%;
+    }
+  }
+  .carousel-indicators [data-bs-target]{
+    width: 10px;
+    border-radius: 50%;
+    height: 10px;
+  }     
   .text-card p {
     font-size: 14px;
   }
 }
 
 @media (min-width: 769px){
+  .templ {
+    position: relative;
+    max-width: 90%;
+    height: auto;
+    margin: 10% 15% 0% 15%;
+    padding: 10%;
+  }
+  .caro-templ {
+    position: relative;
+    width: 80%;
+    margin: 8% 10% 0% 10%;
+    justify-content: center;
+    padding: 5%;
+    filter: drop-shadow(0em 0em 4vh #0CFFFF);
+    img{
+        border-radius: 10%;
+    }
+  }
+  .carousel-indicators [data-bs-target]{
+    width: 20px;
+    border-radius: 50%;
+    height: 20px;
+  }    
   .text-card p {
     font-size: 21px;
-  }
-}
-
-.button.btn {
-  white-space: nowrap;
-  overflow: hidden;
-}
-
-@media (max-width: 600px) {
-  .button.btn {
-    font-size: small;
-  }
-}
-
-@media (min-width: 601px) and (max-width: 900px) {
-  .button.btn {
-    font-size: 14px;
-  }
-}
-
-@media (min-width: 901px) {
-  .button.btn {
-    font-size: large;
   }
 }
 
