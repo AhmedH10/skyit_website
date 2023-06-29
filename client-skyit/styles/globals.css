@@ -892,6 +892,64 @@ a {
   }
 }
 
+@media screen and (width:896px) and (height:414px)
+{
+  .home-pioneering {
+    top: 25%;
+    width: 50%;
+  }
+}
+
+@media screen and (width:844px) and (height:390px)
+{
+  .home-pioneering {
+    top: 28%;
+    width: 50%;
+  }
+
+}
+
+@media screen and (width:740px) and (height:360px)
+{
+  .home-pioneering {
+    top: 30%;
+    /* width: 30%; */
+  }
+
+  .home-pioneering-description {
+    top: 40%;
+  }
+
+  .promise-container {
+    position: relative;
+    top: -56%;
+  }
+}
+
+@media screen and (width:851px) and (height:393px)
+{
+  .home-pioneering {
+    top: 28%;
+    width: 50%;
+  }
+}
+
+@media screen and (width:667px) and (height:375px)
+{
+  .home-pioneering {
+    top: 38%;
+    width: 50%;
+  }
+
+  .home-pioneering-description {
+    top: 40%;
+  }
+
+  .promise-container {
+    position: relative;
+    top: -60%;
+  }
+}
 
 /* @media only screen and (max-height:575.98px)
 {
