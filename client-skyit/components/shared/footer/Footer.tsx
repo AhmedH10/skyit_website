@@ -27,6 +27,7 @@ width={600}
             
            
     <div className={styles["icons"]}>
+      <div className={styles["icons-container"]}>
     <div className={styles["icons-line1"]}></div>
     <div><h6  className={styles["icons-header"]}>Connect with us:</h6></div>
 
@@ -72,6 +73,7 @@ width={70}
     </p>
     </div>
  <div className={styles["icons-line2"]}></div>
+ </div>
   </div>
   
         
