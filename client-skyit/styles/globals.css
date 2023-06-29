@@ -909,6 +909,25 @@ a {
 
 }
 
+@media screen and (width:915px) and (height:412px)
+{
+  .home-pioneering {
+    top: 30%;
+    width: 50%;
+  }
+
+  .home-pioneering-description {
+    top: 35%;
+  }
+}
+
+@media screen and (width:360px) and (height:740px)
+{
+  .home-pioneering {
+    width: 77%;
+  }
+}
+
 @media screen and (width:740px) and (height:360px)
 {
   .home-pioneering {
