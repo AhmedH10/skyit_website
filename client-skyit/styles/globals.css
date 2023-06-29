@@ -658,7 +658,7 @@ a {
 @media only screen and (min-width:576px) and (max-width:601px)
 {
   .promise-container {
-    top: -30%;
+    top: 30%;
   }
 }
 
