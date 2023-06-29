@@ -382,7 +382,7 @@ a {
 @media screen and (min-width:507px) and (max-width:533px)
 {
   .promise-container {
-    top: 13%;
+    top: 16%;
   }
 }
 
@@ -405,7 +405,7 @@ a {
   }
 
   .home-pioneering-description {
-    top: 35%;
+    top: 36%;
   }
 
   .promise-container {
@@ -539,7 +539,7 @@ a {
 
   .home-pioneering {
     /* margin-top: 189%; */
-    font-size: large;
+    font-size: 24px;
   }
 }
 
@@ -828,6 +828,10 @@ a {
 {
   .promise-container {
     top: 45%;
+  }
+
+  .promise-content>*{
+    margin-right: 4%;
   }
 }
 
