@@ -25,7 +25,7 @@
   .title {
     font-family: Inter;
     font-size: 21px;
-    font-weight: bold;
+    font-weight: normal;
     line-height: 98.5%;
     margin-bottom: 5%;
     font-size: x-large;
@@ -95,6 +95,7 @@
   .text {
     text-align: left;
     font-family: Inter;
+    margin: 0;
   }
 
   @media (min-width: 769px) {

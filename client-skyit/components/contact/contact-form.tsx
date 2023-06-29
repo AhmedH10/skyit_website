@@ -19,7 +19,7 @@ const ContactForm = () => {
   return (
     <>
       <div className={styles["stars-background"]}>
-        <h2 className={styles["title"]}>We&apos;d love to hear from you!</h2>
+        <h2 className={styles["title"]}></h2>
         <div className={styles["contact-grid"]}>
           <div>
             <Container>
@@ -122,9 +122,9 @@ const ContactForm = () => {
                       as="textarea"
                       placeholder="Message"
                       style={{
-                        background: "linear-gradient(180deg, rgba(72, 167, 255, 0.2) 0%, rgba(12, 255, 255, 0.2) 100%)",
+                        background: "linear-gradient(180deg, rgba(72, 167, 255, 0.14) 0%, rgba(12, 255, 255, 0.14) 100%)",
                         color: "white",
-                        border: "",
+                        borderColor: "transparent",
                         borderBottom: "",
                         //borderRadius:"0%",
                         borderTopRightRadius: "",
@@ -138,123 +138,52 @@ const ContactForm = () => {
                   </FloatingLabel>
                 </Form.Group>
 
-                <div className="buttonContainer text-center">
+                <div className={`buttonContainer ${styles.buttonContainer}`}>
                   <Button
-                    className="btn "
+                    className="btn"
                     variant=""
                     type="submit"
-                    style={{
-                      border: "1.4px solid rgba( 255, 255, 255, 0.18 )",
-                      boxShadow: "0 8px 32px 0 rgba( 31, 38, 135, 0.37 )",
-                      background: "linear-gradient(to right, gray, black)",
-                      width: "40%",
-                      fontSize: "1.8rem",
-                      fontWeight: "bold",
-                      color: "white",
-                      marginBottom: "12%",
-                      borderRadius: "20px",
-                    }}
-                  >
-                    Send
-                  </Button>
+                    style={{ border: "none", background: "none", padding: 0,  height: '50'}}
+                    >
+                  <img
+                    src="https://www.linkpicture.com/q/contact-send-button.png"
+                    className={styles.buttonImage}
+                      />
+                </Button>
                 </div>
               </Form>
             </Container>
           </div>
 
           <Row
-            className="d-flex justify-content-center align-items-center"
-            style={{ marginBottom: "7%" }}
-          >
-            <Col xs={6} className="text-white text-center">
-              <div style={{ marginLeft: "25%", fontSize: "170%" }}>
-                <div>
-                  <h4 className={styles.address}>Address:</h4>
+            className="d-flex justify-content-between"
+            style={{ marginTop: "9%", marginBottom: "7%" }}
+            >
+            <Col xs={6}  className="text-white">
+            <div>
+                  <h4 className={styles.address}>Address</h4>
                 </div>
-                <div>330-5th Ave SW, 18 Floor</div>
+            <div className={styles['body']}>
+                <div>18 Floor, 330-5th Ave SW,</div>
                 <div>Calgary, AB T2P 0L4</div>
-              </div>
-            </Col>
-            <Col xs={6} className="text-white text-center">
-              <div style={{ marginRight: "25%", fontSize: "170%" }}>
-                <div>
-                  <h4 className={styles.hours}>Buisness Hours:</h4>
-                </div>
                 <div>Monday-Friday</div>
                 <div>8:30AM-5:30PM</div>
               </div>
             </Col>
-          </Row>
-
-          <Row>
-            <Col xs={12} className="text-white text-center">
-              <div style={{ fontSize: "180%", marginBottom: "2%" }}>
-                <h4 className={styles.email}>Email:&nbsp;</h4>
-                admin@gbcsgroup.com
+            <Col xs={6} className="text-white text-end">
+                <div>
+                  <h4 className={styles.hours}>Contact Information</h4>
+                </div>
+                <div className={styles['body']}>
+                <div>Email: partners@skyit.services</div>
+                <div>Phone: 403-607-9747</div>
               </div>
             </Col>
           </Row>
 
-          <Row>
-            <Col
-              xs={12}
-              className="d-flex justify-content-center align-items-center"
-            >
-              <FaFacebook
-                style={{
-                  color: "white",
-                  marginRight: "2%",
-                  fontSize: "350%",
-                  borderRadius: "none",
-                }}
-              ></FaFacebook>
-              <FaInstagram
-                style={{ color: "white", marginRight: "2%", fontSize: "350%" }}
-              ></FaInstagram>
-              <FaLinkedin
-                style={{ color: "white", fontSize: "350%" }}
-              ></FaLinkedin>
-            </Col>
-          </Row>
 
-          {/* <div className={styles["contact-info"]}>
-            <h3>Address:</h3>
-            <p>
-              330 - 5th Ave SW, 18 Floor<br></br>Calgary, AB T2P 0L4
-            </p>
-            <h3>Business Hours:</h3>
-            <p>
-              Monday - Friday<br></br>8:30AM-5:30PM MST
-            </p>
-            <h3>Email:</h3>
-            <p>admin@skyit.services</p>
-            <h3>Phone:</h3>
-            <p>+1 (415) 941-6001</p>
-            <h3>Find us on:</h3>
-            <div className={styles["contact-socials"]}>
-              <a
-                href="https://www.instagram.com/gbcsgroupcanada/?hl=en"
-                target="_blank"
-                rel="noreferrer"
-              >
-                <FaInstagram />
-              </a>
-              <a
-                href="https://www.youtube.com/channel/UCzk6sM6GQzxwMrdHoDCTFDQ/featured"
-                target="_blank"
-                rel="noreferrer"
-              >
-                <FaYoutube />
-              </a>
-              <a
-                href="https://ca.linkedin.com/company/gbcs-group-ltd."
-                target="_blank"
-                rel="noreferrer"
-              >
-                <FaLinkedin />
-              </a>
-            </div>
-          </div> */}
+
+          
         </div>
 
         <Footer />

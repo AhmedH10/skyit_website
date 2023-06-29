@@ -18,7 +18,7 @@ import button from "../public/assets/join-now-button.png"
 import InfoCard from "../components/imageCard/InfoCard"
 import Banner from "../components/shared/nav/Navigation_v2";
 import styles from "../components/imageCard/ImageCard.module.scss";
-import Box from "../components/sustainability-plus/BoxCard"
+import Box from "../components/community/BoxCard"
 import { relative } from "path";
 
 const Community: NextPage=()=>{
@@ -29,7 +29,6 @@ const Community: NextPage=()=>{
   };
 
   const cardOneProps = {
-    astro: astronaut,
     logo: empower,
   }
 
@@ -59,18 +58,14 @@ const Community: NextPage=()=>{
           <div className={styles['nav']}>
             <Banner/>
           </div>
-        {/*top section*/}
-        <div className={styles["top-container"]}>
-          <div className={styles["map-div"]}>
-            <Image alt="image" src={Map} objectFit="cover"/>
-          </div>
+        
+        <div className={styles['bg_globe']} style={{paddingTop: "63%"}}>
           <div className={styles["info-div"]}>
             <Box {...communityProp}/>
           </div>
+          <EmpowerCard {...cardOneProps}></EmpowerCard>
+          <CarouselC {...cardTwoProps}></CarouselC>
         </div>
-
-        <EmpowerCard {...cardOneProps}></EmpowerCard>
-        <CarouselC {...cardTwoProps}></CarouselC>
         <InfoCard {...cardThreeProps}></InfoCard>
         <Footer />
       </div>
