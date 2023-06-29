@@ -40,11 +40,11 @@ const Navigation = () => {
                     <div className={styles['defaultRightDiv']}>
                         <Nav className="ms-auto">
                             <Nav.Link className={styles['nav-link']} href="/">Home</Nav.Link>
-                            <Nav.Link className={styles['nav-link']} href="/sustainability">Sustainability</Nav.Link>
                             <Nav.Link className={styles['nav-link']} href="/leadership">Leadership</Nav.Link>
-                            <Nav.Link className={styles['nav-link']} href="/services">Our Services</Nav.Link>
-                            <Nav.Link className={styles['nav-link']} href="/careers">Careers</Nav.Link>
+                            <Nav.Link className={styles['nav-link']} href="/services">Airline Services</Nav.Link>
                             <Nav.Link className={styles['nav-link']} href="/community">Community</Nav.Link>
+                            <Nav.Link className={styles['nav-link']} href="/sustainability">Sustainability</Nav.Link>
+                            <Nav.Link className={styles['nav-link']} href="/careers">Careers</Nav.Link>
                             <Nav.Link className={styles['nav-link']} href="/contact-us">Contact Us</Nav.Link>
                         </Nav>
                     </div>
