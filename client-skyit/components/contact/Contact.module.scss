@@ -8,11 +8,7 @@
   .title {
     color: #CEE8FF;
     text-align: center;
-    text-shadow: 0px 4px 11.27px #48A7FF;
-    font-family: Inter;
-    font-weight: 700;
-    line-height: 98.523%;
-    padding-top: 15rem;
+    padding-top: 50rem;
     //padding-bottom: 2.5rem;
   }
 // }
@@ -91,13 +87,29 @@
   width: 70%;
 }
 
-.address {
-  font-weight: bold;
+.buttonContainer {
+  text-align: center;
 }
 
-.hours {
-  font-weight: bold;
+.buttonContainer img {
+  max-width: 60%;
+  max-height: 50%;
 }
+/*Text Sizes*/
+.address{
+  font-size: 170%;
+  margin-left: 3%;
+}
+.hours{
+  font-size: 170%;
+  margin-left: 3%;
+}
+.body {
+  font-size: 130%;
+  margin-left: 3%;
+  margin-right: 3%;
+}
+
 
 .email {
   display: inline-block;
@@ -125,14 +137,14 @@
 
 .wholeDivBackground{
   background-color: black;
-  // background-image: url('../../public/assets/CUAirplane.svg');
+  background-image: url('../../public/assets/contact-backg.png');
   // background-repeat: no-repeat;
   // width: 100%;
   // height: 100%;
 }
 
 .backgroundImage{
-  background: url('../../public/assets/Plane.png');
+  background: url('../../public/assets/Plane-updated.png');
   //border-radius: 174.5px;
   background-repeat: no-repeat;
   background-size: 50% auto;
@@ -162,49 +174,111 @@
   }*/
 }
 
-@media (min-width: 300px) and (max-width: 389px) {
+@media (max-width: 299px) {
   .backgroundImage {
     background-size: 90%;
-    margin-top: -87rem;
+    margin-top: -50rem;
   }
 
   .title {
-    font-size: 21px;
-    margin-top: 4rem;
-    margin-left: -2rem;
+    margin-top: -65rem;
   }
+  
+    /*Text Sizes*/
+    .address{
+      font-size: 50%;
+      }
+    .hours{
+      font-size: 50%;
+      }
+    .body {
+      font-size: 40%;
+      }
+}
+
+@media (min-width: 300px) and (max-width: 389px) {
+  .backgroundImage {
+    background-size: 90%;
+    margin-top: -55rem;
+  }
+
+  .title {
+    margin-top: -55rem;
+    
+  }
+ 
+  /*Text Sizes*/
+    .address{
+      font-size: 80%;
+      margin-left: 1%;
+      }
+    .hours{
+      font-size: 80%;
+      margin-left: 1%;
+      }
+    .body {
+      font-size: 55%;
+      margin-left: 1%;
+      margin-right: 1%;
+      }
 }
 
 @media (min-width: 390px) and (max-width: 499px) {
   .backgroundImage {
     background-size: 90%;
-    margin-top: -85rem;
+    margin-top: -55rem;
   }
 
   .title {
-    font-size: 21px;
-    margin-top: 8rem;
-    margin-left: -2rem;
+    margin-top: -55rem;
   }
+  /*Text Sizes*/
+  .address{
+    font-size: 90%;
+    margin-left: 1%;
+    }
+  .hours{
+    font-size: 90%;
+    margin-left: 1%;
+    }
+  .body {
+    font-size: 70%;
+    margin-left: 1%;
+    margin-right: 1%;
+    }
 }
 
 @media (min-width: 500px) and (max-width: 599px) {
   .backgroundImage {
     background-size: 80%;
-    margin-top: -84rem;
+    margin-top: -65rem;
   }
 
   .title {
     font-size: 21px;
-    margin-top: 6rem;
+    margin-top: -35rem;
     margin-left: -2rem;
   }
+    /*Text Sizes*/
+  .address{
+      font-size: 110%;
+      margin-left: 1%;
+    }
+  .hours{
+      font-size: 110%;
+      margin-left: 1%;
+    }
+  .body {
+      font-size: 90%;
+      margin-left: 1%;
+      margin-right: 1%;
+    }
 }
 
 @media (min-width: 600px) and (max-width: 699px) {
   .backgroundImage {
     background-size: 80%;
-    margin-top: -85rem;
+    margin-top: -75rem;
   }
 
   .title {
@@ -212,43 +286,54 @@
     margin-top: -9rem;
     margin-left: -2rem;
   }
+      /*Text Sizes*/
+    .address{
+        font-size: 120%;
+      }
+    .hours{
+        font-size: 120%;
+      }
+    .body {
+        font-size: 100%;
+      }
+
 }
 
 @media (min-width: 700px) and (max-width: 799px) {
   .backgroundImage {
     background-size: 80%;
-    margin-top: -86rem;
+    margin-top: -70rem;
   }
 
   .title {
     font-size: 21px;
-    margin-top: -2rem;
+    margin-top: 10rem;
     margin-left: -2rem;
+    padding-top: 15rem;
   }
 }
 
 @media (min-width: 800px) and (max-width: 899px) {
   .backgroundImage {
     background-size: 80%;
-    margin-top: -88rem;
+    margin-top: -75rem;
   }
 
   .title {
-    font-size: 21px;
-    margin-top: 3rem;
-    margin-left: -2rem;
+    margin-top: -20rem;
+    
   }
 }
 
 @media (min-width: 900px) and (max-width: 991px) {
   .backgroundImage {
     background-size: 75%;
-    margin-top: -90rem;
+    margin-top: -70rem;
   }
 
   .title {
     font-size: 21px;
-    margin-top: 8rem;
+    margin-top: -25rem;
     margin-left: -2rem;
   }
 }
@@ -269,6 +354,7 @@
 @media (min-width: 1100px) and (max-width: 1318px) {
   .backgroundImage {
     margin-top: -79rem;
+    background-size: 50%;
   }
 
   .title {
@@ -280,7 +366,7 @@
 
 @media (min-width: 1319px) {
   .backgroundImage {
-    margin-top: -100rem;
+    margin-top: -90rem;
   }
 
   .title {
