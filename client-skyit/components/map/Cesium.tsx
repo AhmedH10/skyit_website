@@ -138,7 +138,7 @@ export default function Cesium() {
               <Entity key={data} position={Cartesian3.fromDegrees(parseFloat(data[5]), parseFloat(data[6]))}>
                   <BillboardGraphics 
                       // image={"https://img.icons8.com/doodle/48/null/airplane-take-off.png"}
-                      image={"https://img.icons8.com/external-konkapp-outline-color-konkapp/64/null/external-airplane-transportation-konkapp-outline-color-konkapp.png"}
+                      //image={"https://img.icons8.com/external-konkapp-outline-color-konkapp/64/null/external-airplane-transportation-konkapp-outline-color-konkapp.png"}
                       scale={0.4}
                   />
                   {/* <a target="_blank" href="https://icons8.com/icon/qC_dhM0a7ebN/airplane-take-off">Airplane Take Off</a> 
