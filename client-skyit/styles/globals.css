@@ -468,10 +468,10 @@ a {
 @media screen and (min-width:251px) and (max-width:281px)
 {
   .promise-content>* {
-    font-size: 12px;
+    font-size: 14px;
     margin-left: 5%;
     margin-right: 5%;
-    margin-top: -600%;
+    margin-top: -750%;
   }
 
   .home-pioneering {
