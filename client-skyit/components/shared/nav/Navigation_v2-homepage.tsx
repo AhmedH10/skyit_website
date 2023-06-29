@@ -3,7 +3,7 @@ import styles from "./Navigation.module.scss";
 import Image from "next/image";
 import Nav from 'react-bootstrap/Nav';
 import Navbar from 'react-bootstrap/Navbar';
-import logo from '../../../public/assets/SkyIT-logo-vector.png'
+import logo from '../../../public/assets/White SkyIT logo.png'
 import { FaBars, FaTimes } from 'react-icons/fa';
 
 const Navigation = () => {
