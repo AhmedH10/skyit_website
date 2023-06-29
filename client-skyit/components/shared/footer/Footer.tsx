@@ -106,7 +106,7 @@ width={70}
             <Nav.Link className={styles['nav-link']} href="/contact-us">Contact Us</Nav.Link>
   </Nav>*/}
 
-        {/*<h3 className={styles["text-bottom"]}>SkyIT 2023 - Powered by GBCS Group LTD.</h3> fn*/}
+        {/*<h3 className={styles["text-bottom"]}>SkyIT 2023 - Powered by GBCS Group LTD.</h3>*/}
         <h3 className={styles["text-bottom"]}>
           <ul>
             <li>Privacy</li>
