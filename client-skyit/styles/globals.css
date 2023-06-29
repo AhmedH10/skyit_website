@@ -375,7 +375,7 @@ a {
 @media screen and (width:534px)
 {
   .promise-container {
-    top: 10%;
+    top: 24%;
   }
 }
 
@@ -828,6 +828,13 @@ a {
 {
   .promise-container {
     top: 45%;
+  }
+}
+
+@media screen and (width:534px)
+{
+  .promise-container {
+
   }
 }
 
