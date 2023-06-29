@@ -4,7 +4,7 @@ import Image from "next/image";
 import Container from 'react-bootstrap/Container';
 import Nav from 'react-bootstrap/Nav';
 import Navbar from 'react-bootstrap/Navbar';
-import logo from '../../../public/assets/SkyIT-logo-vector.png'
+import logo from '../../../public/assets/White SkyIT logo.png'
 import { FaBars, FaTimes } from 'react-icons/fa';
 
 

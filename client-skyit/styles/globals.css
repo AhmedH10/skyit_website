@@ -831,6 +831,14 @@ a {
   }
 }
 
+@media screen and (max-width:375px) and (max-height:667px)
+{
+  .promise-container {
+    top: -30%;
+  }
+}
+
+
 /* @media only screen and (max-height:575.98px)
 {
   .promise-container {
