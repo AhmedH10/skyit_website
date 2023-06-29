@@ -921,6 +921,22 @@ a {
   }
 }
 
+@media screen and (width:720px) and (height:540px)
+{
+  .promise-container{
+    position: relative;
+    top: -55%;
+  }
+
+  .home-pioneering {
+    top: 42%;
+  }
+
+  .home-pioneering-description {
+    top: 48%;
+  }
+}
+
 @media screen and (width:360px) and (height:740px)
 {
   .home-pioneering {
