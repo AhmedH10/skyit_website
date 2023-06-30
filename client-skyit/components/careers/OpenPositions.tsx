@@ -60,7 +60,7 @@ const ITProps = [
 			"Excellent communication, collaborative, problem-solving, presentation, and organizational skills"
 		],
 		JobType: "Full-time",
-		Salary: "$20.00 – $40.00/hour",
+		Salary: "$20 – $40/hour",
 		Skill: "Skill",
 		Location: "Calgary/Remote",
 		Note: "We require a minimum of 30 hours per week commitment!"
@@ -94,7 +94,7 @@ const ITProps = [
 			"Excellent communication, collaborative, problem-solving, presentation, and organizational skills"
 		],
 		JobType: "Part-time",
-		Salary: "$18.00-$30.00/hour",
+		Salary: "$18-$30/hour",
 		Skill: "Skill",
 		Location: "Calgary/Remote",
 		Note: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu."
@@ -123,7 +123,7 @@ const ITProps = [
 			"Excellent communication, collaborative, problem-solving, presentation, and organizational skills"
 		],
 		JobType: "Part-time",
-		Salary: "$16.00-$30.00/hour",
+		Salary: "$16-$30/hour",
 		Skill: "Skill",
 		Location: "Calgary/Remote",
 		Note: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu."
@@ -155,7 +155,7 @@ const ITProps = [
 			"Excellent communication, collaborative, problem-solving, presentation, and organizational skills"
 		],
 		JobType: "Part-time",
-		Salary: "$18.00-$30.00/hour",
+		Salary: "$18-$30/hour",
 		Skill: "Skill",
 		Location: "Calgary/Remote",
 		Note: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu."
@@ -185,7 +185,7 @@ const ITProps = [
 			"Excellent communication, collaborative, problem-solving, presentation, and organizational skills"
 		],
 		JobType: "Part-time",
-		Salary: "$16.00-$25.00/hour",
+		Salary: "$16-$25/hour",
 		Skill: "Skill",
 		Location: "Calgary/Remote",
 		Note: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu."
@@ -216,7 +216,7 @@ const ITProps = [
 			"Experience with UI frameworks such as Bootstrap, Kendo, etc."
 		],
 		JobType: "Part-time",
-		Salary: "$15.00-$30.00/hour",
+		Salary: "$15-$30/hour",
 		Skill: "Skill",
 		Location: "Calgary/Remote",
 		Note: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu."
@@ -250,7 +250,7 @@ const ITProps = [
 			"Excellent communication, collaborative, problem-solving, presentation, and organizational skills"
 		],
 		JobType: "Part-time",
-		Salary: "$16.00-$30.00/hour",
+		Salary: "$16-$30/hour",
 		Skill: "Skill",
 		Location: "Calgary/Remote",
 		Note: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu."
@@ -284,7 +284,7 @@ const ITProps = [
 			"Excellent communication, collaborative, problem-solving, presentation, and organizational skills"
 		],
 		JobType: "Part-time",
-		Salary: "$15.00-$22.00/hour",
+		Salary: "$15-$22/hour",
 		Skill: "Skill",
 		Location: "Calgary/Remote",
 		Note: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu."
@@ -349,7 +349,7 @@ const AdminProps = [
 			"Experience in work creation, management, and collaborative hubs such as: Slack, Monday, Google Workspace.",
 		],
 		JobType: "Part-time",
-		Salary: "$15.00 – $22.00 per/hour",
+		Salary: "$15 – $22 per/hour",
 		Skill: "Skill",
 		Location: "Calgary/Remote",
 		Note: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu."
@@ -378,7 +378,7 @@ const AdminProps = [
 			"Experience in work creation, management, and collaborative hubs such as: Slack, Monday, Google Workspace."
 		],
 		JobType: "Part-time",
-		Salary: "$15.00 – $20.00/hour",
+		Salary: "$15 – $20/hour",
 		Skill: "Skill",
 		Location: "Calgary/Remote",
 		Note: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu."
@@ -407,7 +407,7 @@ const AdminProps = [
 			"Microsoft Excel proficiency & experience (intermediate/complex formulas) and Google sheets"
 		],
 		JobType: "Part-time",
-		Salary: "$15.00 – $20.00 per/hour",
+		Salary: "$15 – $20 per/hour",
 		Skill: "Skill",
 		Location: "Calgary/Remote",
 		Note: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu."
@@ -435,7 +435,7 @@ const AdminProps = [
 			"Proficiency in Conveyancing software, Microsoft Word, Excel, Google Suite"
 		],
 		JobType: "Part-time",
-		Salary: "$18.00 – $30.00/hour",
+		Salary: "$18 – $30/hour",
 		Skill: "Skill",
 		Location: "Calgary/Remote",
 		Note: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu."
@@ -461,7 +461,7 @@ const AdminProps = [
 			"Background in a related field is considered an asset"
 		],
 		JobType: "Part-time",
-		Salary: "$15.00-$20.00/hour",
+		Salary: "$15-$20/hour",
 		Skill: "Skill",
 		Location: "Calgary/Remote",
 		Note: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu."
@@ -505,7 +505,7 @@ const GraphicProps = [
 			"Excellent communication, interpersonal, problem-solving, presentation, and organizational skills"
 		],
 		JobType: "Part-time",
-		Salary: "$20.00-$30.00/hour",
+		Salary: "$20-$30/hour",
 		Skill: "Skill",
 		Location: "Calgary/Remote",
 		Note: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu."
@@ -560,7 +560,7 @@ const SalesProps = [
 			"Able to participate in trade shows, conferences and networking events to establish strategic partnership and identify new sales opportunities"
 		],
 		JobType: "Full-time",
-		Salary: "$20.00 – $40.00/hour + Commission",
+		Salary: "$20 – $40/hour + Commission",
 		Skill: "Skill",
 		Location: "Calgary/Remote",
 		Note: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu."
@@ -619,7 +619,7 @@ const SalesProps = [
 			"Experience in work creation, management and collaborative hubs such as: Slack, Monday, Google Workspace."
 		],
 		JobType: "Full-time",
-		Salary: "$18.50 – $25.00/hour + Commission",
+		Salary: "$18 – $25/hour + Commission",
 		Skill: "Skill",
 		Location: "Calgary/Remote",
 		Note: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu."
