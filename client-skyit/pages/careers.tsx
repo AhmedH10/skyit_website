@@ -11,7 +11,7 @@ import Footer from "../components/shared/footer/Footer";
 import Navigation from '../components/shared/nav/Navigation_v2';
 import JoinNowBtn from "../../public/assets/SkyIT Button_Variant.png";
 // import BannerBackground from "../public/assets/careers-banner-background.png";
-import BannerBackground from "../public/assets/Dark_Neptune.png";
+import BannerBackground from "../public/assets/Group514.png";
 import BannerShape from "../public/assets/careers-banner-shape.svg";
 import BannerButton from "../public/assets/Button-V2.svg";
 import Image from 'next/image';
@@ -20,7 +20,7 @@ import Banner from "../components/shared/banner/CareerBanner"
 const BannerContent = {
 	background: BannerBackground,
 	shape: BannerShape,
-	title: "Come Work For Us",
+	title: "Come Work With Us",
 	//button: BannerButton
 };
 
