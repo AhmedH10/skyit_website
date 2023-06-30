@@ -374,7 +374,8 @@
 	border-radius: 10px;
 	background: linear-gradient(153deg, #06120F 0%, #000 100%);
 	box-shadow: 0px 4px 24px -1px rgba(0, 0, 0, 0.20);
-	backdrop-filter: blur(20px);;
+	backdrop-filter: blur(20px);
+	;
 }
 
 
@@ -387,9 +388,11 @@
 	.job-desc {
 		font-size: 16px;
 	}
+
 	.jobtitle {
 		font-size: 26px;
 	}
+
 	.inner-job-title {
 		font-size: 30px;
 		margin-bottom: 1em;
@@ -559,7 +562,8 @@
 		width: 20rem !important;
 	}
 
-	.jobLoc, .jobType {
+	.jobLoc,
+	.jobType {
 		font-size: 0.8rem;
 	}
 
@@ -599,7 +603,8 @@
 		width: 18rem !important;
 	}
 
-	.jobLoc, .jobType {
+	.jobLoc,
+	.jobType {
 		font-size: 0.6rem;
 	}
 
@@ -639,7 +644,8 @@
 		width: 16rem !important;
 	}
 
-	.jobLoc, .jobType {
+	.jobLoc,
+	.jobType {
 		font-size: 0.6rem;
 	}
 
@@ -682,7 +688,8 @@
 		width: 14.5rem !important;
 	}
 
-	.jobLoc, .jobType {
+	.jobLoc,
+	.jobType {
 		font-size: 0.6rem;
 	}
 
@@ -726,7 +733,8 @@
 		margin-left: 1rem;
 	}
 
-	.jobLoc, .jobType {
+	.jobLoc,
+	.jobType {
 		font-size: 0.6rem;
 	}
 
@@ -782,7 +790,8 @@
 	justify-content: flex-start;
 }
 
-.jobLoc, .jobType {
+.jobLoc,
+.jobType {
 	position: relative;
 	z-index: 1;
 	white-space: nowrap;
@@ -804,7 +813,8 @@
 	margin-top: 0.4rem;
 }
 
-.here, .time {
+.here,
+.time {
 	position: relative;
 	z-index: 1;
 }
@@ -815,57 +825,62 @@
 }
 
 @media (max-width: 446px) {
-	.here, .time {
+
+	.here,
+	.time {
 		width: 1.8rem;
 	}
 }
 
-.salary, .skill, .skill1, .skill2 {
+.salary,
+.skill,
+.skill1,
+.skill2 {
 	white-space: nowrap;
 }
 
 .salary {
-	margin-left: 0rem;
-	margin-top: 2.2rem;
+	margin-left: 1.3rem;
+	margin-top: -4.5rem;
 }
 
 .rect {
-	position: fixed;
-	top: 8.6rem;
-	left: -1.2rem;
+	position: relative;
+	top: 0rem;
+	left: -2.5rem;
 }
 
 .skill {
-	margin-left: 11.9rem;
-	margin-top: -1.3rem;
+	margin-left: 13rem;
+	margin-top: -9.7rem;
 }
 
 .rect1 {
-	position: fixed;
-	top: 7.7rem;
-	left: 10.5rem;
+	position: relative;
+	top: -4.1rem;
+	left: 9.5rem;
 }
 
 .skill1 {
-	margin-left: 17.1rem;
-	margin-top: -1.4rem;
+	margin-left: 18.3rem;
+	margin-top: -9.7rem;
 }
 
 .rect2 {
-	position: fixed;
-	top: 7.8rem;
-	left: 15.7rem;
+	position: relative;
+	top: -4.1rem;
+	left: 14.7rem;
 }
 
 .skill2 {
-	margin-left: 22.1rem;
-	margin-top: -1.5rem;
+	margin-left: 23.4rem;
+	margin-top: -9.6rem;
 }
 
 .rect3 {
-	position: fixed;
-	top: 7.8rem;
-	left: 20.7rem;
+	position: relative;
+	top: -4.1rem;
+	left: 19.8rem;
 }
 
 .btn {
@@ -986,7 +1001,62 @@
 	color: $white;
 }
 
+@media (max-width:760px) {
 
+	.posit-left {
+		max-width: 100%;
+	}
+
+	.posit-right {
+		max-width: 100%;
+	}
+
+	.salary {
+		margin-left: 1.3rem;
+		margin-top: -4.5rem;
+	}
+
+	.rect {
+		position: relative;
+		top: 0rem;
+		left: -2.5rem;
+	}
+
+	.skill {
+		margin-left: 13rem;
+		margin-top: -9.7rem;
+	}
+
+	.rect1 {
+		position: relative;
+		top: -4.1rem;
+		left: 9.5rem;
+	}
+
+	.skill1 {
+		margin-left: 18.3rem;
+		margin-top: -9.7rem;
+	}
+
+	.rect2 {
+		position: relative;
+		top: -4.1rem;
+		left: 14.7rem;
+	}
+
+	.skill2 {
+		margin-left: 23.4rem;
+		margin-top: -9.6rem;
+	}
+
+	.rect3 {
+		position: relative;
+		top: -4.1rem;
+		left: 19.8rem;
+	}
+
+
+}
 
 @media (max-width:991px) {
 
@@ -1014,18 +1084,7 @@
 
 }
 
-@media (max-width:760px) {
 
-	.posit-left {
-		max-width: 100%;
-	}
-
-	.posit-right {
-		max-width: 100%;
-	}
-
-
-}
 
 @media screen and (max-width: 600px) {
 	.PositionsTitle {
