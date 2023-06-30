@@ -29,6 +29,7 @@ const Navigation = () => {
 
         
             rootElement[0].style.overflowY = "hidden";
+            // rootElement[0].style.height="100vh"
             // overlayScroll.item(0).style.overflow="auto";
             // overlayScroll[0].setAttribute("overflowY", "auto");
         // let rootElement = document.querySelector(':root')

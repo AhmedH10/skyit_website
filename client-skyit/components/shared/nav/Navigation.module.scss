@@ -79,12 +79,13 @@
 
   .overlay{
     position: fixed;
+    display: block;
     background-color: rgba(0,0,0,0.9);
     margin-top: -1.55rem;
     padding-bottom: 30rem;
     width: 100%;
     height: 1000px;
-    // font-size: 300rem;
+    // overflow-y: auto;
   }
 
   @media screen and (max-width: 1318px)  {
@@ -323,3 +324,12 @@
 
   }
   
+  @media screen and (width:375px) and (height:667px)
+  {
+    .defaultRightDiv {
+      margin-top: 1rem;
+    }
+    .defaultRightDiv>* {
+
+    }
+  }
