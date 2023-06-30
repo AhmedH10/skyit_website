@@ -921,6 +921,73 @@ a {
   }
 }
 
+@media screen and (width:320px) and (height:658px)
+{
+  .home-pioneering {
+    width: 80%;
+  }
+
+  .home-pioneering-description {
+    top: 40%;
+  }
+
+  .promise-container {
+    top: -20%;
+  }
+}
+
+@media screen and (width:658px) and (height:320px)
+{
+  .home-pioneering {
+    top: 34%;
+    width: 50%;
+  }
+
+  .home-pioneering-description {
+    top: 40%;
+  }
+
+  .promise-container {
+    position: relative;
+    top: -60%;
+  }
+}
+
+
+
+@media screen and (width:914px) and (height:412px)
+{
+  .home-pioneering {
+    /* position: relative; */
+    top: 25%;
+    width: 50%;
+  }
+}
+
+@media screen and (width:280px) and (height:653px)
+{
+  .promise-container {
+    top: 60%;
+  }
+}
+
+@media screen and (width:653px) and (height:280px)
+{
+  .home-pioneering {
+    width:50%;
+    top: 30%;
+  }
+
+  .home-pioneering-description {
+    top: 34%;
+  }
+
+  .promise-container {
+    position: relative;
+    top: -60%;
+  }
+}
+
 @media screen and (width:720px) and (height:540px)
 {
   .promise-container{
@@ -986,6 +1053,28 @@ a {
   }
 }
 
+/* @media screen and (max-height:609px) and (max-width:250px)
+{
+  .home-pioneering-description {
+    top: 40%;
+  }
+} */
+/* 
+@media screen and (max-height:609px) and (min-width:251px)
+{
+  .home-pioneering-description {
+    top: 35%;
+  }
+
+  .home-pioneering {
+    width: 80%;
+  }
+
+  .promise-container {
+    top: 64%;
+    margin-top: 5%;
+  }
+} */
 /* @media only screen and (max-height:575.98px)
 {
   .promise-container {
