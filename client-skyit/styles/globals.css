@@ -507,6 +507,13 @@ a {
 
 }
 
+@media screen and (min-width:992px) and (max-width:1316px)
+{
+  .home-pioneering {
+    top: 25%!important;
+  }
+}
+
 @media screen and (min-width:992px)
 {
   .promise-content {
