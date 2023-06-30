@@ -97,9 +97,9 @@ export default function Cesium() {
         imageryProvider={ionImageryProvider}
       >
         <div className='HomePage-Nav-Div'>
-          <div className='HomePage-Nav-Wrapper'>
-          <Navigation />
-          </div>
+          {/* <div className='HomePage-Nav-Wrapper'> */}
+            <Navigation />
+          {/* </div> */}
         </div>
         <div className='home-pioneering-container'>
         <span className='home-pioneering'>Pioneering Aviation Technology of the Future</span>
