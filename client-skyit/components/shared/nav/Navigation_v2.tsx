@@ -11,16 +11,7 @@ import { FaBars, FaTimes } from 'react-icons/fa';
 const Navigation = () => {
 
     const [isCollapsed, setIsCollapsed] = useState(false);
-    const [windowSize, setWindowSize] = useState([window.innerWidth, window.innerHeight])
-
-    useEffect(()=>{
-        const windowHeight = () => {
-            const handleWindowSize = () => {setWindowSize([window.innerWidth, window.innerHeight])}
-            window.addEventListener('resize', handleWindowSize)
-          }
-
-          windowHeight();
-    })
+    // const [windowSize, setWindowSize] = useState([window.innerWidth, window.innerHeight])
 
     const handleToggle = () => {
       setIsCollapsed(!isCollapsed);
@@ -30,15 +21,15 @@ const Navigation = () => {
       if(!isCollapsed)
       {
         console.log(rootElement)
-        if (rootElement[0] !==null)
+        if (rootElement[0] !==null && window.innerHeight!==280 && window.innerWidth!==653)
         {
             rootElement[0].style.overflowY = "hidden";
         }
 
-        if(windowSize[0]===667 && windowSize[1]===375)
-        {
+        // if(windowSize[0]===667 && windowSize[1]===375)
+        // {
 
-        }
+        // }
         
       }
 
@@ -48,6 +39,17 @@ const Navigation = () => {
       }
     };
 
+
+    // useEffect(()=>{
+    //     const windowHeight = () => {
+    //         const handleWindowSize = () => {setWindowSize([window.innerWidth, window.innerHeight])}
+    //         window.addEventListener('resize', handleWindowSize)
+    //       }
+
+    //       windowHeight();
+    // }, [])
+
+    
     return (
 
         <>
