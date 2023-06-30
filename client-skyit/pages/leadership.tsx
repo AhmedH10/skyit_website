@@ -16,13 +16,13 @@ const Leadership: NextPage = () => {
     imageUrl: "https://www.linkpicture.com/q/Group-524.png",
     altText: "CEO Hiba Badran Photo",
     name: "Hiba Badran",
-    description: "President and CEO",
+    description: "Chairwoman",
   },
   {
     imageUrl: "https://www.linkpicture.com/q/Group-523_2.png",
     altText: "Shahab's Photo",
     name: "Shahab Seyedi",
-    description: "Executive Director(SkyIT Ltd)",
+    description: "Executive Director",
   },
   {
     imageUrl: "https://www.linkpicture.com/q/Group-521_1.png",
