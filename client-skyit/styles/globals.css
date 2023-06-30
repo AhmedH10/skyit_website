@@ -993,6 +993,13 @@ a {
   }
 }
 
+@media screen and (width:280px) and (height:653px)
+{
+  .promise-container {
+    top: 60%;
+  }
+}
+
 /* @media only screen and (max-height:575.98px)
 {
   .promise-container {
