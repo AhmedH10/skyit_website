@@ -1036,13 +1036,12 @@
     position: relative;
     max-width: 100%;
     height: auto;
-    margin: 10% 15% 0% 15%;
-    padding: 0%;
+    margin: 10% 20% 0 20%;
   }
   .caro-templ {
     position: relative;
     width: 100%;
-    padding: 10%;
+    padding: 12%;
     filter: drop-shadow(0em 0em 4vh #0CFFFF);
     img{
         border-radius: 10%;
@@ -1084,6 +1083,12 @@
   }    
   .text-card p {
     font-size: 21px;
+  }
+}
+
+@media (max-width: 280px){
+  .text-card p {
+    font-size: 12px;
   }
 }
 
@@ -1177,9 +1182,7 @@
     background-size: cover;
     
    }
-  .nav{
-    margin-bottom: 50%;
-  }
+
   .hand-banner{
     margin: 0;
     transform: scale(1.15) translate(-20px, -40px);
