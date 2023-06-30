@@ -3,6 +3,9 @@ import Card from 'react-bootstrap/Card';
 import CardGroup from 'react-bootstrap/CardGroup';
 import Image from "next/image";
 import Button from 'react-bootstrap/Button';
+import {motion, useAnimation} from 'framer-motion';
+import { useEffect } from "react";
+import { useInView } from "react-intersection-observer";
 import learnMoreButton from '../../public/assets/Vector (1).png'
 import OrionDuo from "../../public/assets/Orion Duo (1).png";
 import orionduo_tablet from "../../public/assets/Group 404.png";
@@ -16,12 +19,30 @@ interface Props {
     // image: any;
 }
 
+const boxVariants = {
+    visible: {opacity: 1, scale: 1, x:0, transition: {duration:1}},
+    hidden: {opacity: 0, scale: 0, x: 200}
+}
+
 const OrionDuoCard: React.FC<Props> = ({
     // title,
     text
     // buttontext,
     // image,
 }) => {
+
+    const control = useAnimation();
+    const [ref, inview] = useInView();
+
+    useEffect(()=> {
+        if (inview) {
+            control.start("visible")
+        }
+        else{
+            control.start("hidden")
+        }
+    }, [control, inview])
+    
     return (
         <>
         {/* <div className={styles['orionduo-bg']}> */}
