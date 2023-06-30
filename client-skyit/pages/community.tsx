@@ -53,7 +53,7 @@ const Community: NextPage=()=>{
       </Head>
           
       <div style={{
-          backgroundColor: "black",
+          backgroundColor: "black"
         }}>
           <div className={styles['nav']}>
             <Banner/>
