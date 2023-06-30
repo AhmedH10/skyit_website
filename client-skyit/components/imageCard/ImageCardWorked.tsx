@@ -47,16 +47,20 @@ const WorkedCard: FC<Props> = ({
     <>
     <Card className={styles["work-card"]}>
       <h1 className={styles["work-header"]}>{title}</h1>
-      <Row>
+      <Row className="justify-content-center">
         <Col xxl={2} md={2} sm={4} xs ={4}>
           <WorkHowCard {...{ image: image2}} />
         </Col>
         <Col xxl={2} md={2} sm={4} xs ={4}>
           <WorkHowCard {...{ image: image4 }} />
         </Col>
-        <Col xxl={2} md={2} sm={4} xs ={4}>
+        
+        <Col xxl={2} md={2} sm={4} xs ={4} style={{ marginTop: '5px' }}>
           <WorkHowCard {...{ image: image1}} />
         </Col>
+      </Row>
+      
+      <Row className="justify-content-center">
         
         <Col xxl={2} md={2} sm={4} xs ={4}>
           <WorkHowCard {...{ image: image3 }} />
@@ -66,6 +70,7 @@ const WorkedCard: FC<Props> = ({
           <WorkHowCard {...{ image: image5}} />
         </Col>
       </Row>
+      
     
     </Card>
   </>
