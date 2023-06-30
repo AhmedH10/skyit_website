@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useRef, useEffect } from 'react';
 import styles from "./Navigation.module.scss";
 import Image from "next/image";
 import Container from 'react-bootstrap/Container';
@@ -11,28 +11,33 @@ import { FaBars, FaTimes } from 'react-icons/fa';
 const Navigation = () => {
 
     const [isCollapsed, setIsCollapsed] = useState(false);
+    const [windowSize, setWindowSize] = useState([window.innerWidth, window.innerHeight])
+
+    useEffect(()=>{
+        const windowHeight = () => {
+            const handleWindowSize = () => {setWindowSize([window.innerWidth, window.innerHeight])}
+            window.addEventListener('resize', handleWindowSize)
+          }
+
+          windowHeight();
+    })
 
     const handleToggle = () => {
       setIsCollapsed(!isCollapsed);
 
       let rootElement = document.getElementsByTagName("html")
-    //   let overlayScroll = document.getElementsByClassName("home-overlay")
-
-    // let overlayScroll = document.querySelectorAll<HTMLElement>('.home-overlay')
 
       if(!isCollapsed)
       {
         console.log(rootElement)
-        // console.log(overlayScroll)
         if (rootElement[0] !==null)
         {
-
-        
             rootElement[0].style.overflowY = "hidden";
-            // rootElement[0].style.height="100vh"
-            // overlayScroll.item(0).style.overflow="auto";
-            // overlayScroll[0].setAttribute("overflowY", "auto");
-        // let rootElement = document.querySelector(':root')
+        }
+
+        if(windowSize[0]===667 && windowSize[1]===375)
+        {
+
         }
         
       }
@@ -40,8 +45,6 @@ const Navigation = () => {
       else {
         if(rootElement[0]!==null)
             rootElement[0].style.overflowY = "visible";
-            // overlayScroll.item(0).style.overflow="hidden";
-            // overlayScroll[0].setAttribute("overflowY", "hidden");
       }
     };
 

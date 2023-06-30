@@ -333,3 +333,86 @@
 
     }
   }
+
+  @media screen and (width:667px) and (height:375px)
+  {
+    .defaultRightDiv {
+      margin-top: -1.3rem;
+    }
+
+    .defaultRightDiv .nav-link {
+      padding-bottom: 0.65rem;
+    }
+  }
+
+  @media screen and (width:720px) and (height:540px)
+  {
+    .defaultRightDiv {
+      margin-top: 0.5rem;
+    }
+    .defaultRightDiv .nav-link {
+      padding-bottom: 2rem;
+    }
+  }
+
+  @media screen and (width:896px) and (height:414px)
+  {
+    .defaultRightDiv {
+      margin-top: -1rem;
+    }
+
+    .defaultRightDiv .nav-link {
+      padding-bottom: 0.9rem;
+    }
+  }
+
+  @media screen and (width:844px) and (height:390px)
+  {
+    .defaultRightDiv {
+      margin-top: -1rem;
+    }
+
+    .defaultRightDiv .nav-link {
+      padding-bottom: 0.7rem;
+    }
+  }
+
+  @media screen and (width:851px) and (height:393px) {
+    .defaultRightDiv {
+      margin-top: -1rem;
+    }
+
+    .defaultRightDiv .nav-link {
+      padding-bottom: 0.7rem;
+    }
+  }
+
+  @media screen and (width:740px) and (height:360px)
+  {
+    .defaultRightDiv {
+      margin-top: -1rem;
+    }
+
+    .defaultRightDiv .nav-link {
+      padding-bottom: 0.46rem;
+    }
+  }
+
+  @media screen and (width:915px) and (height:412px)
+  {
+    .defaultRightDiv {
+      margin-top: 0rem;
+    }
+
+    .defaultRightDiv .nav-link {
+      padding-bottom: 0.7rem;
+    }
+  }
+
+  @media screen and (width:540px) and (height:720px)
+  {
+    .defaultRightDiv .nav-link {
+      padding-bottom: 2rem;
+    }
+  }
+
