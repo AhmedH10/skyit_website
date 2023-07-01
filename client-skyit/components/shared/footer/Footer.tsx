@@ -20,7 +20,7 @@ const Footer = () => {
             className={styles['skyItLogo']}
             src={logo}
             alt="navbar"
-            height={450}
+            height={320}
             width={600}
           />
         </div>
