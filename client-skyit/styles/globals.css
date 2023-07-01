@@ -1140,6 +1140,37 @@ a {
   }
 }
 
+@media only screen and (width:360px) and (height:780px)
+{
+  .home-pioneering {
+    width: 80%;
+  }
+
+  .home-pioneering-description {
+    top: 33%;
+  }
+
+  .promise-container {
+    /* top: 50%; */
+  }
+}
+
+@media only screen and (width:780px) and (height:360px)
+{
+  .home-pioneering {
+    top: 36%;
+  }
+
+  .home-pioneering-description {
+    top: 51%;
+  }
+
+  .promise-container {
+    position: relative;
+    top: -55%;
+  }
+}
+
 @media only screen and (min-width:282px) and (max-width:320px) and (max-height:575.98px)
 {
   .promise-container {
