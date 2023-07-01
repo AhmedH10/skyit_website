@@ -267,7 +267,7 @@ a {
   }
 }
 
-@media screen and (min-width:401px) and (max-width:507px) /*promises don't fit entire screen width*/
+@media screen and (min-width:401px) and (max-width:506px) /*promises don't fit entire screen width*/
 {
   .promise-content > * {
     font-size: 18px;
