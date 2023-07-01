@@ -1,7 +1,8 @@
 import Navigation from "../shared/nav/Navigation_v2"
 const Globe = () => {
     return(<>
-        <div className='HomePage-Nav-Div'>
+    <div>
+    <div className='HomePage-Nav-Div'>
           <Navigation />
         </div>
         <div className='home-pioneering-container'>
@@ -18,6 +19,7 @@ const Globe = () => {
           </div>
           {/* <button className='promise-button'>Learn More</button> */}
         </div>
+    </div>
     </>)
 }
 
