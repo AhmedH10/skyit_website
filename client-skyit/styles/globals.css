@@ -279,7 +279,7 @@ a {
   .promise-container{
     padding-left: 5%;
     padding-right: 5%;    
-    top: -35%;
+    top: -30%!important;
   }
 }
 
@@ -541,7 +541,7 @@ a {
   }
 
   .promise-container {
-    top: -30%;
+    top: -30%!important;
   }
 
   .home-pioneering {
@@ -855,10 +855,10 @@ a {
   }
 }
 
-@media only screen and (max-height:575.98px) and (max-width:601px)
+@media only screen and (max-height:575.98px) and (max-width:572px)
 {
   .promise-container {
-    top: 40%;
+    top: 40%!important;
   }
 }
 
@@ -877,7 +877,7 @@ a {
 @media only screen and (max-height:575.98px) and (min-width:507px) and (max-width:533px)
 {
   .promise-container {
-    top: 20%;
+    top: 20%!important;
   }
 }
 
@@ -1037,7 +1037,10 @@ a {
   }
 }
 
+@media only screen and (width:617px) and (height:320px)
+{
 
+}
 
 @media only screen and (width:914px) and (height:412px)
 {
