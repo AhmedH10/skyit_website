@@ -254,7 +254,7 @@ a {
 @media screen and (max-width:401px)
 {
   .promise-content > * {
-    font-size: 16px;
+    font-size: 15px;
     margin-left: 3%;
     margin-right: 9%;
   }
@@ -533,7 +533,7 @@ a {
   }
 }
 
-@media screen and (min-width: 281px) and (max-width:402px)
+@media screen and (min-width: 282px) and (max-width:402px)
 {
   .promise-content>* {
     /* margin-top: -500%; */
@@ -685,7 +685,7 @@ a {
 @media only screen and (min-width:576px) and (max-width:601px)
 {
   .promise-container {
-    top: 30%;
+    top: 36%;
   }
 }
 
@@ -928,7 +928,7 @@ a {
 @media screen and (min-width:251px) and (max-width:281px)
 {
   .promise-container {
-    top: 30%;
+    top: 35%;
   }
 }
 
@@ -1012,7 +1012,7 @@ a {
   }
 
   .promise-container {
-    top: -20%;
+    top: -20%!important;
   }
 }
 
@@ -1253,6 +1253,64 @@ a {
     top: 55%;
   }
 }
+
+@media screen and (max-height:492px)
+{
+  .home-pioneering {
+    width: 70%;
+    font-size: 22px;
+  }
+}
+
+@media screen and (max-height:692px) and (max-width:375px)
+{
+  .home-pioneering {
+    top: 23%;
+  }
+  .home-pioneering-description {
+    top: 35%;
+  }
+}
+
+@media screen and (max-height:575px) and (max-width:375px)
+{
+  .home-pioneering-description {
+    top: 44%;
+  }
+
+  .home-pioneering {
+    top: 30%;
+  }
+}
+
+@media screen and (max-height:692px) and (max-width:320px)
+{
+  .promise-content>*{
+    margin-top: 45%;
+  }
+
+  .home-pioneering-description {
+    top: 40%;
+  }
+}
+
+@media screen and (max-height:575px) and (max-width:320px)
+{
+  .promise-content>*{
+    margin-top: 45%;
+  }
+
+  .home-pioneering-description {
+    top: 50%;
+  }
+}
+
+@media screen and (min-height:693px)
+{
+  .home-pioneering {
+    width:80%;
+  }
+}
 /* @media screen and (max-height:609px) and (max-width:250px)
 {
   .home-pioneering-description {
@@ -1281,3 +1339,14 @@ a {
     position: relative;
   }
 } */
+
+@media screen and (min-width:251px) and (max-width:281px)
+{
+  .promise-content>*{
+    margin-top: -50%;
+  }
+
+  .promise-container {
+    top: -20%;
+  }
+}
