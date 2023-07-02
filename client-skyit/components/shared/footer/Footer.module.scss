@@ -229,7 +229,7 @@
   /* smartphones, portrait iPhone, portrait 480x320 phones (Android) */
   .image {
     position: relative;
-    top: 20px;
+    top: 60px;
     margin-left: 2%;
     width: 50%;
     padding-bottom: 25%;
@@ -365,7 +365,7 @@
     height: 0%;
     // margin-left: 7%;
     padding-bottom: 0%;
-    top: 40px;
+    top: 110px;
   }
 
   .icons-header {
@@ -462,6 +462,7 @@
   .image {
     margin-left: 5%;
     width: 35%;
+    top: 118px;
   }
 
  
@@ -552,6 +553,7 @@
     height: 8%;
     width: 39%;
     margin-left: 10%;
+    top: 158px;
   }
 
   .footer-line {
@@ -888,5 +890,12 @@
 {
   .text-bottom {
     margin-left: -1%
+  }
+}
+
+@media (min-width:320px) and (max-width:479px)
+{
+  .image {
+    top: 80px;
   }
 }
