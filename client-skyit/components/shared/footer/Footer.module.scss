@@ -145,6 +145,13 @@
 }
 
 
+.image-icons .icons-picture .icons-picture1 {
+  filter: drop-shadow(0 0 0.75rem #48A7FF);
+}
+
+.highlight {
+  filter: drop-shadow(0 0 2px #48A7FF);
+}
 
 @media screen and (max-width:320px) {
   .text-top {
@@ -391,7 +398,7 @@
   }
 
   .footer-text {
-    margin-left: 9%;
+    margin-left: 14%;
 
   }
 
@@ -406,7 +413,7 @@
   }
 
   .text-bottom {
-    margin-left: -6%;
+    margin-left: -0.5%;
     margin-top: -8%;
   }
 
