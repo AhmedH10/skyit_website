@@ -30,14 +30,13 @@ const Navigation = () => {
             if (navItemsWrapper) {
               navItemsWrapper.style.overflowY = "auto";
       
-              // Set different max heights based on orientation
               if (window.innerHeight > window.innerWidth) {
                 navItemsWrapper.style.maxHeight = "80vh"; // Portrait mode
               } else {
                 navItemsWrapper.style.maxHeight = "60vh"; // Landscape mode
               }
       
-              navItemsWrapper.style.padding = "0 50vw"; // Adjust the padding-right value as needed
+              navItemsWrapper.style.padding = "0 50vw"; 
             }
           } else {
             // Reset scrolling when navbar is not collapsed
@@ -45,7 +44,7 @@ const Navigation = () => {
             if (navItemsWrapper) {
               navItemsWrapper.style.overflowY = "visible";
               navItemsWrapper.style.maxHeight = "none";
-              navItemsWrapper.style.padding = "0"; // Reset the padding-right value
+              navItemsWrapper.style.padding = "0";
             }
           }
         } else {
@@ -61,7 +60,7 @@ const Navigation = () => {
             if (navItemsWrapper) {
               navItemsWrapper.style.overflowY = "visible";
               navItemsWrapper.style.maxHeight = "none";
-              navItemsWrapper.style.paddingRight = "0"; // Reset the padding-right value
+              navItemsWrapper.style.paddingRight = "0"; 
             }
           }
         }
