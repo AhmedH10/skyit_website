@@ -141,6 +141,7 @@
 
 .icons-header {
   font-weight: bolder;
+  font-size: 0.70rem;
 }
 
 
@@ -220,7 +221,7 @@
   .image {
     position: relative;
     top: 20px;
-    margin-left: 1%;
+    margin-left: -5%;
     width: 50%;
     padding-bottom: 25%;
   }
@@ -278,7 +279,7 @@
     font-size: small;
     margin-left: -6%;
     margin-top: -17%;
-    font-size: 80%;
+    font-size: 70%;
   }
 
   .text-bottom li {
@@ -294,19 +295,29 @@
   }
 
   .footer-top {
-    font-size: 15px;
+    font-size: 12px;
     margin-left: 1.5%;
     text-shadow: #48A7FF;
   }
 
   .footer-bottom {
-    font-size: 15px;
+    font-size: 12px;
     margin-left: 1.5%;
   }
 
 
 }
 
+@media (min-width:391px)
+{
+  .footer-top {
+    font-size: 14.5px;
+  }
+
+  .footer-bottom {
+    font-size: 14.5px;
+  }
+}
 
 @media (min-width:480px) {
 
@@ -317,6 +328,10 @@
     // margin-left: 7%;
     padding-bottom: 0%;
     top: 40px;
+  }
+
+  .icons-header {
+    font-size: 1rem;
   }
 
   .icons {
@@ -368,17 +383,17 @@
   }
 
   .footer-top {
-    font-size: 18px;
-    margin-left: -1.5%;
+    font-size: 16px;
+    margin-left: -8%;
   }
 
   .footer-bottom {
     font-size: 16px;
-    margin-left: -1.5%;
+    margin-left: -8%;
   }
 
   .text-bottom {
-    margin-left: 0%;
+    margin-left: -6%;
     margin-top: -10%;
   }
 
@@ -396,18 +411,25 @@
   }
 }
 
+
 @media (min-width:600px) {
 
   /* portrait tablets, portrait iPad, e-readers (Nook/Kindle), landscape 800x480 phones (Android) */
   .image {
-    margin-left: 6%;
+    margin-left: -2%;
     width: 35%;
   }
+
+ 
 
   .icons {
     top: -210px;
     left: 55%;
     width: 40%;
+  }
+
+  .icons-header {
+    font-size: 18px;
   }
 
   .icons-container {
@@ -436,7 +458,7 @@
   }
 
   .text-bottom ul {
-    margin-left: 15px;
+    margin-left: 3%;
   }
 
   .text-bottom {
@@ -444,13 +466,20 @@
   }
 
   .footer-top {
-    font-size: 23px;
-    margin-left: -1%;
+    font-size: 21px;
+    margin-left: -6%;
   }
 
   .footer-bottom {
-    font-size: 20px;
-    margin-left: -1%;
+    font-size: 21px;
+    margin-left: -6%;
+  }
+}
+
+@media (min-width:969px) and (max-width:1024px)
+{
+  .text-bottom {
+    margin-left: 3%!important;
   }
 }
 
@@ -460,6 +489,7 @@
   .image {
     height: 8%;
     width: 39%;
+    margin-left: 1%;
   }
 
   .footer-line {
@@ -500,10 +530,11 @@
   .text-bottom {
     font-size: large;
     margin-top: -6%;
+    margin-left: 1.9%;
   }
 
   .text-bottom ul {
-    margin-left: 35px;
+    margin-left: 5px;
     font-size: 15px;
   }
 
@@ -518,12 +549,12 @@
   }
 
   .footer-top {
-    font-size: 25px;
+    font-size: 27px;
     margin-left: -1%;
   }
 
   .footer-bottom {
-    font-size: 18px;
+    font-size: 25px;
     margin-left: -1%;
   }
 }
@@ -538,8 +569,8 @@
   /* big landscape tablets, laptops, and desktops */
   .image {
     height: 8%;
-    width: 28%;
-    margin-left: 8%;
+    width: 27%;
+    margin-left: 5%;
   }
 
   .icons-header {
@@ -575,6 +606,7 @@
 
   .footer-top {
     margin-left: 2%;
+    font-size: 31px;
   }
 
   .footer-bottom {
@@ -582,7 +614,7 @@
   }
 
   .text-bottom {
-    margin-left: 3%;
+    margin-left: 6%;
     margin-top: -5%;
   }
 
@@ -596,7 +628,7 @@
 @media (min-width:320px) and (max-width:363px)
 {
   .icons {
-    top: -150px;
+    top: -140px;
   }
 }
 
@@ -606,7 +638,7 @@
   .image {
     height: 8%;
     width: 28%;
-    margin-left: 6.5%;
+    margin-left: 4%;
   }
 
   .footer-line {
@@ -654,7 +686,7 @@
   }
 
   .text-bottom {
-    margin-left: -2%;
+    margin-left: -1%;
   }
 
   .footer-text {
@@ -662,20 +694,27 @@
   }
 
   .footer-top {
-    font-size: 35px;
+    font-size: 39px;
     margin-left: -5%;
   }
 
   .footer-bottom {
     margin-left: -5%;
-    font-size: large;
+    font-size: 33px;
+  }
+}
+
+@media (min-width:1446px)
+{
+  .text-bottom {
+    margin-left: -0.5%;
   }
 }
 
 @media (min-width:1600px) {
   .image {
     width: 30%;
-    margin-left: 8.5%;
+    margin-left: 5%;
   }
 
   .footer-top {
@@ -684,7 +723,7 @@
   }
 
   .footer-bottom {
-    font-size: 23px;
+    font-size: 37px;
     margin-left: -1.5%;
   }
 
@@ -737,7 +776,7 @@
 
   .text-bottom {
     margin-top: -3%;
-
+    margin-left: -3%;
   }
 
   .text-bottom ul {
@@ -745,4 +784,11 @@
     font-size: larger;
   }
 
+}
+
+@media (min-width:1700px)
+{
+  .text-bottom {
+    margin-left: -1%
+  }
 }
