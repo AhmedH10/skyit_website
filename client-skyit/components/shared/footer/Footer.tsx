@@ -9,7 +9,7 @@ import Linkedin from "../../../public/assets/LinkedIn.png";
 import Instagram from "../../../public/assets/Instagram.png";
 import Mail from "../../../public/assets/Email.png";
 import Line from "../../../public/assets/Vector 168.png"
-import iconsLine from "../../../public/assets/Group 539.png"
+import iconsLine from "../../../public/assets/Vector 319 (1).png"
 const Footer = () => {
   return (
     <>
@@ -74,7 +74,7 @@ const Footer = () => {
         </span>
       </p>
     </div>
-    <div>
+    <div className={styles['icons-line']}>
       <Image
         src={iconsLine}
         alt="image"
