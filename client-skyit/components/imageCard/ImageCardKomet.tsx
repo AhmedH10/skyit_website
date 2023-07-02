@@ -11,7 +11,7 @@ import Footer from "../shared/footer/Footer";
 import fillerText from "../../public/assets/Group 411 (1).png";
 import KometRobot from "../../public/assets/Komet_Robot.png";
 import KometPhone from "../../public/assets/komet_phone.png";
-import KometTitle from "../../public/assets/image 60.png";
+import KometTitle from "../../public/assets/im.png";
 import komet_phone from "../../public/assets/Group 495.png"
 import Head from "next/head";
 

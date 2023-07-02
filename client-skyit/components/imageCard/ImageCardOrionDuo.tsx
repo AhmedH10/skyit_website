@@ -4,7 +4,7 @@ import CardGroup from 'react-bootstrap/CardGroup';
 import Image from "next/image";
 import Button from 'react-bootstrap/Button';
 import learnMoreButton from '../../public/assets/Vector (1).png'
-import OrionDuo from "../../public/assets/Orion Duo (1).png";
+import OrionDuo from "../../public/assets/Orion Duo.png";
 import orionduo_tablet from "../../public/assets/Group 404.png";
 import fillerText from "../../public/assets/Group 411 (1).png";
 import Head from "next/head";
