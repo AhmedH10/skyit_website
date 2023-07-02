@@ -14,30 +14,27 @@ const Navigation = () => {
     // const [windowSize, setWindowSize] = useState([window.innerWidth, window.innerHeight])
 
     const handleToggle = () => {
-      setIsCollapsed(!isCollapsed);
-
-      let rootElement = document.getElementsByTagName("html")
-
-      if(!isCollapsed)
-      {
-        console.log(rootElement)
-        if (rootElement[0] !==null && window.innerHeight!==280 && window.innerWidth!==653)
-        {
-            rootElement[0].style.overflowY = "hidden";
+        setIsCollapsed(!isCollapsed);
+      
+        if (!isCollapsed) {
+          let isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
+          let rootElement = document.getElementsByTagName("html")[0];
+      
+          if (isMobile && rootElement && window.innerHeight !== 280 && window.innerWidth !== 653) {
+            rootElement.style.overflowY = "hidden";
+            rootElement.style.position = "fixed";
+            rootElement.style.height = "100%";
+          }
+        } else {
+          let rootElement = document.getElementsByTagName("html")[0];
+      
+          if (rootElement) {
+            rootElement.style.overflowY = "visible";
+            rootElement.style.position = "static";
+            rootElement.style.height = "auto";
+          }
         }
-
-        // if(windowSize[0]===667 && windowSize[1]===375)
-        // {
-
-        // }
-        
-      }
-
-      else {
-        if(rootElement[0]!==null)
-            rootElement[0].style.overflowY = "visible";
-      }
-    };
+      };     
 
 
     // useEffect(()=>{
