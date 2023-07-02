@@ -9,6 +9,7 @@ import Linkedin from "../../../public/assets/LinkedIn.png";
 import Instagram from "../../../public/assets/Instagram.png";
 import Mail from "../../../public/assets/Email.png";
 import Line from "../../../public/assets/Vector 168.png"
+import iconsLine from "../../../public/assets/Group 539.png"
 const Footer = () => {
   return (
     <>
@@ -28,7 +29,7 @@ const Footer = () => {
            
     <div className={styles["icons"]}>
       <div className={styles["icons-container"]}>
-    <div className={styles["icons-line1"]}></div>
+    {/* <div className={styles["icons-line1"]}></div> */}
     <div><h6  className={styles["icons-header"]}>Connect with us:</h6></div>
 
     <div className={styles['image-icons']}>
@@ -73,7 +74,13 @@ const Footer = () => {
         </span>
       </p>
     </div>
-    <div className={styles["icons-line2"]}></div>
+    <div>
+      <Image
+        src={iconsLine}
+        alt="image"
+        />
+    </div>
+    {/* <div className={styles["icons-line2"]}></div> */}
     </div>
   </div>
   
