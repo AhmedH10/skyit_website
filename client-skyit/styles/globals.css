@@ -1280,6 +1280,7 @@ a {
 
   .home-pioneering {
     top: 30%;
+    width: 80%;
   }
 }
 
@@ -1349,7 +1350,7 @@ a {
   }
 
   .promise-container {
-    top: -20%;
+    top: -15%;
   }
 }
 
@@ -1364,3 +1365,11 @@ a {
 {
 
 }
+
+@media screen and (max-height:424px)
+{
+  .promise-container{
+    top: 20%!important;
+  }
+}
+
