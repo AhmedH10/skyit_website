@@ -29,7 +29,16 @@ const Navigation = () => {
             let navItemsWrapper: HTMLElement | null = document.querySelector(`.${styles['nav-items-wrapper']}`);
             if (navItemsWrapper) {
               navItemsWrapper.style.overflowY = "auto";
-              navItemsWrapper.style.maxHeight = "80vh"; // Adjust the maximum height as needed
+              navItemsWrapper.style.maxHeight = "80vh";
+              navItemsWrapper.style.padding = "0 35vw 0 35vw"; // Adjust the padding-right value as needed
+            }
+          } else {
+            // Reset scrolling when navbar is not collapsed
+            let navItemsWrapper: HTMLElement | null = document.querySelector(`.${styles['nav-items-wrapper']}`);
+            if (navItemsWrapper) {
+              navItemsWrapper.style.overflowY = "visible";
+              navItemsWrapper.style.maxHeight = "none";
+              navItemsWrapper.style.padding = "0"; // Reset the padding-right value
             }
           }
         } else {
@@ -45,14 +54,12 @@ const Navigation = () => {
             if (navItemsWrapper) {
               navItemsWrapper.style.overflowY = "visible";
               navItemsWrapper.style.maxHeight = "none";
+              navItemsWrapper.style.paddingRight = "0"; // Reset the padding-right value
             }
           }
         }
-      };
+      };      
       
-           
-
-
     // useEffect(()=>{
     //     const windowHeight = () => {
     //         const handleWindowSize = () => {setWindowSize([window.innerWidth, window.innerHeight])}
