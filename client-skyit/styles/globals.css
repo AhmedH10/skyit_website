@@ -1366,14 +1366,23 @@ a {
 
 }
 
-@media screen and (max-height:424px)
+/* @media screen and (max-height:424px) and (max-width:425px)
 {
   .promise-container{
-    top: -20%!important;
+    top: 20%;
   }
 }
 
-@media screen and (max-height:424px)
+@media screen and (max-height:424px) and (max-width:320px)
 {
-  
+  .promise-container{
+    top: 33%;
+  }
 }
+
+@media screen and (max-height:424px) and (max-width:375px)
+{
+  .promise-container {
+    top: -34%;
+  }
+} */
