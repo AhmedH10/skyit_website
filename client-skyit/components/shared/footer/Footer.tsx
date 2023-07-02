@@ -9,7 +9,7 @@ import Linkedin from "../../../public/assets/LinkedIn.png";
 import Instagram from "../../../public/assets/Instagram.png";
 import Mail from "../../../public/assets/Email.png";
 import Line from "../../../public/assets/Vector 168.png"
-import iconsLine from "../../../public/assets/Vector 319 (3).png"
+import iconsLine from "../../../public/assets/Vector 319 (5).png"
 const Footer = () => {
   return (
     <>
