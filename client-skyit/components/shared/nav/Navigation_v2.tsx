@@ -18,23 +18,39 @@ const Navigation = () => {
       
         if (!isCollapsed) {
           let isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
-          let rootElement = document.getElementsByTagName("html")[0];
+          let rootElement: HTMLElement | null = document.getElementsByTagName("html")[0];
       
           if (isMobile && rootElement && window.innerHeight !== 280 && window.innerWidth !== 653) {
             rootElement.style.overflowY = "hidden";
             rootElement.style.position = "fixed";
             rootElement.style.height = "100%";
+      
+            // Enable scrolling within the collapsed menu
+            let navItemsWrapper: HTMLElement | null = document.querySelector(`.${styles['nav-items-wrapper']}`);
+            if (navItemsWrapper) {
+              navItemsWrapper.style.overflowY = "auto";
+              navItemsWrapper.style.maxHeight = "80vh"; // Adjust the maximum height as needed
+            }
           }
         } else {
-          let rootElement = document.getElementsByTagName("html")[0];
+          let rootElement: HTMLElement | null = document.getElementsByTagName("html")[0];
       
           if (rootElement) {
             rootElement.style.overflowY = "visible";
             rootElement.style.position = "static";
             rootElement.style.height = "auto";
+      
+            // Reset scrolling within the collapsed menu
+            let navItemsWrapper: HTMLElement | null = document.querySelector(`.${styles['nav-items-wrapper']}`);
+            if (navItemsWrapper) {
+              navItemsWrapper.style.overflowY = "visible";
+              navItemsWrapper.style.maxHeight = "none";
+            }
           }
         }
-      };     
+      };
+      
+           
 
 
     // useEffect(()=>{
