@@ -79,7 +79,7 @@ a {
   color: #CEE8FF;
   width: 50%;
   position: absolute;
-  top: 45%;
+  top: 20%;
   font-weight:600;
   font-size: xx-large;
   filter: drop-shadow(0 0 0.75rem #CEE8FF);
@@ -105,7 +105,7 @@ a {
   color: white;
   width: 70%;
   position: absolute;
-  top: 60%;
+  top: 40%;
   font-size: 14px;
   /* filter: drop-shadow(0 0 0.75rem white); */
   text-align: center;
@@ -178,7 +178,7 @@ a {
   width: 40%;
   display: flex;
   position: absolute;
-  top: 81%;
+  top: 68%;
   justify-content: center;
   align-items: center;
   font-weight: 500;
