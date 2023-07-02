@@ -78,6 +78,7 @@ const Footer = () => {
       <Image
         src={iconsLine}
         alt="image"
+        height={120}
         />
     </div>
     {/* <div className={styles["icons-line2"]}></div> */}
