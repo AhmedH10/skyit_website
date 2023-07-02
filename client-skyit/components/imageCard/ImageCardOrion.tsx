@@ -12,7 +12,7 @@ import microsoft from '../../public/assets/microsoft_notice.png';
 import orion from "../../public/assets/orion.png";
 // import orion_phone from "../../public/assets/Orion_phone.png";
 import Orion_Robot from "../../public/assets/Orion-Robot.png";
-import orion_font from "../../public/assets/Group 528.png";
+import orion_font from "../../public/assets/Orion_Font 1.png";
 import fillerText from "../../public/assets/Group 411 (1).png";
 import orion_phone from "../../public/assets/Group 494.png";
 import Head from 'next/head';
