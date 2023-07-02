@@ -29,8 +29,15 @@ const Navigation = () => {
             let navItemsWrapper: HTMLElement | null = document.querySelector(`.${styles['nav-items-wrapper']}`);
             if (navItemsWrapper) {
               navItemsWrapper.style.overflowY = "auto";
-              navItemsWrapper.style.maxHeight = "90vh";
-              navItemsWrapper.style.padding = "0 35vw 0 35vw"; // Adjust the padding-right value as needed
+      
+              // Set different max heights based on orientation
+              if (window.innerHeight > window.innerWidth) {
+                navItemsWrapper.style.maxHeight = "80vh"; // Portrait mode
+              } else {
+                navItemsWrapper.style.maxHeight = "60vh"; // Landscape mode
+              }
+      
+              navItemsWrapper.style.padding = "0 50vw"; // Adjust the padding-right value as needed
             }
           } else {
             // Reset scrolling when navbar is not collapsed
