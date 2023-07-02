@@ -5,6 +5,13 @@
   padding-bottom: 1rem;
 }
 
+@media screen and (max-width:800px)
+{
+  .wholeDiv {
+    padding-bottom: 1px;
+  }
+}
+
 .footer {
   justify-content: center;
 }
