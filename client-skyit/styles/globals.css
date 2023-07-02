@@ -1313,36 +1313,6 @@ a {
   }
 }
 
-
-/* @media screen and (max-height:609px) and (max-width:250px)
-{
-  .home-pioneering-description {
-    top: 40%;
-  }
-} */
-/* 
-@media screen and (max-height:609px) and (min-width:251px)
-{
-  .home-pioneering-description {
-    top: 35%;
-  }
-
-  .home-pioneering {
-    width: 80%;
-  }
-
-  .promise-container {
-    top: 64%;
-    margin-top: 5%;
-  }
-} */
-/* @media only screen and (max-height:575.98px)
-{
-  .promise-container {
-    position: relative;
-  }
-} */
-
 @media screen and (min-width:251px) and (max-width:281px)
 {
   .promise-content>*{
@@ -1361,28 +1331,97 @@ a {
   }
 }
 
-@media screen and (max-height:692px)
+@media screen and (max-width:915px) and (orientation:landscape) and (max-height:575px)
 {
-
-}
-
-/* @media screen and (max-height:424px) and (max-width:425px)
-{
-  .promise-container{
-    top: 20%;
+  .viewer {
+    height: 125vh;
   }
 }
 
-@media screen and (max-height:424px) and (max-width:320px)
+@media screen and (max-width:915px) and (min-width:602px) and (orientation:landscape) and (max-height:575px)
 {
-  .promise-container{
-    top: 33%;
+  .home-pioneering {
+    width: 50%;
+    line-height: 2rem;
+    top: 30%;
+    font-size: x-large;
+  }
+
+  .home-pioneering-description {
+    top: 50%;
+  }
+
+  .promise-content {
+    top: 60%;
   }
 }
 
-@media screen and (max-height:424px) and (max-width:375px)
+/* @media screen and (min-width:576px) and (max-width:724px) and (orientation:landscape) and (max-height:575px)
+{
+  .home-pioneering {
+    width: 40%;
+    top: 44%;
+    font-size: x-large;
+    line-height: 1.5rem;
+  }
+
+  .home-pioneering-description {
+    top: 60%;
+  }
+} */
+
+@media screen and (min-width:557px) and (max-width:575px) and (max-height:575px)
 {
   .promise-container {
-    top: -34%;
+    /* margin-top: -100%; */
+    /* top: -55%!important; */
+    top: 40%;
   }
+
+  .home-pioneering-description{
+    top: 48%;
+  }
+
+  .home-pioneering {
+    top: 34%;
+  }
+}
+
+@media screen and (min-width:535px) and (max-width:540px) and (max-height:575px)
+{
+  .promise-container {
+    top: 40%;
+  }
+}
+
+@media screen and (min-width:446px) and (max-height:445px) and (max-width:533px)
+{
+  .promise-content>* {
+    margin-top: -230%;
+  }
+
+  .home-pioneering {
+    margin-top: 10%;
+  }
+
+  .home-pioneering-description {
+    margin-top: 10%;
+  }
+}
+
+/* @media screen and (max-width:425px) and (orientation:landscape) and (max-height:575px)
+{
+  .home-pioneering {
+   
+  }
+}
+
+@media screen and (max-width:375px) and (orientation:landscape) and (max-height:692px)
+{
+
+}
+
+@media screen and (max-width:375px) and (orientation:landscape) and (max-height:575px)
+{
+  
 } */
