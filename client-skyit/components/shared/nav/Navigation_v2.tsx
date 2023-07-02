@@ -29,7 +29,7 @@ const Navigation = () => {
             let navItemsWrapper: HTMLElement | null = document.querySelector(`.${styles['nav-items-wrapper']}`);
             if (navItemsWrapper) {
               navItemsWrapper.style.overflowY = "auto";
-              navItemsWrapper.style.maxHeight = "80vh";
+              navItemsWrapper.style.maxHeight = "60vh";
               navItemsWrapper.style.padding = "0 35vw 0 35vw"; // Adjust the padding-right value as needed
             }
           } else {
