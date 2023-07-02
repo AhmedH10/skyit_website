@@ -2350,4 +2350,29 @@
     background-position-y: 200px;
     background-position-x: 100px;
   }
+
+  .text, .orionduo-text {
+    font-size: x-large;
+  }
+
+  .orion-button {
+    margin-top: 39%;
+  }
+}
+
+@media screen and (min-width:1600pX)
+{
+  .text, .orionduo-text {
+    font-size: xx-large;
+  }
+
+  .komet-button {
+    position: absolute;
+    margin-top: 20%;
+  }
+
+  .orion-button {
+    position: absolute;
+    margin-top: 10%;
+  }
 }
