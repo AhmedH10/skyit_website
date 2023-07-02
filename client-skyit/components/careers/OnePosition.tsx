@@ -13,7 +13,7 @@ interface Props {
 	info: any
 }
 
-const OnePosition: React.FC<Props> = ({info, area}) => {	 
+const OnePosition: React.FC<Props> = ({info, area}) => {
 	const [lgShow, setLgShow] = useState(false);
 	const handleClose = () => setLgShow(false);
 	return(
@@ -27,9 +27,9 @@ const OnePosition: React.FC<Props> = ({info, area}) => {
 							<Card.Text className="mb-1"> { info[0].Location } </Card.Text>
 							<Card.Title as="h4" className="mb-3">{ info[0].JobTitle } </Card.Title>
 							<div>
-								<Card.Subtitle style={{"float": "left"}}> { info[0].JobType } </Card.Subtitle>								
+								<Card.Subtitle style={{"float": "left"}}> { info[0].JobType } </Card.Subtitle>
 								<Card.Link style={{"float": "right"}} onClick={() => setLgShow(true)}>
-									<Image 
+									<Image
 									width={30}
 									height={15}
 									alt="right arrow"
@@ -54,7 +54,7 @@ const OnePosition: React.FC<Props> = ({info, area}) => {
 			>
 				<Modal.Header closeButton closeVariant="white" style={{"borderBottom": "transparent"}}> </Modal.Header>
 				<Modal.Header>
-					<Modal.Title 
+					<Modal.Title
 					className={styles['title-gradient']}
 					>
 						{info[0].JobTitle}
@@ -78,7 +78,7 @@ const OnePosition: React.FC<Props> = ({info, area}) => {
 								</Card.Body>
 							</Card.Body>
 						</Card>
-						<Card className={styles['data']}> 
+						<Card className={styles['data']}>
 							<Card.Body>
 								<Card.Title className="mb-3">Key Details</Card.Title>
 								<Card.Text className={styles['']}> Job Type: { info[0].JobType } </Card.Text>

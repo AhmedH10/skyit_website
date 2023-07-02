@@ -42,12 +42,13 @@ const ContactForm = () => {
 
                   try {
                     const response = await fetch(
-                      "https://gbcsmails-miqipei.vercel.app/api/mail",
+                      "https://website-email.azurewebsites.net/api/HttpTrigger1?code=_EUk5a8s_NP1IqYIVEmn22H7dn97LVSVDGCFkuosADK_AzFuijN7Vg==",
                       {
                         method: "POST",
                         body: JSON.stringify(data),
                       }
                     );
+
 
                     if (response.ok) {
                       alert("Message sent successfully.");

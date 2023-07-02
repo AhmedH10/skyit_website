@@ -15,7 +15,7 @@ const EmpowerCard: React.FC<Props> = ({ text, button }) => {
         <>
             <CardGroup className={styles['templ']} style={{margin: '8%'}}>
                 <Card className={styles['info-card']} style={{background: 'transparent', border: 'none'}}>
-                    <Card className={styles['text-card']} >
+                    <Card className={styles['text-card']}>
                         <p>{text}</p>
                     </Card>
                     <div className="buttonContainer text-center">
