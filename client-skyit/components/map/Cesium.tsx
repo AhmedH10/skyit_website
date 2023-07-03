@@ -5,6 +5,7 @@ import { useEffect, useMemo, useState, useRef, SetStateAction } from 'react';
 import axios from 'axios';
 import Navigation from '../shared/nav/Navigation_v2-homepage';
 import Footer from '../shared/footer/Footer-home';
+
 // import styles from "../../styles/globals.css";
 
 const terrainProvider = createWorldTerrain({
