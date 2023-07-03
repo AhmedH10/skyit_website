@@ -38,7 +38,7 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                         <>
                             <section className={styles["job-desc"]} key={i}>
                                 <div className={styles['title']} onClick={() => toggle(i)}>
-                                    <div className={styles.jobContainer}>
+                                    <div>
                                         <h1 className={styles['jobtitle']}>{ele.JobTitle}</h1>
                                         <div className={styles.borImg}>
                                           <Image width={250} height={95} src={Rect1} alt="Border Image"/>
@@ -65,6 +65,7 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
 
                                     <header>
                                         {/*<h1 className={styles['inner-job-title']}>{ele.JobTitle}</h1>*/}
+                                        <div>
                                         <div className={styles.rect}>
                                             <Image width={250} height={100} src={Rect1} alt="Format of Job" />
                                         </div>
@@ -81,12 +82,13 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                           <Image width={140} height={100} src={Rect2} alt="Format of Job" />
                                         </div>
                                         <div className={styles.skill2}>{ele.Skill}</div>
-                                        <h5 className="fw-bold mt-5">Job Description:</h5>
+                                        </div>
+                                        <h5 className="fw-bold m-5">Job Description:</h5>
                                         <p className="m-5">{ele.Descript}</p>
                                     </header>
 
                                     <article>
-                                        <h5 className="fw-bold">
+                                        <h5 className="fw-bold m-5">
                                             To support your success we will be providing you
                                             with:
                                         </h5>
@@ -98,7 +100,7 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                     </article>
 
                                     <article>
-                                        <p className="m-4">
+                                        <p className="m-5">
                                             The culture you will be a part of at SkyIT is
                                             unmatched. We embrace diverse, skilled, and talented
                                             team members like yourself who take pride in
@@ -107,7 +109,7 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                     </article>
 
                                     <article>
-                                        <h5 className="fw-bold">Day in the life:</h5>
+                                        <h5 className="fw-bold m-5">Day in the life:</h5>
                                         <ul className={styles["job-card-list"]}>
                                             {ele.DayInLife.map((item: any, i: any) => {
                                                 return <li key={i}>{item}</li>;
@@ -116,7 +118,7 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                     </article>
 
                                     <article>
-                                        <h5 className="fw-bold">What we are looking for:</h5>
+                                        <h5 className="fw-bold m-5">What we are looking for:</h5>
                                         <ul className={styles["job-card-list"]}>
                                             {ele.WhatWeLook.map((item: any, i: any) => {
                                                 return <li key={i}>{item}</li>;
@@ -133,8 +135,8 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                         </ul>
                                     </article>*/}
 
-                                    <article>
-                                        <h5>
+                                    <article className="m-5">
+                                        {/*<h5>
                                             You are a key player in our company as you help us
                                             accomplish and expand our mission to impact the
                                             Fleet Industry in not only Canada but all over the
@@ -142,7 +144,7 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                         </h5>
                                         <h5 className="mb-4">
                                             For YOU, even Space is NOT the limit!
-                                        </h5>
+                                        </h5>*/}
                                         {ele.Note.length! ? (
                                             <>
                                                 <h5>Note:</h5>
