@@ -15,8 +15,8 @@
 
 .Nav{
   position: relative;
-  // width: 100%;
-  z-index: 1;
+  z-index: 999999;
+  display: block;
 }
 .contact-form {
   grid-area: form;
@@ -142,7 +142,7 @@
   background-color: black;
   background-image: url('../../public/assets/contact-backg.png');
   font-family: Inter;
-  overflow: hidden;
+    position: relative;
   // background-repeat: no-repeat;
   // width: 100%;
   // height: 100%;
