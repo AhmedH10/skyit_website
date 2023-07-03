@@ -1235,7 +1235,7 @@ a {
 @media screen and (max-height:575px) and (max-width:694px)
 {
   .home-pioneering {
-    line-height: 2rem;
+    /* line-height: 2rem; */
   }
 }
 
@@ -1310,13 +1310,13 @@ a {
 @media screen and (max-width:568px) and (min-width:311px) and (max-height:408px)
 {
   .home-pioneering {
-    width:70%;
+    /* width:70%; */
   }
 }
 
-@media screen and (orientation:landscape) and (max-height:333px)
+@media screen and (orientation:landscape) and (max-height:333px) and (min-height:280px)
 {
   .promise-content>*{
-    margin-top:-60%;
+    /* margin-top:-60%; */
   }
 }
