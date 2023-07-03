@@ -508,6 +508,13 @@ a {
 
 }
 
+@media screen and (min-width:992px) and (max-width:1316px)
+{
+  .home-pioneering {
+    top: 25%!important;
+  }
+}
+
 @media screen and (min-width:992px)
 {
   .promise-content {
@@ -983,7 +990,35 @@ a {
   }
 }
 
+<<<<<<< HEAD
 @media only screen and (width:360px) and (height:780px)
+=======
+@media screen and (width:280px) and (height:653px)
+{
+  .promise-container {
+    top: 60%;
+  }
+}
+
+@media screen and (width:653px) and (height:280px)
+{
+  .promise-container {
+    position: relative;
+    top: -55%;
+  }
+
+  .home-pioneering-description {
+    top: 40%;
+  }
+
+  .home-pioneering {
+    top: 34%;
+    width: 50%;
+  }
+}
+
+/* @media only screen and (max-height:575.98px)
+>>>>>>> ffe31794d59858066e940f55c5848bf85f8728dc
 {
   .home-pioneering {
     width: 80%;
