@@ -41,7 +41,7 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                     <div className={styles.jobContainer}>
                                         <h1 className={styles['jobtitle']}>{ele.JobTitle}</h1>
                                         <div className={styles.borImg}>
-                                          <Image width={200} height={85} src={Rect} alt="Border Image"/>
+                                          <Image width={250} height={95} src={Rect1} alt="Border Image"/>
                                         </div>
                                         <div className={styles.jobLocType}>
                                           <div className={styles.here}>
@@ -49,7 +49,7 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                           </div>
                                           <div className={styles.jobLoc}>{ele.Location}</div>
                                           <div className={styles.borImg1}>
-                                            <Image width={160} height={90} src={Rect} alt="Border Image"/>
+                                            <Image width={160} height={90} src={Rect1} alt="Border Image"/>
                                           </div>
                                           <div className={styles.time}>
                                             <Image width={16} height={18} src={Time} alt="Format of Job" />
@@ -65,7 +65,6 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
 
                                     <header>
                                         {/*<h1 className={styles['inner-job-title']}>{ele.JobTitle}</h1>*/}
-                                        <div>
                                         <div className={styles.rect}>
                                             <Image width={250} height={100} src={Rect1} alt="Format of Job" />
                                         </div>
@@ -82,7 +81,6 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                           <Image width={140} height={100} src={Rect2} alt="Format of Job" />
                                         </div>
                                         <div className={styles.skill2}>{ele.Skill}</div>
-                                        </div>
                                         <h5 className="fw-bold mt-5">Job Description:</h5>
                                         <p className="m-5">{ele.Descript}</p>
                                     </header>
