@@ -1,90 +1,118 @@
-import React, { useState, useRef, useEffect } from 'react';
+import React, { useState, useEffect } from 'react';
 import styles from "./Navigation.module.scss";
 import Image from "next/image";
 import Container from 'react-bootstrap/Container';
 import Nav from 'react-bootstrap/Nav';
 import Navbar from 'react-bootstrap/Navbar';
-import logo from '../../../public/assets/White SkyIT logo.png'
+import logo from '../../../public/assets/SkyIT-logo-vector.png'
 import { FaBars, FaTimes } from 'react-icons/fa';
 
-
 const Navigation = () => {
-
     const [isCollapsed, setIsCollapsed] = useState(false);
-    // const [windowSize, setWindowSize] = useState([window.innerWidth, window.innerHeight])
+    const [activePage, setActivePage] = useState('/');
+    const [isLoading, setIsLoading] = useState(true);
 
     const handleToggle = () => {
-      setIsCollapsed(!isCollapsed);
-
-      let rootElement = document.getElementsByTagName("html")
-
-      if(!isCollapsed)
-      {
-        console.log(rootElement)
-        if (rootElement[0] !==null && window.innerHeight!==280 && window.innerWidth!==653)
-        {
-            rootElement[0].style.overflowY = "hidden";
-        }
-
-        // if(windowSize[0]===667 && windowSize[1]===375)
-        // {
-
-        // }
-        
-      }
-
-      else {
-        if(rootElement[0]!==null)
-            rootElement[0].style.overflowY = "visible";
-      }
+        setIsCollapsed(!isCollapsed);
     };
 
+    useEffect(() => {
+        if (typeof window !== 'undefined') {
+            const storedActivePage = localStorage.getItem('activePage');
+            if (storedActivePage) {
+                setActivePage(storedActivePage);
+            }
+            setIsLoading(false);
+        }
+    }, []);
 
-    // useEffect(()=>{
-    //     const windowHeight = () => {
-    //         const handleWindowSize = () => {setWindowSize([window.innerWidth, window.innerHeight])}
-    //         window.addEventListener('resize', handleWindowSize)
-    //       }
+    const handleLinkClick = (page: string) => {
+        setActivePage(page);
+        if (typeof window !== 'undefined') {
+          localStorage.setItem('activePage', page);
+        }
+    };
 
-    //       windowHeight();
-    // }, [])
+    if (isLoading) {
+        return <div></div>; // Render a loading state while determining the active page
+    }
 
-    
     return (
-
         <>
-        {isCollapsed && <div className={styles['overlay']}></div>}
-        <Navbar className={styles['mainDiv']} expand="lg" navbar-light>
-            <div className={styles['defaultLeftDiv']}>
-                <div className={styles['image']}>
-                    <Image
-                        className = {styles['skyitLogo']}
-                        src= { logo }
-                        alt="navbar"
-                    />
-                </div>
-            </div>
-            <div className={styles["defaultRightDiv"]}>
-                <Navbar.Toggle
-                    as={isCollapsed ? FaTimes : FaBars} // Use FaBars component from react-icons
-                    className={styles['toggle-icon']}
-                    onClick={handleToggle}
-                />
-                <Navbar.Collapse id="basic-navbar-nav" className={`${styles['nav-items-wrapper']} ${isCollapsed ? 'show' : ''}`}>
-                    <div className={styles['defaultRightDiv']}>
-                        <Nav className="ms-auto">
-                            <Nav.Link className={styles['nav-link']} href="/">Home</Nav.Link>
-                            <Nav.Link className={styles['nav-link']} href="/leadership">Leadership</Nav.Link>
-                            <Nav.Link className={styles['nav-link']} href="/services">Our Services</Nav.Link>
-                            <Nav.Link className={styles['nav-link']} href="/community">Community</Nav.Link>
-                            <Nav.Link className={styles['nav-link']} href="/sustainability">Sustainability</Nav.Link>
-                            <Nav.Link className={styles['nav-link']} href="/careers">Careers</Nav.Link>
-                            <Nav.Link className={styles['nav-link']} href="/contact-us">Contact Us</Nav.Link>
-                        </Nav>
+            {isCollapsed && <div className={styles['overlay']}></div>}
+            <Navbar className={styles['mainDiv']} expand="lg" navbar-light>
+                <div className={styles['defaultLeftDiv']}>
+                    <div className={styles['image']}>
+                        <Image
+                            className={styles['skyitLogo']}
+                            src={logo}
+                            alt="SkyIT"
+                        />
                     </div>
-                </Navbar.Collapse>
-            </div>
-        </Navbar>
+                </div>
+                <div className={styles["defaultRightDiv"]}>
+                    <Navbar.Toggle
+                        as={isCollapsed ? FaTimes : FaBars} // Use FaBars component from react-icons
+                        className={styles['toggle-icon']}
+                        onClick={handleToggle}
+                    />
+                    <Navbar.Collapse id="basic-navbar-nav" className={`${styles['nav-items-wrapper']} ${isCollapsed ? 'show' : ''}`}>
+                        <div className={styles['defaultRightDiv']}>
+                            <Nav className="ms-auto">
+                                <Nav.Link
+                                    className={`${styles['nav-link']} ${activePage === '/' ? styles['active'] : ''}`}
+                                    href="/"
+                                    onClick={() => handleLinkClick('/')}
+                                >
+                                    Home
+                                </Nav.Link>
+                                <Nav.Link
+                                    className={`${styles['nav-link']} ${activePage === '/sustainability' ? styles['active'] : ''}`}
+                                    href="/sustainability"
+                                    onClick={() => handleLinkClick('/sustainability')}
+                                >
+                                    Sustainability
+                                </Nav.Link>
+                                <Nav.Link
+                                    className={`${styles['nav-link']} ${activePage === '/leadership' ? styles['active'] : ''}`}
+                                    href="/leadership"
+                                    onClick={() => handleLinkClick('/leadership')}
+                                >
+                                    Leadership
+                                </Nav.Link>
+                                <Nav.Link
+                                    className={`${styles['nav-link']} ${activePage === '/services' ? styles['active'] : ''}`}
+                                    href="/services"
+                                    onClick={() => handleLinkClick('/services')}
+                                >
+                                    Services
+                                </Nav.Link>
+                                <Nav.Link
+                                    className={`${styles['nav-link']} ${activePage === '/careers' ? styles['active'] : ''}`}
+                                    href="/careers"
+                                    onClick={() => handleLinkClick('/careers')}
+                                >
+                                    Careers
+                                </Nav.Link>
+                                <Nav.Link
+                                    className={`${styles['nav-link']} ${activePage === '/community' ? styles['active'] : ''}`}
+                                    href="/community"
+                                    onClick={() => handleLinkClick('/community')}
+                                >
+                                    Community
+                                </Nav.Link>
+                                <Nav.Link
+                                    className={`${styles['nav-link']} ${activePage === '/contact-us' ? styles['active'] : ''}`}
+                                    href="/contact-us"
+                                    onClick={() => handleLinkClick('/contact-us')}
+                                >
+                                    Contact Us
+                                </Nav.Link>
+                            </Nav>
+                        </div>
+                    </Navbar.Collapse>
+                </div>
+            </Navbar>
         </>
     );
 };
