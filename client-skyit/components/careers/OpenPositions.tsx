@@ -30,7 +30,7 @@ import JobCardAccordion from "./JobCardAccordion"
 const ITProps = [
 	{
 		JobTitle: "Senior Frontend Developer (React)",
-		Descript: "Whether you are a front-end pro or looking to complement a stellar Developer career we are ready for YOU! SkyIT is a modern tech company that aims to make digital transformations in the Aviation Fleet Industry by providing our partners and clients clean technologies to manage assets, measure and reduce carbon emissions, and streamline operations through Machine Learning and Artificial Intelligence. As a Senior Frontend Developer you will be paving the way of innovation through creative and innovative thinking while using your leadership skills and passion to deliver excellent results for our global industry partners.",
+		Descript: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu.",
 		SupportList: [
 			"Comprehensive Project Training",
 			"Flexible work schedule – remote work!",
@@ -38,12 +38,12 @@ const ITProps = [
 			"Commitment to your development and growth"
 		],
 		DayInLife: [
-			"Maintain, review and/or adjust code and architecture",
-			"Project Management: oversee seamless execution of projects – quality, cost, maintenance of software, direction of projects ",
-			"Communicating with stakeholders on status of projects – making adjustments as needed to comply with feedback while meeting company standards",
-			"Maintain a strong rapport of vision and direction to the rest of the team – ensuring all projects timelines and milestones are maintained",
-			"Mentorship of new developers – offer guidance on best practices, direction of tasks, etc.",
-			"Offer creative and efficient solutions to challenges that arise on existing or new projects",
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu.",
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu.",
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu.",
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu.",
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu.",
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu.",
 		],
 		WhatWeLook: [
 			"BCS in Computer Science, Software Engineering, and/or equivalent",
@@ -75,12 +75,12 @@ const ITProps = [
 			"Commitment to your development and growth"
 		],
 		DayInLife: [
-			"Design and implement backend support of any software that is being developed",
-			"Engaged with database management",
-			"Contribute Project Management components to sprint meetings agenda – keeping everyone up to date on deliverables",
-			"Maintain active and open support among backend team to ensure that activities are meeting quality requirements and performance – offering efficient solutions to challenges",
-			"Distribution of software for new clients",
-			"Providing the criteria for backend hires and training new backend developers"
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu.",
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu.",
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu.",
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu.",
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu.",
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu."
 		],
 		WhatWeLook: [
 			"BCS in Computer Science, Software Engineering, and/or equivalent",
@@ -109,12 +109,12 @@ const ITProps = [
 			"Commitment to your development and growth"
 		],
 		DayInLife: [
-			"Gather design requirements from user stories and client feedback",
-			"Integrate database requirements and multiple integrations into the backend",
-			"Determine database schemas that meet given requirements",
-			"Maintain active and open communication among all departments to ensure that activities are meeting quality requirements and performance",
-			"Adhere to best practices, proper coding techniques, and collection of documents",
-			"Offer creative and efficient solutions to challenges that arise on existing or new projects"
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu.",
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu.",
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu.",
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu.",
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu.",
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu."
 		],
 		WhatWeLook: [
 			"BCS in Computer Science, Software Engineering, and/or equivalent",
@@ -138,12 +138,12 @@ const ITProps = [
 			"Commitment to your development and growth"
 		],
 		DayInLife: [
-			"Build, train, and evaluate ML models – apply research on ML techniques to address the limitations in existing models",
-			"Perform exploratory data analysis",
-			"Collaborate with the project team and stakeholders to develop MVP",
-			"Study, design and build robust prediction focused machine learning",
-			"Perform statistical analysis and fine-tuning models using test results",
-			"Manage Machine Learning Project – building data pipelines, design, deploy & maintain production quality ML models"
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu.",
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu.",
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu.",
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu.",
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu.",
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu."
 		],
 		WhatWeLook: [
 			"BCS in Computer Science, Software Engineering, and/or equivalent",
