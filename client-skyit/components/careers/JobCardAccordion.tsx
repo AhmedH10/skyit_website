@@ -15,6 +15,10 @@ interface Props {
     area: string;
 }
 
+const style = {
+    marginTop: '7rem!important'
+}
+
 const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
     const [selected, setSelected] = useState<null | boolean>(null);
 
@@ -81,7 +85,7 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                           <Image width={140} height={100} src={Rect2} alt="Format of Job" />
                                         </div>
                                         <div className={styles.skill2}>{ele.Skill}</div>
-                                        <h5 className="fw-bold mt-5">Job Description:</h5>
+                                        <h5 className="fw-bold mt-5" style={style} >Job Description:</h5>
                                         <p className="m-5">{ele.Descript}</p>
                                     </header>
 

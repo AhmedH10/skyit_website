@@ -4,6 +4,11 @@
 	height: 10px;
 }
 
+@font-face {
+	font-family: Inter;
+	src: url('https://fonts.googleapis.com/css?family=Inter');
+}
+
 .CareersPage {
 	background-color: black;
 	background-image: url(../../public/assets/careersbg.png);
@@ -317,6 +322,7 @@
 
 .wrapper {
 	width: 100vw;
+	font-family: Inter;
 }
 
 .accordion {
@@ -333,6 +339,10 @@
 
 .jobtitle {
 	font-size: 2em;
+	margin-bottom: -15px;
+	display: flex;
+	justify-content: left;
+	
 }
 
 .content {
@@ -390,6 +400,7 @@
 
 	.jobtitle {
 		font-size: 26px;
+		text-align: left;
 	}
 
 	.inner-job-title {
@@ -407,7 +418,7 @@
 
 	.jobtitle {
 		font-size: 16px;
-		font-weight: bold
+		font-weight: bold;
 	}
 
 	.inner-job-title {
@@ -502,9 +513,11 @@
 
 .numbers {
 	color: #CEE8FF;
-	text-shadow: 0px 4px 11.27px #48A7FF;
+	// text-shadow: 0px 4px 11.27px #48A7FF;
+	filter: drop-shadow(0 0 0.075rem #CEE8FF);
 	margin-left: 2.8rem;
 	margin-bottom: -1rem;
+	font-weight: bold;
 }
 
 @media (min-width: 200px) and (max-width: 499px) {
