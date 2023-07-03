@@ -70,19 +70,19 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                     <header>
                                         {/*<h1 className={styles['inner-job-title']}>{ele.JobTitle}</h1>*/}
                                         <div className={styles.rect}>
-                                            <Image width={250} height={100} src={Rect1} alt="Format of Job" />
+                                            <Image width={250} height={110} src={Rect1} alt="Format of Job" />
                                         </div>
                                         <div className={styles.salary}>{ele.Salary}</div>
                                         <div className={styles.rect1}>
-                                          <Image width={140} height={100} src={Rect2} alt="Format of Job" />
+                                          <Image width={140} height={110} src={Rect2} alt="Format of Job" />
                                         </div>
                                         <div className={styles.skill}>{ele.Skill}</div>
                                         <div className={styles.rect2}>
-                                          <Image width={140} height={100} src={Rect2} alt="Format of Job" />
+                                          <Image width={140} height={110} src={Rect2} alt="Format of Job" />
                                         </div>
                                         <div className={styles.skill1}>{ele.Skill}</div>
                                         <div className={styles.rect3}>
-                                          <Image width={140} height={100} src={Rect2} alt="Format of Job" />
+                                          <Image width={140} height={110} src={Rect2} alt="Format of Job" />
                                         </div>
                                         <div className={styles.skill2}>{ele.Skill}</div>
                                             <h5 className={styles.jobDescHeader} >Job Description:</h5>
@@ -176,6 +176,7 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                       </Button>
                                     </div>
                                     <h1 className="text-center mt-3"><MdOutlineKeyboardArrowUp></MdOutlineKeyboardArrowUp></h1>
+                                    
                                   </div>
                             </section>
                         </>
