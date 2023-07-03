@@ -507,6 +507,13 @@ a {
 
 }
 
+@media screen and (min-width:992px) and (max-width:1316px)
+{
+  .home-pioneering {
+    top: 25%!important;
+  }
+}
+
 @media screen and (min-width:992px)
 {
   .promise-content {
@@ -983,6 +990,30 @@ a {
   .promise-container {
     position: relative;
     top: -60%;
+  }
+}
+
+@media screen and (width:280px) and (height:653px)
+{
+  .promise-container {
+    top: 60%;
+  }
+}
+
+@media screen and (width:653px) and (height:280px)
+{
+  .promise-container {
+    position: relative;
+    top: -55%;
+  }
+
+  .home-pioneering-description {
+    top: 40%;
+  }
+
+  .home-pioneering {
+    top: 34%;
+    width: 50%;
   }
 }
 

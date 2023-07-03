@@ -11,7 +11,26 @@ const Navigation = () => {
 
     const handleToggle = () => {
       setIsCollapsed(!isCollapsed);
-    };
+      let rootElement = document.getElementsByTagName("html")
+
+      if(!isCollapsed)
+      {
+        console.log(rootElement)
+        if (rootElement[0] !==null)
+        {
+
+        
+            rootElement[0].style.overflowY = "hidden";
+        // let rootElement = document.querySelector(':root')
+        }
+        
+      }
+
+      else {
+        if(rootElement[0]!==null)
+            rootElement[0].style.overflowY = "visible";
+      }
+    }
 
     return ( 
 

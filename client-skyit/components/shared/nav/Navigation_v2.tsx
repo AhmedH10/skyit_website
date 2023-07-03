@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useRef, useEffect } from 'react';
 import styles from "./Navigation.module.scss";
 import Image from "next/image";
 import Container from 'react-bootstrap/Container';
@@ -11,11 +11,71 @@ import { FaBars, FaTimes } from 'react-icons/fa';
 const Navigation = () => {
 
     const [isCollapsed, setIsCollapsed] = useState(false);
+    // const [windowSize, setWindowSize] = useState([window.innerWidth, window.innerHeight])
 
     const handleToggle = () => {
-      setIsCollapsed(!isCollapsed);
-    };
+        setIsCollapsed(!isCollapsed);
+      
+        if (!isCollapsed) {
+          let isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
+          let rootElement: HTMLElement | null = document.getElementsByTagName("html")[0];
+      
+          if (isMobile && rootElement && window.innerHeight !== 280 && window.innerWidth !== 653) {
+            rootElement.style.overflowY = "hidden";
+            rootElement.style.position = "fixed";
+            rootElement.style.height = "100%";
+      
+            // Enable scrolling within the collapsed menu
+            let navItemsWrapper: HTMLElement | null = document.querySelector(`.${styles['nav-items-wrapper']}`);
+            if (navItemsWrapper) {
+              navItemsWrapper.style.overflowY = "auto";
+      
+              if (window.innerHeight > window.innerWidth) {
+                navItemsWrapper.style.maxHeight = "80vh"; // Portrait mode
+              } else {
+                navItemsWrapper.style.maxHeight = "60vh"; // Landscape mode
+              }
+      
+              navItemsWrapper.style.padding = "0 50vw"; 
+            }
+          } else {
+            // Reset scrolling when navbar is not collapsed
+            let navItemsWrapper: HTMLElement | null = document.querySelector(`.${styles['nav-items-wrapper']}`);
+            if (navItemsWrapper) {
+              navItemsWrapper.style.overflowY = "visible";
+              navItemsWrapper.style.maxHeight = "none";
+              navItemsWrapper.style.padding = "0";
+            }
+          }
+        } else {
+          let rootElement: HTMLElement | null = document.getElementsByTagName("html")[0];
+      
+          if (rootElement) {
+            rootElement.style.overflowY = "visible";
+            rootElement.style.position = "static";
+            rootElement.style.height = "auto";
+      
+            // Reset scrolling within the collapsed menu
+            let navItemsWrapper: HTMLElement | null = document.querySelector(`.${styles['nav-items-wrapper']}`);
+            if (navItemsWrapper) {
+              navItemsWrapper.style.overflowY = "visible";
+              navItemsWrapper.style.maxHeight = "none";
+              navItemsWrapper.style.paddingRight = "0"; 
+            }
+          }
+        }
+      };      
+      
+    // useEffect(()=>{
+    //     const windowHeight = () => {
+    //         const handleWindowSize = () => {setWindowSize([window.innerWidth, window.innerHeight])}
+    //         window.addEventListener('resize', handleWindowSize)
+    //       }
 
+    //       windowHeight();
+    // }, [])
+
+    
     return (
 
         <>

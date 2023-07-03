@@ -3,7 +3,8 @@ import { JulianDate, ClockRange, ClockStep, ImageryProvider, createWorldImagery,
 import { Cartesian3, createWorldTerrain, IonResource, CesiumTerrainProvider } from "cesium";
 import { useEffect, useMemo, useState, useRef, SetStateAction } from 'react';
 import axios from 'axios';
-import Navigation from '../shared/nav/Navigation_v2-homepage';
+// import Navigation from '../shared/nav/Navigation_v2-homepage';
+import Navigation from '../shared/nav/Navigation_v2';
 import Footer from '../shared/footer/Footer-home';
 // import styles from "../../styles/globals.css";
 
@@ -96,7 +97,9 @@ export default function Cesium() {
         imageryProvider={ionImageryProvider}
       >
         <div className='HomePage-Nav-Div'>
-          <Navigation />
+          {/* <div className='HomePage-Nav-Wrapper'> */}
+            <Navigation />
+          {/* </div> */}
         </div>
         <div className='home-pioneering-container'>
         <span className='home-pioneering'>Pioneering Aviation Technology of the Future</span>
