@@ -643,9 +643,10 @@ const OpenPositions = () => {
 		<>
 			<div className={styles.OpenPositions}>
 				<h3 className={styles.PositionsTitle}>Open Positions:</h3>
+				<JobCardAccordion info={GraphicProps} info2={GraphicProps2} area={"Design"} />
 				<JobCardAccordion info={ITProps} info2={ITProps2} area={"Engineering"} />
-				<JobCardAccordion info={SalesProps} info2={[]} area={"Sales/Marketing"} />
-				<JobCardAccordion info={GraphicProps} info2={GraphicProps2} area={"Graphic Design"} />
+				{/* <JobCardAccordion info={SalesProps} info2={[]} area={"Sales/Marketing"} /> */}
+				{/* <JobCardAccordion info={GraphicProps} info2={GraphicProps2} area={"Design"} /> */}
 				<JobCardAccordion info={AdminProps} info2={AdminProps2} area={"Administrative"} />
 			</div>
 		</>
