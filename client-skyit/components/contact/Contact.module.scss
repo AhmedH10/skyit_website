@@ -16,7 +16,7 @@
 .Nav{
   position: relative;
   // width: 100%;
-  z-index: 99999;
+  z-index: 1;
 }
 .contact-form {
   grid-area: form;
@@ -98,16 +98,19 @@
 /*Text Sizes*/
 .address{
   font-size: 170%;
+  font-weight: bold;
   margin-left: 3%;
 }
 .hours{
   font-size: 170%;
   margin-left: 3%;
+  font-weight: bold;
 }
 .body {
   font-size: 130%;
   margin-left: 3%;
   margin-right: 3%;
+  font-weight: 300;
 }
 
 
@@ -139,6 +142,7 @@
   background-color: black;
   background-image: url('../../public/assets/contact-backg.png');
   font-family: Inter;
+  overflow: hidden;
   // background-repeat: no-repeat;
   // width: 100%;
   // height: 100%;
