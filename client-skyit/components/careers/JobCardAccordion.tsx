@@ -66,11 +66,8 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                 </div>
 
                                 <div className={selected === i ? styles['show'] : styles['content']}>
-                                {/*<hr />*/}
-
                                     <header>
                                         {/*<h1 className={styles['inner-job-title']}>{ele.JobTitle}</h1>*/}
-                                        <div>
                                         <div className={styles.rect}>
                                             <Image width={250} height={110} src={Rect1} alt="Format of Job" />
                                         </div>
@@ -87,11 +84,11 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                           <Image width={140} height={110} src={Rect2} alt="Format of Job" />
                                         </div>
                                         <div className={styles.skill2}>{ele.Skill}</div>
-                                            <h5 className={styles.jobDescHeader} >Job Description:</h5>
+                                            <h5 className={styles.jobDescHeader}>Job Description:</h5>
                                             <li className="m-5">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu.</li>
                                     
                                     </header>
-
+                                {/* </div> */}
                                     {/* <article>
                                         <h5 className="fw-bold">
                                             To support your success we will be providing you
@@ -180,8 +177,7 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                       </Button>
                                     </div>
                                     <h1 className="text-center mt-3"><MdOutlineKeyboardArrowUp></MdOutlineKeyboardArrowUp></h1>
-                                    
-                                  </div>
+                                    </div>
                             </section>
                         </>
 
