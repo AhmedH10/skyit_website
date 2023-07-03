@@ -990,9 +990,6 @@ a {
   }
 }
 
-<<<<<<< HEAD
-@media only screen and (width:360px) and (height:780px)
-=======
 @media screen and (width:280px) and (height:653px)
 {
   .promise-container {
@@ -1018,7 +1015,6 @@ a {
 }
 
 /* @media only screen and (max-height:575.98px)
->>>>>>> ffe31794d59858066e940f55c5848bf85f8728dc
 {
   .home-pioneering {
     width: 80%;
@@ -1029,9 +1025,10 @@ a {
   }
 
   .promise-container {
-    /* top: 50%; */
+     top: 50%; 
   }
 }
+*/
 
 @media only screen and (width:780px) and (height:360px)
 {
