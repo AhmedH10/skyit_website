@@ -42,7 +42,7 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                         <>
                             <section className={styles["job-desc"]} key={i}>
                                 <div className={styles['title']} onClick={() => toggle(i)}>
-                                    <div className={styles.jobContainer}>
+                                    <div>
                                         <h1 className={styles['jobtitle']}>{ele.JobTitle}</h1>
                                         <div className={styles.borImg}>
                                           <Image width={255} height={110} src={Rect1} alt="Border Image"/>
@@ -69,6 +69,7 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
 
                                     <header>
                                         {/*<h1 className={styles['inner-job-title']}>{ele.JobTitle}</h1>*/}
+                                        <div>
                                         <div className={styles.rect}>
                                             <Image width={250} height={110} src={Rect1} alt="Format of Job" />
                                         </div>
@@ -103,7 +104,7 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                     </article> */}
 {/* 
                                     <article>
-                                        <p className="m-4">
+                                        <p className="m-5">
                                             The culture you will be a part of at SkyIT is
                                             unmatched. We embrace diverse, skilled, and talented
                                             team members like yourself who take pride in
