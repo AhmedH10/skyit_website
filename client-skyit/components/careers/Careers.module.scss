@@ -382,9 +382,10 @@
 	margin: 2.5em;
 	padding: 2em;
 	border-radius: 10px;
-	background: linear-gradient(153deg, #06120F 0%, #000 100%);
+	background: linear-gradient(153deg, #000 0%, #000 100%);
 	box-shadow: 0px 4px 24px -1px rgba(0, 0, 0, 0.20);
 	backdrop-filter: blur(20px);
+	border-image: linear-gradient(180deg, #FFFFFF 10%, #7A9EFA 40%, #7489BD 50%, #2E6457);
 }
 
 .jobDescHeader {
@@ -840,7 +841,7 @@
 	.rect2 {
 		width: 75px;
 		margin-left: -5.5rem;
-		margin-top: -0.1rem;
+		margin-top: -0.2rem;
 	}
 
 	.skill1 {
@@ -853,7 +854,7 @@
 	.rect3 {
 		width: 75px;
 		margin-left: -7.3rem;
-		margin-top: 4.95rem;
+		margin-top: 4.78rem;
 	}
 
 	.skill2 {
