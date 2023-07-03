@@ -1,6 +1,6 @@
 import React from 'react';
 import styles from "./SustainabilityPlus.module.scss";
-import bannerImage from "../../public/assets/Group 412.png"
+// import bannerImage from "../../public/assets/Group 412.png"
 
 const BannerSustainabilityPlus = (
     {
