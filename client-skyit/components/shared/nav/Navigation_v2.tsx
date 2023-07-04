@@ -16,38 +16,38 @@ const Navigation = () => {
         setIsCollapsed(!isCollapsed);
         if (!isCollapsed) {
             let isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
-            let rootElement: HTMLElement | null = document.getElementsByTagName("html")[0];
+            let rootElement = document.getElementsByTagName("html")[0] as HTMLElement;
         
             if (isMobile && rootElement && window.innerHeight !== 280 && window.innerWidth !== 653) {
-              rootElement.style.overflowY = "hidden";
-              rootElement.style.position = "fixed";
-              rootElement.style.height = "100%";
-              rootElement.style.width="100%";
+                rootElement.style.overflowY = "hidden";
+                rootElement.style.position = "fixed";
+                rootElement.style.height = "100%";
+                rootElement.style.width = "100%";
         
-              // Enable scrolling within the collapsed menu
-              let navItemsWrapper: HTMLElement | null = document.querySelector(`.${styles['nav-items-wrapper']}`);
-              if (navItemsWrapper) {
-                navItemsWrapper.style.overflowY = "auto";
+                // Enable scrolling within the collapsed menu
+                let navItemsWrapper = document.querySelector(`.${styles['nav-items-wrapper']}`) as HTMLElement;
+                if (navItemsWrapper) {
+                    navItemsWrapper.style.overflowY = "auto";
         
-                if (window.innerHeight > window.innerWidth) {
-                  navItemsWrapper.style.maxHeight = "80vh"; // Portrait mode
-                } else {
-                  navItemsWrapper.style.maxHeight = "60vh"; // Landscape mode
+                    if (window.innerHeight > window.innerWidth) {
+                        navItemsWrapper.style.maxHeight = "80vh"; // Portrait mode
+                    } else {
+                        navItemsWrapper.style.maxHeight = "60vh"; // Landscape mode
+                    }
+        
+                    navItemsWrapper.style.padding = "0 50vw"; 
                 }
-        
-                navItemsWrapper.style.padding = "0 50vw"; 
-              }
             } else {
-              // Reset scrolling when navbar is not collapsed
-              let navItemsWrapper: HTMLElement | null = document.querySelector(`.${styles['nav-items-wrapper']}`);
-              if (navItemsWrapper) {
-                navItemsWrapper.style.overflowY = "visible";
-                navItemsWrapper.style.maxHeight = "none";
-                navItemsWrapper.style.padding = "0";
-              }
+                // Reset scrolling when navbar is not collapsed
+                let navItemsWrapper = document.querySelector(`.${styles['nav-items-wrapper']}`) as HTMLElement;
+                if (navItemsWrapper) {
+                    navItemsWrapper.style.overflowY = "visible";
+                    navItemsWrapper.style.maxHeight = "none";
+                    navItemsWrapper.style.padding = "0";
+                }
             }
         } else {
-            let rootElement: HTMLElement | null = document.getElementsByTagName("html")[0];
+            let rootElement = document.getElementsByTagName("html")[0] as HTMLElement;
         
             if (rootElement) {
                 rootElement.style.overflowY = "visible";
@@ -55,7 +55,7 @@ const Navigation = () => {
                 rootElement.style.height = "auto";
             
                 // Reset scrolling within the collapsed menu
-                let navItemsWrapper: HTMLElement | null = document.querySelector(`.${styles['nav-items-wrapper']}`);
+                let navItemsWrapper = document.querySelector(`.${styles['nav-items-wrapper']}`) as HTMLElement;
                 if (navItemsWrapper) {
                     navItemsWrapper.style.overflowY = "visible";
                     navItemsWrapper.style.maxHeight = "none";
@@ -78,7 +78,7 @@ const Navigation = () => {
     const handleLinkClick = (page: string) => {
         setActivePage(page);
         if (typeof window !== 'undefined') {
-          localStorage.setItem('activePage', page);
+            localStorage.setItem('activePage', page);
         }
     };
 
@@ -162,6 +162,16 @@ const Navigation = () => {
                     </Navbar.Collapse>
                 </div>
             </Navbar>
+            <style jsx global>{`
+                .${styles['nav-items-wrapper']}::-webkit-scrollbar {
+                    width: 0.5rem;
+                    background-color: transparent;
+                }
+                
+                .${styles['nav-items-wrapper']}::-webkit-scrollbar-thumb {
+                    background-color: transparent;
+                }
+            `}</style>
         </>
     );
 };
