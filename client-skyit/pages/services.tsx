@@ -77,7 +77,7 @@ const Services: NextPage = () => {
         
 
         <div className={styles["star-background"]}>
-        <div className={styles["nav"]}>
+        <div className={styles["nav"]} style={{marginBottom: '50%'}}>
           <Navigation />
         </div>
           {/* <Banner {...ServicesBanner} /> */}

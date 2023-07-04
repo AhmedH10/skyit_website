@@ -1,7 +1,7 @@
 import styles from "../footer/Footer.module.scss";
 import Nav from 'react-bootstrap/Nav';
 import Image from "next/image";
-import logo from "../../../public/assets/White-SkyIT-logo3.png";
+import logo from "../../../public/assets/skyit-icon.png";
 import { Row, Container,Col } from "react-bootstrap";
 import { FaYoutube, FaInstagram, FaLinkedin, FaEnvelope } from "react-icons/fa";
 import Youtube from "../../../public/assets/YouTube.png";
@@ -9,71 +9,80 @@ import Linkedin from "../../../public/assets/LinkedIn.png";
 import Instagram from "../../../public/assets/Instagram.png";
 import Mail from "../../../public/assets/Email.png";
 import Line from "../../../public/assets/Vector 168.png"
+import iconsLine from "../../../public/assets/Vector 319 (2).png"
 const Footer = () => {
   return (
     <>
       <div className={styles['wholeDiv']}>
         <hr className={styles['footer-line']}></hr>
 
-              <div className={styles['image']}>
+        <div className={styles['image']}>
           <Image
             className={styles['skyItLogo']}
             src={logo}
             alt="navbar"
-height={450}
-width={600}
+            height={320}
+            width={600}
           />
         </div>
             
            
     <div className={styles["icons"]}>
       <div className={styles["icons-container"]}>
-    <div className={styles["icons-line1"]}></div>
+    {/* <div className={styles["icons-line1"]}></div> */}
     <div><h6  className={styles["icons-header"]}>Connect with us:</h6></div>
 
     <div className={styles['image-icons']}>
 
- <p className={styles["icons-picture1"]}>
-  <span className={styles["highlight"]}>
-    <Image
-    src={Youtube}
-    height={60}
-width={70}
-    />
-    </span>
-</p>
-    <p className={styles["icons-picture"]}>
-      <span className={styles["highlight"]}>
-    <Image
-    src={Instagram}
-    height={60}
-width={70}
-    />
-    </span>
-    </p>
+      <p className={styles["icons-picture1"]}>
+        <span className={styles["highlight"]}>
+          <Image
+          src={Youtube}
+          height={60}
+          width={70}
+          />
+        </span>
+      </p>
 
-    <p className={styles["icons-picture"]}>
-      <span className={styles["highlight"]}>
-    <Image
-    src={Linkedin}
-    height={60}
-width={70}
-    />
-    </span>
-    </p>
+      <p className={styles["icons-picture"]}>
+        <span className={styles["highlight"]}>
+          <Image
+          src={Instagram}
+          height={60}
+          width={70}
+          />
+        </span>
+      </p>
 
-    <p className={styles["icons-picture"]}>
-      <span className={styles["highlight"]}>
-    <Image
-    src={Mail}
-    height={60}
-width={70}
-    />
-    </span>
-    </p>
+      <p className={styles["icons-picture"]}>
+        <span className={styles["highlight"]}>
+          <Image
+          src={Linkedin}
+          height={60}
+          width={70}
+          />
+        </span>
+      </p>
+
+      <p className={styles["icons-picture"]}>
+        <span className={styles["highlight"]}>
+          <Image
+          src={Mail}
+          height={60}
+          width={70}
+          />
+        </span>
+      </p>
     </div>
- <div className={styles["icons-line2"]}></div>
- </div>
+    <div className={styles['icons-line']}>
+      <Image
+        src={iconsLine}
+        alt="image"
+        height={120}
+        />
+    </div>
+    {/* <div className={styles["icons-line2"]}></div> */}
+    </div>
   </div>
   
         

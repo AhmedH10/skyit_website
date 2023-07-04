@@ -2,16 +2,18 @@ import React, { useState } from 'react';
 import styles from "./Careers.module.scss";
 import { Button } from 'react-bootstrap';
 import {MdOutlineKeyboardArrowUp, MdOutlineKeyboardArrowDown} from 'react-icons/md'
-
-
+import Image from "next/image";
+import Rect from "../../public/assets/Rect332.png";
+import Here from "../../public/assets/Vector1.png";
+import Time from "../../public/assets/Vector2.png";
+import Rect1 from "../../public/assets/Rect1.png";
+import Rect2 from "../../public/assets/Rect2.png";
 
 interface Props {
     info: any;
     info2: any;
     area: string;
 }
-
-
 
 const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
     const [selected, setSelected] = useState<null | boolean>(null);
@@ -29,28 +31,58 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
             <div className={styles['accordion']}>
                 <header>
                   <div className={styles.border}></div>
+                  <h1 className={styles.numbers}>{`${area} (${info.length})`}</h1>
                 </header>
                 {info.map((ele: any, i: any) => {
                     return (
                         <>
                             <section className={styles["job-desc"]} key={i}>
-
                                 <div className={styles['title']} onClick={() => toggle(i)}>
-                                    <div>
+                                    <div className={styles.jobContainer}>
                                         <h1 className={styles['jobtitle']}>{ele.JobTitle}</h1>
-                                        {ele.Location + " - " + ele.JobType}
+                                        <div className={styles.borImg}>
+                                          <Image width={200} height={85} src={Rect} alt="Border Image"/>
+                                        </div>
+                                        <div className={styles.jobLocType}>
+                                          <div className={styles.here}>
+                                            <Image width={16} height={20} src={Here} alt="Location of Job" />
+                                          </div>
+                                          <div className={styles.jobLoc}>{ele.Location}</div>
+                                          <div className={styles.borImg1}>
+                                            <Image width={160} height={90} src={Rect} alt="Border Image"/>
+                                          </div>
+                                          <div className={styles.time}>
+                                            <Image width={16} height={18} src={Time} alt="Format of Job" />
+                                          </div>
+                                          <div className={styles.jobType}>{ele.JobType}</div>
+                                        </div>
                                     </div>
-                                    <h1>{selected === i ? <MdOutlineKeyboardArrowDown></MdOutlineKeyboardArrowDown> : <MdOutlineKeyboardArrowUp></MdOutlineKeyboardArrowUp>}</h1>
+                                    <h1>{selected === i ? <MdOutlineKeyboardArrowDown></MdOutlineKeyboardArrowDown> : <MdOutlineKeyboardArrowDown></MdOutlineKeyboardArrowDown>}</h1>
                                 </div>
 
                                 <div className={selected === i ? styles['show'] : styles['content']}>
-                                <hr />
+                                {/*<hr />*/}
 
                                     <header>
-                                        <h1 className={styles['inner-job-title']}>{ele.JobTitle}</h1>
-
-                                        <h5 className="fw-bold">Job Description:</h5>
-                                        <p className="m-4">{ele.Descript}</p>
+                                        {/*<h1 className={styles['inner-job-title']}>{ele.JobTitle}</h1>*/}
+                                        <div className={styles.rect}>
+                                            <Image width={250} height={100} src={Rect1} alt="Format of Job" />
+                                        </div>
+                                        <div className={styles.salary}>{ele.Salary}</div>
+                                        <div className={styles.rect1}>
+                                          <Image width={140} height={130} src={Rect2} alt="Format of Job" />
+                                        </div>
+                                        <div className={styles.skill}>{ele.Skill}</div>
+                                        <div className={styles.rect2}>
+                                          <Image width={140} height={130} src={Rect2} alt="Format of Job" />
+                                        </div>
+                                        <div className={styles.skill1}>{ele.Skill}</div>
+                                        <div className={styles.rect3}>
+                                          <Image width={120} height={130} src={Rect2} alt="Format of Job" />
+                                        </div>
+                                        <div className={styles.skill2}>{ele.Skill}</div>
+                                        <h5 className="fw-bold mt-5">Job Description:</h5>
+                                        <p className="m-5">{ele.Descript}</p>
                                     </header>
 
                                     <article>
@@ -92,14 +124,14 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                         </ul>
                                     </article>
 
-                                    <article>
+                                    {/*<article>
                                         <h5 className="fw-bold">Key Details</h5>
                                         <ul className="list-unstyled">
                                             <li>Job Type: {ele.JobType}</li>
                                             <li>Salary: {ele.Salary}</li>
                                             <li>Location: {ele.Location}</li>
                                         </ul>
-                                    </article>
+                                    </article>*/}
 
                                     <article>
                                         <h5>
@@ -119,14 +151,12 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                         ) : null}
                                     </article>
 
-                                    <hr />
-
-                                    <footer className="d-flex flex-column align-items-center">
+                                    {/*<footer className="d-flex flex-column align-items-center">
                                         <p>
                                             If you have what it takes to make a difference send
                                             your resume to admin@skyit.services
                                         </p>
-                                        {/*<p>Send your resume to admin@skyit.services</p>*/}
+                                        {/*<p>Send your resume to admin@skyit.services</p>
                                         <Button
                                             variant=""
                                             href="mailto:admin@skyit.services?subject=Job Application"
@@ -134,8 +164,14 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                         >
                                             Apply Now
                                         </Button>
-                                    </footer>
-                                </div>
+                                    </footer>*/}
+                                    <div className="text-center">
+                                      <Button className="btn" variant="" type="submit" style={{ border: "none", background: "none", padding: 0,  height: '50'}}>
+                                      <img className={styles.btn} src="https://www.linkpicture.com/q/ApplyN_2.png" style={{maxWidth: '40%', maxHeight: '50%' }} />
+                                      </Button>
+                                    </div>
+                                    <h1 className="text-center mt-3"><MdOutlineKeyboardArrowUp></MdOutlineKeyboardArrowUp></h1>
+                                  </div>
                             </section>
                         </>
 
@@ -143,7 +179,7 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                 })}
             </div>
         </div>
-        
+
     )
 }
 
