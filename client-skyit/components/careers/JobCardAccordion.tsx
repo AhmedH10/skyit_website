@@ -15,10 +15,6 @@ interface Props {
     area: string;
 }
 
-const style = {
-    marginTop: '7rem!important'
-}
-
 const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
     const [selected, setSelected] = useState<null | boolean>(null);
 
@@ -31,7 +27,6 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
     }
 
     return (
-        <>
         <div className={styles['wrapper']}>
             <div className={styles['accordion']}>
                 <header>
@@ -46,7 +41,7 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                     <div>
                                         <h1 className={styles['jobtitle']}>{ele.JobTitle}</h1>
                                         <div className={styles.borImg}>
-                                          <Image width={255} height={110} src={Rect1} alt="Border Image"/>
+                                          <Image width={250} height={95} src={Rect1} alt="Border Image"/>
                                         </div>
                                         <div className={styles.jobLocType}>
                                           <div className={styles.here}>
@@ -54,7 +49,7 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                           </div>
                                           <div className={styles.jobLoc}>{ele.Location}</div>
                                           <div className={styles.borImg1}>
-                                            <Image width={220} height={110} src={Rect1} alt="Border Image"/>
+                                            <Image width={160} height={90} src={Rect1} alt="Border Image"/>
                                           </div>
                                           <div className={styles.time}>
                                             <Image width={16} height={18} src={Time} alt="Format of Job" />
@@ -62,35 +57,38 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                           <div className={styles.jobType}>{ele.JobType}</div>
                                         </div>
                                     </div>
-                                    <h1 className={styles.DropDownArray}>{selected === i ? <MdOutlineKeyboardArrowDown></MdOutlineKeyboardArrowDown> : <MdOutlineKeyboardArrowDown></MdOutlineKeyboardArrowDown>}</h1>
+                                    <h1>{selected === i ? <MdOutlineKeyboardArrowDown></MdOutlineKeyboardArrowDown> : <MdOutlineKeyboardArrowDown></MdOutlineKeyboardArrowDown>}</h1>
                                 </div>
 
                                 <div className={selected === i ? styles['show'] : styles['content']}>
+                                {/*<hr />*/}
+
                                     <header>
                                         {/*<h1 className={styles['inner-job-title']}>{ele.JobTitle}</h1>*/}
+                                        <div>
                                         <div className={styles.rect}>
-                                            <Image width={250} height={110} src={Rect1} alt="Format of Job" />
+                                            <Image width={250} height={100} src={Rect1} alt="Format of Job" />
                                         </div>
                                         <div className={styles.salary}>{ele.Salary}</div>
                                         <div className={styles.rect1}>
-                                          <Image width={140} height={110} src={Rect2} alt="Format of Job" />
+                                          <Image width={140} height={100} src={Rect2} alt="Format of Job" />
                                         </div>
                                         <div className={styles.skill}>{ele.Skill}</div>
                                         <div className={styles.rect2}>
-                                          <Image width={140} height={110} src={Rect2} alt="Format of Job" />
+                                          <Image width={140} height={100} src={Rect2} alt="Format of Job" />
                                         </div>
                                         <div className={styles.skill1}>{ele.Skill}</div>
                                         <div className={styles.rect3}>
-                                          <Image width={140} height={110} src={Rect2} alt="Format of Job" />
+                                          <Image width={140} height={100} src={Rect2} alt="Format of Job" />
                                         </div>
                                         <div className={styles.skill2}>{ele.Skill}</div>
-                                            <h5 className={styles.jobDescHeader}>Job Description:</h5>
-                                            <li className="m-5">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu.</li>
-                                    
+                                        </div>
+                                        <h5 className="fw-bold m-5">Job Description:</h5>
+                                        <p className="m-5">{ele.Descript}</p>
                                     </header>
-                                {/* </div> */}
-                                    {/* <article>
-                                        <h5 className="fw-bold">
+
+                                    <article>
+                                        <h5 className="fw-bold m-5">
                                             To support your success we will be providing you
                                             with:
                                         </h5>
@@ -99,8 +97,8 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                                 return <li key={i}>{item}</li>;
                                             })}
                                         </ul>
-                                    </article> */}
-{/* 
+                                    </article>
+
                                     <article>
                                         <p className="m-5">
                                             The culture you will be a part of at SkyIT is
@@ -108,27 +106,25 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                             team members like yourself who take pride in
                                             delivering excellent results.
                                         </p>
-                                    </article> */}
-
-                                    <article>
-                                        <h5 className="fw-bold">Day in the Life:</h5>
-                                        {/* <ul className={styles["job-card-list"]}> */}
-                                            {/* {ele.DayInLife.map((item: any, i: any) => {
-                                                return <li key={i}>{item}</li>;
-                                            })} */}
-
-                                            <li className="m-5">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu.</li>
-                                        {/* </ul> */}
                                     </article>
 
-                                    {/* <article>
-                                        <h5 className="fw-bold">What we are looking for:</h5>
+                                    <article>
+                                        <h5 className="fw-bold m-5">Day in the life:</h5>
+                                        <ul className={styles["job-card-list"]}>
+                                            {ele.DayInLife.map((item: any, i: any) => {
+                                                return <li key={i}>{item}</li>;
+                                            })}
+                                        </ul>
+                                    </article>
+
+                                    <article>
+                                        <h5 className="fw-bold m-5">What we are looking for:</h5>
                                         <ul className={styles["job-card-list"]}>
                                             {ele.WhatWeLook.map((item: any, i: any) => {
                                                 return <li key={i}>{item}</li>;
                                             })}
                                         </ul>
-                                    </article> */}
+                                    </article>
 
                                     {/*<article>
                                         <h5 className="fw-bold">Key Details</h5>
@@ -139,8 +135,8 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                         </ul>
                                     </article>*/}
 
-                                    <article>
-                                        {/* <h5>
+                                    <article className="m-5">
+                                        {/*<h5>
                                             You are a key player in our company as you help us
                                             accomplish and expand our mission to impact the
                                             Fleet Industry in not only Canada but all over the
@@ -148,13 +144,13 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                         </h5>
                                         <h5 className="mb-4">
                                             For YOU, even Space is NOT the limit!
-                                        </h5> */}
-                                        {/* {ele.Note.length! ? ( */}
+                                        </h5>*/}
+                                        {ele.Note.length! ? (
                                             <>
-                                                <h5 className="fw-bold">Note:</h5>
-                                                <li className="m-5">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu.</li>
+                                                <h5>Note:</h5>
+                                                {ele.Note}
                                             </>
-                                        {/* // ) : null} */}
+                                        ) : null}
                                     </article>
 
                                     {/*<footer className="d-flex flex-column align-items-center">
@@ -177,7 +173,7 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                       </Button>
                                     </div>
                                     <h1 className="text-center mt-3"><MdOutlineKeyboardArrowUp></MdOutlineKeyboardArrowUp></h1>
-                                    </div>
+                                  </div>
                             </section>
                         </>
 
@@ -185,7 +181,7 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                 })}
             </div>
         </div>
-</>
+
     )
 }
 

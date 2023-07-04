@@ -63,7 +63,7 @@ const ITProps = [
 		Salary: "$20 – $40/hour",
 		Skill: "Skill",
 		Location: "Calgary/Remote",
-		Note: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu.",
+		Note: "We require a minimum of 30 hours per week commitment!"
 	},
 	{
 		JobTitle: "Software Team Lead",
