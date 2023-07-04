@@ -24,6 +24,7 @@ const Navigation = () => {
             rootElement.style.overflowY = "hidden";
             rootElement.style.position = "fixed";
             rootElement.style.height = "100%";
+            rootElement.style.width="100%";
       
             // Enable scrolling within the collapsed menu
             let navItemsWrapper: HTMLElement | null = document.querySelector(`.${styles['nav-items-wrapper']}`);
