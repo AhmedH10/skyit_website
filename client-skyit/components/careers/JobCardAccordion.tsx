@@ -169,7 +169,7 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                     </footer>*/}
                                     <div className="text-center">
                                       <Button variant="" type="submit" style={{ border: "none", background: "none", padding: 0,  height: '50'}}>
-                                      <img className={styles.btn} src="https://www.linkpicture.com/q/ApplyN_2.png" style={{maxWidth: '40%', maxHeight: '50%' }} />
+                                      <img className={styles.btn} src="https://www.linkpicture.com/q/ApplyN_2.png" />
                                       </Button>
                                     </div>
                                     <h1 className={styles['arrow']} onClick={toggle}>{selected === i ? (<MdOutlineKeyboardArrowUp />) : (<MdOutlineKeyboardArrowUp />)}</h1>
