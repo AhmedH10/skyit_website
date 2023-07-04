@@ -6,12 +6,12 @@ import Button from 'react-bootstrap/Button';
 import {motion, useAnimation} from 'framer-motion';
 import { useEffect } from "react";
 import { useInView } from "react-intersection-observer";
-import learnMoreButton from '../../public/assets/Vector (1).png'
+import learnMoreButton from '../../public/assets/Group 530 (1) (1).png'
 import Footer from "../shared/footer/Footer";
 import fillerText from "../../public/assets/Group 411 (1).png";
 import KometRobot from "../../public/assets/Komet_Robot.png";
 import KometPhone from "../../public/assets/komet_phone.png";
-import KometTitle from "../../public/assets/image 60.png";
+import KometTitle from "../../public/assets/image 61.png";
 import komet_phone from "../../public/assets/Group 495.png"
 import Head from "next/head";
 

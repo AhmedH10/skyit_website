@@ -8,7 +8,7 @@ import Footer from "../components/shared/footer/Footer";
 import flower from "../public/assets/Flower.png";
 import Box from "../components/sustainability-plus/BoxCard";
 import arrow from "../public/assets/right-chevron-arrow.png";
-import susPlusBanner from "../public/assets/Group 412.png";
+// import susPlusBanner from "../public/assets/Group 412.png";
 import globe from "../public/assets/stone_globe.png";
 import asteroid from "../public/assets/Asteroid.png";
 import BannerSustainability from "../components/sustainability-plus/BannerSustainabilityPlus";

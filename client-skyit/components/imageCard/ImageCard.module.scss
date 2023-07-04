@@ -71,7 +71,7 @@
 }
 
 .orionduo-ellipse {
-  background-image: url("../../public/assets/Home\ Page\ Design1\ \(2\).png");
+  background-image: url('../../public/assets/Home\ Page\ Design1\ \(1\).png');
   background-repeat: no-repeat;
   background-size: contain;
   background-position: center;
@@ -134,7 +134,7 @@
   align-items: center;
   justify-content: center;
   background: transparent;
-  padding-top: 10%;
+  // padding-top: 10%;
 }
 
 .komet-actual-button {
@@ -182,8 +182,9 @@
   background-repeat: no-repeat;
   background-size: contain;
   background-position: center;
-  background-position-y: 500px;
+  background-position-y: 420px;
   margin-top: -1%;
+  padding-top: 50%;
   background-position-x: 140px;
     // background-size: contain;
     // background-repeat: no-repeat;
@@ -217,6 +218,7 @@
   float: none;
   align-content: center;
   justify-content: center;
+  position: relative;
 }
 
 .komet-description {
@@ -300,7 +302,7 @@
     background-image: url('../../public/assets/large_ellipse.png'), url('../../public/assets/Orion_Image_Flipped.png');
     // background-position-y: -20px;
     background-position: center;
-    background-position-y: 25px;
+    background-position-y: -18px;
     background-size: contain;
     background-repeat: no-repeat;
     min-width: 100%;
@@ -1428,7 +1430,7 @@
 @media screen and (max-width:410px) //Komet Phone and robot not on same line
 {
   .komet-images {
-    margin-top: -10%;
+    margin-top: -25%;
     margin-left: -11%;
     width: 68%;
   }
@@ -1494,7 +1496,7 @@
     align-content: center;
     justify-content: center;
     margin-left: 5%;
-    margin-top: 10%;
+    margin-top: 20%;
     // position:absolute;
   }
 
@@ -1534,7 +1536,7 @@
     position: absolute;
     width: 65%;
     margin-left: -8%;
-    margin-top: -15%;
+    margin-top: -25%;
   }
   
 }
@@ -1571,8 +1573,8 @@
 
   .orion-bg {
     background-color: black;
-    background-position-y: 0px;
-    background-image: url('../../public/assets/Ellipse.png'), url('../../public/assets/Orion_Image_Flipped.png');
+    background-position-y: 30px;
+    background-image: url('../../public/assets/Ellipse.png'), url('../../public/assets/Orion_Image_Flipped\ 1\ \(1\).png');
   }
 
   .orionduo-bg {
@@ -1610,9 +1612,9 @@
   }
 
   .orionduo-komet-bg {
-    background-image: url('../../public/assets/Blue\ NewComet\ 1.png');
-    background-position-x: 50px;
-    background-position-y: 610px;
+    background-image: url("/_next/static/media/Blue NewComet 1.cf3ace36.png");
+    background-position-x: 90px;
+    background-position-y: 660px;
   }
 
   .orion-button, .orionduo-button, .komet-button {
@@ -1869,6 +1871,10 @@
     margin-left: -90%;
   }
 
+  .orionduo-komet-bg {
+    background-position-y: 730px;
+  }
+
 
     // margin-right: 40%;
     .text {
@@ -1953,8 +1959,8 @@
 @media screen and (min-width: 601px) and (max-width:886px) //orion robot and phone not on same line
 {
   .orionduo-komet-bg{
-    background-position-y: 580px;
-    background-position-x: 140px;
+    background-position-y: 470px;
+    background-position-x: 110px;
   }
   .orion-images {
     // width: 58%;
@@ -1988,7 +1994,7 @@
 
  
   .microsoft-logo {
-    margin-top: 20%;
+    margin-top: 30%;
   }
   // .small-title, .orion-title {
   //   text-align: right;
@@ -2118,7 +2124,7 @@
 
   .komet-images {
     margin-left: -15%;
-    margin-top: -30%;
+    margin-top: -45%;
   }
 
   .komet-images {
@@ -2257,6 +2263,10 @@
     background-image: url('../../public/assets/Home\ Page\ Design1\ \(1\).png');
   }
 
+  .orionduo-komet-bg {
+    padding-top: 5%;
+  }
+
   .text {
     font-size: small;
     margin-left: -50%;
@@ -2289,8 +2299,8 @@
 @media screen and (min-width:207px) and (max-width:309px)
 {
   .orionduo-komet-bg {
-    background-position-y: 250px;
-    background-position-x: -30px;
+    background-position-y: 540px !important;
+    background-position-x: 50px !important;
   }
 }
 
@@ -2308,7 +2318,8 @@
   }
 
   .orionduo-komet-bg {
-    background-position-y: 542px;
+    background-position-y: 585px;
+    background-position-x: 66px;
   }
 }
 
@@ -2317,6 +2328,10 @@
   .komet-ellipse {
     background-image: url('../../public/assets/Ellipse\ 7158.png');
     // background-position-y: 0px;
+  }
+
+  .microsoft-logo{
+    position: absolute;
   }
 
   .orionduo-text {
@@ -2421,10 +2436,14 @@
 
   .text {
     margin-top:-29%;
+    // margin-left: 3%;
   }
+
+  
 
   .komet-ellipse .text {
     margin-top: -29.5%;
+    margin-left: 3%;
     // margin-left: 30%;;
   }
 }
@@ -2469,4 +2488,47 @@
     margin-top: 9%;
 
   }
+}
+
+@media screen and (min-width:1412px)
+{
+  .orionduo-komet-bg {
+    background-position-y: 200px;
+    background-position-x: 60px;
+  }
+
+}
+
+@media screen and (min-width:1455px)
+{
+  // .orionduo-komet-bg {
+  //   background-position-y: 200px;
+  //   background-position-x: 100px;
+  // }
+
+  .text, .orionduo-text {
+    font-size: x-large;
+  }
+
+  .orion-button {
+    margin-top: 39%;
+  }
+}
+
+@media screen and (min-width:1600pX)
+{
+  .text, .orionduo-text {
+    // font-size: xx-large;
+  }
+  
+
+  // .komet-button {
+  //   position: absolute;
+  //   margin-top: 20%;
+  // }
+
+  // .orion-button {
+  //   position: absolute;
+  //   margin-top: 10%;
+  // }
 }

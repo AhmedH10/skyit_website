@@ -6,8 +6,8 @@ import Button from 'react-bootstrap/Button';
 import {motion, useAnimation} from 'framer-motion';
 import { useEffect } from "react";
 import { useInView } from "react-intersection-observer";
-import learnMoreButton from '../../public/assets/Vector (1).png'
-import OrionDuo from "../../public/assets/Orion Duo (1).png";
+import learnMoreButton from '../../public/assets/Group 530 (1).png'
+import OrionDuo from "../../public/assets/Orion Duo.png";
 import orionduo_tablet from "../../public/assets/Group 404.png";
 import fillerText from "../../public/assets/Group 411 (1).png";
 import Head from "next/head";
