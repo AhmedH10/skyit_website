@@ -116,13 +116,6 @@ const Navigation = () => {
                                     Home
                                 </Nav.Link>
                                 <Nav.Link
-                                    className={`${styles['nav-link']} ${activePage === '/sustainability' ? styles['active'] : ''}`}
-                                    href="/sustainability"
-                                    onClick={() => handleLinkClick('/sustainability')}
-                                >
-                                    Sustainability
-                                </Nav.Link>
-                                <Nav.Link
                                     className={`${styles['nav-link']} ${activePage === '/leadership' ? styles['active'] : ''}`}
                                     href="/leadership"
                                     onClick={() => handleLinkClick('/leadership')}
@@ -137,18 +130,25 @@ const Navigation = () => {
                                     Services
                                 </Nav.Link>
                                 <Nav.Link
-                                    className={`${styles['nav-link']} ${activePage === '/careers' ? styles['active'] : ''}`}
-                                    href="/careers"
-                                    onClick={() => handleLinkClick('/careers')}
-                                >
-                                    Careers
-                                </Nav.Link>
-                                <Nav.Link
                                     className={`${styles['nav-link']} ${activePage === '/community' ? styles['active'] : ''}`}
                                     href="/community"
                                     onClick={() => handleLinkClick('/community')}
                                 >
                                     Community
+                                </Nav.Link>
+                                <Nav.Link
+                                    className={`${styles['nav-link']} ${activePage === '/sustainability' ? styles['active'] : ''}`}
+                                    href="/sustainability"
+                                    onClick={() => handleLinkClick('/sustainability')}
+                                >
+                                    Sustainability
+                                </Nav.Link>
+                                <Nav.Link
+                                    className={`${styles['nav-link']} ${activePage === '/careers' ? styles['active'] : ''}`}
+                                    href="/careers"
+                                    onClick={() => handleLinkClick('/careers')}
+                                >
+                                    Careers
                                 </Nav.Link>
                                 <Nav.Link
                                     className={`${styles['nav-link']} ${activePage === '/contact-us' ? styles['active'] : ''}`}
