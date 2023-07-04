@@ -14,42 +14,30 @@
   background-position: center;
  }
 
+ .globe-card {
+  background: transparent;
+ }
+
+ .homepage-title {
+
+ }
+
+ .title-desc {
+
+ }
+
+ .promises-container {
+  flex-direction: row;
+ }
+
+ .body {
+  background-color: black;
+ }
+
  .HomePage-Nav-Div {
-  display: block;
   position: relative;
   z-index: 999999;
 }
-
- @media screen and (max-width:601px)
- {
-  .globe-cover {
-    // height: 75vh;
-  }
- }
-
- @media only screen and (max-height:575.98px) and (max-width:601px)
- {
-  .globe-cover {
-    // height: 100vh;
-  }
- }
-
- 
-@media screen and (max-width:915px) and (max-height:575.98px) and (orientation:landscape)
-{
-  .globe-cover {
-    // height: 160vh;
-  }
-}
-
-
-@media screen and (max-width:915px) and (max-height:408px) and (min-height:280px) and (orientation:landscape)
-{
-  .globe-cover {
-    // height: 170vh;
-  }
-}
-
 
 //  html,
 // body {
