@@ -103,6 +103,7 @@
       left: 50%;
       transform: translate(-50%);
       text-align: center;
+      padding: 0px!important;
       // background: #6C6C6C;
     }
       
@@ -420,6 +421,24 @@
   }
 }
 
+@media screen and (min-width:1319px)
+{
+  .nav-items-wrapper .defaultRightDiv  {
+    padding: 0px!important;
+  } 
+
+  .nav-items-wrapper {
+    padding: 0px!important;
+    // margin-left: -10%;
+  }
+}
+
+@media screen and (min-width:1437px)
+{
+  .nav-items-wrapper {
+    margin-left: -10%;
+  }
+}
 // @media screen and (width:653px) and (height:280px)
 // {
 //   .defaultRightDiv {
