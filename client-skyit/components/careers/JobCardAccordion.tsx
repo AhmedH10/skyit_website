@@ -84,7 +84,7 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                         <div className={styles.skill2}>{ele.Skill}</div>
                                         </div>
                                         <h5 className="fw-bold mt-5">Job Description:</h5>
-                                        <ul className="m-5"><li>{ele.Descript}</li></ul>
+                                        <ul className="mt-4"><li>{ele.Descript}</li></ul>
                                     </header>
 
                                     <article>
