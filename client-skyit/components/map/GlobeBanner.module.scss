@@ -21,14 +21,16 @@
   display: flex;
   justify-content: center;
   align-items: center;
+  margin-top: 15%;
  }
 
  .homepage-title {
-
+  font-family: Inter;
   color: #CEE8FF;
   width: 50%;
   position: absolute;
   top: 20%;
+  text-align: center;
   font-weight:600;
   font-size: xx-large;
   filter: drop-shadow(0 0 0.75rem #CEE8FF);
@@ -42,6 +44,8 @@
  }
 
  .title-desc {
+  font-family: Inter;
+  margin-top: 10%;
   color: white;
   width: 70%;
   position: absolute;
@@ -51,12 +55,24 @@
   text-align: center;
   font-weight: medium;
   font-size: large;
+  font-weight: 600;
   line-height: 30px;
   filter: drop-shadow(0 0 1px #FFFFFF);
  }
 
  .promises-container {
+  font-family: Inter;
+  display: flex;
+  justify-content: center;
   flex-direction: row;
+  font-weight: 600;
+  margin-top: 50%;
+  position: absolute;
+ }
+
+ .promises-container>*{
+  margin-right: 15%;
+  text-align: center;
  }
 
  .body {
