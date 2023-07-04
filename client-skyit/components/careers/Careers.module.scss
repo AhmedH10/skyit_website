@@ -369,9 +369,9 @@
 
 
 .job-desc {
+	border-radius: 10px;
 	margin: 2.5em;
 	padding: 2em;
-	border-radius: 10px;
 	background: linear-gradient(153deg, #06120F 0%, #000 100%);
 	box-shadow: 0px 4px 24px -1px rgba(0, 0, 0, 0.20);
 	backdrop-filter: blur(20px);
@@ -523,6 +523,13 @@
 	.numbers {
 		font-size: 26px;
 	}
+}
+
+.arrow {
+	display: flex;
+	justify-content: center;
+	cursor: pointer;
+	margin: 3rem 0 0;
 }
 
 @media (max-width: 447px) {
@@ -953,7 +960,12 @@
 	}
 }
 
+.note {
+	margin-left: 3.6rem;
+}
+
 .btn {
+	width: 65rem;
 	margin-top: 3rem;
 }
 

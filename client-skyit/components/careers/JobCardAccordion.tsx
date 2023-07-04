@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import styles from "./Careers.module.scss";
 import { Button } from 'react-bootstrap';
-import {MdOutlineKeyboardArrowUp, MdOutlineKeyboardArrowDown} from 'react-icons/md'
+import {MdOutlineKeyboardArrowUp, MdOutlineKeyboardArrowDown} from 'react-icons/md';
 import Image from "next/image";
 import Rect from "../../public/assets/Rect332.png";
 import Here from "../../public/assets/Vector1.png";
@@ -57,7 +57,7 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                           <div className={styles.jobType}>{ele.JobType}</div>
                                         </div>
                                     </div>
-                                    <h1>{selected === i ? <MdOutlineKeyboardArrowDown></MdOutlineKeyboardArrowDown> : <MdOutlineKeyboardArrowDown></MdOutlineKeyboardArrowDown>}</h1>
+                                    <h1>{selected === i ? (<MdOutlineKeyboardArrowDown />) : (<MdOutlineKeyboardArrowDown />)}</h1>
                                 </div>
 
                                 <div className={selected === i ? styles['show'] : styles['content']}>
@@ -83,12 +83,12 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                         </div>
                                         <div className={styles.skill2}>{ele.Skill}</div>
                                         </div>
-                                        <h5 className="fw-bold m-5">Job Description:</h5>
+                                        <h5 className="fw-bold mt-5">Job Description:</h5>
                                         <p className="m-5">{ele.Descript}</p>
                                     </header>
 
                                     <article>
-                                        <h5 className="fw-bold m-5">
+                                        <h5 className="fw-bold">
                                             To support your success we will be providing you
                                             with:
                                         </h5>
@@ -109,7 +109,7 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                     </article>
 
                                     <article>
-                                        <h5 className="fw-bold m-5">Day in the life:</h5>
+                                        <h5 className="fw-bold">Day in the life:</h5>
                                         <ul className={styles["job-card-list"]}>
                                             {ele.DayInLife.map((item: any, i: any) => {
                                                 return <li key={i}>{item}</li>;
@@ -118,7 +118,7 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                     </article>
 
                                     <article>
-                                        <h5 className="fw-bold m-5">What we are looking for:</h5>
+                                        <h5 className="fw-bold">What we are looking for:</h5>
                                         <ul className={styles["job-card-list"]}>
                                             {ele.WhatWeLook.map((item: any, i: any) => {
                                                 return <li key={i}>{item}</li>;
@@ -135,7 +135,7 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                         </ul>
                                     </article>*/}
 
-                                    <article className="m-5">
+                                    <article className="">
                                         {/*<h5>
                                             You are a key player in our company as you help us
                                             accomplish and expand our mission to impact the
@@ -148,7 +148,7 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                         {ele.Note.length! ? (
                                             <>
                                                 <h5>Note:</h5>
-                                                {ele.Note}
+                                                <div className={styles['note']}>{ele.Note}</div>
                                             </>
                                         ) : null}
                                     </article>
@@ -168,11 +168,11 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                         </Button>
                                     </footer>*/}
                                     <div className="text-center">
-                                      <Button className="btn" variant="" type="submit" style={{ border: "none", background: "none", padding: 0,  height: '50'}}>
+                                      <Button variant="" type="submit" style={{ border: "none", background: "none", padding: 0,  height: '50'}}>
                                       <img className={styles.btn} src="https://www.linkpicture.com/q/ApplyN_2.png" style={{maxWidth: '40%', maxHeight: '50%' }} />
                                       </Button>
                                     </div>
-                                    <h1 className="text-center mt-3"><MdOutlineKeyboardArrowUp></MdOutlineKeyboardArrowUp></h1>
+                                    <h1 className={styles['arrow']} onClick={toggle}>{selected === i ? (<MdOutlineKeyboardArrowUp />) : (<MdOutlineKeyboardArrowUp />)}</h1>
                                   </div>
                             </section>
                         </>
