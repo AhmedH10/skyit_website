@@ -12,18 +12,47 @@
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center;
+  background-color: black;
  }
 
  .globe-card {
   background: transparent;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
  }
 
  .homepage-title {
 
+  color: #CEE8FF;
+  width: 50%;
+  position: absolute;
+  top: 20%;
+  font-weight:600;
+  font-size: xx-large;
+  filter: drop-shadow(0 0 0.75rem #CEE8FF);
+  line-height: 40px;
+  /* visibility: hidden;
+  animation-delay: 2.7s;
+  animation-duration: 1.5s;
+  animation-name: pioneering-title-in;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards; */
  }
 
  .title-desc {
-
+  color: white;
+  width: 70%;
+  position: absolute;
+  top: 40%;
+  font-size: 14px;
+  /* filter: drop-shadow(0 0 0.75rem white); */
+  text-align: center;
+  font-weight: medium;
+  font-size: large;
+  line-height: 30px;
+  filter: drop-shadow(0 0 1px #FFFFFF);
  }
 
  .promises-container {
@@ -33,11 +62,6 @@
  .body {
   background-color: black;
  }
-
- .HomePage-Nav-Div {
-  position: relative;
-  z-index: 999999;
-}
 
 //  html,
 // body {

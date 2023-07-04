@@ -84,12 +84,12 @@ a {
   font-size: xx-large;
   filter: drop-shadow(0 0 0.75rem #CEE8FF);
   line-height: 40px;
-  visibility: hidden;
+  /* visibility: hidden;
   animation-delay: 2.7s;
   animation-duration: 1.5s;
   animation-name: pioneering-title-in;
   animation-timing-function: linear;
-  animation-fill-mode: forwards;
+  animation-fill-mode: forwards; */
 }
 
 @keyframes pioneering-title-in{
@@ -113,12 +113,12 @@ a {
   font-size: large;
   line-height: 30px;
   filter: drop-shadow(0 0 1px #FFFFFF);
-  visibility: hidden;
+  /* visibility: hidden;
   animation-delay: 3.5s;
   animation-duration: 1.5s;
   animation-name: pioneering-description-in;
   animation-timing-function: linear;
-  animation-fill-mode: forwards;
+  animation-fill-mode: forwards; */
 }
 
 @keyframes pioneering-description-in{
