@@ -1,8 +1,9 @@
 import Navigation from "../shared/nav/Navigation_v2"
+import styles from "./GlobeBanner.module.scss"
 const Globe = () => {
     return(<>
-    <div>
-    <div className='HomePage-Nav-Div'>
+    <div className={styles['globe-cover']}>
+        <div className='HomePage-Nav-Div'>
           <Navigation />
         </div>
         <div className='home-pioneering-container'>
