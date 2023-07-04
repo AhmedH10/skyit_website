@@ -84,7 +84,7 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                         <div className={styles.skill2}>{ele.Skill}</div>
                                         </div>
                                         <h5 className="fw-bold mt-5">Job Description:</h5>
-                                        <p className="m-5">{ele.Descript}</p>
+                                        <ul className="m-5"><li>{ele.Descript}</li></ul>
                                     </header>
 
                                     <article>
@@ -100,12 +100,12 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                     </article>
 
                                     <article>
-                                        <p className="m-5">
+                                        <ul><li className={styles['culture']}>
                                             The culture you will be a part of at SkyIT is
                                             unmatched. We embrace diverse, skilled, and talented
                                             team members like yourself who take pride in
                                             delivering excellent results.
-                                        </p>
+                                        </li></ul>
                                     </article>
 
                                     <article>
@@ -148,7 +148,7 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                         {ele.Note.length! ? (
                                             <>
                                                 <h5>Note:</h5>
-                                                <div className={styles['note']}>{ele.Note}</div>
+                                                <ul><li className={styles['note']}>{ele.Note}</li></ul>
                                             </>
                                         ) : null}
                                     </article>
