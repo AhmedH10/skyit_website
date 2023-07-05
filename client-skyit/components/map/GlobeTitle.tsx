@@ -20,17 +20,17 @@ const GlobeTitle: FC<Props> = ({title, text, promise1, promise2, promise3}) => {
                 {title}
             </div> */}
 
-            {/* <div className={styles['title-desc']}>
+            <div className={styles['title-desc']}>
                 {text}
-            </div> */}
+            </div>
 
-            <div className={styles['promises-container']}>
+            {/* <div className={styles['promises-container']}>
                 <div className={styles['promise-content']}>
                     <span>{promise1}</span>
                     <span>{promise2}</span>
                     <span>{promise3}</span>
                 </div>
-            </div>
+            </div> */}
         </Card>
     </>)
 }
