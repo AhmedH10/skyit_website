@@ -6,9 +6,9 @@ import styles from "./GlobeBanner.module.scss"
 const titles = [
   "Pioneering Aviation Technology of the Future",
   "SkyIT provides Reliable, Innovating, and Technological services to help the aviation fleet industry overcome modern challenges.",
-  "Reliable",
-  "Technological",
-  "Innovative"
+  "Reliable.",
+  "Technological.",
+  "Innovative."
 ]
 
 const Globe = () => {

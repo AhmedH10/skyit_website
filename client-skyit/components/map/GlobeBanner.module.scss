@@ -65,19 +65,294 @@
   display: flex;
   justify-content: center;
   flex-direction: row;
+  width: 100%;
   font-weight: 600;
+  align-items: center;
+  padding-left: 10%;
+  padding-right: 10%;
   margin-top: 50%;
   position: absolute;
- }
-
- .promises-container>*{
-  margin-right: 15%;
   text-align: center;
  }
+
+ .promise-content{
+  color: white;
+  width: 40%;
+  display: flex;
+  position: absolute;
+  top: 68%;
+  justify-content: center;
+  align-items: center;
+  font-weight: 600;
+  font-size: x-large;
+  line-height: 30px;
+}
+
+ .promise-content>*{
+  width: fit-content;
+  flex-grow: 1;
+  margin-left: 3%;
+ }
+
+//  .promises-container>*{
+//   margin-right: 15%;
+//   text-align: center;
+//  }
 
  .body {
   background-color: black;
  }
+
+ @media (max-width:400px)
+ {
+  .homepage-title {
+    width: 80%
+  }
+ }
+
+ @media (min-width:1507px)
+ {
+  .homepage-title {
+    margin-top: -10%;
+  }
+ }
+
+ @media (min-width:1357px)
+ {
+  .homepage-title {
+    width: 30%;
+  }
+ }
+
+ @media (min-width:1187px) and (max-width:1356px)
+ {
+  .homepage-title {
+    width: 35%;
+  }
+ }
+
+ @media (min-width:601px) and (max-width:759px)
+ {
+  .homepage-title {
+    width: 65%;
+  }
+ }
+
+ @media (min-width:950px) and (max-width:1186px)
+ {
+  .homepage-title {
+    width: 40%;
+  }
+ }
+
+ @media (min-width:732px) and (max-width:759px)
+ {
+  .homepage-title {
+    width: 60%;
+  }
+ }
+
+ @media (min-width:1545px)
+ {
+  // .homepage-title {
+  //   margin-top: -4%;
+  //   top: 5%;
+  // }
+ }
+
+ @media (min-width:600px) and (max-width:992px)
+ {
+  .homepage-title {
+    margin-top: 12%;
+  }
+ }
+
+ @media (min-width:582px) and (max-width:600px)
+ {
+  .homepage-title {
+    width: 55%;
+    font-size: 24px;
+  }
+ }
+
+ @media (width:1645px)
+ {
+  .homepage-title {
+    margin-top: -1%;
+  }
+ }
+
+ @media (width:1715px)
+ {
+  .homepage-title {
+    margin-top: -2%;
+  }
+ }
+
+ @media (width:1716px)
+ {
+  .homepage-title {
+    margin-top: -1%;
+  }
+ }
+
+ @media (width:1644px)
+ {
+  .homepage-title {
+    margin-top: 2%;
+  }
+ }
+
+ @media (min-width:1582px)
+ {
+  .homepage-title {
+    width: 25%;
+  }
+ }
+ 
+ @media (max-width:286px)
+ {
+  .homepage-title {
+    font-size: 18px!important;
+  }
+ }
+
+ @media screen and (max-width:333px)
+ {
+  .homepage-title {
+    width: 80%;
+    margin-top: 20%!important;
+  }
+ }
+
+ @media screen and (max-width:280px)
+ {
+  .homepage-title {
+    width: 90%;
+  }
+ }
+
+ @media (width:436px)
+ {
+  .homepage-title {
+    width: 65%;
+  }
+ }
+
+ @media screen and (min-width:401px) and (max-width:435px)
+ {
+  .homepage-title {
+    width: 70%;
+  }
+ }
+
+ @media screen and (min-width:437px) and (max-width:522px)
+ {
+  .homepage-title {
+    width: 60%;
+  }
+ }
+
+ @media screen and (min-width:287px) and (max-width:291px)
+ {
+  .homepage-title {
+    width: 100%;
+  }
+ }
+ @media screen and (min-width:292px) and (max-width:327px)
+ {
+  .homepage-title {
+    width: 90%;
+  }
+ }
+
+ @media screen and (min-width:705px)
+ {
+  .promise-content>*{
+    font-size: 24px;
+  }
+ }
+
+ @media screen and (min-width:601px)
+ {
+  .promise-content>*{
+    margin-right: 10%;
+  }
+ }
+ @media screen and (max-width:600px)
+ {
+  .homepage-title {
+    // font-size: x-large;
+    line-height: 2rem;
+    margin-top: 10%;
+    // margin-top: 5%;
+    // top: 15px;
+  }
+
+  .title-desc {
+    // margin-top: 20%;
+    // top: 1.5rem;
+  }
+  .globe-cover {
+    height: 100vh;
+  }
+
+  .promise-content>*{
+    font-size: 19px;
+    margin-right: 6%;
+  }
+  
+  .promises-content {
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+ }
+
+ @media screen and (max-width:581px)
+ {
+  .homepage-title {
+    font-size: 22px;
+    line-height: 1.5rem;
+  }
+ }
+
+ @media (max-width:427px)
+ {
+  .promise-content>* {
+    margin-right: 5%;
+  }
+ }
+
+ @media (max-width:365px)
+ {
+  .promise-content>*
+  {
+    font-size: 16px;
+  }
+ }
+
+ @media (max-width:289px)
+ {
+  .promise-content>*{
+    font-size: small;
+    margin-right: 5%;
+  }
+ }
+//  @media (min-width:280px)
+//  {
+//   .promises-container>*{
+//     font-size: small;
+//     margin-right: 3%;
+//   }
+
+//   .homepage-title {
+//     font-size: 14px;
+//   }
+
+//   .title-desc {
+//     font-size: 14px;
+//   }
+//  }
 
 //  html,
 // body {

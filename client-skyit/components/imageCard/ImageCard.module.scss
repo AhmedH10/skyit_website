@@ -13,14 +13,14 @@
 
 
 
-.hidden-sections {
-  visibility: hidden;
-  animation-delay: 2.0s;
-  animation-duration: 1.5s;
-  animation-name: nav-bar-in;
-  animation-timing-function: linear;
-  animation-fill-mode: forwards;
-}
+// .hidden-sections {
+//   visibility: hidden;
+//   animation-delay: 2.0s;
+//   animation-duration: 1.5s;
+//   animation-name: nav-bar-in;
+//   animation-timing-function: linear;
+//   animation-fill-mode: forwards;
+// }
 
 .star-background{
  
@@ -1577,6 +1577,7 @@
     background-color: black;
     background-position-y: 30px;
     background-image: url('../../public/assets/Ellipse.png'), url('../../public/assets/Orion_Image_Flipped\ 1\ \(1\).png');
+    margin-top: -40%;
   }
 
   .orionduo-bg {
