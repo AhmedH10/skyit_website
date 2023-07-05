@@ -279,6 +279,13 @@
   }
  }
 
+ @media screen and (min-width:1000px)
+ {
+  .promise-content>*{
+    margin-right: 15%!important;
+  }
+ }
+
  @media screen and (min-width:417px) and (max-width:600px)
  {
   .title-desc {
@@ -306,6 +313,10 @@
     margin-top: 10%;
     // margin-top: 5%;
     // top: 15px;
+  }
+
+  .title-desc {
+    margin-top: 40%;
   }
 
   .globe-cover {

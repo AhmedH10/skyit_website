@@ -283,20 +283,20 @@
     object-fit: contain;
   }
 
-  .invisible-background {
-    background-color: transparent;
-    border-color: transparent;
-    padding: 5vh 0 0 0;
-  }
+  // .invisible-background {
+  //   background-color: transparent;
+  //   border-color: transparent;
+  //   padding: 5vh 0 0 0;
+  // }
 
-  @keyframes nav-bar-in{
-    0% {visibility: hidden;
-      opacity: 0;}
-    50% {visibility: visible;
-      opacity: 0.5;}
-    100% {visibility: visible;
-      opacity: 1;}
-    }
+  // @keyframes nav-bar-in{
+  //   0% {visibility: hidden;
+  //     opacity: 0;}
+  //   50% {visibility: visible;
+  //     opacity: 0.5;}
+  //   100% {visibility: visible;
+  //     opacity: 1;}
+  //   }
 
 .orion-bg {
     font-family: Inter;
