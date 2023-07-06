@@ -1094,6 +1094,10 @@
   .text-card p {
     font-size: 12px;
   }
+
+  .orionduo-komet-bg {
+
+  }
 }
 
 /*--- end of community ---*/
@@ -2299,10 +2303,10 @@
   }
 }
 
-@media screen and (min-width:207px) and (max-width:309px)
+@media screen and (min-width:207px) and (max-width:308px)
 {
   .orionduo-komet-bg {
-    background-position-y: 540px !important;
+    // background-position-y: 540px !important;
     background-position-x: 50px !important;
   }
 }
