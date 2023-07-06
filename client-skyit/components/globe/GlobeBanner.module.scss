@@ -503,7 +503,7 @@
  @media (max-height:575px) and (orientation:portrait)
  {
   .globe-card {
-    top: -15%;
+    top: -9%;
   }
 
   .promises-container {
@@ -549,7 +549,7 @@
  @media screen and (max-height:357px) and (min-height:297px) and (orientation:landscape)
  {
   .promise-content>*{
-    margin-top: -155%;
+    margin-top: -182%;
   }
 
   .homepage-title {
@@ -557,7 +557,7 @@
   }
 
   .title-desc {
-    margin-top: 7%;
+    margin-top: 4%;
   }
 
   .globe-cover {
@@ -568,7 +568,7 @@
  @media screen and (min-height:297px) and (max-height:413px) and (orientation:landscape)
  {
   .globe-card {
-    // top: -38%!important;
+    top: -29px;
   }
 
   .promise-content>*{
@@ -576,8 +576,8 @@
   }
 
   .globe-cover {
-    background-position-y: -25px!important;
-    height: 115vh;
+    background-position-y: 55px !important;
+    height: 122vh;
   }
 
   .homepage-title {
@@ -601,14 +601,14 @@
  @media screen and (max-height:369px) and (orientation:landscape)
  {
   .globe-cover {
-    background-position-y: -45px;
+    background-position-y: 65px;
   }
  }
 
  @media screen and (max-height:413px) and (min-height:358px) and (orientation:landscape)
  {
   .globe-card {
-    top: -24%;
+    top: -34%;
   }
 
   .homepage-title {
@@ -617,14 +617,14 @@
   }
 
   .title-desc {
-    margin-top: 22%;
+    margin-top: 16%;
     font-size: 15px;
     line-height: 1.5rem;
   }
 
   .promise-content>* {
     font-size: large;
-    margin-top: -80%;
+    margin-top: -120%;
   }
  }
 
