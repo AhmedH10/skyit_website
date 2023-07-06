@@ -344,7 +344,7 @@
  @media screen and (max-width:416px) 
  {
   .title-desc {
-    font-size: 12px;
+    font-size: 13px;
     width: 90%;
   }
  }
@@ -496,4 +496,16 @@
     margin-top: 95%;
   }
 
+ }
+
+
+ @media (max-height:575px)
+ {
+  .globe-card {
+    top: -15%;
+  }
+
+  .promises-container {
+    
+  }
  }
