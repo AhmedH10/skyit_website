@@ -11,14 +11,16 @@
   z-index: 9999999;
 }
 
-.hidden-sections {
-  visibility: hidden;
-  animation-delay: 2.0s;
-  animation-duration: 1.5s;
-  animation-name: nav-bar-in;
-  animation-timing-function: linear;
-  animation-fill-mode: forwards;
-}
+
+
+// .hidden-sections {
+//   visibility: hidden;
+//   animation-delay: 2.0s;
+//   animation-duration: 1.5s;
+//   animation-name: nav-bar-in;
+//   animation-timing-function: linear;
+//   animation-fill-mode: forwards;
+// }
 
 .star-background{
  
@@ -281,20 +283,20 @@
     object-fit: contain;
   }
 
-  .invisible-background {
-    background-color: transparent;
-    border-color: transparent;
-    padding: 5vh 0 0 0;
-  }
+  // .invisible-background {
+  //   background-color: transparent;
+  //   border-color: transparent;
+  //   padding: 5vh 0 0 0;
+  // }
 
-  @keyframes nav-bar-in{
-    0% {visibility: hidden;
-      opacity: 0;}
-    50% {visibility: visible;
-      opacity: 0.5;}
-    100% {visibility: visible;
-      opacity: 1;}
-    }
+  // @keyframes nav-bar-in{
+  //   0% {visibility: hidden;
+  //     opacity: 0;}
+  //   50% {visibility: visible;
+  //     opacity: 0.5;}
+  //   100% {visibility: visible;
+  //     opacity: 1;}
+  //   }
 
 .orion-bg {
     font-family: Inter;
@@ -1575,6 +1577,7 @@
     background-color: black;
     background-position-y: 30px;
     background-image: url('../../public/assets/Ellipse.png'), url('../../public/assets/Orion_Image_Flipped\ 1\ \(1\).png');
+    margin-top: -40%;
   }
 
   .orionduo-bg {

@@ -1,19 +1,20 @@
 import type { NextPage } from 'next';
 import React from 'react';
 import Head from 'next/head';
-import dynamic from 'next/dynamic';
+// import dynamic from 'next/dynamic';
 import OrionCard from '../components/imageCard/ImageCardOrion';
 import KometCard from '../components/imageCard/ImageCardKomet';
 import OrionDuoCard from '../components/imageCard/ImageCardOrionDuo';
-import PioneerCard from '../components/imageCard/ImageCardPioneer';
-import ValuesCard from '../components/imageCard/ImageCardPromises';
+// import PioneerCard from '../components/imageCard/ImageCardPioneer';
+// import ValuesCard from '../components/imageCard/ImageCardPromises';
 import styles from "../components/imageCard/ImageCard.module.scss";
+import Globe from '../components/map/PlainGlobe';
 
 
-const Cesium = dynamic(
-    () => import('../components/map/Cesium'),
-    { ssr: false }
-  )
+// const Cesium = dynamic(
+//     () => import('../components/map/Cesium'),
+//     { ssr: false }
+//   )
 
 
 const Home: NextPage = () => {
@@ -31,15 +32,18 @@ const Home: NextPage = () => {
         <link href="https://fonts.googleapis.com/css?family=Inter" rel='stylesheet'/>
         <link rel="icon" href="/favicon.ico" />
       </Head>
-      <Cesium />
-      <div className={styles['hidden-sections']}>
+
+
+        <Globe />
         <OrionCard text={text}/>
         <div className={styles['orionduo-komet-bg']}>
           <OrionDuoCard text={text}/>
           <KometCard text={text}/>
         </div>
+
+        
       </div>
-    </div>
+    {/* </div> */}
       </>
   )
 }
