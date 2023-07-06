@@ -379,7 +379,12 @@
 	backdrop-filter: blur(20px);
 	border-radius: 10px;
 }
-
+.before-toggle {
+	background-image: url(../../public/assets/careersbg.png);
+}
+.after-toggle {
+	background: linear-gradient(153deg, #0b2923 -150%, #000000 100%);
+}
 .inner-job-title {
 	font-weight: bold;
 	text-align: center;
