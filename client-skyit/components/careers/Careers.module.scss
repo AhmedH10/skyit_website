@@ -333,6 +333,8 @@
 
 .jobtitle {
 	font-size: 2em;
+	display: flex;
+	justify-content: flex-start;
 }
 
 .content {
@@ -369,14 +371,14 @@
 
 
 .job-desc {
-	border-radius: 10px;
 	margin: 2.5em;
 	padding: 2em;
+	background: transparent;
 	background: linear-gradient(153deg, #06120F 0%, #000 100%);
 	box-shadow: 0px 4px 24px -1px rgba(0, 0, 0, 0.20);
 	backdrop-filter: blur(20px);
+	border-radius: 10px;
 }
-
 
 .inner-job-title {
 	font-weight: bold;
@@ -960,13 +962,32 @@
 	}
 }
 
-.note {
-	margin-left: 3.6rem;
+.btn {
+	margin-top: 3rem;
 }
 
-.btn {
-	width: 65rem;
-	margin-top: 3rem;
+@media (min-width: 200px) and (max-width: 400px) {
+	.btn {
+		width: 200px;
+	}
+}
+
+@media (min-width: 401px) and (max-width: 600px) {
+	.btn {
+		width: 250px;
+	}
+}
+
+@media (min-width:601px) and (max-width: 800px) {
+	.btn {
+		width: 300px;
+	}
+}
+
+@media (min-width: 801px) {
+	.btn {
+		width: 450px;
+	}
 }
 
 .BottomRow {
@@ -1190,13 +1211,14 @@
 }
 
 .job-card-list {
-	list-style-type: "-";
+	list-style-type: disc;
 	list-style-position: outside;
-	margin: 2em
+	margin: 2em;
 }
 
 .job-card-list li {
-	padding-left: 5px;
+	//padding-left: 5px;
+	margin-left: -2rem;
 }
 
 .stars-career {
