@@ -34,11 +34,14 @@ const Home: NextPage = () => {
       </Head>
 
 
+        <div style={{backgroundColor: 'black'}}>
+          
         <Globe />
         <OrionCard text={text}/>
         <div className={styles['orionduo-komet-bg']}>
           <OrionDuoCard text={text}/>
           <KometCard text={text}/>
+        </div>
         </div>
 
         
