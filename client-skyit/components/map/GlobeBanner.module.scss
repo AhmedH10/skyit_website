@@ -4,6 +4,11 @@
   src: url('https://fonts.googleapis.com/css?family=Inter');
  }
 
+.HomePage-Nav-Div{
+  position: relative;
+  z-index: 9999999;
+}
+
  .globe-cover {
   position:relative;
   height: 150vh;
