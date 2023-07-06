@@ -8,7 +8,7 @@ import OrionDuoCard from '../components/imageCard/ImageCardOrionDuo';
 // import PioneerCard from '../components/imageCard/ImageCardPioneer';
 // import ValuesCard from '../components/imageCard/ImageCardPromises';
 import styles from "../components/imageCard/ImageCard.module.scss";
-import Globe from '../components/map/PlainGlobe';
+import Globe from '../components/globe/PlainGlobe';
 
 
 // const Cesium = dynamic(
