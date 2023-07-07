@@ -1,6 +1,8 @@
 import styles from "../footer/Footer.module.scss";
+import { useRouter } from "next/router";
 import Nav from 'react-bootstrap/Nav';
 import Image from "next/image";
+import Link from 'next/link';
 import logo from "../../../public/assets/skyit-icon.png";
 import { Row, Container,Col } from "react-bootstrap";
 import { FaYoutube, FaInstagram, FaLinkedin, FaEnvelope } from "react-icons/fa";
@@ -9,7 +11,12 @@ import Linkedin from "../../../public/assets/LinkedIn.png";
 import Instagram from "../../../public/assets/Instagram.png";
 import Mail from "../../../public/assets/Email.png";
 import Line from "../../../public/assets/Vector 168.png"
+import iconsLine from "../../../public/assets/Vector 319 (2).png"
+
 const Footer = () => {
+
+  const router = useRouter();
+
   return (
     <>
       <div className={styles['wholeDiv']}>
@@ -20,7 +27,7 @@ const Footer = () => {
             className={styles['skyItLogo']}
             src={logo}
             alt="navbar"
-            height={450}
+            height={320}
             width={600}
           />
         </div>
@@ -28,52 +35,67 @@ const Footer = () => {
            
     <div className={styles["icons"]}>
       <div className={styles["icons-container"]}>
-    <div className={styles["icons-line1"]}></div>
+    {/* <div className={styles["icons-line1"]}></div> */}
     <div><h6  className={styles["icons-header"]}>Connect with us:</h6></div>
 
     <div className={styles['image-icons']}>
 
       <p className={styles["icons-picture1"]}>
         <span className={styles["highlight"]}>
+        <button className={styles["image-button"]} onClick={() => router.push("https://www.youtube.com/@gbcsgroupmedia1472/videos")}>
           <Image
           src={Youtube}
           height={60}
           width={70}
           />
+          </button>
         </span>
       </p>
 
       <p className={styles["icons-picture"]}>
         <span className={styles["highlight"]}>
+        <button className={styles["image-button"]} onClick={() => router.push("https://www.instagram.com/skyit.services/?hl=en")}>
           <Image
           src={Instagram}
           height={60}
           width={70}
           />
+          </button>
         </span>
       </p>
 
       <p className={styles["icons-picture"]}>
         <span className={styles["highlight"]}>
+        <button className={styles["image-button"]} onClick={() => router.push("https://www.linkedin.com/company/skyit-services")}>
           <Image
           src={Linkedin}
           height={60}
           width={70}
           />
+          </button>
         </span>
       </p>
 
       <p className={styles["icons-picture"]}>
         <span className={styles["highlight"]}>
+        <button className={styles["image-button"]} onClick={() => router.push("/contact-us")}>
           <Image
           src={Mail}
           height={60}
           width={70}
           />
+          </button>
         </span>
       </p>
     </div>
-    <div className={styles["icons-line2"]}></div>
+    <div className={styles['icons-line']} style={{pointerEvents: "none"}}>
+      <Image
+        src={iconsLine}
+        alt="image"
+        height={120}
+        />
+    </div>
+    {/* <div className={styles["icons-line2"]}></div> */}
     </div>
   </div>
   

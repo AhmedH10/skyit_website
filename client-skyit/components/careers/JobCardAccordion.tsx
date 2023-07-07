@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import styles from "./Careers.module.scss";
 import { Button } from 'react-bootstrap';
-import {MdOutlineKeyboardArrowUp, MdOutlineKeyboardArrowDown} from 'react-icons/md'
+import {MdOutlineKeyboardArrowUp, MdOutlineKeyboardArrowDown} from 'react-icons/md';
 import Image from "next/image";
 import Rect from "../../public/assets/Rect332.png";
 import Here from "../../public/assets/Vector1.png";
@@ -36,12 +36,12 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                 {info.map((ele: any, i: any) => {
                     return (
                         <>
-                            <section className={styles["job-desc"]} key={i}>
+                            <section className={`${styles["job-desc"]} ${selected === i ? styles['after-toggle'] : styles['before-toggle']}`} key={i}>
                                 <div className={styles['title']} onClick={() => toggle(i)}>
-                                    <div className={styles.jobContainer}>
+                                    <div>
                                         <h1 className={styles['jobtitle']}>{ele.JobTitle}</h1>
                                         <div className={styles.borImg}>
-                                          <Image width={200} height={85} src={Rect} alt="Border Image"/>
+                                          <Image width={250} height={95} src={Rect1} alt="Border Image"/>
                                         </div>
                                         <div className={styles.jobLocType}>
                                           <div className={styles.here}>
@@ -49,7 +49,7 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                           </div>
                                           <div className={styles.jobLoc}>{ele.Location}</div>
                                           <div className={styles.borImg1}>
-                                            <Image width={160} height={90} src={Rect} alt="Border Image"/>
+                                            <Image width={160} height={90} src={Rect1} alt="Border Image"/>
                                           </div>
                                           <div className={styles.time}>
                                             <Image width={16} height={18} src={Time} alt="Format of Job" />
@@ -57,7 +57,7 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                           <div className={styles.jobType}>{ele.JobType}</div>
                                         </div>
                                     </div>
-                                    <h1>{selected === i ? <MdOutlineKeyboardArrowDown></MdOutlineKeyboardArrowDown> : <MdOutlineKeyboardArrowDown></MdOutlineKeyboardArrowDown>}</h1>
+                                    <h1 className={styles['arrowDown']}>{selected === i ? (<MdOutlineKeyboardArrowDown />) : (<MdOutlineKeyboardArrowDown />)}</h1>
                                 </div>
 
                                 <div className={selected === i ? styles['show'] : styles['content']}>
@@ -65,24 +65,26 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
 
                                     <header>
                                         {/*<h1 className={styles['inner-job-title']}>{ele.JobTitle}</h1>*/}
+                                        <div>
                                         <div className={styles.rect}>
                                             <Image width={250} height={100} src={Rect1} alt="Format of Job" />
                                         </div>
                                         <div className={styles.salary}>{ele.Salary}</div>
                                         <div className={styles.rect1}>
-                                          <Image width={140} height={130} src={Rect2} alt="Format of Job" />
+                                          <Image width={140} height={100} src={Rect2} alt="Format of Job" />
                                         </div>
                                         <div className={styles.skill}>{ele.Skill}</div>
                                         <div className={styles.rect2}>
-                                          <Image width={140} height={130} src={Rect2} alt="Format of Job" />
+                                          <Image width={140} height={100} src={Rect2} alt="Format of Job" />
                                         </div>
                                         <div className={styles.skill1}>{ele.Skill}</div>
                                         <div className={styles.rect3}>
-                                          <Image width={120} height={130} src={Rect2} alt="Format of Job" />
+                                          <Image width={140} height={100} src={Rect2} alt="Format of Job" />
                                         </div>
                                         <div className={styles.skill2}>{ele.Skill}</div>
+                                        </div>
                                         <h5 className="fw-bold mt-5">Job Description:</h5>
-                                        <p className="m-5">{ele.Descript}</p>
+                                        <ul className="mt-4"><li>{ele.Descript}</li></ul>
                                     </header>
 
                                     <article>
@@ -98,12 +100,12 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                     </article>
 
                                     <article>
-                                        <p className="m-4">
+                                        <ul><li className={styles['culture']}>
                                             The culture you will be a part of at SkyIT is
                                             unmatched. We embrace diverse, skilled, and talented
                                             team members like yourself who take pride in
                                             delivering excellent results.
-                                        </p>
+                                        </li></ul>
                                     </article>
 
                                     <article>
@@ -133,8 +135,8 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                         </ul>
                                     </article>*/}
 
-                                    <article>
-                                        <h5>
+                                    <article className="">
+                                        {/*<h5>
                                             You are a key player in our company as you help us
                                             accomplish and expand our mission to impact the
                                             Fleet Industry in not only Canada but all over the
@@ -142,11 +144,11 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                         </h5>
                                         <h5 className="mb-4">
                                             For YOU, even Space is NOT the limit!
-                                        </h5>
+                                        </h5>*/}
                                         {ele.Note.length! ? (
                                             <>
                                                 <h5>Note:</h5>
-                                                {ele.Note}
+                                                <ul><li className={styles['note']}>{ele.Note}</li></ul>
                                             </>
                                         ) : null}
                                     </article>
@@ -166,11 +168,11 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                         </Button>
                                     </footer>*/}
                                     <div className="text-center">
-                                      <Button className="btn" variant="" type="submit" style={{ border: "none", background: "none", padding: 0,  height: '50'}}>
-                                      <img className={styles.btn} src="https://www.linkpicture.com/q/ApplyN_2.png" style={{maxWidth: '40%', maxHeight: '50%' }} />
+                                      <Button variant="" type="submit" style={{ border: "none", background: "none", padding: 0,  height: '50'}}>
+                                      <img className={styles.btn} src="https://www.linkpicture.com/q/ApplyN_2.png" />
                                       </Button>
                                     </div>
-                                    <h1 className="text-center mt-3"><MdOutlineKeyboardArrowUp></MdOutlineKeyboardArrowUp></h1>
+                                    <h1 className={styles['arrow']} onClick={toggle}>{selected === i ? (<MdOutlineKeyboardArrowUp />) : (<MdOutlineKeyboardArrowUp />)}</h1>
                                   </div>
                             </section>
                         </>

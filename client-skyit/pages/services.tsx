@@ -13,11 +13,7 @@ import satellite1 from "../public/assets/KometSate.png";
 import kometlogo from "../public/assets/kometlogo.png";
 import satellite2 from "../public/assets/BluePlane.png";
 import Footer from "../components/shared/footer/Footer";
-import Work1 from "../public/assets/westj.png";
-import Work2 from "../public/assets/schlum.png";
-import Work3 from "../public/assets/acto.png";
-import Work4 from "../public/assets/fed.png";
-import Work5 from "../public/assets/fmtt.png";
+import Work from "../public/assets/company.png";
 import WorkedCard from "../components/imageCard/ImageCardWorked";
 import Image from "next/image";
 import Navigation from "../components/shared/nav/Navigation_v2";
@@ -52,11 +48,7 @@ const Satellite2 = {
 
 const CardThreeProps = {
   title: "Who We Worked With",
-  image1: Work1,
-  image2: Work2,
-  image3: Work3,
-  image4: Work4,
-  image5: Work5,
+  image: Work,
 };
 
 const Services: NextPage = () => {

@@ -5,6 +5,12 @@
   padding-bottom: 1rem;
 }
 
+@media screen and (max-width:800px) {
+  .wholeDiv {
+    padding-bottom: 1px;
+  }
+}
+
 .footer {
   justify-content: center;
 }
@@ -20,8 +26,8 @@
 .footer-top {
   font-size: 30px;
   font-family: 'Inter';
-  color: #CEE8FF;
-  text-shadow: 0px 6px 11.27px #48A7FF;
+  color: #FFFFFF;
+  filter: drop-shadow(0 0 0.075rem #FFFFFF) // text-shadow: 0px 6px 11.27px #48A7FF;
 }
 
 .footer-bottom {
@@ -140,9 +146,12 @@
 
 .icons-header {
   font-weight: bolder;
+  font-size: 0.70rem;
 }
 
-
+.highlight {
+  filter: drop-shadow(0 0 1px #48A7FF);
+}
 
 @media screen and (max-width:320px) {
   .text-top {
@@ -213,30 +222,31 @@
   }
 }
 
-@media (min-width:320px) {
+@media (min-width:280px) {
 
   /* smartphones, portrait iPhone, portrait 480x320 phones (Android) */
   .image {
     position: relative;
-    top: 20px;
-    margin-left: 1%;
-    width: 33%;
+    top: 60px;
+    margin-left: 2%;
+    width: 55%;
     padding-bottom: 25%;
+    margin-top: -15%;
   }
 
   .footer-line {
     transform: rotate(-10deg);
-    margin-bottom: 15%;
+    margin-bottom: 12%;
     width: 100%;
   }
 
   .icons {
     position: relative;
     left: 55%;
-    top: -140px;
+    top: -70px;
     font-size: 180%;
-    margin-top: 3%;
     width: 40%;
+    margin-top: 5%;
   }
 
 
@@ -248,6 +258,14 @@
     left: -20%;
     top: 68px;
     transform: rotate(50deg);
+  }
+
+  .icons-line {
+    // width: 25%;
+    position: relative;
+    left: -15%;
+    top: -45px;
+    width: 120%;
   }
 
   .icons-line2 {
@@ -275,9 +293,9 @@
 
   .text-bottom {
     font-size: small;
-    margin-left: -6%;
+    margin-left: -0.75%;
     margin-top: -17%;
-    font-size: 80%;
+    font-size: 70%;
   }
 
   .text-bottom li {
@@ -289,36 +307,89 @@
   .footer-text {
     position: relative;
     left: 0%;
+    margin-left: 7%;
     top: -55px
   }
 
   .footer-top {
-    font-size: 14px;
+    font-size: 12px;
     margin-left: 1.5%;
     text-shadow: #48A7FF;
   }
 
   .footer-bottom {
-    font-size: 15px;
+    font-size: 12px;
     margin-left: 1.5%;
   }
 
 
 }
 
+@media screen and (min-width:280px) and (max-width:319px) {
+  .footer-text>* {
+
+    font-size: 9.6px;
+  }
+}
+
+@media screen and (min-width:320px) and (max-width:341px) {
+  .footer-text>* {
+    font-size: x-small;
+    margin-right: 0%;
+  }
+}
+
+@media screen and (min-width: 320px) and (max-width: 363px){
+  .icons-header{
+    margin-top: 5rem;
+  }
+  .footer-text{
+    margin-top: -4rem;
+  }
+}
+
+@media (min-width:391px) {
+  .image {
+    width: 55%;
+    left: -1%;
+  }
+
+  .icons {
+    top: -100px;
+  }
+
+  .footer-top {
+    font-size: 13.5px;
+  }
+
+  .footer-bottom {
+    font-size: 13.5px;
+  }
+
+  .text-bottom {
+    margin-left: 1.5%;
+  }
+}
+
 @media (min-width:480px) {
 
   /* smartphones, Android phones, landscape iPhone */
   .image {
-    width: 30%;
+    width: 55%;
     height: 0%;
-    margin-left: 7%;
+    // margin-left: 7%;
     padding-bottom: 0%;
+    top: 80px;
+    margin-top: -17%;
+  }
+
+  .icons-header {
+    font-size: 1rem;
   }
 
   .icons {
-    left: 0%;
-    top: -150px;
+    left: 4.5%;
+    // top: -150px;
     width: 40%;
     padding-right: 0%;
     margin: 0;
@@ -339,6 +410,12 @@
     transform: rotate(45deg);
   }
 
+  .icons-line {
+    position: relative;
+    left: -13%;
+    top: -50px;
+  }
+
   .icons-line2 {
     border: 1px solid #CEE8FF;
   }
@@ -355,28 +432,28 @@
 
   .footer-line {
     transform: rotate(-10deg);
-    margin-bottom: 15%;
+    margin-bottom: 10%;
     width: 100%;
   }
 
   .footer-text {
-    margin-left: 9%;
+    margin-left: 14%;
 
   }
 
   .footer-top {
-    font-size: 18px;
-    margin-left: -1.5%;
+    font-size: 16px;
+    margin-left: -8%;
   }
 
   .footer-bottom {
     font-size: 16px;
-    margin-left: -1.5%;
+    margin-left: -8%;
   }
 
   .text-bottom {
-    margin-left: 0%;
-    margin-top: -10%;
+    margin-left: -0.5%;
+    margin-top: -8%;
   }
 
   .text-bottom ul {
@@ -393,18 +470,31 @@
   }
 }
 
+
 @media (min-width:600px) {
 
   /* portrait tablets, portrait iPad, e-readers (Nook/Kindle), landscape 800x480 phones (Android) */
   .image {
-    margin-left: 6%;
-    width: 35%;
+    margin-left: 3%;
+    width: 50%;
+    top: 100px;
+    margin-top: -12%;
+  }
+
+
+  .text-bottom {
+    margin-left: -3%;
+
   }
 
   .icons {
-    top: -230px;
+    top: -125px;
     left: 55%;
     width: 40%;
+  }
+
+  .icons-header {
+    font-size: 18px;
   }
 
   .icons-container {
@@ -428,26 +518,47 @@
     top: 83px;
   }
 
-  .footer-text {
-    margin-left: 7.5%;
+  .icons-line {
+    // left: -17%;
+    // top: 83px;
   }
 
-  .text-bottom ul {
-    margin-left: 15px;
+  .footer-text {
+    margin-left: 14.9%;
   }
 
   .text-bottom {
-    margin-top: -8%;
+    margin-left: 1.8%;
+  }
+
+  .text-bottom ul {
+    // margin-left: 3%;
+  }
+
+  .text-bottom {
+    margin-top: -6%;
   }
 
   .footer-top {
-    font-size: 23px;
-    margin-left: -1%;
+    font-size: 21px;
+    // margin-left: -6%;
   }
 
   .footer-bottom {
+    font-size: 21px;
+    // margin-left: -6%;
+  }
+}
+
+@media (min-width:600px) and (max-width:605px) {
+  .footer-top {
     font-size: 20px;
-    margin-left: -1%;
+  }
+}
+
+@media (min-width:969px) and (max-width:1024px) {
+  .text-bottom {
+    // margin-left: 3%!important;
   }
 }
 
@@ -456,18 +567,23 @@
   /* tablet, landscape iPad, lo-res laptops ands desktops */
   .image {
     height: 8%;
-    width: 30%;
+    width: 50%;
+    margin-left: 1%;
+    top: 130px;
+    margin-top: -13%;
   }
 
   .footer-line {
     position: relative;
     top: 30px;
+    margin-bottom: 13%;
   }
 
   .icons {
     font-size: 150%;
     width: 35%;
-    top: -260px;
+    top: -160px;
+    margin-left: -2%;
   }
 
   .icons-picture1 {
@@ -482,6 +598,7 @@
 
   .icons-container {
     width: 122%;
+
   }
 
   .icons .icons-line1 {
@@ -490,57 +607,90 @@
     width: 18%;
   }
 
+  .icons-line {
+    left: -15%;
+    top: -65px;
+    width: 115%;
+    // top: 88px;
+    // width: 18%;
+  }
+
   .text-top {
     font-size: 30px;
+
   }
 
   .text-bottom {
     font-size: large;
-    margin-top: -6%;
+    margin-top: -2%;
+    margin-left: 2%;
   }
 
   .text-bottom ul {
-    margin-left: 35px;
+    margin-left: 5px;
     font-size: 15px;
   }
 
   .text-bottom li {
     margin-right: 4%;
     margin-top: 2%;
-    font-size: 15px;
+    font-size: 20px;
+  }
+
+  .icons-header {
+    font-size: 21px;
   }
 
   .footer-top {
-    font-size: 25px;
-    margin-left: -1%;
+    font-size: 27px;
+    margin-left: -10%;
   }
 
   .footer-bottom {
-    font-size: 18px;
-    margin-left: -1%;
+    font-size: 25px;
+    margin-left: -10%;
   }
 }
+
+@media screen and (min-width:801px) and (max-width:833px) {
+  .footer-top {
+    font-size: 24px;
+  }
+}
+
+@media (min-width:1281px) {}
 
 @media (min-width:1025px) {
 
   /* big landscape tablets, laptops, and desktops */
   .image {
     height: 8%;
-    width: 28%;
-    margin-left: 8%;
+    width: 50%;
+    margin-left: 3%;
+  }
+
+  .icons-header {
+    font-size: x-large;
   }
 
   .icons {
     font-size: 150%;
     width: 28%;
     left: 57%;
-    top: -320px;
+    top: -190px;
   }
 
   .icons .icons-line1 {
     left: -12.5%;
     top: 94px;
     width: 15%;
+  }
+
+  .icons-line {
+    left: -15.5%;
+    top: -70px;
+    width: 120%;
+    // width: 15%;
   }
 
   .icons-picture1 {
@@ -555,26 +705,34 @@
   .footer-line {
     position: relative;
     top: 35px;
+    margin-bottom: 12%;
   }
 
   .footer-top {
-    margin-left: 2%;
+    margin-left: -7%;
+    font-size: 31px;
   }
 
   .footer-bottom {
-    margin-left: 2%;
+    margin-left: -7%;
   }
 
   .text-bottom {
-    margin-left: 3%;
-    margin-top: -5%;
+    margin-left: 5%;
+    margin-top: -1%;
   }
 
   .text-bottom li {
-    font-size: 15px;
+    font-size: x-large;
   }
 
 
+}
+
+@media (min-width:320px) and (max-width:363px) {
+  .icons {
+    top: -140px;
+  }
 }
 
 @media (min-width:1281px) {
@@ -582,8 +740,9 @@
   /* hi-res laptops and desktops */
   .image {
     height: 8%;
-    width: 28%;
-    margin-left: 6.5%;
+    width: 45%;
+    margin-left: 1%;
+    margin-top: -8%;
   }
 
   .footer-line {
@@ -591,16 +750,19 @@
     top: 35px;
     left: -2%;
     width: 102.5%;
+    margin-bottom: 8%;
   }
 
   .icons {
     font-size: 230%;
     margin-top: 1%;
     margin-left: 0%;
-    top: -350px;
+    top: -235px;
     left: -10%;
     width: 25%;
   }
+
+  .icons-header {}
 
   .icons-container {
     width: 130%;
@@ -622,12 +784,18 @@
     top: 87px;
   }
 
+  .icons-line {
+    left: -20.5%;
+    top: -70px;
+    // top: -50px;
+  }
+
   .text-bottom ul {
     margin-left: 95px;
   }
 
   .text-bottom {
-    margin-left: -2%;
+    margin-left: -3%;
   }
 
   .footer-text {
@@ -635,20 +803,27 @@
   }
 
   .footer-top {
-    font-size: 35px;
-    margin-left: -5%;
+    font-size: 39px;
+    margin-left: -6%;
   }
 
   .footer-bottom {
-    margin-left: -5%;
-    font-size: large;
+    margin-left: -6%;
+    font-size: 33px;
+  }
+}
+
+@media (min-width:1446px) {
+  .text-bottom {
+    margin-left: -0.5%;
   }
 }
 
 @media (min-width:1600px) {
   .image {
-    width: 30%;
-    margin-left: 8.5%;
+    width: 55%;
+    margin-left: 5%;
+    margin-top: -4%;
   }
 
   .footer-top {
@@ -657,15 +832,21 @@
   }
 
   .footer-bottom {
-    font-size: 23px;
+    font-size: 37px;
     margin-left: -1.5%;
   }
+
+  .icons-header {
+    font-size: x-large;
+  }
+
+
 
   .icons {
     font-size: 230%;
     margin-top: 1%;
-    top: -500px;
-    left: 0%;
+    top: -270px;
+    left: -3%;
     width: 23%;
 
   }
@@ -694,6 +875,16 @@
     top: 90px;
   }
 
+  .icons-line {
+    // width: 12%;
+    /* width: 12%; */
+    top: -70px;
+    left: -10.2%;
+    /* top: 90px; */
+    // top: 90px;
+    width: 100%;
+  }
+
   .footer-top {
     margin-left: -3%;
   }
@@ -703,13 +894,32 @@
   }
 
   .text-bottom {
-    margin-top: -3%;
-
+    margin-top: 1%;
+    margin-left: -3%;
   }
 
   .text-bottom ul {
     margin-left: 180px;
-    font-size: larger;
+    font-size: x-large;
   }
 
+}
+
+@media (min-width:1700px) {
+  .text-bottom {
+    margin-left: -1%
+  }
+}
+
+@media (min-width:320px) and (max-width:479px) {
+  .image {
+    top: 70px;
+  }
+}
+
+.image-button {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
 }
