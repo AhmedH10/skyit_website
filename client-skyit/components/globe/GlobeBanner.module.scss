@@ -774,7 +774,7 @@
 @media screen and (max-height:730px) and (orientation:portrait) and (max-width:425px)
 {
   .globe-card {
-    top: 38%;
+    top: 28%;
   }
 
   .globe-cover {
@@ -785,14 +785,51 @@
 @media screen and (max-height:631px) and (orientation:portrait) and (max-width:425px)
 {
   .globe-card {
-    top: 10%;
+    top: 20%;
   }
 }
 
 @media screen and (max-height:575px) and (orientation:portrait) and (max-width:425px)
 {
   .globe-card {
-    top: -15%;
+    top: 5%;
+  }
+  
+
+  .globe-cover {
+    background-position-y: 10px;
+  }
+
+  .homepage-title {
+    font-size: 15px;
+    // margin-top: 24%;
+  }
+
+  .title-desc {
+    font-size: 11px;
+    margin-top: 37%;
+  }
+
+  .promise-content>*{
+    font-size: 12px;
   }
 }
 
+@media (min-width:334px) and (max-width:425px) and (orientation:portrait) and (max-height:575px)
+{
+  .homepage-title {
+    margin-top: 25%;
+  }
+
+  .title-desc {
+
+  }
+
+  .promise-content>*{
+    margin-top: 15%;
+  }
+
+  .globe-card {
+    top: -1%;
+  }
+}
