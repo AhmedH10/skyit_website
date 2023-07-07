@@ -57,7 +57,7 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                           <div className={styles.jobType}>{ele.JobType}</div>
                                         </div>
                                     </div>
-                                    <h1>{selected === i ? (<MdOutlineKeyboardArrowDown />) : (<MdOutlineKeyboardArrowDown />)}</h1>
+                                    <h1 className={styles['arrowDown']}>{selected === i ? (<MdOutlineKeyboardArrowDown />) : (<MdOutlineKeyboardArrowDown />)}</h1>
                                 </div>
 
                                 <div className={selected === i ? styles['show'] : styles['content']}>
