@@ -634,12 +634,49 @@
   }
  }
 
-//  @media screen and (orientation:landscape)
-//  {
-//   .globe-cover {
-//     height: 150vh;
-//   }
-//  }
+//280px
+ @media screen and (orientation:landscape) and (max-height:280px) and (max-width:600px)
+ {
+  .title-desc {
+
+  }
+
+  .promise-content>*{
+    margin-top: -39%;
+  }
+
+ }
+
+
+
+ @media screen and (orientation:landscape) and (max-width:915px)
+ {
+  .globe-cover {
+    background-position-y: 9px;
+    height: 200vh;
+  }
+
+  // .homepage-title {
+  //   // font-size: large;
+  //   margin-top: 5%;
+  // }
+
+  // .title-desc {
+  //   // font-size: small;
+  //   margin-top: 20%;
+  // }
+
+  // .promise-content>*{
+  //   // font-size: 14px;
+  //   margin-top: -50%;
+  // }
+
+
+  .globe-card {
+    top: 20%;
+  }
+
+ }
 
 //  @media screen and (max-height:575px) and (orientation: landscape)
 //  {
