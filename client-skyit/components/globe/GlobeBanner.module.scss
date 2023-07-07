@@ -763,3 +763,25 @@
     margin-top: 60%;
   }
 }
+
+@media screen and (max-height:730px) and (orientation:portrait) and (max-width:425px)
+{
+  .globe-card {
+    top: 18%;
+  }
+}
+
+@media screen and (max-height:631px) and (orientation:portrait) and (max-width:425px)
+{
+  .globe-card {
+    top: 10%;
+  }
+}
+
+@media screen and (max-height:575px) and (orientation:portrait) and (max-width:425px)
+{
+  .globe-card {
+    top: -15%;
+  }
+}
+
