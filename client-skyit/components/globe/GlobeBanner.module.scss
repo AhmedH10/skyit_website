@@ -211,6 +211,13 @@
 
  }
 
+@media (max-width:600px)
+{
+  .globe-cover {
+    background-position-y: 30px;
+  }
+}
+
  @media (min-width:992px) and (max-width:1315px)
  {
   .promise-content>*{
@@ -442,7 +449,7 @@
   // }
 
   .globe-card {
-    top: 28%;
+    top: 31%;
   }
 
   .globe-cover {
@@ -767,7 +774,11 @@
 @media screen and (max-height:730px) and (orientation:portrait) and (max-width:425px)
 {
   .globe-card {
-    top: 18%;
+    top: 38%;
+  }
+
+  .globe-cover {
+    height: 80vh;
   }
 }
 
