@@ -2,6 +2,7 @@ import styles from "../footer/Footer.module.scss";
 import { useRouter } from "next/router";
 import Nav from 'react-bootstrap/Nav';
 import Image from "next/image";
+import Link from 'next/link';
 import logo from "../../../public/assets/skyit-icon.png";
 import { Row, Container,Col } from "react-bootstrap";
 import { FaYoutube, FaInstagram, FaLinkedin, FaEnvelope } from "react-icons/fa";
@@ -87,7 +88,7 @@ const Footer = () => {
         </span>
       </p>
     </div>
-    <div className={styles['icons-line']}>
+    <div className={styles['icons-line']} style={{pointerEvents: "none"}}>
       <Image
         src={iconsLine}
         alt="image"
