@@ -399,6 +399,16 @@
 
 .after-toggle {
 	background-image: linear-gradient(to right, #0b2923 -150%, #000000 100%);
+	border-radius: 10px;
+  border: 1px;
+  border-style: solid;
+	border-color: linear-gradient(
+    115.04deg,
+    rgba(0, 0, 0, 1) 0%,
+    rgba(122, 158, 250, 0) 28.37032675743103%,
+    rgba(116, 137, 189, 0.51) 62.31915354728699%,
+    rgba(46, 100, 87, 1) 100%
+  );
 }
 
 .inner-job-title {
