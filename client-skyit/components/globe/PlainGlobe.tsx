@@ -8,7 +8,7 @@ const titles = [
   "SkyIT provides Reliable, Innovating, and Technological services to help the aviation fleet industry overcome modern challenges.",
   "Reliable.",
   "Technological.",
-  "Innovative."
+  "Innovating."
 ]
 
 const Globe = () => {
