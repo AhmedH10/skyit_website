@@ -129,6 +129,7 @@ const ContactForm = () => {
                         marginBottom: "12%",
                         height: "200px",
                         borderWidth: '2px',
+                        color: "white",
                       }}
                     />
                   </FloatingLabel>
@@ -153,7 +154,7 @@ const ContactForm = () => {
 
           <Row
             className="d-flex justify-content-between"
-            style={{ margin: "10% 0 0 0"}}
+            style={{ margin: "12% 0 8% 0"}}
             >
             <Col xs={5} className="text-white pe-2">
               <div>
@@ -166,13 +167,13 @@ const ContactForm = () => {
                 <div>8:30AM-5:30PM (MST)</div>
               </div>
             </Col>
-            <Col xs={5} className="text-white ps-2">
+            <Col xs={6} className="text-white ps-2">
               <div>
                 <h4 className={styles.hours}>Contact Information</h4>
               </div>
               <div className={styles['body']}>
-                <div>Email:partners@skyit.services</div>
-                <div>Phone:403-607-9747</div>
+                <div>Email: partners@skyit.services</div>
+                <div>Phone: 403-607-9747</div>
               </div>
             </Col>
           </Row>          
