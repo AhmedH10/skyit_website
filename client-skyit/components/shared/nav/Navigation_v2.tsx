@@ -67,10 +67,8 @@ const Navigation = () => {
 
     useEffect(() => {
         if (typeof window !== 'undefined') {
-            const storedActivePage = localStorage.getItem('activePage');
-            if (storedActivePage) {
-                setActivePage(storedActivePage);
-            }
+            const path = window.location.pathname;
+            setActivePage(path ? path : '/');
             setIsLoading(false);
         }
     }, []);
