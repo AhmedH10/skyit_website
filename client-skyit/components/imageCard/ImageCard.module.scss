@@ -868,7 +868,7 @@
     margin-right: 10%;
     margin-top: 10%;
     text-align: center;
-    font-weight: 200;
+    font-weight: 100;
   }
 }
 .service-title {
@@ -912,7 +912,7 @@
     margin-right: 10%;
     margin-top: 10%;
     text-align: center;
-    font-weight: 200;
+    font-weight: 100;
   }
   
 }
@@ -925,7 +925,7 @@
     margin-right: 10%;
     margin-top: 10%;
     text-align: center;
-    font-weight: 200;
+    font-weight: 100;
   }
   
 }
@@ -1159,7 +1159,7 @@
   .komet-logo{
     margin-left: 20%;
     margin-top: 20%;
-    transform: translateY(180%);
+    transform: translateY(160%) scale(0.8);
     overflow-y: visible;
 
   }
@@ -1251,11 +1251,11 @@
     margin-left: 10%;
   }
   .shift-up{
-    margin-top: -30%;
+    margin-top: -20%;
     margin-left: 10%;
   }
   .yellow-sate{
-    transform: scale(1.05) ;
+    transform: scale(1.2) ;
   }
 
   .rotate-plane{
@@ -1278,6 +1278,7 @@
       width: 90%;
       font-size: 100%;
       text-align: right;
+      font-weight: bold;
       
     }
     
@@ -1290,19 +1291,21 @@
       font-weight: 200;
       font-size: 100%;
       margin-left: auto;
+      
     }
   }
 
   .sate-text{
-    margin-left: -25%;
+    margin-left: -28%;
     .small-title{
       margin-top: 30%;
       margin-left: 15%;
       min-width: 300px;
       font-size: 100%;
+      font-weight: bold;
     }
     .intr-text{
-      min-width: 250px;
+      max-width: 70%;
       margin-left: 15%;
       margin-top: -2%;
       text-align: left;
@@ -1313,14 +1316,16 @@
   }
 
   .sate-text2{
-    margin-top: 25%;
+    
+    transform: translateY(20%) ;
+    
     .small-title{
-      
       padding-right: 10%;
       width: 100%;
       font-size: 100%;
       text-align: right;
       font-size: 100%;
+      font-weight: bold;
     }
     .intr-text{
       
@@ -1335,6 +1340,8 @@
     }
     
   }
+
+  
     .pioneer-bg {
         //background: linear-gradient(180deg, #FDFEFF 4.69%, #2E5193 58.85%, #00255C 100%);
         background: linear-gradient(180deg, #FDFEFF 0.69%, #2E5193 45%, #00255C 95%);
