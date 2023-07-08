@@ -107,6 +107,7 @@ const Navigation = () => {
                         <div className={styles['defaultRightDiv']}>
                             <Nav className="ms-auto">
                                 <Nav.Link
+                                    style={{color: "white"}}
                                     className={`${styles['nav-link']} ${activePage === '/' ? styles['active'] : ''}`}
                                     href="/"
                                     onClick={() => handleLinkClick('/')}
@@ -114,6 +115,7 @@ const Navigation = () => {
                                     Home
                                 </Nav.Link>
                                 <Nav.Link
+                                    style={{color: "white"}}
                                     className={`${styles['nav-link']} ${activePage === '/sustainability' ? styles['active'] : ''}`}
                                     href="/sustainability"
                                     onClick={() => handleLinkClick('/sustainability')}
@@ -121,6 +123,7 @@ const Navigation = () => {
                                     Sustainability
                                 </Nav.Link>
                                 <Nav.Link
+                                    style={{color: "white"}}
                                     className={`${styles['nav-link']} ${activePage === '/leadership' ? styles['active'] : ''}`}
                                     href="/leadership"
                                     onClick={() => handleLinkClick('/leadership')}
@@ -128,6 +131,7 @@ const Navigation = () => {
                                     Leadership
                                 </Nav.Link>
                                 <Nav.Link
+                                    style={{color: "white"}}
                                     className={`${styles['nav-link']} ${activePage === '/services' ? styles['active'] : ''}`}
                                     href="/services"
                                     onClick={() => handleLinkClick('/services')}
@@ -135,6 +139,7 @@ const Navigation = () => {
                                     Services
                                 </Nav.Link>
                                 <Nav.Link
+                                    style={{color: "white"}}
                                     className={`${styles['nav-link']} ${activePage === '/community' ? styles['active'] : ''}`}
                                     href="/community"
                                     onClick={() => handleLinkClick('/community')}
@@ -143,6 +148,7 @@ const Navigation = () => {
                                 </Nav.Link>
                                 
                                 <Nav.Link
+                                    style={{color: "white"}}
                                     className={`${styles['nav-link']} ${activePage === '/careers' ? styles['active'] : ''}`}
                                     href="/careers"
                                     onClick={() => handleLinkClick('/careers')}
@@ -150,6 +156,7 @@ const Navigation = () => {
                                     Careers
                                 </Nav.Link>
                                 <Nav.Link
+                                    style={{color: "white"}}
                                     className={`${styles['nav-link']} ${activePage === '/contact-us' ? styles['active'] : ''}`}
                                     href="/contact-us"
                                     onClick={() => handleLinkClick('/contact-us')}
