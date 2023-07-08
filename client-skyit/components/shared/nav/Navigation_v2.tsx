@@ -4,7 +4,7 @@ import Image from "next/image";
 import Container from 'react-bootstrap/Container';
 import Nav from 'react-bootstrap/Nav';
 import Navbar from 'react-bootstrap/Navbar';
-import logo from '../../../public/assets/SkyIT-logo-vector.png'
+import logo from '../../../public/assets/skyit-icon.png'
 import { FaBars, FaTimes } from 'react-icons/fa';
 
 const Navigation = () => {
@@ -67,10 +67,8 @@ const Navigation = () => {
 
     useEffect(() => {
         if (typeof window !== 'undefined') {
-            const storedActivePage = localStorage.getItem('activePage');
-            if (storedActivePage) {
-                setActivePage(storedActivePage);
-            }
+            const path = window.location.pathname;
+            setActivePage(path ? path : '/');
             setIsLoading(false);
         }
     }, []);
@@ -109,6 +107,7 @@ const Navigation = () => {
                         <div className={styles['defaultRightDiv']}>
                             <Nav className="ms-auto">
                                 <Nav.Link
+                                    style={{color: "white"}}
                                     className={`${styles['nav-link']} ${activePage === '/' ? styles['active'] : ''}`}
                                     href="/"
                                     onClick={() => handleLinkClick('/')}
@@ -116,6 +115,7 @@ const Navigation = () => {
                                     Home
                                 </Nav.Link>
                                 <Nav.Link
+                                    style={{color: "white"}}
                                     className={`${styles['nav-link']} ${activePage === '/sustainability' ? styles['active'] : ''}`}
                                     href="/sustainability"
                                     onClick={() => handleLinkClick('/sustainability')}
@@ -123,6 +123,7 @@ const Navigation = () => {
                                     Sustainability
                                 </Nav.Link>
                                 <Nav.Link
+                                    style={{color: "white"}}
                                     className={`${styles['nav-link']} ${activePage === '/leadership' ? styles['active'] : ''}`}
                                     href="/leadership"
                                     onClick={() => handleLinkClick('/leadership')}
@@ -130,6 +131,7 @@ const Navigation = () => {
                                     Leadership
                                 </Nav.Link>
                                 <Nav.Link
+                                    style={{color: "white"}}
                                     className={`${styles['nav-link']} ${activePage === '/services' ? styles['active'] : ''}`}
                                     href="/services"
                                     onClick={() => handleLinkClick('/services')}
@@ -137,6 +139,7 @@ const Navigation = () => {
                                     Services
                                 </Nav.Link>
                                 <Nav.Link
+                                    style={{color: "white"}}
                                     className={`${styles['nav-link']} ${activePage === '/community' ? styles['active'] : ''}`}
                                     href="/community"
                                     onClick={() => handleLinkClick('/community')}
@@ -145,6 +148,7 @@ const Navigation = () => {
                                 </Nav.Link>
                                 
                                 <Nav.Link
+                                    style={{color: "white"}}
                                     className={`${styles['nav-link']} ${activePage === '/careers' ? styles['active'] : ''}`}
                                     href="/careers"
                                     onClick={() => handleLinkClick('/careers')}
@@ -152,6 +156,7 @@ const Navigation = () => {
                                     Careers
                                 </Nav.Link>
                                 <Nav.Link
+                                    style={{color: "white"}}
                                     className={`${styles['nav-link']} ${activePage === '/contact-us' ? styles['active'] : ''}`}
                                     href="/contact-us"
                                     onClick={() => handleLinkClick('/contact-us')}

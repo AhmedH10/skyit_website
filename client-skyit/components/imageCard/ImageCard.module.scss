@@ -187,7 +187,7 @@
 
 .orionduo-komet-bg {
   font-family: Inter;
-  background-color: #000000;
+  // background-color: #000000;
   background-image: url("/_next/static/media/Blue NewComet 2 (1).f017940b.png");
   background-repeat: no-repeat;
   background-size: contain;
@@ -340,7 +340,7 @@
 
 .orion-bg {
     font-family: Inter;
-    background-color: #000000;
+    // background-color: #000000;
     background-image: url('../../public/assets/large_ellipse.png'), url('../../public/assets/Orion_Image_Flipped.png');
     // background-position-y: -20px;
     background-position: center;
@@ -350,7 +350,7 @@
     min-width: 100%;
     min-height: 100%;
     position:relative;
-    margin-top: -10%;
+    // margin-top: -10%;
     padding-top: 5%;
     padding-bottom: 20%;
     // right: 0%;
@@ -404,7 +404,7 @@
 
 .orionduo-bg {
   font-family: Inter;
-    background-color: #000000;
+    // background-color: #000000;
     background-image: url('../../public/assets/Ellipse.png');
     background-position: center;
     background-position-y: 70px;
@@ -937,7 +937,7 @@
     margin-right: 10%;
     margin-top: 10%;
     text-align: center;
-    font-weight: 200;
+    font-weight: 100;
   }
 }
 .service-title {
@@ -981,7 +981,7 @@
     margin-right: 10%;
     margin-top: 10%;
     text-align: center;
-    font-weight: 200;
+    font-weight: 100;
   }
   
 }
@@ -994,7 +994,7 @@
     margin-right: 10%;
     margin-top: 10%;
     text-align: center;
-    font-weight: 200;
+    font-weight: 100;
   }
   
 }
@@ -1164,6 +1164,10 @@
   .text-card p {
     font-size: 12px;
   }
+
+  .orionduo-komet-bg {
+
+  }
 }
 
 /*--- end of community ---*/
@@ -1228,9 +1232,13 @@
   .komet-logo{
     margin-left: 20%;
     margin-top: 20%;
-    transform: translateY(180%);
+    transform: translateY(160%) scale(0.8);
     overflow-y: visible;
 
+  }
+
+  .komet-title {
+    margin-top: -7%;
   }
   .service-title{
     font-size: 2em;
@@ -1320,11 +1328,11 @@
     margin-left: 10%;
   }
   .shift-up{
-    margin-top: -30%;
+    margin-top: -20%;
     margin-left: 10%;
   }
   .yellow-sate{
-    transform: scale(1.05) ;
+    transform: scale(1.2) ;
   }
 
   .rotate-plane{
@@ -1347,6 +1355,7 @@
       width: 90%;
       font-size: 100%;
       text-align: right;
+      font-weight: bold;
       
     }
     
@@ -1359,19 +1368,21 @@
       font-weight: 200;
       font-size: 100%;
       margin-left: auto;
+      
     }
   }
 
   .sate-text{
-    margin-left: -25%;
+    margin-left: -28%;
     .small-title{
       margin-top: 30%;
       margin-left: 15%;
       min-width: 300px;
       font-size: 100%;
+      font-weight: bold;
     }
     .intr-text{
-      min-width: 250px;
+      max-width: 70%;
       margin-left: 15%;
       margin-top: -2%;
       text-align: left;
@@ -1382,14 +1393,16 @@
   }
 
   .sate-text2{
-    margin-top: 25%;
+    
+    transform: translateY(20%) ;
+    
     .small-title{
-      
       padding-right: 10%;
       width: 100%;
       font-size: 100%;
       text-align: right;
       font-size: 100%;
+      font-weight: bold;
     }
     .intr-text{
       
@@ -1404,6 +1417,8 @@
     }
     
   }
+
+  
     .pioneer-bg {
         //background: linear-gradient(180deg, #FDFEFF 4.69%, #2E5193 58.85%, #00255C 100%);
         background: linear-gradient(180deg, #FDFEFF 0.69%, #2E5193 45%, #00255C 95%);
@@ -1567,8 +1582,8 @@
     display: flex;
     align-content: center;
     justify-content: center;
-    margin-left: 5%;
-    margin-top: 20%;
+    // margin-left: 5%;
+    margin-top: 10%;
     // position:absolute;
   }
 
@@ -1644,10 +1659,11 @@
   
 
   .orion-bg {
-    background-color: black;
+    // background-color: black;
     background-position-y: 30px;
     background-image: url('../../public/assets/Ellipse.png'), url('../../public/assets/Orion_Image_Flipped\ 1\ \(1\).png');
-    margin-top: -40%;
+    // padding-top: 10%;
+    // margin-top: -40%;
   }
 
   .orionduo-bg {
@@ -1684,10 +1700,15 @@
     // position:absolute;
   }
 
+  .microsoft-logo {
+    padding-right: 8%;
+    padding-left: 8%;
+  }
+
   .orionduo-komet-bg {
     background-image: url("/_next/static/media/Blue NewComet 1.cf3ace36.png");
     background-position-x: 90px;
-    background-position-y: 660px;
+    background-position-y: 620px;
   }
 
   .orion-button, .orionduo-button, .komet-button {
@@ -1786,7 +1807,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    margin-top: 5%;
+    // margin-top: 5%;
     // margin-left: 50%;
     // margin-right: 50%
   }
@@ -2369,10 +2390,10 @@
   }
 }
 
-@media screen and (min-width:207px) and (max-width:309px)
+@media screen and (min-width:207px) and (max-width:308px)
 {
   .orionduo-komet-bg {
-    background-position-y: 540px !important;
+    // background-position-y: 540px !important;
     background-position-x: 50px !important;
   }
 }
@@ -2391,8 +2412,8 @@
   }
 
   .orionduo-komet-bg {
-    background-position-y: 585px;
-    background-position-x: 66px;
+    background-position-y: 505px;
+    background-position-x: 40px;
   }
 }
 

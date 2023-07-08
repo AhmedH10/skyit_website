@@ -3,8 +3,9 @@ import React from 'react';
 import Head from 'next/head';
 import dynamic from 'next/dynamic';
 import styles from "../components/imageCard/ImageCard.module.scss";
-import Globe from '../components/map/PlainGlobe';
+// import Globe from '../components/map/PlainGlobe';
 import IsMobileDevice from "../components/shared/utils/mobile_util";
+import Globe from '../components/globe/PlainGlobe';
 
 const OrionCard = dynamic(
     () => import('../components/imageCard/ImageCardOrion'),
@@ -44,11 +45,14 @@ const Home: NextPage = () => {
       </Head>
 
 
+        <div style={{backgroundColor: 'black'}}>
+          
         <Globe />
         <OrionCard text={text}/>
         <div className={styles['orionduo-komet-bg']}>
           <OrionDuoCard text={text}/>
           <KometCard text={text}/>
+        </div>
         </div>
 
         
