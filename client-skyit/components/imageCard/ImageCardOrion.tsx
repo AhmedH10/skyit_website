@@ -7,7 +7,7 @@ import {motion, useAnimation} from 'framer-motion';
 import {useEffect} from "react";
 import {useInView} from "react-intersection-observer";
 import Button from 'react-bootstrap/Button';
-import learnMoreButton from '../../public/assets/Group 530 (1) (1).png'
+import learnMoreButton from '../../public/assets/Group 530 1.png'
 import microsoft from '../../public/assets/microsoft_notice.png';
 import orion from "../../public/assets/orion.png";
 // import orion_phone from "../../public/assets/Orion_phone.png";
@@ -46,7 +46,7 @@ const OrionCard: React.FC<Props> = ({
                                     }) => {
     const control = useAnimation();
     const [ref, inview] = useInView();
-    const [screenWidth, setScreenWidth] = useState(window.innerWidth);
+    const [screenWidth, setScreenWidth] = useState(500);
 
     useEffect(() => {
         if (inview) {
@@ -57,14 +57,7 @@ const OrionCard: React.FC<Props> = ({
     }, [control, inview])
 
     useEffect(() => {
-        const handleResize = () => {
-            setScreenWidth(window.innerWidth);
-        };
-
-        window.addEventListener('resize', handleResize);
-        return () => {
-            window.removeEventListener('resize', handleResize);
-        };
+        setScreenWidth(window.innerWidth);
     }, [])
 
     return (
@@ -77,8 +70,8 @@ const OrionCard: React.FC<Props> = ({
                                 <Image
                                     src={orion_font}
                                     alt='Image'
-                                    height={screenWidth * 0.35 * (64/261)}
-                                    width={screenWidth * 0.35}
+                                    height={screenWidth * 0.45 * (64/261)}
+                                    width={screenWidth * 0.45}
                                 />
                             </div>
                             <div style={{ display: 'flex', marginTop:screenWidth*0.05, flex: 1, justifyContent: 'center', alignItems: 'center' }}>
@@ -86,13 +79,13 @@ const OrionCard: React.FC<Props> = ({
                                     <Image
                                         src={orion_phone}
                                         alt="phone"
-                                        height={screenWidth * 0.35 * (521/369)}
-                                        width={screenWidth * 0.35}
+                                        height={screenWidth * 0.45 * (521/369)}
+                                        width={screenWidth * 0.45}
                                     />
                                 </div>
                                 <div style={{flex: 1, display: 'flex', flexDirection: 'column',  justifyContent: 'center', alignItems: 'center' }}>
                                     <div style={{flex: 1, display: 'flex', flexDirection: 'column'}}>
-                                        <p style={{width:screenWidth * 0.35, fontSize:"xx-small", alignSelf: 'flex-end', paddingTop: '20px'}}>
+                                        <p style={{width:screenWidth * 0.45, fontSize:"xx-small", alignSelf: 'flex-end', paddingTop: '20px'}}>
                                             {text}
                                             {/* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu pellentesque viverra gravida */}
                                         </p>
@@ -101,8 +94,8 @@ const OrionCard: React.FC<Props> = ({
                                         <Image
                                             alt="image"
                                             src={learnMoreButton}
-                                            height={screenWidth * 0.35 * (85/204)}
-                                            width={screenWidth * 0.35}
+                                            height={screenWidth * 0.45 * (85/204)}
+                                            width={screenWidth * 0.45}
                                         />
                                     </div>
                                 </div>
