@@ -1159,7 +1159,7 @@
   .komet-logo{
     margin-left: 20%;
     margin-top: 20%;
-    transform: translateY(180%);
+    transform: translateY(160%) scale(0.8);
     overflow-y: visible;
 
   }
@@ -1314,9 +1314,10 @@
   }
 
   .sate-text2{
-    margin-top: 25%;
+    
+    transform: translateY(20%) ;
+    
     .small-title{
-      
       padding-right: 10%;
       width: 100%;
       font-size: 100%;
@@ -1336,6 +1337,8 @@
     }
     
   }
+
+  
     .pioneer-bg {
         //background: linear-gradient(180deg, #FDFEFF 4.69%, #2E5193 58.85%, #00255C 100%);
         background: linear-gradient(180deg, #FDFEFF 0.69%, #2E5193 45%, #00255C 95%);
