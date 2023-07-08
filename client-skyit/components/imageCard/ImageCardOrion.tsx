@@ -12,7 +12,7 @@ import microsoft from '../../public/assets/microsoft_notice.png';
 import orion from "../../public/assets/orion.png";
 // import orion_phone from "../../public/assets/Orion_phone.png";
 import Orion_Robot from "../../public/assets/Orion-Robot.png";
-import orion_font from "../../public/assets/Orion_Font 1.png";
+import orion_font from "../../public/assets/orion_title.png";
 import fillerText from "../../public/assets/Group 411 (1).png";
 import orion_phone from "../../public/assets/Group 494.png";
 import Head from 'next/head';
@@ -70,22 +70,39 @@ const OrionCard: React.FC<Props> = ({
                                 <Image
                                     src={orion_font}
                                     alt='Image'
-                                    height={screenWidth * 0.45 * (64/261)}
+                                    height={screenWidth * 0.45 * (217 / 653)}
                                     width={screenWidth * 0.45}
                                 />
                             </div>
-                            <div style={{ display: 'flex', marginTop:screenWidth*0.05, flex: 1, justifyContent: 'center', alignItems: 'center' }}>
-                                <div style={{flex: 1, display: 'flex',  justifyContent: 'center', alignItems: 'center' }}>
+                            <div style={{
+                                display: 'flex',
+                                marginTop: screenWidth * 0.05,
+                                flex: 1,
+                                justifyContent: 'center',
+                                alignItems: 'center'
+                            }}>
+                                <div style={{flex: 1, display: 'flex', justifyContent: 'center', alignItems: 'center'}}>
                                     <Image
                                         src={orion_phone}
                                         alt="phone"
-                                        height={screenWidth * 0.45 * (521/369)}
+                                        height={screenWidth * 0.45 * (521 / 369)}
                                         width={screenWidth * 0.45}
                                     />
                                 </div>
-                                <div style={{flex: 1, display: 'flex', flexDirection: 'column',  justifyContent: 'center', alignItems: 'center' }}>
+                                <div style={{
+                                    flex: 1,
+                                    display: 'flex',
+                                    flexDirection: 'column',
+                                    justifyContent: 'center',
+                                    alignItems: 'center'
+                                }}>
                                     <div style={{flex: 1, display: 'flex', flexDirection: 'column'}}>
-                                        <p style={{width:screenWidth * 0.45, fontSize:"xx-small", alignSelf: 'flex-end', paddingTop: '20px'}}>
+                                        <p style={{
+                                            width: screenWidth * 0.45,
+                                            fontSize: "xx-small",
+                                            alignSelf: 'flex-end',
+                                            paddingTop: '20px'
+                                        }}>
                                             {text}
                                             {/* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu pellentesque viverra gravida */}
                                         </p>
@@ -94,7 +111,7 @@ const OrionCard: React.FC<Props> = ({
                                         <Image
                                             alt="image"
                                             src={learnMoreButton}
-                                            height={screenWidth * 0.45 * (85/204)}
+                                            height={screenWidth * 0.45 * (85 / 204)}
                                             width={screenWidth * 0.45}
                                         />
                                     </div>
@@ -104,7 +121,7 @@ const OrionCard: React.FC<Props> = ({
                                 <Image
                                     alt="image"
                                     src={microsoft}
-                                    height={screenWidth * 0.65 * (45/535)}
+                                    height={screenWidth * 0.65 * (45 / 535)}
                                     width={screenWidth * 0.65}
                                 />
                             </div>

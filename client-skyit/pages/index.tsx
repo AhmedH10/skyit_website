@@ -1,4 +1,4 @@
-import type { NextPage } from 'next';
+import type {NextPage} from 'next';
 import React from 'react';
 import Head from 'next/head';
 import dynamic from 'next/dynamic';
@@ -28,38 +28,38 @@ const OrionDuoCard = dynamic(
 
 
 const Home: NextPage = () => {
-  let text="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu pellentesque viverra gravida"
+    let text = "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu pellentesque viverra gravida"
 
     return (
-    <>
-    <div>
-    <Head>
-        <title>SkyIT</title>
-        <meta
-          name="description"
-          content="webpage"
-        />
-        <link rel="stylesheet" href="cesium/Widgets/widgets.css" />
-        <link href="https://fonts.googleapis.com/css?family=Inter" rel='stylesheet'/>
-        <link rel="icon" href="/favicon.ico" />
-      </Head>
+        <>
+            <div>
+                <Head>
+                    <title>SkyIT</title>
+                    <meta
+                        name="description"
+                        content="webpage"
+                    />
+                    <link rel="stylesheet" href="cesium/Widgets/widgets.css"/>
+                    <link href="https://fonts.googleapis.com/css?family=Inter" rel='stylesheet'/>
+                    <link rel="icon" href="/favicon.ico"/>
+                </Head>
 
 
-        <div style={{backgroundColor: 'black'}}>
-          
-        <Globe />
-        <OrionCard text={text}/>
-        <div className={styles['orionduo-komet-bg']}>
-          <OrionDuoCard text={text}/>
-          <KometCard text={text}/>
-        </div>
-        </div>
+                <div style={{backgroundColor: 'black'}}>
 
-        
-      </div>
-    {/* </div> */}
-      </>
-  )
+                    <Globe/>
+                    <OrionCard text={text}/>
+                    <div className={styles['orionduo-komet-bg']}>
+                        <OrionDuoCard text={text}/>
+                        <KometCard text={text}/>
+                    </div>
+                </div>
+
+
+            </div>
+            {/* </div> */}
+        </>
+    )
 }
 
 export default Home
