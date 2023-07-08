@@ -5,7 +5,7 @@
   padding-bottom: 1rem;
 }
 
-@media screen and (max-width:800px) {
+@media screen and (max-width: 800px) {
   .wholeDiv {
     padding-bottom: 1px;
   }
@@ -153,13 +153,24 @@
   filter: drop-shadow(0 0 1px #48A7FF);
 }
 
-@media screen and (max-width:320px) {
+@media screen and (max-width: 320px) {
   .text-top {
     font-size: 13px;
   }
+  .footer-top {
+    text-shadow: 2px 2px 7px #48A7FF;
+    margin-top: 10px;
+
+  }
 }
 
-@media screen and (min-width:320px) and (max-width:900px) {
+@media screen and (min-width: 320px) and (max-width: 900px) {
+  .image {
+    max-width: 42%;
+  }
+  .footer-top {
+    text-shadow: 2px 2px 7px #48A7FF;
+  }
   .text-top {
     // font-size: 16px;
     line-height: 13px;
@@ -180,7 +191,7 @@
 
   .image {
     width: 38.15px;
-    height: 50.32px;
+    //height: 50.32px;
   }
 }
 
@@ -222,7 +233,7 @@
   }
 }
 
-@media (min-width:280px) {
+@media (min-width: 280px) {
 
   /* smartphones, portrait iPhone, portrait 480x320 phones (Android) */
   .image {
@@ -248,7 +259,6 @@
     width: 40%;
     margin-top: 5%;
   }
-
 
 
   .icons-line1 {
@@ -325,30 +335,30 @@
 
 }
 
-@media screen and (min-width:280px) and (max-width:319px) {
-  .footer-text>* {
+@media screen and (min-width: 280px) and (max-width: 319px) {
+  .footer-text > * {
 
     font-size: 9.6px;
   }
 }
 
-@media screen and (min-width:320px) and (max-width:341px) {
-  .footer-text>* {
+@media screen and (min-width: 320px) and (max-width: 341px) {
+  .footer-text > * {
     font-size: x-small;
     margin-right: 0%;
   }
 }
 
-@media screen and (min-width: 320px) and (max-width: 363px){
-  .icons-header{
+@media screen and (min-width: 320px) and (max-width: 363px) {
+  .icons-header {
     margin-top: 5rem;
   }
-  .footer-text{
+  .footer-text {
     margin-top: -4rem;
   }
 }
 
-@media (min-width:391px) {
+@media (min-width: 391px) {
   .image {
     width: 55%;
     left: -1%;
@@ -371,7 +381,7 @@
   }
 }
 
-@media (min-width:480px) {
+@media (min-width: 480px) {
 
   /* smartphones, Android phones, landscape iPhone */
   .image {
@@ -379,7 +389,7 @@
     height: 0%;
     // margin-left: 7%;
     padding-bottom: 0%;
-    top: 80px;
+    top: 100px;
     margin-top: -17%;
   }
 
@@ -438,7 +448,7 @@
 
   .footer-text {
     margin-left: 14%;
-
+    padding-top: 20px;
   }
 
   .footer-top {
@@ -471,18 +481,23 @@
 }
 
 
-@media (min-width:600px) {
+@media (min-width: 600px) {
 
   /* portrait tablets, portrait iPad, e-readers (Nook/Kindle), landscape 800x480 phones (Android) */
   .image {
+    //margin-bottom: 50px;
     margin-left: 3%;
     width: 50%;
-    top: 100px;
+    top: 120px;
     margin-top: -12%;
+
   }
 
-
+  .footer-text {
+    margin-top: 20px;
+  }
   .text-bottom {
+
     margin-left: -3%;
 
   }
@@ -550,27 +565,28 @@
   }
 }
 
-@media (min-width:600px) and (max-width:605px) {
+@media (min-width: 600px) and (max-width: 605px) {
   .footer-top {
     font-size: 20px;
   }
 }
 
-@media (min-width:969px) and (max-width:1024px) {
+@media (min-width: 969px) and (max-width: 1024px) {
   .text-bottom {
     // margin-left: 3%!important;
   }
 }
 
-@media (min-width:801px) {
+@media (min-width: 801px) {
 
   /* tablet, landscape iPad, lo-res laptops ands desktops */
   .image {
     height: 8%;
     width: 50%;
     margin-left: 1%;
-    top: 130px;
+    top: 190px;
     margin-top: -13%;
+
   }
 
   .footer-line {
@@ -614,10 +630,12 @@
     // top: 88px;
     // width: 18%;
   }
-
+  .footer-top {
+    text-shadow: 2px 2px 7px #48A7FF;
+    padding-top: 20px;
+  }
   .text-top {
     font-size: 30px;
-
   }
 
   .text-bottom {
@@ -652,15 +670,17 @@
   }
 }
 
-@media screen and (min-width:801px) and (max-width:833px) {
+@media screen and (min-width: 801px) and (max-width: 833px) {
   .footer-top {
     font-size: 24px;
+    padding-top: 20px;
   }
 }
 
-@media (min-width:1281px) {}
+@media (min-width: 1281px) {
+}
 
-@media (min-width:1025px) {
+@media (min-width: 1025px) {
 
   /* big landscape tablets, laptops, and desktops */
   .image {
@@ -729,13 +749,13 @@
 
 }
 
-@media (min-width:320px) and (max-width:363px) {
+@media (min-width: 320px) and (max-width: 363px) {
   .icons {
     top: -140px;
   }
 }
 
-@media (min-width:1281px) {
+@media (min-width: 1281px) {
 
   /* hi-res laptops and desktops */
   .image {
@@ -762,7 +782,8 @@
     width: 25%;
   }
 
-  .icons-header {}
+  .icons-header {
+  }
 
   .icons-container {
     width: 130%;
@@ -813,13 +834,13 @@
   }
 }
 
-@media (min-width:1446px) {
+@media (min-width: 1446px) {
   .text-bottom {
     margin-left: -0.5%;
   }
 }
 
-@media (min-width:1600px) {
+@media (min-width: 1600px) {
   .image {
     width: 55%;
     margin-left: 5%;
@@ -839,7 +860,6 @@
   .icons-header {
     font-size: x-large;
   }
-
 
 
   .icons {
@@ -905,15 +925,17 @@
 
 }
 
-@media (min-width:1700px) {
+@media (min-width: 1700px) {
   .text-bottom {
     margin-left: -1%
   }
 }
 
-@media (min-width:320px) and (max-width:479px) {
+@media (min-width: 320px) and (max-width: 479px) {
   .image {
-    top: 70px;
+    top: 90px;
+  }
+  .footer-text {
   }
 }
 
