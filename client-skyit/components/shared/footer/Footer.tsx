@@ -42,36 +42,36 @@ const Footer = () => {
 
       <p className={styles["icons-picture1"]}>
         <span className={styles["highlight"]}>
-        <button className={styles["image-button"]} onClick={() => router.push("https://www.youtube.com/@gbcsgroupmedia1472/videos")}>
-          <Image
-          src={Youtube}
-          height={60}
-          width={70}
-          />
+          <button className={styles["image-button"]} onClick={() => router.push("https://www.linkedin.com/company/skyit-services")}>
+            <Image
+            src={Linkedin}
+            height={60}
+            width={70}
+            />
           </button>
         </span>
       </p>
 
       <p className={styles["icons-picture"]}>
         <span className={styles["highlight"]}>
-        <button className={styles["image-button"]} onClick={() => router.push("https://www.instagram.com/skyit.services/?hl=en")}>
-          <Image
-          src={Instagram}
-          height={60}
-          width={70}
-          />
+          <button className={styles["image-button"]} onClick={() => router.push("https://www.instagram.com/skyit.services/?hl=en")}>
+            <Image
+            src={Instagram}
+            height={60}
+            width={70}
+            />
           </button>
         </span>
       </p>
 
       <p className={styles["icons-picture"]}>
         <span className={styles["highlight"]}>
-        <button className={styles["image-button"]} onClick={() => router.push("https://www.linkedin.com/company/skyit-services")}>
-          <Image
-          src={Linkedin}
-          height={60}
-          width={70}
-          />
+          <button className={styles["image-button"]} onClick={() => router.push("https://www.youtube.com/@gbcsgroupmedia1472/videos")}>
+            <Image
+            src={Youtube}
+            height={60}
+            width={70}
+            />
           </button>
         </span>
       </p>
