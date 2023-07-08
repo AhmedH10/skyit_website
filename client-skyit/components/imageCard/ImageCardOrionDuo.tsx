@@ -8,7 +8,7 @@ import { useEffect } from "react";
 import { useInView } from "react-intersection-observer";
 import learnMoreButton from '../../public/assets/Group 530 (1).png'
 import OrionDuo from "../../public/assets/Orion Duo.png";
-import orionduo_tablet from "../../public/assets/Group 404.png";
+import orionduo_tablet from "../../public/assets/duo_bg_343.png";
 import fillerText from "../../public/assets/Group 411 (1).png";
 import Head from "next/head";
 import IsMobileDevice from "../shared/utils/mobile_util";
