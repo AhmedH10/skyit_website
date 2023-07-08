@@ -76,23 +76,22 @@ const Leadership: NextPage = () => {
               We nurture inner leaders, foster ego-free culture, mentor, and develop team for sustainable future.
             </p>
           </div>
-          <div className={styles["curve1"]}>
+          <div className={styles["curve1"]} style={{marginTop: "-50%"}}>
             <Image sizes="100vw" alt="image" src={glow_rep} />
           </div>
         </div>
 
-        <div className={styles["curve2"]}>
-            <Image sizes="100vw" alt="image" src={glow_back} />
-        </div>
-
         {/*lower-half part of leadership page*/}
-        <div className={styles['lowerHalf']}>
+        <div className={styles['lowerHalf']} style={{marginTop: "-45%"}}>
           <h1 className={styles.textCenter}>Meet the Team</h1>
-            <div className={styles.row}>
+            <div className={styles["curve2"]} style={{marginTop: "-30%"}}>
+              <Image sizes="100vw" alt="image" src={glow_back} />
+            </div>
+            <div className={styles.row} style={{marginTop: '-50%'}}>
               {people.map((person, index) => (
               <Figure key={index} {...person} />))}
             </div>
-            <div className={styles["curve3"]}>
+            <div className={styles["curve3"]} style={{marginTop: '-20%', marginBottom: '-35%'}}>
               <Image sizes='100vw' alt="A Glowing Image" src={glow} />
             </div>
         </div>
