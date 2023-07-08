@@ -651,7 +651,7 @@
  @media screen and (orientation:landscape) and (max-width:915px)
  {
   .globe-cover {
-    background-position-y: 9px;
+    background-position-y: 50px;
     height: 150vh;
   }
 
@@ -845,7 +845,9 @@
   }
 }
 
-@media screen and (orientation:landscape) and (min-width:425px) and (max-width:600px)
+@media screen and (orientation:portrait) and (min-width:425px) and (max-width:600px)
 {
-
+  .globe-card {
+    
+  }
 }
