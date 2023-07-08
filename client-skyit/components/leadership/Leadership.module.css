@@ -33,21 +33,52 @@
   @media (max-width: 321px){
     .textCenter {
         font-family: 'Inter';
-        font-size: 24px;
+        font-size: 20px;
         color: #CEE8FF;
         display: flex;
         text-shadow: 0px 4px 11.27px #48A7FF;
         justify-content: center;
         position: relative;
         /*margin-top: 12rem;*/
-        font-size:24px;
-        margin-bottom: -2.1rem;
-        margin-top:5rem;
+        margin-bottom: -3rem;
+        margin-top:6rem;
         z-index: 0;
     }
   } 
 
-  @media (max-width: 539px) and (min-width: 322px){
+  @media (max-width: 378px) and (min-width: 322px){
+    .textCenter {
+        font-family: 'Inter';
+        color: #CEE8FF;
+        display: flex;
+        text-shadow: 0px 4px 11.27px #48A7FF;
+        justify-content: center;
+        position: relative;
+        /*margin-top: 12rem;*/
+        font-size:20px;
+        margin-bottom: -3rem;
+        margin-top:6rem;
+        z-index: 0;
+    }
+  } 
+
+  @media (max-width: 392px) and (min-width: 379px){
+    .textCenter {
+        font-family: 'Inter';
+        color: #CEE8FF;
+        display: flex;
+        text-shadow: 0px 4px 11.27px #48A7FF;
+        justify-content: center;
+        position: relative;
+        /*margin-top: 12rem;*/
+        font-size:22px;
+        margin-bottom: -3rem;
+        margin-top:5.5rem;
+        z-index: 0;
+    }
+  }
+
+  @media (max-width: 539px) and (min-width: 393px){
     .textCenter {
         font-family: 'Inter';
         font-size: 24px;
@@ -57,12 +88,12 @@
         justify-content: center;
         position: relative;
         /*margin-top: 12rem;*/
-        font-size:24px;
+        font-size:22px;
         margin-bottom: -2.1rem;
-        margin-top:3rem;
+        margin-top:6rem;
         z-index: 0;
     }
-  } 
+  }
 
   @media (max-width: 590px) and (min-width: 540px){
     .textCenter {
@@ -76,7 +107,7 @@
         /*margin-top: 12rem;*/
         font-size:24px;
         margin-bottom: -2.1rem;
-        margin-top:5.2rem;
+        margin-top:7rem;
         z-index: 0;
     }
   }  
@@ -93,13 +124,45 @@
         /*margin-top: 12rem;*/
         font-size:24px;
         margin-bottom: -2.1rem;
-        margin-top:5.2rem;
+        margin-top:7.5rem;
         z-index: 0;
     }
   }
 
 
   @media (min-width:621px) and (max-width:1039px){
+    .textCenter {
+        font-family: 'Inter';
+        font-size: 32px;
+        color: #CEE8FF;
+        display: flex;
+        text-shadow: 0px 4px 11.27px #48A7FF;
+        justify-content: center;
+        position: relative;
+        /*margin-top: 12rem;*/
+        margin-bottom: 0rem;
+        margin-top:9rem;
+        z-index: 0;
+    }
+  }
+
+  @media (min-width:1040px){
+    .textCenter {
+        font-family: 'Inter';
+        font-size: 38px;
+        color: #CEE8FF;
+        display: flex;
+        text-shadow: 0px 4px 11.27px #48A7FF;
+        justify-content: center;
+        position: relative;
+        /*margin-top: 12rem;*/
+        margin-bottom: 5rem;
+        margin-top:14rem;
+        z-index: 0;
+    }
+  }
+
+  @media (min-width:1440px){
     .textCenter {
         font-family: 'Inter';
         font-size: 40px;
@@ -109,24 +172,8 @@
         justify-content: center;
         position: relative;
         /*margin-top: 12rem;*/
-        margin-bottom: 0rem;
-        margin-top:7rem;
-        z-index: 0;
-    }
-  }
-
-  @media (min-width:1040px){
-    .textCenter {
-        font-family: 'Inter';
-        font-size: 60px;
-        color: #CEE8FF;
-        display: flex;
-        text-shadow: 0px 4px 11.27px #48A7FF;
-        justify-content: center;
-        position: relative;
-        /*margin-top: 12rem;*/
         margin-bottom: 5rem;
-        margin-top:7rem;
+        margin-top:16rem;
         z-index: 0;
     }
   }
@@ -321,18 +368,19 @@
         margin-top: 20rem;
         width:100%;
         height:auto;
+        margin-right:2px;
     }
     
     .curve2 {
         position:absolute;
-        margin-top:0rem;
+        margin-top:-0.1rem;
         width:100%;
         height:auto;
     }
 
     .curve3 {
-        margin-top:-60px;
-        margin-bottom:-117px;
+        margin-top:-50px;
+        margin-bottom:-125px;
     }
 }
 
@@ -347,14 +395,14 @@
     
     .curve2 {
         position:absolute;
-        margin-top:-3rem;
+        margin-top:-1rem;
         width:100%;
         height:auto;
     }
 
     .curve3 {
-        margin-top:-80px;
-        margin-bottom:-134px;
+        margin-top:-60px;
+        margin-bottom:-150px;
     }
 }
 
@@ -362,7 +410,7 @@
 @media (min-width: 376px) and (max-width:390px){
     .curve2 {
         position:absolute;
-        margin-top:-3rem;
+        margin-top:-2rem;
         width:100%;
         height:auto;
     }
@@ -392,13 +440,13 @@
     
     .curve2 {
         position:absolute;
-        margin-top:0.5em;
+        margin-top:-2em;
         width:100%;
         height:auto;
     }
 
     .curve3 {
-        margin: top -80px;;
+        margin-top: -60px;
         margin-bottom:-142px;
     }
 }
@@ -414,7 +462,7 @@
     
     .curve2 {
         position:absolute;
-        margin-top:-4rem;
+        margin-top:-1.5rem;
         width:100%;
         height:auto;
     }
@@ -428,7 +476,7 @@
 /*mobile screen - Iphone XR and Samsung S20 Ultra*/
 @media (max-width: 452px) and (min-width:426px){
     .curve1 {
-        margin-top:20rem;
+        margin-top:21rem;
         position: absolute;
         width:100%;
         height:auto;
@@ -436,14 +484,14 @@
     
     .curve2 {
         position:absolute;
-        margin-top:-5rem;
+        margin-top:-1.5rem;
         width:100%;
         height:auto;
     }
 
     .curve3 {
         margin-top:-85px;
-        margin-bottom:-154px;
+        margin-bottom:-175px;
     }
 }
 
@@ -458,27 +506,27 @@
     
     .curve2 {
         position:absolute;
-        margin-top:-5rem;
+        margin-top:-2rem;
         width:100%;
         height:auto;
     }
 
     .curve3 {
         margin-top:-85px;
-        margin-bottom:-167px;
+        margin-bottom:-120px;
     }
 }
 
 @media (max-width: 464px) and (min-width: 461px){
     .curve2 {
         position:absolute;
-        margin-top:-5rem;
+        margin-top:-3rem;
         width:100%;
         height:auto;
     }
 
     .curve1 {
-        margin-top:20rem;
+        margin-top:22rem;
         position:absolute;
         width:100%;
         height:auto;
@@ -493,13 +541,13 @@
 @media (max-width: 490px) and (min-width: 465px){
     .curve2 {
         position:absolute;
-        margin-top:-5rem;
+        margin-top:-2.2rem;
         width:100%;
         height:auto;
     }
 
     .curve1 {
-        margin-top:20rem;
+        margin-top:22rem;
         position:absolute;
         width:100%;
         height:auto;
@@ -507,7 +555,7 @@
 
     .curve3{
         margin-top: -101px;
-        margin-bottom: -160px;
+        margin-bottom: -180px;
     }
 }
 
@@ -515,7 +563,7 @@
 @media (max-width: 520px) and (min-width: 491px){
     .curve2 {
         position:absolute;
-        margin-top:-3rem;
+        margin-top:-4rem;
         width:100%;
         height:auto;
     }
@@ -536,14 +584,14 @@
 @media (max-width: 540px) and (min-width: 521px){
     .curve2 {
         position:absolute;
-        margin-top:-4rem;
+        margin-top: -3rem;
         width:100%;
         height:auto;
     }
 
     .curve1 {
         position:absolute;
-        margin-top:23rem;
+        margin-top:24rem;
         width:100%;
         height:auto;
     }
@@ -557,7 +605,7 @@
 @media (max-width: 590px) and (min-width: 541px){
     .curve2 {
         position:absolute;
-        margin-top:-5.5rem;
+        margin-top:-4rem;
         width:100%;
         height:auto;
     }
@@ -578,41 +626,41 @@
 @media (max-width: 620px) and (min-width: 591px){
     .curve2 {
         position:absolute;
-        margin-top:-6rem;
+        margin-top:-4rem;
         width:100%;
         height:auto;
     }
 
     .curve1 {
         position:absolute;
-        margin-top: 25rem;
+        margin-top: 26rem;
         width:100%;
         height:auto;
     }
 
     .curve3 {
-        margin-bottom: -206px;
-        margin-top: -113px;
+        margin-bottom: -232px;
+        margin-top: -110px;
     }
 }
 
 @media (max-width: 635px) and (min-width: 621px){
     .curve2 {
         position:absolute;
-        margin-top:-3rem;
+        margin-top:-1rem;
         width:100%;
         height:auto;
     }
 
     .curve1 {
         position:absolute;
-        margin-top: 27rem;
+        margin-top: 26rem;
         width:100%;
         height:auto;
     }
 
     .curve3 {
-        margin-bottom: -219px;
+        margin-bottom: -230px;
         margin-top: -124px;
     }
 }
@@ -633,7 +681,7 @@
     }
 
     .curve3 {
-        margin-bottom: -219px;
+        margin-bottom: -240px;
         margin-top: -124px;
     }
 }
@@ -641,7 +689,7 @@
 @media (max-width: 715px) and (min-width: 661px){
     .curve2 {
         position:absolute;
-        margin-top:-5rem;
+        margin-top:-3rem;
         width:100%;
         height:auto;
     }
@@ -654,7 +702,7 @@
     }
 
     .curve3 {
-        margin-bottom:-242px;
+        margin-bottom:-265px;
         margin-top:-130px;
     }    
 }
@@ -670,13 +718,13 @@
 
     .curve2 {
         position:absolute;
-        margin-top:-5rem;
+        margin-top:-4rem;
         width:100%;
         height:auto;
     }
 
     .curve3 {
-        margin-bottom:-252px;
+        margin-bottom:-280px;
         margin-top:-130px;
     } 
   }
@@ -685,20 +733,20 @@
 @media (max-width: 748px) and (min-width:739px){
     .curve1 {
         position: absolute;
-        margin-top: 31rem;
+        margin-top: 30rem;
         width:100%;
         height:auto;
     }
 
     .curve2 {
         position:absolute;
-        margin-top:-5rem;
+        margin-top:-4.5rem;
         width:100%;
         height:auto;
     }
 
     .curve3 {
-        margin-bottom:-256px;
+        margin-bottom:-280px;
         margin-top:-130px;
     } 
   }  
@@ -719,7 +767,7 @@
     }
 
     .curve3 {
-        margin-bottom:-256px;
+        margin-bottom:-280px;
         margin-top:-130px;
     } 
   }  
@@ -749,7 +797,7 @@
 /*tablet screens - Ipad air*/
 @media (max-width:869px) and (min-width:824px) {
     .curve1 {
-        margin-top: 37rem;
+        margin-top: 38.5rem;
         position: absolute;
         width:100%;
         height:auto;
@@ -757,13 +805,13 @@
 
     .curve2 {
         position:absolute;
-        margin-top:-8rem;
+        margin-top:-7rem;
         width:100%;
         height:auto;
     }
 
     .curve3 {
-        margin-bottom: -313px;
+        margin-bottom: -350px;
         margin-top: -146px;
     } 
 } 
@@ -785,8 +833,8 @@
     }
 
     .curve3 {
-        margin-bottom: -338px;
-        margin-top: -146px;
+        margin-bottom: -360px;
+        margin-top: -180px;
     }
 }
 
@@ -794,7 +842,7 @@
 @media (min-width: 921px) and (max-width: 1125px){
     .curve1 {
         position: absolute;
-        margin-top:40rem;
+        margin-top:45rem;
         width:100%;
         height:auto;
     }
@@ -807,7 +855,7 @@
     }
 
     .curve3 {
-        margin-bottom: -404px;
+        margin-bottom: -424px;
         margin-top: -226px;
     } 
 }
@@ -815,20 +863,20 @@
 @media (min-width: 1126px) and (max-width: 1248px){
     .curve1{
         position: absolute;
-        margin-top:46rem;
+        margin-top:48rem;
         width:100%;
         height:auto;
     }
 
     .curve2 {
         position:absolute;
-        margin-top:-18rem;
+        margin-top:-9rem;
         width:100%;
         height:auto;
     }
 
     .curve3 {
-        margin-bottom: -442px;
+        margin-bottom: -482px;
     margin-top: -250px;
     } 
 }
@@ -888,13 +936,13 @@
 
     .curve2 {
         position:absolute;
-        margin-top:-20rem;
+        margin-top:-12rem;
         width:100%;
         height:auto;
     }
 
     .curve3{
-        margin-bottom: -526px;
+        margin-bottom: -566px;
         margin-top: -293px;
     }
 }
