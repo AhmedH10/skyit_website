@@ -1,8 +1,9 @@
 import type { NextPage } from 'next';
 import React from 'react';
 import Head from 'next/head';
-// import dynamic from 'next/dynamic';
-import OrionCard from '../components/imageCard/ImageCardOrion';
+import dynamic from 'next/dynamic';
+// import OrionCard from '../components/imageCard/ImageCardOrion';
+
 import KometCard from '../components/imageCard/ImageCardKomet';
 import OrionDuoCard from '../components/imageCard/ImageCardOrionDuo';
 // import PioneerCard from '../components/imageCard/ImageCardPioneer';
@@ -10,6 +11,10 @@ import OrionDuoCard from '../components/imageCard/ImageCardOrionDuo';
 import styles from "../components/imageCard/ImageCard.module.scss";
 import Globe from '../components/map/PlainGlobe';
 
+const OrionCard = dynamic(
+    () => import('../components/imageCard/ImageCardOrion'),
+    {ssr: false}
+)
 
 // const Cesium = dynamic(
 //     () => import('../components/map/Cesium'),
