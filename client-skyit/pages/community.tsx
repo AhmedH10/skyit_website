@@ -59,7 +59,7 @@ const Community: NextPage=()=>{
             <Banner/>
           </div>
         
-        <div className={styles['bg_globe']} style={{paddingTop: '70%'}}>
+        <div className={styles['bg_globe']} style={{paddingTop: '80%'}}>
           <div className={styles["info-div"]}>
             <Box {...communityProp}/>
           </div>
