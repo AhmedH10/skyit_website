@@ -697,7 +697,7 @@
  @media screen and (orientation:landscape) and (max-width:915px)
  {
   .globe-cover {
-    background-position-y: 39px;
+    background-position-y: 50px;
     height: 150vh;
   }
 
@@ -910,18 +910,9 @@
   }
 }
 
-// @media screen and (orientation:portrait) and (max-height:787px)
+// @media screen and (orientation:portrait) and (max-height:658px)
 // {
-//   .promise-content>*{
-//     margin-top: -15%;
-//   }
-
 //   .globe-card {
-//     top: 25%;
+//     top: -10%
 //   }
-// }
-
-// @media screen and (orientation:portrait) and (max-height:787px)
-// {
-
 // }
