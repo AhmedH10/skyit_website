@@ -1,135 +1,131 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@200&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@200&display=swap");
 // @import '~bootstrap/scss/bootstrap';
 
-.mainDiv{
+.mainDiv {
   top: 1.1rem;
   display: flex;
   justify-content: space-between;
 }
 
-.image{
+.image {
   width: 151px;
   height: 68.03px;
 }
 
-.defaultLeftDiv{
-  margin-left: 37.57px;
+.defaultLeftDiv {
+  margin-left: 50px;
 }
 
 // .defaultRightDiv{
 //   margin-left: 30rem;
 // }
-.nav-link{
-  color: #FFFFFF;
-  font-family: 'Inter';
+.nav-link {
+  color: #ffffff;
+  font-family: "Inter";
   font-style: normal;
   font-weight: 400;
   font-size: 22px;
   line-height: 27px;
-  margin-right: 37.57px; 
+  margin-right: 37.57px;
   white-space: nowrap;
   text-decoration: none;
   position: relative;
   transition: border-width 0.4s linear;
-  padding-bottom: 3rem;
 
-
-    &:hover{
-        color: #FFFFFF;
-        border-width: 1px; 
-    }
-    &:after{
-        background: none repeat scroll 0 0 transparent;
-        bottom: 40px;
-        content: "";
-        display: block;
-        height: 2px;
-        left: 50%;
-        position: absolute;  color: #fdec6e;
-        text-shadow:0px 0px 30px #fdec6e;
-        background: #48A7FF;
-        box-shadow: 0px 0px 46px 7px #48A7FF, inset 0px 4px 12px #BBD9F5;
-        border-radius: 9px;
-        transition: width 0.3s ease 0s, left 0.3s ease 0s;
-        width: 0;
-    }
-    &:hover:after{
-        width: 100%; 
-        left: 0; 
-    }
-
-    }
-    .nav-link.active {
-      position: relative;
-      text-decoration: none;
-    }
-    .nav-link.active::after {
-      content: '';
-      position: absolute;
-      bottom: 40px;
-      left: 0;
-      width: 100%;
-      height: 2px;
-      background-color: #48A7FF;
-      box-shadow: 0px 0px 46px 7px #48A7FF, inset 0px 4px 12px #BBD9F5;
-      border-radius: 9px;
-    }
-
-
-  .toggle-icon {
-    // Add your custom styles for the toggle icon here
+  &:hover {
+    color: #ffffff;
+    border-width: 1px;
+  }
+  &:after {
+    background: none repeat scroll 0 0 transparent;
+    bottom: 40px;
+    content: "";
+    display: block;
+    height: 2px;
+    left: 50%;
     position: absolute;
-    top: 1.55rem;
-    right: 2%;
-    transform: translateY(-50%);
-    background-color: transparent;
-    color: #D9D9D9;
-    font-size: 2.5rem;
-    border: none;
+    color: #fdec6e;
+    text-shadow: 0px 0px 30px #fdec6e;
+    background: #48a7ff;
+    box-shadow: 0px 0px 46px 7px #48a7ff, inset 0px 4px 12px #bbd9f5;
+    border-radius: 9px;
+    transition: width 0.3s ease 0s, left 0.3s ease 0s;
+    width: 0;
   }
-
-  .overlay{
-    position: fixed;
-    background-color: rgba(0,0,0,0.9);
+  &:hover:after {
     width: 100%;
-    height: 100%;
+    left: 0;
+  }
+}
+.nav-link.active {
+  position: relative;
+  text-decoration: none;
+}
+.nav-link.active::after {
+  content: "";
+  position: absolute;
+  bottom: 40px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: #48a7ff;
+  box-shadow: 0px 0px 46px 7px #48a7ff, inset 0px 4px 12px #bbd9f5;
+  border-radius: 9px;
+}
+
+.toggle-icon {
+  // Add your custom styles for the toggle icon here
+  position: absolute;
+  top: 2.6rem;
+  right: 2%;
+  transform: translateY(-50%);
+  background-color: transparent;
+  color: #d9d9d9;
+  font-size: 2.5rem;
+  border: none;
+}
+
+.overlay {
+  position: fixed;
+  background-color: rgba(0, 0, 0, 0.9);
+  width: 100%;
+  height: 100%;
+}
+
+@media screen and (max-width: 1318px) {
+  .defaultLeftDiv {
+    position: absolute;
+    top: 0.4rem;
+    left: 50%;
+    transform: translate(-100%);
+  }
+  .image {
+    width: 7rem;
+    text-align: center;
+  }
+  .nav-items-wrapper {
+    position: absolute;
+    top: 3rem;
+    left: 50%;
+    transform: translate(-50%);
+    text-align: center;
+    padding: 0px !important;
+    // background: #6C6C6C;
   }
 
-  @media screen and (max-width: 1318px)  {
-    .defaultLeftDiv{
-      position: absolute;
-      top: 0.4rem;
-      left: 50%;
-      transform: translate(-100%);
-    }
-    .image{
-      width: 71.03px;
-      height: 32px;
-      text-align: center;
-    }
-    .nav-items-wrapper {
-      position: absolute;
-      top: 3rem;
-      left: 50%;
-      transform: translate(-50%);
-      text-align: center;
-      padding: 0px!important;
-      // background: #6C6C6C;
-    }
-      
-    .nav-items {
-      display: flex;
-      flex-direction: row;
-      text-align: center;
-      font-family: 'Inter';
-    }
-    .nav-link{
-      margin: 0;
-    }
-    .defaultRightDiv{
-      margin-top: 4rem;
-    }
+  .nav-items {
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+    font-family: "Inter";
   }
+  .nav-link {
+    margin: 0;
+  }
+  .defaultRightDiv {
+    margin-top: 4rem;
+  }
+}
 
 // homepage styling
 
@@ -138,157 +134,160 @@
 //   left: 1%;
 // }
 
-.navbar-elements{
+.navbar-elements {
   display: flex;
 }
 
-.leftDiv{
+.leftDiv {
   padding-left: 37.57px;
 }
 
-  .home-navDiv{
-    // overflow-x: hidden; 
-    // white-space: nowrap;
-    display: absolute !important; 
-    z-index: 2;
-    // margin-bottom: 300rem; */
-    width: 100%;
-    position: absolute;
-    top: 0.8rem;
+.home-navDiv {
+  // overflow-x: hidden;
+  // white-space: nowrap;
+  display: absolute !important;
+  z-index: 2;
+  // margin-bottom: 300rem; */
+  width: 100%;
+  position: absolute;
+  top: 0.8rem;
+  visibility: hidden;
+  animation-delay: 2s;
+  animation-duration: 1.5s;
+  animation-name: nav-bar-in;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+  // right: 0%;
+}
+
+@keyframes nav-bar-in {
+  0% {
     visibility: hidden;
-    animation-delay: 2.0s;
-    animation-duration: 1.5s;
-    animation-name: nav-bar-in;
-    animation-timing-function: linear;
-    animation-fill-mode: forwards;
-    // right: 0%;
+    opacity: 0;
   }
-  
-  @keyframes nav-bar-in{
-    0% {visibility: hidden;
-      opacity: 0;}
-    50% {visibility: visible;
-      opacity: 0.5;}
-    100% {visibility: visible;
-      opacity: 1;}
-    }
-
-  .rightDiv{
-
-    display: absolute !important; 
-    z-index: 2;
-    width: 100%;
-    position: relative;
-    float: right;
-    right: 0%;    
+  50% {
+    visibility: visible;
+    opacity: 0.5;
   }
-  
-
-  .navWhole{
-    margin: 0 auto;
-    width: 100%;
-    display: flex;
-    justify-content: space-between;
-
+  100% {
+    visibility: visible;
+    opacity: 1;
   }
+}
 
-  .home-toggler{
-    // position: absolute;
-    // right: 2%;
-    // top: 1.55rem;
-    // background-color: transparent;
-    // color: #D9D9D9;
-    // font-size: 2.5rem;
-    // border: none;
+.rightDiv {
+  display: absolute !important;
+  z-index: 2;
+  width: 100%;
+  position: relative;
+  float: right;
+  right: 0%;
+}
+
+.navWhole {
+  margin: 0 auto;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.home-toggler {
+  // position: absolute;
+  // right: 2%;
+  // top: 1.55rem;
+  // background-color: transparent;
+  // color: #D9D9D9;
+  // font-size: 2.5rem;
+  // border: none;
+  position: absolute;
+  top: 1.55rem;
+  right: 2%;
+  transform: translateY(-50%);
+  background-color: transparent;
+  color: #d9d9d9;
+  font-size: 2.5rem;
+  border: none;
+}
+.nav-link-home {
+  color: #ffffff;
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 27px;
+  margin-right: 37.57px;
+  white-space: nowrap;
+  text-decoration: none;
+  position: relative;
+  transition: border-width 0.4s linear;
+  padding-bottom: 3rem;
+
+  &:hover {
+    color: #ffffff;
+    border-width: 1px;
+  }
+  &:after {
+    background: none repeat scroll 0 0 transparent;
+    bottom: 40px;
+    content: "";
+    display: block;
+    height: 2px;
+    left: 50%;
     position: absolute;
-    top: 1.55rem;
-    right: 2%;
-    transform: translateY(-50%);
-    background-color: transparent;
-    color: #D9D9D9;
-    font-size: 2.5rem;
-    border: none;
+    color: #fdec6e;
+    text-shadow: 0px 0px 30px #fdec6e;
+    background: #48a7ff;
+    box-shadow: 0px 0px 46px 7px #48a7ff, inset 0px 4px 12px #bbd9f5;
+    border-radius: 9px;
+    transition: width 0.3s ease 0s, left 0.3s ease 0s;
+    width: 0;
   }
-  .nav-link-home{
-    color: #FFFFFF;
-    font-family: 'Inter';
-    font-style: normal;
-    font-weight: 400;
-    font-size: 22px;
-    line-height: 27px;
-    margin-right: 37.57px; 
-    white-space: nowrap;
-    text-decoration: none;
-    position: relative;
-    transition: border-width 0.4s linear;
-    padding-bottom: 3rem;
-    
-
-    &:hover{
-      color: #FFFFFF;
-      border-width: 1px; 
-  }
-  &:after{
-      background: none repeat scroll 0 0 transparent;
-      bottom: 40px;
-      content: "";
-      display: block;
-      height: 2px;
-      left: 50%;
-      position: absolute;  color: #fdec6e;
-      text-shadow:0px 0px 30px #fdec6e;
-      background: #48A7FF;
-      box-shadow: 0px 0px 46px 7px #48A7FF, inset 0px 4px 12px #BBD9F5;
-      border-radius: 9px;
-      transition: width 0.3s ease 0s, left 0.3s ease 0s;
-      width: 0;
-  }
-  &:hover:after{
-      width: 100%; 
-      left: 0; 
-  }
-  &:active{
-      color: white;
-  }
-  }
-
-  .home-image{
-    width: 151px;
-    height: 68.03px;
-  }
-
-  .home-overlay{
-    z-index: 2;
-    position: fixed;
-    background-color: rgba(0,0,0,0.9);
-    margin-top: -1.55rem;
+  &:hover:after {
     width: 100%;
-    height: 1000px;
-    padding-bottom: 300rem;
+    left: 0;
   }
+  &:active {
+    color: white;
+  }
+}
 
-  @media screen and (max-width: 1315px)  {
-    .leftDiv{
-      padding: 0;
-      position: absolute;
-      top: 0.4rem;
-      left: 50%;
-      transform: translate(-35%);
-      text-align: center;
-    }
-    .home-nav-items-wrapper{
-      position: absolute;
-      top: 4rem;
-      left: 50%;
-      transform: translate(-35%);
-      text-align: center;
-    }
-    .home-image{
-      width: 71.03px;
-      height: 32px;
-      text-align: center;
-    }
-    .rightDiv{
-      margin-top: 4rem;
-    }
+.home-image {
+  width: 151px;
+  height: 68.03px;
+}
+
+.home-overlay {
+  z-index: 2;
+  position: fixed;
+  background-color: rgba(0, 0, 0, 0.9);
+  margin-top: -1.55rem;
+  width: 100%;
+  height: 1000px;
+  padding-bottom: 300rem;
+}
+
+@media screen and (max-width: 1315px) {
+  .leftDiv {
+    padding: 0;
+    position: absolute;
+    top: 0.4rem;
+    left: 50%;
+    transform: translate(-35%);
+    text-align: center;
   }
+  .home-nav-items-wrapper {
+    position: absolute;
+    top: 4rem;
+    left: 50%;
+    transform: translate(-35%);
+    text-align: center;
+  }
+  .home-image {
+    width: 71.03px;
+    height: 32px;
+    text-align: center;
+  }
+  .rightDiv {
+    margin-top: 4rem;
+  }
+}
