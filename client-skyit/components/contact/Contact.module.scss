@@ -129,7 +129,7 @@
     grid-template-areas:
       "form"
       "contact";
-    margin: 2em;
+    margin: 0.5em;
   }
 
   .contact-info {
@@ -140,8 +140,10 @@
 .wholeDivBackground{
   background-color: black;
   background-image: url('../../public/assets/contact-backg.png');
+  background-size: 90% auto;
+  background-position: center;
   font-family: Inter;
-    position: relative;
+  position: relative;
     // width:116%;
   // background-repeat: no-repeat;
   // width: 100%;
@@ -149,7 +151,8 @@
 }
 
 .backgroundImage{
-  background: url('../../public/assets/Plane-updated.png');
+  //background: url('../../public/assets/Plane-updated.png');
+  background-image: url('../../public/assets/PlaneViews.png');
   //border-radius: 174.5px;
   background-repeat: no-repeat;
   background-size: 50% auto;
@@ -159,7 +162,6 @@
 .Form{
   padding-top: 150rem;
 }
-
 
 @media screen and (max-width: 1310px){
   /*.backgroundImage{
