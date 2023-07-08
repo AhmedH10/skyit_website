@@ -226,7 +226,7 @@
  @media screen and (min-width:473px) and (max-width:600px)
  {
   .title-desc {
-    margin-top: 16%;
+    margin-top: 15%;
   }
  }
 @media (max-width:600px)
@@ -519,7 +519,7 @@
  @media screen and (min-width:473px) and (max-width:550px)
  {
   .promise-content>*{
-    margin-top: -39%;
+    margin-top: -50%;
   }
  }
 
@@ -533,7 +533,7 @@
   @media screen and (min-width:523px) and (max-width:600px)
   {
     .title-desc {
-      padding-left: 8%;
+      padding-left: 10%;
     }
   }
 
@@ -580,6 +580,12 @@
 
   .promise-content>*{
     margin-top: -18%;
+  }
+ }
+
+ @media (min-width:417px) and (max-width:472px) {
+  .promise-content>*{
+    margin-top: -7%;
   }
  }
 
