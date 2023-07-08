@@ -77,12 +77,12 @@ const Leadership: NextPage = () => {
             </p>
           </div>
           <div className={styles["curve1"]}>
-            <Image className={styles["glow1"]} alt="image" src={glow_rep} />
+            <Image sizes="100vw" alt="image" src={glow_rep} />
           </div>
         </div>
 
         <div className={styles["curve2"]}>
-            <Image className={styles["glow1"]} alt="image" src={glow_back} />
+            <Image sizes="100vw" alt="image" src={glow_back} />
         </div>
 
         {/*lower-half part of leadership page*/}
