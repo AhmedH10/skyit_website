@@ -7,6 +7,8 @@ import Figure from '../components/leadership/Figure';
 import planes from "../public/assets/airshow.png";
 import rectangle from "../public/assets/rectangle.png";
 import glow from "../public/assets/glow.png";
+import glow_back from "../public/assets/glow1.png";
+import glow_rep from "../public/assets/glow2.png";
 import reverseGlow from "../public/assets/reverse_glow.png";
 import Navigation_v2 from "../components/shared/nav/Navigation_v2";
 import Footer from "../components/shared/footer/Footer";
@@ -54,7 +56,8 @@ const Leadership: NextPage = () => {
       <Head>
         <title>Leadership</title>
         <link rel="icon" href="/favicon.ico" />
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter"/>
+        <link rel="preconnect" href="https://rsms.me/"/>
+        <link rel="stylesheet" href="https://rsms.me/inter/inter.css"/>
       </Head>
       <div className={styles.body}>
         <div className={styles.nav}>
@@ -74,9 +77,14 @@ const Leadership: NextPage = () => {
             </p>
           </div>
           <div className={styles["curve1"]}>
-            <Image className={styles["glow1"]} alt="image" src={reverseGlow} />
+            <Image sizes="100vw" alt="image" src={glow_rep} />
           </div>
         </div>
+
+        <div className={styles["curve2"]}>
+            <Image sizes="100vw" alt="image" src={glow_back} />
+        </div>
+
         {/*lower-half part of leadership page*/}
         <div className={styles['lowerHalf']}>
           <h1 className={styles.textCenter}>Meet the Team</h1>
@@ -84,8 +92,8 @@ const Leadership: NextPage = () => {
               {people.map((person, index) => (
               <Figure key={index} {...person} />))}
             </div>
-            <div className={styles["background-img"]}>
-              <Image className={styles["image5"]} alt="A Glowing Image" src={glow} />
+            <div className={styles["curve3"]}>
+              <Image sizes='100vw' alt="A Glowing Image" src={glow} />
             </div>
         </div>
         <div className={styles['footer']}>
