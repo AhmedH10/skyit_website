@@ -92,8 +92,8 @@ const Leadership: NextPage = () => {
               {people.map((person, index) => (
               <Figure key={index} {...person} />))}
             </div>
-            <div className={styles["background-img"]}>
-              <Image className={styles["image5"]} alt="A Glowing Image" src={glow} />
+            <div className={styles["curve3"]}>
+              <Image sizes='100vw' alt="A Glowing Image" src={glow} />
             </div>
         </div>
         <div className={styles['footer']}>
