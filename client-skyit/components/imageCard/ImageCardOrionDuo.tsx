@@ -11,6 +11,7 @@ import OrionDuo from "../../public/assets/Orion Duo.png";
 import orionduo_tablet from "../../public/assets/Group 404.png";
 import fillerText from "../../public/assets/Group 411 (1).png";
 import Head from "next/head";
+import IsMobileDevice from "../shared/utils/mobile_util";
 
 interface Props {
     // title: any;
@@ -42,17 +43,17 @@ const OrionDuoCard: React.FC<Props> = ({
             control.start("hidden")
         }
     }, [control, inview])
-    
+
     return (
         <>
         {/* <div className={styles['orionduo-bg']}> */}
             <div className={styles['img-orionduo']}>
-                <Image 
+                <Image
                     alt="image"
                     src={ OrionDuo}
                 />
             </div>
-            <div className={styles['orionduo-ellipse']}>
+            <div className={styles[IsMobileDevice() ? 'orionduo-ellipse-mobile' : 'orionduo-ellipse']}>
             <CardGroup className={styles['home-cards']}>
             <Card className={styles['orion-duo-card']}>
                 {/* <Card.Body>
@@ -74,13 +75,13 @@ const OrionDuoCard: React.FC<Props> = ({
 
                 <Card.Body style={{paddingBottom: '0%'}}>
                     <div className={styles['orionduo-button']}>
-                        <Image 
+                        <Image
                             alt="image"
                             src={ learnMoreButton }
                             />
                             {/* <button className={styles['orion-duo-actual-button']}>Learn More</button> */}
                     </div>
-                                
+
                 </Card.Body>
             </Card>
             </CardGroup>
