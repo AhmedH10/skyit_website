@@ -45,13 +45,13 @@
   font-weight: bold;
   color: #CEE8FF;
   text-shadow: 0px 4px 11.27px #48A7FF;
-  font-size: 21px !important;
+  font-size: 21px;
   margin-top: 0%;
   text-align: center;
 }
 
 .page-title-desc {
-  font-size: 16px !important;
+  font-size: 16px;
   color: white;
   text-align: left;
   margin-right: 7%;
@@ -61,7 +61,7 @@
 
 .title {
   font-family: Inter;
-  font-size: 18px !important;
+  font-size: 18px;
   color: #00CF9D;
   text-shadow: 0px 0px 11.2935px #48A7FF;
   display: flex;
@@ -71,7 +71,7 @@
 }
 
 .text {
-  font-size: 14px !important;
+  font-size: 14px;
   display: flex;
   justify-content: right;
   align-items: end;
@@ -80,11 +80,11 @@
 
 @media (max-width: 600px) {
   .title {
-    font-size: 1rem;
+    font-size: .7rem;
     margin-bottom: 5%;
   }
   .page-title {
-    font-size: 2rem;
+    font-size: .7rem;
   }
   .text {
     font-size: 0.7rem;
@@ -100,9 +100,18 @@
       width: 100%;
     }
   }
-
   .page-title-desc {
-    font-size: 1rem;
+    font-size: .8rem;
+  }
+  .graph-tittle{
+font-size: 1rem;
+  }
+  .graph-number{
+
+font-size: 10px;
+  }
+  .graph-text{
+
   }
 }
 
@@ -241,20 +250,19 @@
 
 @media screen and (min-width: 280px) and (max-width: 420px) {
   .graph-number {
-    font-size: 22px;
-    line-height: 20px;
+    font-size: 30px;
   }
   .graph-text {
     padding-top:10px;
-    font-size: 10px;
+    font-size: 15px;
     line-height: 20px;
   }
   .graph-tittle {
-    font-size: 9px;
+    font-size: 12px;
   }
   .graph-text-lower {
     margin-bottom: 0;
-    font-size: 11px;
+    font-size: 15.5px;
   }
 }
 
@@ -287,12 +295,10 @@
     font-size: 30px;
   }
   .graph-number {
-    //color: red;
     font-size: 65px;
     font-weight: 700;
   }
   .graph-text {
-    //color: green;
     font-size: 28px;
     font-weight: 700;
   }
