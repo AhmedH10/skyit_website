@@ -7,7 +7,7 @@ import {motion, useAnimation} from 'framer-motion';
 import {useEffect} from "react";
 import {useInView} from "react-intersection-observer";
 import Button from 'react-bootstrap/Button';
-import learnMoreButton from '../../public/assets/Group 530 1.png'
+import learnMoreButton from '../../public/assets/learn_more_type1.png'
 import microsoft from '../../public/assets/microsoft_notice.png';
 import orion from "../../public/assets/orion.png";
 // import orion_phone from "../../public/assets/Orion_phone.png";
