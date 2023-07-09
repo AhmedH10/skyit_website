@@ -390,7 +390,7 @@
     width: 90%;
     margin-left: 10%;
     padding-right: 10%;
-    padding-left: 6%;
+    padding-left: 10%;
   }
  }
 
@@ -916,3 +916,23 @@
 //     top: -10%
 //   }
 // }
+
+@media screen and (orientation:portrait) and (min-width: 334px) and (max-width: 425px) and (max-height:562px)
+{
+  .homepage-title {
+
+  }
+
+  .title-desc {
+    margin-top: 40%;
+  }
+
+  .promise-content>* {
+    margin-top: 30%;
+  }
+}
+
+@media screen and (orientation:portrait) and (min-width: 425px) and (max-width: 472px) and (max-height:562px)
+{
+
+}
