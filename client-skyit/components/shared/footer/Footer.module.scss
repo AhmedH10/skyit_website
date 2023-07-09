@@ -15,12 +15,24 @@
   justify-content: center;
 }
 
-.footer-line {
-  // color: white;
-  border: 2px solid #CEE8FF;
-  margin-left: 0%;
-  margin-right: 16%;
-  opacity: 1;
+@media (min-width:200px) and (max-width: 567px){
+    .footer-line {
+        // color: white;
+        border: 1px solid #CEE8FF;
+        margin-left: 0%;
+        margin-right: 16%;
+        opacity: 1;
+      }
+}
+
+@media (min-width:568px){
+    .footer-line {
+        // color: white;
+        border: 2px solid #CEE8FF;
+        margin-left: 0%;
+        margin-right: 16%;
+        opacity: 1;
+      }
 }
 
 .footer-top {
@@ -948,4 +960,6 @@
   border: none;
   padding: 0;
   cursor: pointer;
+
+  filter: drop-shadow(3px 3px 5px rgba(72, 167, 255, 1));
 }
