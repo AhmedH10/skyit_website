@@ -1,5 +1,6 @@
 import React from 'react';
 import Image from 'next/image';
+import { useRouter } from "next/router";
 import style from "./sustainplus.module.scss";
 import styles from "./SustainabilityPlus.module.scss";
 import arrow from "../../public/assets/page2-button.png";
@@ -11,6 +12,8 @@ const BannerSustainabilityPlus = (
     subtitle,
     }
 ) => {
+    
+    const router = useRouter();
 
     return(
         <>
