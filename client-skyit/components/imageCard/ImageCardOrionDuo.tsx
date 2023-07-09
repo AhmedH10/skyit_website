@@ -35,7 +35,7 @@ const OrionDuoCard: React.FC<Props> = ({
     const control = useAnimation();
     const [ref, inview] = useInView();
 
-    const [screenWidth, setScreenWidth] = useState(500);
+    const [screenWidth, setScreenWidth] = useState(375);
 
     useEffect(() => {
         if (inview) {

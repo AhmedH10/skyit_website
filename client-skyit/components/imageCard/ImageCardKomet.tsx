@@ -39,7 +39,7 @@ const KometCard: React.FC<Props> = ({
                                     }) => {
     const control = useAnimation();
     const [ref, inview] = useInView();
-    const [screenWidth, setScreenWidth] = useState(500);
+    const [screenWidth, setScreenWidth] = useState(375);
 
     useEffect(() => {
         if (inview) {
@@ -51,9 +51,7 @@ const KometCard: React.FC<Props> = ({
 
 
     useEffect(() => {
-        if (window) {
-            setScreenWidth(window.innerWidth);
-        }
+        setScreenWidth(window.innerWidth);
     }, [])
 
     return (
