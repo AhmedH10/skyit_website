@@ -47,6 +47,15 @@ const OrionDuoCard: React.FC<Props> = ({
 
     useEffect(() => {
         setScreenWidth(window.innerWidth);
+        const handleResize = () => {
+            console.log("duo record screen resizing to...", window.innerWidth);
+            setScreenWidth(window.innerWidth);
+        };
+
+        window.addEventListener('resize', handleResize);
+        return () => {
+            window.removeEventListener('resize', handleResize);
+        };
     }, [])
 
     return (
