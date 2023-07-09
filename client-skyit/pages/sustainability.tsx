@@ -91,15 +91,15 @@ const Sustainability: NextPage = () => {
         </div>
 
         <div className={style["graph-container"]}>
-          <p style={{textAlign: 'center', color: '#00CF9D', fontWeight: '600', fontSize: '20px', marginBottom:"30px"}}>Live Carbon Clock</p>
+          <p className={style["graph-tittle"]}>Live Carbon Clock</p>
           <div className={style["carbon-div"]}>
-            <p className={style["graph-text"]} style={{fontWeight: '700', fontSize: '20px'}}>CO2 EMISSIONS (TONNES/SEC)</p>
-            <p className={style["graph-number"]} style={{fontWeight: '700', fontSize: '35px'}}>1,337</p>
-            <p className={style["graph-text"]} style={{fontWeight: '700', fontSize: '20px', marginTop:"15px", marginBottom:"8px"}}>TIME UNTIL CO2 BUDGET DEPLETED</p>
-            <p className={style["graph-number"]} style={{fontWeight: '700', fontSize: '40px', lineHeight:"30px"}}>23&nbsp;&nbsp;10&nbsp;&nbsp;14&nbsp;&nbsp;9&nbsp;&nbsp;31&nbsp;&nbsp;7&nbsp;&nbsp;06</p>
-            <p className={style["graph-text"]} style={{fontWeight: '700', fontSize:'19px', wordSpacing:"3px", marginLeft:"-3%"}}>Years&nbsp;Months&nbsp;Days&nbsp;&nbsp;Hrs&nbsp;&nbsp;&nbsp;Min&nbsp;&nbsp;Sec&nbsp;  &nbsp;m/s</p>
-            <p className={style["graph-text"]} style={{fontWeight: '700', fontSize: '20px', marginTop:"15px"}}>CO2 BUDGET LEFT</p>
-            <p className={style["graph-number"]} style={{fontWeight: '700', fontSize: '40px',  lineHeight:"30px",marginTop:"12px" }}>1,007,415,460,066</p>
+            <p className={style["graph-text"]}>CO2 EMISSIONS (TONNES/SEC)</p>
+            <p className={style["graph-number"]} >1,337</p>
+            <p className={style["graph-text"]}>TIME UNTIL CO2 BUDGET DEPLETED</p>
+            <p className={style["graph-number"]} >23&nbsp;&nbsp;10&nbsp;&nbsp;14&nbsp;&nbsp;9&nbsp;&nbsp;31&nbsp;&nbsp;7&nbsp;&nbsp;06</p>
+            <p className={style["graph-text-lower"]} >Years&nbsp;Months&nbsp;Days&nbsp;&nbsp;Hrs&nbsp;&nbsp;&nbsp;Min&nbsp;&nbsp;Sec&nbsp;  &nbsp;m/s</p>
+            <p className={style["graph-text"]} >CO2 BUDGET LEFT</p>
+            <p className={style["graph-number"]} >1,007,415,460,066</p>
           </div>
         </div>
 

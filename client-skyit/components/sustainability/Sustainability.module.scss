@@ -1,16 +1,17 @@
 @import "/styles/variables.scss";
+
 @font-face {
   font-family: Inter;
   src: url('https://fonts.googleapis.com/css?family=Inter');
- }
+}
 
- .nav {
+.nav {
   display: block;
   position: relative;
   z-index: 999999;
 }
 
- .title-div {
+.title-div {
   display: flex;
   justify-content: center;
   align-items: center;
@@ -18,17 +19,17 @@
   font-family: Inter;
   // background: url('../../public/assets/vine\ 11\ \(1\).png');
   // background-repeat: no-repeat;
- }
+}
 
- .title-vine {
+.title-vine {
   background-color: transparent;
   background-repeat: no-repeat;
- }
+}
 
 .right-div {
   display: flex;
   flex-direction: column;
-  justify-content:end;
+  justify-content: end;
   font-family: Inter;
   align-items: end;
   height: auto;
@@ -38,7 +39,6 @@
   max-width: 90%;
   background-color: transparent;
 }
-
 
 .page-title {
   color: #CEE8FF;
@@ -90,23 +90,23 @@
     font-size: 0.7rem;
     margin-bottom: 85%;
     padding-left: 26%;
-    flex:1;
+    flex: 1;
 
   }
-  .right-div{
+  .right-div {
     width: 260px;
 
-    .title{
-      width:100%;
+    .title {
+      width: 100%;
     }
   }
 
-  .page-title-desc{
+  .page-title-desc {
     font-size: 1rem;
   }
 }
 
-@media (min-width: 770px){
+@media screen and (min-width: 770px) {
   .title {
     font-size: 2.5rem;
     margin-bottom: 5%;
@@ -145,11 +145,13 @@
   filter: drop-shadow(0 0 0.75rem #00CF9D);
   margin-bottom: 0;
 
-  }
-.graph-number{
+}
+
+.graph-number {
   position: relative;
   filter: drop-shadow(0 0 0.75rem #00CF9D);
   margin-bottom: 0;
+  font-size: 50px;
 }
 
 .carbon-div {
@@ -189,32 +191,38 @@
   background-color: transparent;
 }
 
-@media screen and (min-width:601px) and (max-width:770px)
-{
+@media screen and (min-width: 601px) and (max-width: 769px) {
   .right-div {
     margin-bottom: 20%;
   }
-  .text{
+  .text {
     padding-left: 50%;
   }
 }
 
-@media screen and (max-width:600px)
-{
+@media screen and (max-width: 600px) {
   .right-div {
     margin-bottom: -30%;
   }
 }
 
 
-@media screen and (max-width:294px)
-{
+@media screen and (max-width: 279px) {
   .question-div .title {
     font-size: small;
   }
-  .graph-container{font-size:7px}
+
   .title {
     font-size: x-small;
+  }
+  .graph-tittle {
+    font-size: 13px;
+  }
+  .graph-text {
+    font-size: 25px;
+  }
+  .graph-number {
+    font-size: 33px;
   }
 
 
@@ -231,20 +239,72 @@
   }
 }
 
-@media (max-width: 420px) {
+@media screen and (min-width: 280px) and (max-width: 420px) {
   .graph-number {
-    font-size: 25px !important;
-    line-height: 20px !important;
+    font-size: 22px;
+    line-height: 20px;
   }
-  .graph-text{
-    font-size: 15px !important;
-    line-height: 20px !important;
+  .graph-text {
+    padding-top:10px;
+    font-size: 10px;
+    line-height: 20px;
+  }
+  .graph-tittle {
+    font-size: 9px;
+  }
+  .graph-text-lower {
+    margin-bottom: 0;
+    font-size: 11px;
   }
 }
-@media screen and (max-width:258px)
-{
+
+@media screen and (max-width: 258px) {
   .question-div .title {
     font-size: x-small;
   }
 
 }
+
+@media screen and (min-width: 601px) and (max-width: 767px) {
+  .right-div {
+    margin-bottom: 20%;
+  }
+  .text {
+    padding-left: 50%;
+  }
+}
+
+.graph-tittle {
+  color: #00CF9D
+}
+
+@media screen and (min-width: 768px) {
+  .graph-tittle {
+    font-size: 28px;
+    margin-bottom: 40px
+  }
+  .graph-container {
+    font-size: 30px;
+  }
+  .graph-number {
+    //color: red;
+    font-size: 65px;
+    font-weight: 700;
+  }
+  .graph-text {
+    //color: green;
+    font-size: 28px;
+    font-weight: 700;
+  }
+  .graph-text-lower {
+    font-size: 38px;
+    padding-top: 0
+  }
+}
+
+//.page-title{
+//  font-size: 40px;
+//}
+//.graph-number{font-size: 50px}
+
+
