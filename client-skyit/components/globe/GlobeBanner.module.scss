@@ -163,6 +163,8 @@
 
   .title-desc {
     margin-top: 20%;
+    // padding-left: 15%;
+    padding-left: 9%;
   }
 
   .promise-content {
@@ -210,7 +212,7 @@
  @media (min-width:600px) and (max-width:843px)
  {
   .title-desc {
-    margin-top: 30%;
+    margin-top: 27%;
     top: 30%;
   }
 
@@ -226,7 +228,7 @@
  @media screen and (min-width:473px) and (max-width:600px)
  {
   .title-desc {
-    margin-top: 15%;
+    margin-top: 18%;
   }
  }
 @media (max-width:600px)
@@ -523,6 +525,13 @@
     margin-top: -50%;
   }
  }
+
+ @media screen and (min-width:473px) and (max-width:485px)
+ {
+  .promise-content>*{
+    margin-top: -30%;
+  }
+ }  
 
   @media (min-width:334px) and (max-width:365px)
   {
