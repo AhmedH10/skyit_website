@@ -191,8 +191,8 @@
   background-image: url("/_next/static/media/Blue NewComet 2 (1).f017940b.png");
   background-repeat: no-repeat;
   background-size: contain;
-  background-position: center;
-  background-position-y: 420px;
+  background-position: top;
+  //background-position-y: 420px;
   margin-top: -1%;
   padding-top: 50%;
   background-position-x: 140px;
@@ -1720,7 +1720,8 @@
   .orionduo-komet-bg {
     background-image: url("/_next/static/media/Blue NewComet 1.cf3ace36.png");
     background-position-x: 90px;
-    background-position-y: 620px;
+    //background-position-y: 620px;
+    padding-top: 0;
   }
 
   .orion-button, .orionduo-button, .komet-button {
@@ -2424,7 +2425,7 @@
   }
 
   .orionduo-komet-bg {
-    background-position-y: 505px;
+    background-position-y: 350px;
     background-position-x: 40px;
   }
 }

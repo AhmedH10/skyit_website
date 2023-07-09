@@ -59,7 +59,7 @@ const KometCard: React.FC<Props> = ({
     return (
         IsMobileDevice() ?
             <div>
-                <div className={styles['komet-title']} style={{paddingTop: "10%"}}>
+                <div className={styles['komet-title']} style={{paddingTop: "20%"}}>
                     <Image
                         src={KometTitle}
                         alt="title"
