@@ -137,9 +137,16 @@
 .graph-container {
   height: 100%;
   width: 100%;
+  text-align: center;
 }
 
 .graph-text {
+  position: relative;
+  filter: drop-shadow(0 0 0.75rem #00CF9D);
+  margin-bottom: 0;
+
+  }
+.graph-number{
   position: relative;
   filter: drop-shadow(0 0 0.75rem #00CF9D);
   margin-bottom: 0;
@@ -150,10 +157,6 @@
   background-repeat: no-repeat;
   background-position: center;
   background-size: 300px 220px;
-}
-
-.graph-text {
-  text-align: center;
 }
 
 .arrow-container {
@@ -203,14 +206,17 @@
   }
 }
 
+
 @media screen and (max-width:294px)
 {
   .question-div .title {
     font-size: small;
   }
+  .graph-container{font-size:7px}
   .title {
     font-size: x-small;
   }
+
 
   .text {
     font-size: xx-small;
@@ -225,9 +231,20 @@
   }
 }
 
+@media (max-width: 420px) {
+  .graph-number {
+    font-size: 25px !important;
+    line-height: 20px !important;
+  }
+  .graph-text{
+    font-size: 15px !important;
+    line-height: 20px !important;
+  }
+}
 @media screen and (max-width:258px)
 {
   .question-div .title {
     font-size: x-small;
   }
+
 }
