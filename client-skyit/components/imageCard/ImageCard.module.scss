@@ -194,6 +194,7 @@
   background-position: center;
   background-position-y: 420px;
   margin-top: -1%;
+  padding-top: 50%;
   background-position-x: 140px;
     // background-size: contain;
     // background-repeat: no-repeat;
@@ -456,6 +457,10 @@
   // display: inline-block;
 }
 
+.home-cards-duo-mobile {
+  position: relative;
+}
+
 .orion-duo-card {
   border-color: transparent;
     background-color: transparent;
@@ -551,6 +556,13 @@
     // justify-content: center;
     // align-items: center;
     // margin-left: auto;
+}
+
+.img-orionduo-mobile {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
 }
 
 .img-airline {
