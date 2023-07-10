@@ -1,0 +1,96 @@
+.titleContainer {
+  display: flex;
+  padding-left: 30px;
+  padding-right: 30px;
+  justify-content: space-between;;
+}
+
+.titleContainerM {
+  display: flex;
+  padding-left: 10px;
+  padding-right: 10px;
+  justify-content: space-between;
+}
+
+.title {
+  font-size: 24px;
+}
+
+.titleM {
+  font-size: 14px;
+}
+
+
+.titleIcon {
+  font-size: 28px;
+}
+
+.titleIconM {
+  font-size: 18px;
+}
+
+.buttonContainer {
+  display: flex;
+  padding-left: 30px;
+  justify-content: left;
+}
+
+.buttonContainerM {
+  display: flex;
+  padding-left: 10px;
+  justify-content: left;
+}
+
+.button {
+  position: relative;
+  display: flex;
+  align-items: center;
+  margin-right: 30px;
+  /* Add any additional styling as needed */
+}
+
+.buttonM {
+  position: relative;
+  display: flex;
+  align-items: center;
+  margin-right: 15px;
+  /* Add any additional styling as needed */
+}
+
+.backgroundImage {
+  position: relative;
+}
+
+.label {
+  position: absolute;
+  top: 7px;
+  left: 10px;
+  /* Add any additional styling for the label */
+}
+
+.labelM {
+  position: absolute;
+  width: 11px;
+  height: 11px;
+  top: 5px;
+  left: 10px;
+  /* Add any additional styling for the label */
+}
+
+.text {
+  font-size: 16px;
+  position: absolute;
+  top: 5px;
+  left: 10px;
+  margin-left: 25px;
+  /* Add any additional styling for the text */
+}
+
+.textM {
+  font-size: 10px;
+  position: absolute;
+  top: 5px;
+  left: 10px;
+  margin-left: 15px;
+  /* Add any additional styling for the text */
+}
