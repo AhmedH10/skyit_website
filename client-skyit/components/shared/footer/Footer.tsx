@@ -30,6 +30,7 @@ const Footer = () => {
             alt="navbar"
             height={320}
             width={600}
+            sizes="100vw"
           />
         </div>
             
