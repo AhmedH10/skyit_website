@@ -370,47 +370,48 @@
 // }
 
 
-.job-desc {
+.border-wrap{
 	margin: 2.5em;
 	padding: 2em;
-	//background: transparent;
-	//background: linear-gradient(153deg, #06120F 0%, #000 100%);
-	box-shadow: 0px 4px 24px -1px rgba(0, 0, 0, 0.20);
-	//backdrop-filter: blur(20px);
 	border-style: solid;
-  border: linear-gradient(to bottom right, white, green);
-	border-width: 1.5px;
+	border-width: 0px;
 	border-radius: 10px;
+	background: linear-gradient(
+		115.04deg,
+		rgb(240, 235, 235) 0%,
+		rgba(122, 158, 250, 0) 28.37032675743103%,
+		rgba(116, 137, 189, 0.51) 62.31915354728699%,
+		rgba(46, 100, 87, 1) 100%
+	  );
+}
+.job-desc {
+
+	margin: -30px;
+	padding: 0.7em;
+	border-style: solid;
+	border-width: 0px;
+	border-radius: 10px;
+	background-color: black;
+
 }
 
 .before-toggle {
-	//background-image: url(../../public/assets/careersbg.png);
-	border-radius: 10px;
-  border: 1px;
-  border-style: solid;
-	border-color: linear-gradient(
-    115.04deg,
-    rgba(0, 0, 0, 1) 0%,
-    rgba(122, 158, 250, 0) 28.37032675743103%,
-    rgba(116, 137, 189, 0.51) 62.31915354728699%,
-    rgba(46, 100, 87, 1) 100%
-  );
+	background-image: url(../../public/assets/careersbg.png);
+// 	border-radius: 10px;
+//   border: 1px;
+//   border-style: solid;
+// 	border-color: linear-gradient(
+//     115.04deg,
+//     rgba(0, 0, 0, 1) 0%,
+//     rgba(122, 158, 250, 0) 28.37032675743103%,
+//     rgba(116, 137, 189, 0.51) 62.31915354728699%,
+//     rgba(46, 100, 87, 1) 100%
+//   );
 }
 
 .after-toggle {
 	background-image: linear-gradient(to right, #0b2923 -150%, #000000 100%);
-	border-radius: 10px;
-  border: 1px;
-  border-style: solid;
-	border-color: linear-gradient(
-    115.04deg,
-    rgba(0, 0, 0, 1) 0%,
-    rgba(122, 158, 250, 0) 28.37032675743103%,
-    rgba(116, 137, 189, 0.51) 62.31915354728699%,
-    rgba(46, 100, 87, 1) 100%
-  );
 }
-
 .inner-job-title {
 	font-weight: bold;
 	text-align: center;
