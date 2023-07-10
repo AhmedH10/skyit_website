@@ -203,8 +203,18 @@
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    margin-bottom: 0px;
+    margin-bottom: 1px;
     margin-top: 2rem;
+    max-width: 100%;
+    z-index: 0;
+  }
+
+  .row2{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 0px;
+    margin-top: 4rem;
     max-width: 100%;
     z-index: 0;
   }
