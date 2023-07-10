@@ -214,9 +214,18 @@
     box-sizing: border-box;
     text-align: center;
   }
-  .row > * img {
+
+  .row > * .img1 {
     object-fit: cover;
     overflow: hidden;
+    width:140px;
+  }
+
+  .row > * .img2 {
+    object-fit: cover;
+    overflow: hidden;
+    width:110px;
+    filter:drop-shadow(0px 0px 20px rgba(51, 116, 131, 0.7));
   }
   @media (max-width: 768px){
     .desktopFigureImg {
