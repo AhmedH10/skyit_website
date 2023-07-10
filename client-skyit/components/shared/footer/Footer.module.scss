@@ -176,6 +176,12 @@
   }
 }
 
+@media screen and (min-width: 280px) and (max-width: 900px) {
+  .image{
+    max-width:40%;
+  }
+  }
+
 @media screen and (min-width: 320px) and (max-width: 900px) {
   .image {
     max-width: 42%;
@@ -188,6 +194,7 @@
     line-height: 13px;
   }
 }
+
 
 @media screen and (max-width: 900px) {
 
@@ -352,6 +359,7 @@
 
     font-size: 9.6px;
   }
+
 }
 
 @media screen and (min-width: 320px) and (max-width: 341px) {
@@ -947,7 +955,7 @@
   }
 }
 
-@media (min-width: 320px) and (max-width: 479px) {
+@media (min-width: 280px) and (max-width: 479px) {
   .image {
     top: 90px;
   }
