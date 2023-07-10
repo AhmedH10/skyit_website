@@ -117,7 +117,7 @@ const Navigation = () => {
                                 </Nav.Link>
                                 <Nav.Link
                                     style={{color: "white"}}
-                                    className={`${styles['nav-link']} ${activePage === '/sustainability' ? styles['active'] : ''}`}
+                                    className={`${styles['nav-link']} ${activePage.startsWith('/sustainability') ? styles['active'] : ''}`}
                                     href="/sustainability"
                                     onClick={() => handleLinkClick('/sustainability')}
                                 >
