@@ -67,7 +67,7 @@ const ContactForm = () => {
                     controlId="floatingInput"
                     label="Your Name"
                     className="mb-3 text-white"
-                    style={{ fontSize: "120%" }}
+                    style={{ fontSize: "16px", paddingLeft: "15px"}}
                   >
                     <Form.Control
                       size="lg"
@@ -81,7 +81,6 @@ const ContactForm = () => {
                         border: "none",
                         borderBottom: "1px solid white",
                         borderRadius: "0%",
-                        // marginBottom: "8%",
                       }}
                     />
                   </FloatingLabel>
@@ -92,7 +91,7 @@ const ContactForm = () => {
                     controlId="floatingInput"
                     label="Your Email Address"
                     className="mb-3 text-white"
-                    style={{ fontSize: "120%" }}
+                    style={{ fontSize: "16px", paddingLeft: "15px"}}
                   >
                     <Form.Control
                       size="lg"
@@ -115,7 +114,7 @@ const ContactForm = () => {
                     controlId="floatingInput"
                     label="Message"
                     className="mb-3 text-white"
-                    style={{ fontSize: "120%" }}
+                    style={{ fontSize: "16px"}}
                   >
                     <Form.Control
                       size="lg"
@@ -124,16 +123,13 @@ const ContactForm = () => {
                       placeholder="Message"
                       style={{
                         background: "linear-gradient(180deg, rgba(72, 167, 255, 0.14) 0%, rgba(12, 255, 255, 0.14) 100%)",
-                        color: "white",
-                        borderColor: "transparent",
-                        borderBottom: "",
-                        //borderRadius:"0%",
-                        borderTopRightRadius: "",
-                        borderTopLeftRadius: "",
-                        borderBottomLeftRadius: "",
-                        borderBottomRightRadius: "",
+                        borderImage: "linear-gradient(110deg, white, #00695A, #002B25, black, #002B25, #00695A) 1",
+                        //borderImage: "radial-gradient(circle at center, black 74%, #00695A 50%, white) 2",
+                        borderRadius: "10px",
                         marginBottom: "12%",
                         height: "200px",
+                        borderWidth: '2px',
+                        color: "white",
                       }}
                     />
                   </FloatingLabel>
@@ -158,35 +154,31 @@ const ContactForm = () => {
 
           <Row
             className="d-flex justify-content-between"
-            style={{ marginTop: "9%", marginBottom: "7%" }}
+            style={{ margin: "12% 0 8% 0"}}
             >
-            <Col xs={6}  className="text-white">
-            <div>
-                  <h4 className={styles.address}>Address</h4>
-                </div>
-            <div className={styles['body']}>
+            <Col xs={5} className="text-white pe-2">
+              <div>
+                <h4 className={styles.address}>Address</h4>
+              </div>
+              <div className={styles['body']}>
                 <div>18 Floor, 330-5th Ave SW,</div>
                 <div>Calgary, AB T2P 0L4</div>
                 <div>Monday-Friday</div>
-                <div>8:30AM-5:30PM</div>
+                <div>8:30AM-5:30PM (MST)</div>
               </div>
             </Col>
-            <Col xs={6} className="text-white text-end">
-                <div>
-                  <h4 className={styles.hours}>Contact Information</h4>
-                </div>
-                <div className={styles['body']}>
+            <Col xs={6} className="text-white ps-2">
+              <div>
+                <h4 className={styles.hours}>Contact Information</h4>
+              </div>
+              <div className={styles['body']}>
                 <div>Email: partners@skyit.services</div>
                 <div>Phone: 403-607-9747</div>
               </div>
             </Col>
-          </Row>
-
-
-
-          
+          </Row>          
         </div>
-
+        
         <Footer />
       </div>
     </>

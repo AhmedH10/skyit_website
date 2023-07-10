@@ -35,7 +35,8 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                 </header>
                 {info.map((ele: any, i: any) => {
                     return (
-                        <>
+                        <> 
+                            <div className={styles['border-wrap']}>
                             <section className={`${styles["job-desc"]} ${selected === i ? styles['after-toggle'] : styles['before-toggle']}`} key={i}>
                                 <div className={styles['title']} onClick={() => toggle(i)}>
                                     <div>
@@ -175,6 +176,7 @@ const JobCardAccordion: React.FC<Props> = ({ info, info2, area }) => {
                                     <h1 className={styles['arrow']} onClick={toggle}>{selected === i ? (<MdOutlineKeyboardArrowUp />) : (<MdOutlineKeyboardArrowUp />)}</h1>
                                   </div>
                             </section>
+                            </div>
                         </>
 
                     );

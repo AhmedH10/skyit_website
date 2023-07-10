@@ -12,7 +12,7 @@ import ImageLeft from "../public/assets/sus_left.png";
 import Image from "next/image";
 import RightCard from "../components/sustainability/RightCard";
 import carbon from "../public/assets/CO2.png";
-import arrow from "../public/assets/left-chevron-arrow.png"
+import arrow from "../public/assets/page1-button.png"
 import TitleCard from "../components/sustainability/TitleCard";
 import Planet from "../public/assets/sus_image.png";
 
@@ -60,6 +60,16 @@ const Sustainability: NextPage = () => {
         </div>
         <div className={style['left-part']}>
           <Image alt="image" src={Planet}/>
+          <div className={style["arrow-container"]}>
+            <div className={style["page1-text"]} style={{padding: "20px 0px 0px 30px"}}>
+              <p style={{color: "#CEE8FF", fontSize: '13px'}}>Page 1</p>
+            </div>
+            <div className={style["arrow-div"]} style={{padding: "15px 0px 0px 10px"}}>
+              <button className={style["image-button"]} onClick={() => router.push("/sustainability-plus")} style={{ cursor: 'pointer' }}>
+                <Image src={arrow} alt="Button Image" style={{backgroundColor: "transparent"}}/>
+              </button>
+            </div>
+          </div>
           <div className={styles['title-vine']}>
               <TitleCard {...SusBanner}/>
             <div className="mid-container" style={{
@@ -103,18 +113,6 @@ const Sustainability: NextPage = () => {
           </div>
         </div>
 
-        <div className={style["arrow-container"]}>
-          <div className={style["page1-text"]}>
-            <div className={style["centered-wrapper"]}>
-              <p style={{color: "#CEE8FF"}}>Page 1</p>
-            </div>
-          </div>
-          <div className={style["arrow-div"]}>
-          <button className={style["image-button"]} onClick={() => router.push("/sustainability-plus")} style={{ cursor: 'pointer' }}>
-            <Image src={arrow} alt="Button Image" style={{backgroundColor: "transparent"}}/>
-          </button>
-          </div>
-        </div>
         <Footer />
       </div>
 

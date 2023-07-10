@@ -47,7 +47,7 @@ const Satellite2 = {
 
 
 const CardThreeProps = {
-  title: "Who We Worked With",
+  title: "Who We've Worked With",
   image: Work,
 };
 
