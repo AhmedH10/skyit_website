@@ -585,7 +585,7 @@ const Leadership: NextPage = () => {
     name: "Yandi (Andy) Wu" ,
     description: "Human Resources",
 }, {
-    imageUrl: "<a href=https://i.ibb.co/WVZ0hjk/Group-113.png",
+    imageUrl: "https://i.ibb.co/WVZ0hjk/Group-113.png",
     altText: "Yash Patki" ,
     name: "Yash Patki" ,
     description: "Fronten React Developer",
