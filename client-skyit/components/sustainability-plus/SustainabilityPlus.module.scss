@@ -14,9 +14,23 @@
 .text{
     padding: 2rem 10rem 10rem 10rem;
 }
+
+@media (min-width: 500px){
+  .background-image {
+    margin-top: -101rem;
+  }
+
+  .title {
+    font-size: 51px !important;
+  }
+
+  .subtitle {
+    font-size: 25px !important;
+  }
+}
 .title{
     font-family: 'Inter';
-    font-size: 21px !important;
+    font-size: 21px;
     font-style: normal;
     font-weight: 700;
     font-size: large;
