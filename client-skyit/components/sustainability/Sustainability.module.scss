@@ -112,12 +112,16 @@
   height: 100%;
   width: 100%;
   text-align: center;
+  font-weight: bold;
 }
 
 .graph-text {
   position: relative;
   filter: drop-shadow(0 0 0.75rem #00CF9D);
   margin-bottom: 0;
+}
+.graph-text-lower{
+  filter: drop-shadow(0 0 0.75rem #00CF9D);
 
 }
 
@@ -301,6 +305,7 @@
 }
 
 @media screen and (min-width: 1024px) {
+
   .page-title {
     font-size: 3.5rem;
     margin-bottom: 60px;
@@ -335,7 +340,8 @@
 
   }
   .graph-text-lower {
-    font-size: 59px;
+    text-shadow: 0px 4px 15px #3D917D;
+    font-size: 58px;
     line-height: 20px;
     padding-bottom: 50px;
   }
