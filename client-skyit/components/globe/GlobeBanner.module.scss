@@ -472,6 +472,13 @@
   }
 }
 
+@media screen and (max-width:600px) and (orientation:portrait)
+{
+  .globe-cover {
+    margin-bottom: 13%;
+  }
+}
+
  @media screen and (max-width:600px)
  {
   .homepage-title {
@@ -499,7 +506,7 @@
 
   .globe-cover {
     height: 70vh;
-    margin-bottom: 13%;
+    // margin-bottom: 13%;
   }
 
   .promise-content>*{
@@ -907,7 +914,7 @@
   }
 
   .globe-cover {
-    height: 145vh;
+    height: 135vh;
     // margin-bottom: 10%;
   }
 }
