@@ -7,9 +7,12 @@ import Rect from "../../public/assets/Rect332.png";
 import Here from "../../public/assets/Vector1.png";
 import Time from "../../public/assets/Vector2.png";
 import Rect1 from "../../public/assets/Rect1.png";
+import Rect13 from "../../public/assets/Rect13.png";
+import canadaRemoteButton from "../../public/assets/canadaRemoteButton.png.png";
 import Rect2 from "../../public/assets/Rect2.png";
 import jobstyle from './jobcard.module.scss';
 import IsMobileDevice from "../shared/utils/mobile_util";
+import ButtonCareerComponent from "../button/ButtonCareer";
 
 interface Props {
     info: any;
@@ -55,25 +58,22 @@ const JobCardAccordion: React.FC<Props> = ({info, info2, area}) => {
                                             <h1 className={m ? jobstyle.titleIconM : jobstyle.titleIcon}>{selected === i ? (
                                                 <MdOutlineKeyboardArrowDown/>) : (<MdOutlineKeyboardArrowDown/>)}</h1>
                                         </div>
-                                        <div className={m ? jobstyle.buttonContainerM : jobstyle.buttonContainer}>
-                                            <div className={m ? jobstyle.buttonM : jobstyle.button}>
-                                                <div className={jobstyle.backgroundImage}>
-                                                    <Image width={locW} height={locH} src={Rect1} alt="Border Image" />
-                                                    <span className={m ? jobstyle.labelM : jobstyle.label}>
-                <Image width={16} height={20} src={Here} alt="Location of Job" />
-            </span>
-                                                    <span className={m ? jobstyle.textM : jobstyle.text}>{ele.Location}</span>
-                                                </div>
-                                            </div>
-                                            <div className={m ? jobstyle.buttonM : jobstyle.button}>
-                                                <div className={jobstyle.backgroundImage}>
-                                                    <Image width={typeW} height={typeH} src={Rect1} alt="Border Image" />
-                                                    <span className={m ? jobstyle.labelM : jobstyle.label}>
-                <Image width={16} height={18} src={Time} alt="Format of Job" />
-            </span>
-                                                    <span className={m ? jobstyle.textM : jobstyle.text}>{ele.JobType}</span>
-                                                </div>
-                                            </div>
+                                        <div style={{display: 'flex', paddingLeft: m ? '10px' : '30px'}}>
+                                            {/*@ts-ignore('all')*/}
+                                            <ButtonCareerComponent buttonIcon={Here} buttonText={ele.Location}
+                                                                   buttonHeight={m ? '26px' : '42px'}
+                                                                   buttonWidth={m ? '125px' : '176px'}
+                                                                   iconHeight={m ? '12px' : '18px'}
+                                                                   iconWidth={m ? '10px' : '16px'}
+                                                                   textSize={m ? '9px' : '14px'}/>
+                                            <div style={{width: '20px'}}></div>
+                                            {/*@ts-ignore('all')*/}
+                                            <ButtonCareerComponent buttonIcon={Time} buttonText={ele.JobType}
+                                                                   buttonHeight={m ? '25px' : '42px'}
+                                                                   buttonWidth={m ? '100px' : '160px'}
+                                                                   iconHeight={m ? '12px' : '18px'}
+                                                                   iconWidth={m ? '12px' : '18px'}
+                                                                   textSize={m ? '9px' : '14px'}/>
                                         </div>
 
                                     </div>
@@ -83,23 +83,42 @@ const JobCardAccordion: React.FC<Props> = ({info, info2, area}) => {
 
                                         <header>
                                             {/*<h1 className={styles['inner-job-title']}>{ele.JobTitle}</h1>*/}
-                                            <div>
-                                                <div className={styles.rect}>
-                                                    <Image width={250} height={100} src={Rect1} alt="Format of Job"/>
-                                                </div>
-                                                <div className={styles.salary}>{ele.Salary}</div>
-                                                <div className={styles.rect1}>
-                                                    <Image width={140} height={100} src={Rect2} alt="Format of Job"/>
-                                                </div>
-                                                <div className={styles.skill}>{ele.Skill}</div>
-                                                <div className={styles.rect2}>
-                                                    <Image width={140} height={100} src={Rect2} alt="Format of Job"/>
-                                                </div>
-                                                <div className={styles.skill1}>{ele.Skill}</div>
-                                                <div className={styles.rect3}>
-                                                    <Image width={140} height={100} src={Rect2} alt="Format of Job"/>
-                                                </div>
-                                                <div className={styles.skill2}>{ele.Skill}</div>
+                                            <div style={{marginTop: '10px'}} className={m ? jobstyle.buttonContainerM : jobstyle.buttonContainer}>
+                                                {/*@ts-ignore('all')*/}
+                                                <ButtonCareerComponent buttonIcon={Time} buttonText={ele.Salary}
+                                                                       buttonHeight={m ? '25px' : '42px'}
+                                                                       buttonWidth={m ? '120px' : '160px'}
+                                                                       iconHeight={'0'}
+                                                                       iconWidth={'0'}
+                                                                       innerMargin={'0'}
+                                                                       textSize={m ? '9px' : '14px'}/>
+                                                <div style={{width: '8px'}}></div>
+                                                {/*@ts-ignore('all')*/}
+                                                <ButtonCareerComponent buttonIcon={Time} buttonText={ele.Skill}
+                                                                       buttonHeight={m ? '25px' : '42px'}
+                                                                       buttonWidth={m ? '50px' : '160px'}
+                                                                       iconHeight={'0'}
+                                                                       iconWidth={'0'}
+                                                                       innerMargin={'0'}
+                                                                       textSize={m ? '9px' : '14px'}/>
+                                                <div style={{width: '8px'}}></div>
+                                                {/*@ts-ignore('all')*/}
+                                                <ButtonCareerComponent buttonIcon={Time} buttonText={ele.Skill}
+                                                                       buttonHeight={m ? '25px' : '42px'}
+                                                                       buttonWidth={m ? '50px' : '160px'}
+                                                                       iconHeight={'0'}
+                                                                       iconWidth={'0'}
+                                                                       innerMargin={'0'}
+                                                                       textSize={m ? '9px' : '14px'}/>
+                                                <div style={{width: '8px'}}></div>
+                                                {/*@ts-ignore('all')*/}
+                                                <ButtonCareerComponent buttonIcon={Time} buttonText={ele.Skill}
+                                                                       buttonHeight={m ? '25px' : '42px'}
+                                                                       buttonWidth={m ? '50px' : '160px'}
+                                                                       iconHeight={'0'}
+                                                                       iconWidth={'0'}
+                                                                       innerMargin={'0'}
+                                                                       textSize={m ? '9px' : '14px'}/>
                                             </div>
                                             <h5 className="fw-bold mt-5">Job Description:</h5>
                                             <ul className="mt-4">

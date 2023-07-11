@@ -1,0 +1,11 @@
+.box {
+  background:
+          linear-gradient(rgb(0, 0, 0) 0 0) padding-box, /*this is your grey background*/
+          linear-gradient(to bottom right, #ffffff, rgba(122, 158, 250, 0.19), rgba(116, 137, 189, 0.51), #2E6457) border-box;
+  padding: 5px;
+  border: 2px solid transparent;
+  border-radius: 15px;
+  display: flex; /* Use flexbox */
+  align-items: center; /* Center align items vertically */
+  justify-content: center; /* Center align items horizontally */
+}
