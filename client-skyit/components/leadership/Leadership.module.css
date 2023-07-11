@@ -206,7 +206,7 @@
     }
 
     .text2 {
-      font-size: 1rem;
+      font-size: 13px;
     }
   }
 
@@ -386,11 +386,12 @@
     }
 
     .row .text1 {
-
+      font-size: 1rem;
     }
 
     .row .text2 {
-
+      /* font-size: 0.5rem; */
+      /* font-size: 16px; */
     }
 
     .row2 .img1 .img2 {
@@ -450,5 +451,21 @@
     {
       flex: 0 0 33.333333%;;
       width: 50px;
+    }
+  }
+
+  @media (max-width:399px)
+  {
+    .row .text1
+    {
+      font-size: 14px;
+    }
+
+    .row .text2 {
+      font-size: 11px;
+    }
+
+    .row .img1 .img2 {
+      width: 50%;
     }
   }
