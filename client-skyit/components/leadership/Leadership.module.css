@@ -454,7 +454,7 @@
     }
   }
 
-  @media (min-width:826px)
+  @media (min-width:826px) and (max-width:1024px)
   {
     .row .img2 {
       width: 190px;
@@ -462,6 +462,27 @@
 
     .row .img1 {
       width: 230px;
+    }
+  }
+
+  @media (min-width:1500px)
+  {
+    .row .img1 {
+      width: 290px;
+    }
+
+    .row .img2 {
+      width: 270px;
+    }
+  }
+  @media (min-width:1025px) and (max-width:1499px)
+  {
+    .row .img1 {
+      width: 250px;
+    }
+
+    .row .img2 {
+      width: 210px;
     }
   }
 
