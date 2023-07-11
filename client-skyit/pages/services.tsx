@@ -94,6 +94,7 @@ const Services: NextPage = () => {
             </div>
             <div className={styles['KometText']}>
               <Image alt="image" src={satellite1} className={styles["yellow-sate"]} />
+              <Image alt="image" src={kometlogo} />
               <RightCard {...Komet} />
             </div>
           </div>
