@@ -19,7 +19,6 @@ const ContactForm = () => {
   return (
     <>
       <div className={styles["stars-background"]}>
-        <h2 className={styles["title"]}></h2>
         <div className={styles["contact-grid"]}>
           <div>
             <Container>
@@ -62,7 +61,7 @@ const ContactForm = () => {
                   }
                 }}
               >
-                <Form.Group className="mt-5">
+                <Form.Group className="mt-0">
                   <FloatingLabel
                     controlId="floatingInput"
                     label="Your Name"
