@@ -109,7 +109,7 @@ const ContactForm = () => {
                       }}
                     />
                   </FloatingLabel>
-
+                  <div style={{ borderRadius: "10px",border: "1px solid ", height: "202px",borderImage: "linear-gradient(110deg, white, #00695A, #002B25, black, #002B25, #00695A) 1"}}>
                   <FloatingLabel
                     controlId="floatingInput"
                     label="Message"
@@ -128,11 +128,13 @@ const ContactForm = () => {
                         borderRadius: "10px",
                         marginBottom: "12%",
                         height: "200px",
-                        borderWidth: '2px',
+                        borderWidth: '3px',
                         color: "white",
+                        clipPath: "inset(0 round 5px)"
                       }}
                     />
                   </FloatingLabel>
+                  </div>
                 </Form.Group>
 
                 <div className={`buttonContainer ${styles.buttonContainer}`}>
