@@ -120,96 +120,72 @@ const JobCardAccordion: React.FC<Props> = ({info, info2, area}) => {
                                                                        innerMargin={'0'}
                                                                        textSize={m ? '9px' : '14px'}/>
                                             </div>
+                                        </header>
+
+                                        <div style={{paddingLeft: m ? '10px' : '30px', paddingRight:  m ? '10px' : '30px'}}>
                                             <h5 className="fw-bold mt-5">Job Description:</h5>
                                             <ul className="mt-4">
                                                 <li>{ele.Descript}</li>
                                             </ul>
-                                        </header>
+                                            <article>
+                                                <h5 className="fw-bold">
+                                                    To support your success we will be providing you
+                                                    with:
+                                                </h5>
+                                                <ul className={styles["job-card-list"]}>
+                                                    {ele.SupportList.map((item: any, i: any) => {
+                                                        return <li key={i}>{item}</li>;
+                                                    })}
+                                                    <li className={styles['culture']}>
+                                                        The culture you will be a part of at SkyIT is
+                                                        unmatched. We embrace diverse, skilled, and talented
+                                                        team members like yourself who take pride in
+                                                        delivering excellent results.
+                                                    </li>
+                                                </ul>
+                                            </article>
 
-                                        <article>
-                                            <h5 className="fw-bold">
-                                                To support your success we will be providing you
-                                                with:
-                                            </h5>
-                                            <ul className={styles["job-card-list"]}>
-                                                {ele.SupportList.map((item: any, i: any) => {
-                                                    return <li key={i}>{item}</li>;
-                                                })}
-                                            </ul>
-                                        </article>
+                                            {/*<article>*/}
+                                            {/*    <ul>*/}
+                                            {/*        <li className={styles['culture']}>*/}
+                                            {/*            The culture you will be a part of at SkyIT is*/}
+                                            {/*            unmatched. We embrace diverse, skilled, and talented*/}
+                                            {/*            team members like yourself who take pride in*/}
+                                            {/*            delivering excellent results.*/}
+                                            {/*        </li>*/}
+                                            {/*    </ul>*/}
+                                            {/*</article>*/}
 
-                                        <article>
-                                            <ul>
-                                                <li className={styles['culture']}>
-                                                    The culture you will be a part of at SkyIT is
-                                                    unmatched. We embrace diverse, skilled, and talented
-                                                    team members like yourself who take pride in
-                                                    delivering excellent results.
-                                                </li>
-                                            </ul>
-                                        </article>
+                                            <article>
+                                                <h5 className="fw-bold">Day in the life:</h5>
+                                                <ul className={styles["job-card-list"]}>
+                                                    {ele.DayInLife.map((item: any, i: any) => {
+                                                        return <li key={i}>{item}</li>;
+                                                    })}
+                                                </ul>
+                                            </article>
 
-                                        <article>
-                                            <h5 className="fw-bold">Day in the life:</h5>
-                                            <ul className={styles["job-card-list"]}>
-                                                {ele.DayInLife.map((item: any, i: any) => {
-                                                    return <li key={i}>{item}</li>;
-                                                })}
-                                            </ul>
-                                        </article>
+                                            <article>
+                                                <h5 className="fw-bold">What we are looking for:</h5>
+                                                <ul className={styles["job-card-list"]}>
+                                                    {ele.WhatWeLook.map((item: any, i: any) => {
+                                                        return <li key={i}>{item}</li>;
+                                                    })}
+                                                </ul>
+                                            </article>
 
-                                        <article>
-                                            <h5 className="fw-bold">What we are looking for:</h5>
-                                            <ul className={styles["job-card-list"]}>
-                                                {ele.WhatWeLook.map((item: any, i: any) => {
-                                                    return <li key={i}>{item}</li>;
-                                                })}
-                                            </ul>
-                                        </article>
+                                            <article className="">
+                                                {ele.Note.length! ? (
+                                                    <>
+                                                        <h5>Note:</h5>
+                                                        <ul>
+                                                            <li className={styles['note']}>{ele.Note}</li>
+                                                        </ul>
+                                                    </>
+                                                ) : null}
+                                            </article>
+                                        </div>
 
-                                        {/*<article>
-                                        <h5 className="fw-bold">Key Details</h5>
-                                        <ul className="list-unstyled">
-                                            <li>Job Type: {ele.JobType}</li>
-                                            <li>Salary: {ele.Salary}</li>
-                                            <li>Location: {ele.Location}</li>
-                                        </ul>
-                                    </article>*/}
-
-                                        <article className="">
-                                            {/*<h5>
-                                            You are a key player in our company as you help us
-                                            accomplish and expand our mission to impact the
-                                            Fleet Industry in not only Canada but all over the
-                                            world!
-                                        </h5>
-                                        <h5 className="mb-4">
-                                            For YOU, even Space is NOT the limit!
-                                        </h5>*/}
-                                            {ele.Note.length! ? (
-                                                <>
-                                                    <h5>Note:</h5>
-                                                    <ul>
-                                                        <li className={styles['note']}>{ele.Note}</li>
-                                                    </ul>
-                                                </>
-                                            ) : null}
-                                        </article>
-
-                                        {/*<footer className="d-flex flex-column align-items-center">
-                                        <p>
-                                            If you have what it takes to make a difference send
-                                            your resume to admin@skyit.services
-                                        </p>
-                                        {/*<p>Send your resume to admin@skyit.services</p>
-                                        <Button
-                                            variant=""
-                                            href="mailto:admin@skyit.services?subject=Job Application"
-                                            className={styles["btn-about"]}
-                                        >
-                                            Apply Now
-                                        </Button>
-                                    </footer>*/}
                                         <div className="text-center">
                                             <Button variant="" type="submit" style={{
                                                 border: "none",
