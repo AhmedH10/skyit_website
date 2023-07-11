@@ -215,6 +215,7 @@
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
+    flex-direction: row;
     margin-bottom: 1px;
     margin-top: 2rem;
     max-width: 100%;
@@ -367,5 +368,12 @@
   @media (min-width: 1319px) {
     .nav {
       margin-bottom: 1rem;
+    }
+  }
+
+  @media (max-width:601px)
+  {
+    .row>*{
+      flex: 0 0 33.333333%;
     }
   }
