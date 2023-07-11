@@ -20,7 +20,7 @@ const EmpowerCard: React.FC<Props> = ({ text, button }) => {
                     </Card>
                     <div className="buttonContainer text-center">
                         <Button style={{background: 'transparent', border: 'none'}}>
-                            <img className={styles['btn']} src='https://www.linkpicture.com/q/button_12.png' alt="Button Image" />
+                            <img className={styles['btn']} src="https://i.ibb.co/RPgxLkJ/button-2.png" alt="Button Image" />
                         </Button>
                     </div>
                 </Card>
