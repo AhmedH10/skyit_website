@@ -101,7 +101,7 @@ const Sustainability: NextPage = () => {
         </div>
 
         <div className={style["graph-container"]}>
-          <p className={style["graph-tittle"]}>Live Carbon Clock</p>
+          <p className={style["graph-title"]}>Live Carbon Clock</p>
           <div className={style["carbon-div"]}>
             <p className={style["graph-text"]}>CO2 EMISSIONS (TONNES/SEC)</p>
             <p className={style["graph-number"]} >1,337</p>

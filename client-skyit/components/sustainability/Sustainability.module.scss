@@ -193,8 +193,8 @@
   .title {
     font-size: x-small;
   }
-  .graph-tittle {
-    font-size: 13px;
+  .graph-title {
+    font-size: x-small;
   }
   .graph-text {
     font-size: 25px;
@@ -251,7 +251,7 @@
     font-size: 13px;
     line-height: 20px;
   }
-  .graph-tittle {
+  .graph-title {
     font-size: 12px;
   }
   .graph-text-lower {
@@ -279,8 +279,8 @@
     font-size: 18px;
     line-height: 20px;
   }
-  .graph-tittle {
-    font-size: 12px;
+  .graph-title {
+    font-size: 18px;
   }
   .graph-text-lower {
     margin-bottom: 0;
@@ -295,7 +295,7 @@
 
 }
 
-.graph-tittle {
+.graph-title {
   color: #00CF9D
 }
 
@@ -322,8 +322,8 @@
     font-size: 33px;
     padding-left: 24%;
   }
-  .graph-tittle {
-    font-size: 40px;
+  .graph-title {
+    font-size: 43px;
     padding-bottom: 40px;
   }
 
@@ -364,8 +364,8 @@
     font-size: 21px;
     padding-left: 25%;
   }
-  .graph-tittle {
-    font-size: 26px;
+  .graph-title {
+    font-size: 28px;
     padding-bottom: 27px;
   }
 
@@ -406,7 +406,7 @@
     font-size: 19px;
     padding-left: 25%;
   }
-  .graph-tittle {
+  .graph-title {
     font-size: 26px;
     padding-bottom: 27px;
   }
@@ -429,6 +429,7 @@
     padding-bottom: 30px;
   }
 }
+
 //@media screen and (min-width: 768px) {
 //  .graph-tittle {
 //    font-size: 28px;
