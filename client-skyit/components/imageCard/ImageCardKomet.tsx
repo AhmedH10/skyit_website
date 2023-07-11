@@ -11,7 +11,7 @@ import Footer from "../shared/footer/Footer";
 import fillerText from "../../public/assets/Group 411 (1).png";
 import KometRobot from "../../public/assets/Komet_Robot.png";
 import KometPhone from "../../public/assets/komet_phone.png";
-import KometTitle from "../../public/assets/image 61.png";
+import KometTitle from "../../public/assets/image 60 (2).png";
 import komet_phone from "../../public/assets/Group 495.png"
 import Head from "next/head";
 import IsMobileDevice from "../shared/utils/mobile_util";
@@ -70,6 +70,8 @@ const KometCard: React.FC<Props> = ({
                     <Image
                         src={KometTitle}
                         alt="title"
+                        height={screenWidth * 0.45 * (217 / 653)}
+                        width={screenWidth * 0.45}
                     />
                 </div>
                 <div style={{ display: 'flex', flex: 1, justifyContent: 'center', alignItems: 'center' }}>
