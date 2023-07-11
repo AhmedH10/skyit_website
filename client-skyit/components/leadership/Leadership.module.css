@@ -376,12 +376,79 @@
     .row>*{
       flex: 0 0 33.333333%;
     }
+
+    .row2>*{
+      flex: 0 0 33.333333%;
+    }
+
+    .row .img1 .img2 {
+      
+    }
+
+    .row .text1 {
+
+    }
+
+    .row .text2 {
+
+    }
+
+    .row2 .img1 .img2 {
+      
+    }
+
+    .row2 .text1 {
+
+    }
+
+    .row2 .text2 {
+
+    }
   }
 
   @media (max-width:329px)
   {
-    .row>*{
+    .row .row2{
       /* flex: 0 0 12%; */
+      flex: 0 0 33.333333%;
       width: 18%;
+    }
+
+    .row .row {
+      flex: 0 0 33.333333%;
+      width: 25%;
+    }
+
+    .row .img1 .img2 {
+
+    }
+
+    .row .text1 {
+
+    }
+
+    .row .text2 {
+
+    }
+
+    .row2 .img1 .img2 {
+      
+    }
+
+    .row2 .text1 {
+
+    }
+
+    .row2 .text2 {
+
+    }
+  }
+
+  @media (max-width:419px) and (min-width:330px)
+  {
+    .row .row
+    {
+      flex: 0 0 33.333333%;;
+      width: 50px;
     }
   }
