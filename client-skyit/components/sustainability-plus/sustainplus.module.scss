@@ -34,9 +34,27 @@
     text-shadow: 0px 4px 11.27px #48A7FF;
   }
 
+  @media (min-width: 500px){
+    .title {
+      font-size: 31px;
+    }
+
+    .text {
+      font-size: 21px;
+    }
+  }
+
   @media (min-width:768px) {
     .title, .text {
     padding-right: 1rem;
+    }
+
+    .title {
+      font-size: 41px;
+    }
+
+    .text {
+      font-size: 26px;
     }
 
     .page2-text {
@@ -273,4 +291,8 @@
     .mission-div {
       margin-top: 10%;
     }
+  }
+
+  .footer {
+    margin-top: 7rem;
   }
