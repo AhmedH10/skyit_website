@@ -19,7 +19,6 @@ const ContactForm = () => {
   return (
     <>
       <div className={styles["stars-background"]}>
-        <h2 className={styles["title"]}></h2>
         <div className={styles["contact-grid"]}>
           <div>
             <Container>
@@ -62,7 +61,7 @@ const ContactForm = () => {
                   }
                 }}
               >
-                <Form.Group className="mt-5">
+                <Form.Group className="mt-0">
                   <FloatingLabel
                     controlId="floatingInput"
                     label="Your Name"
@@ -156,8 +155,8 @@ const ContactForm = () => {
             className="d-flex justify-content-between"
             style={{ margin: "12% 0 8% 0"}}
             >
-            <Col xs={5} className="text-white pe-2">
-              <div>
+            <Col xs={5} className="text-white pe-2" style={{paddingLeft:"10%"}}>
+              <div >
                 <h4 className={styles.address}>Address</h4>
               </div>
               <div className={styles['body']}>
@@ -167,13 +166,15 @@ const ContactForm = () => {
                 <div>8:30AM-5:30PM (MST)</div>
               </div>
             </Col>
-            <Col xs={6} className="text-white ps-2">
+            <Col xs={6} className="text-white ps-2" >
+              <div className={styles.contactInfo} >
               <div>
                 <h4 className={styles.hours}>Contact Information</h4>
               </div>
               <div className={styles['body']}>
                 <div>Email: partners@skyit.services</div>
                 <div>Phone: 403-607-9747</div>
+              </div>
               </div>
             </Col>
           </Row>          

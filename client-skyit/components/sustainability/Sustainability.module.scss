@@ -1,16 +1,17 @@
 @import "/styles/variables.scss";
+
 @font-face {
   font-family: Inter;
   src: url('https://fonts.googleapis.com/css?family=Inter');
- }
+}
 
- .nav {
+.nav {
   display: block;
   position: relative;
   z-index: 999999;
 }
 
- .title-div {
+.title-div {
   display: flex;
   justify-content: center;
   align-items: center;
@@ -18,17 +19,17 @@
   font-family: Inter;
   // background: url('../../public/assets/vine\ 11\ \(1\).png');
   // background-repeat: no-repeat;
- }
+}
 
- .title-vine {
+.title-vine {
   background-color: transparent;
   background-repeat: no-repeat;
- }
+}
 
 .right-div {
   display: flex;
   flex-direction: column;
-  justify-content:end;
+  justify-content: end;
   font-family: Inter;
   align-items: end;
   height: auto;
@@ -39,19 +40,18 @@
   background-color: transparent;
 }
 
-
 .page-title {
   color: #CEE8FF;
   font-weight: bold;
   color: #CEE8FF;
   text-shadow: 0px 4px 11.27px #48A7FF;
-  font-size: 21px !important;
+  font-size: 21px;
   margin-top: 0%;
   text-align: center;
 }
 
 .page-title-desc {
-  font-size: 16px !important;
+  font-size: 16px;
   color: white;
   text-align: left;
   margin-right: 7%;
@@ -61,51 +61,40 @@
 
 .title {
   font-family: Inter;
-  font-size: 18px !important;
+  font-size: 18px;
   color: #00CF9D;
   text-shadow: 0px 0px 11.2935px #48A7FF;
   display: flex;
   justify-content: right;
   align-items: end;
   text-align: right;
+  padding-left: 90px;
 }
 
 .text {
-  font-size: 14px !important;
+  font-size: 14px;
   display: flex;
   justify-content: right;
   align-items: end;
   text-align: right;
 }
 
-@media (max-width: 600px){
-  .title {
-    font-size: 1rem;
-    margin-bottom: 5%;
-  }
-  .page-title {
-    font-size: 2rem;
-  }
-  .text {
-    font-size: 0.7rem;
-    margin-bottom: 85%;
-  }
-  .page-title-desc{
-    font-size: 1rem;
-  }
-}
 
-@media (min-width: 770px){
+@media screen and (min-width: 770px) {
   .title {
-    font-size: 2.5rem;
+    font-size: 1.5rem;
     margin-bottom: 5%;
+    padding-left: 120px;
+
   }
   .page-title {
     font-size: 3rem;
   }
+
   .text {
     font-size: 1.5rem;
     margin-bottom: 30%;
+    padding-left: 55%;
   }
   .page-title-desc {
     font-size: 2rem;
@@ -122,6 +111,10 @@
 .graph-container {
   height: 100%;
   width: 100%;
+  text-align: center;
+  font-weight: bold;
+  margin-bottom: 15%;
+  margin-top: 10%;
 }
 
 .graph-text {
@@ -129,16 +122,23 @@
   filter: drop-shadow(0 0 0.75rem #00CF9D);
   margin-bottom: 0;
 }
+.graph-text-lower{
+  filter: drop-shadow(0 0 0.75rem #00CF9D);
+
+}
+
+.graph-number {
+  position: relative;
+  filter: drop-shadow(0 0 0.75rem #00CF9D);
+  margin-bottom: 0;
+  font-size: 50px;
+}
 
 .carbon-div {
   background-image: url(https://www.linkpicture.com/q/SkyIT-Assets-3-1.png);
   background-repeat: no-repeat;
   background-position: center;
   background-size: 300px 220px;
-}
-
-.graph-text {
-  text-align: center;
 }
 
 .arrow-container {
@@ -171,33 +171,42 @@
   background-color: transparent;
 }
 
-@media screen and (min-width:601px) and (max-width:770px)
-{
+@media screen and (min-width: 601px) and (max-width: 769px) {
   .right-div {
     margin-bottom: 20%;
   }
+  .text {
+    padding-left: 50%;
+  }
 }
 
-@media screen and (max-width:600px)
-{
+@media screen and (max-width: 600px) {
   .right-div {
     margin-bottom: -30%;
   }
 }
 
-@media screen and (max-width:294px)
-{
+
+@media screen and (max-width: 279px) {
   .question-div .title {
     font-size: small;
   }
+
   .title {
     font-size: x-small;
   }
-
+  .graph-title {
+    font-size: x-small;
+  }
+  .graph-text {
+    font-size: 25px;
+  }
+  .graph-number {
+    font-size: 33px;
+  }
   .text {
     font-size: xx-small;
   }
-
   .page-title {
     font-size: 1rem;
   }
@@ -207,9 +216,247 @@
   }
 }
 
-@media screen and (max-width:258px)
-{
+@media screen and (min-width: 280px) and (max-width: 420px) {
+  .right-div {
+    margin-bottom: 10%;
+  }
+  .page-title {
+    font-size: 1rem;
+    margin-bottom: 30px;
+  }
+  .page-title-desc {
+    font-size: .7rem;
+    margin-left: 40px;
+    margin-right: 30px;
+  }
+
+  .right-div {
+    width: 260px;
+
+    .title {
+      padding-left: 65px;
+      font-size: 12px;
+    }
+
+    .text {
+      font-size: 0.6rem;
+      //margin-bottom: 100%;
+      padding-left: 45%;
+    }
+  }
+
+  .graph-number {
+    font-size: 27px;
+  }
+  .graph-text {
+    padding-top: 10px;
+    font-size: 13px;
+    line-height: 20px;
+  }
+  .graph-title {
+    font-size: 12px;
+  }
+  .graph-text-lower {
+    margin-bottom: 0;
+    font-size: 14px;
+  }
+}
+@media screen and (min-width: 360px) and (max-width: 600px) {
+  .title {
+    font-size: 18px;
+    padding-left: 0;
+  }
+  .text {
+    font-size: 15px;
+    padding-left: 23%;
+  }
+  .right-div {
+    margin-bottom: 20%;
+  }
+  .graph-number {
+    font-size: 36px;
+  }
+  .graph-text {
+    padding-top: 10px;
+    font-size: 18px;
+    line-height: 20px;
+  }
+  .graph-title {
+    font-size: 18px;
+  }
+  .graph-text-lower {
+    margin-bottom: 0;
+    font-size: 19px;
+  }
+}
+
+@media screen and (max-width: 258px) {
   .question-div .title {
     font-size: x-small;
   }
+
 }
+
+.graph-title {
+  color: #00CF9D
+}
+
+.page-title-desc {
+  font-weight: 400;
+
+}
+
+@media screen and (min-width: 1024px) {
+
+  .page-title {
+    font-size: 3.5rem;
+    margin-bottom: 60px;
+  }
+  .page-title-desc {
+    font-size: 40px;
+
+  }
+  .title {
+    font-size: 43px;
+    padding-left: 0;
+  }
+  .text {
+    font-size: 33px;
+    padding-left: 24%;
+  }
+  .graph-title {
+    font-size: 43px;
+    padding-bottom: 40px;
+  }
+
+  .graph-text {
+    font-size: 48px;
+    font-weight: 600;
+    line-height: 60px;
+    padding-top: 30px;
+
+  }
+  .graph-number {
+    font-size: 108px;
+    font-weight: 600;
+
+  }
+  .graph-text-lower {
+    text-shadow: 0px 4px 15px #3D917D;
+    font-size: 58px;
+    line-height: 20px;
+    padding-bottom: 50px;
+  }
+}
+
+@media screen and (min-width: 820px) and (max-width: 1023px) {
+  .page-title {
+    font-size: 3rem;
+    margin-bottom: 60px;
+  }
+  .page-title-desc {
+    font-size: 28px;
+
+  }
+  .title {
+    font-size: 28px;
+    padding-left: 0;
+  }
+  .text {
+    font-size: 21px;
+    padding-left: 25%;
+  }
+  .graph-title {
+    font-size: 28px;
+    padding-bottom: 27px;
+  }
+
+  .graph-text {
+    font-size: 35px;
+    font-weight: 600;
+    line-height: 50px;
+    padding-top: 30px;
+
+  }
+  .graph-number {
+    font-size: 76px;
+    font-weight: 600;
+
+  }
+  .graph-text-lower {
+    font-size: 42px;
+    line-height: 18px;
+    padding-bottom: 30px;
+  }
+
+}
+
+@media screen and (min-width: 760px) and (max-width: 819px) {
+  .page-title {
+    font-size: 2.6rem;
+    margin-bottom: 55px;
+  }
+  .page-title-desc {
+    font-size: 26px;
+
+  }
+  .title {
+    font-size: 26px;
+    padding-left: 0;
+  }
+  .text {
+    font-size: 19px;
+    padding-left: 25%;
+  }
+  .graph-title {
+    font-size: 26px;
+    padding-bottom: 27px;
+  }
+
+  .graph-text {
+    font-size: 35px;
+    font-weight: 600;
+    line-height: 50px;
+    padding-top: 30px;
+
+  }
+  .graph-number {
+    font-size: 76px;
+    font-weight: 600;
+
+  }
+  .graph-text-lower {
+    font-size: 42px;
+    line-height: 18px;
+    padding-bottom: 30px;
+  }
+}
+
+//@media screen and (min-width: 768px) {
+//  .graph-tittle {
+//    font-size: 28px;
+//    margin-bottom: 40px
+//  }
+//  .graph-container {
+//    font-size: 30px;
+//  }
+//  .graph-number {
+//    font-size: 65px;
+//    font-weight: 700;
+//  }
+//  .graph-text {
+//    font-size: 28px;
+//    font-weight: 700;
+//  }
+//  .graph-text-lower {
+//    font-size: 38px;
+//    padding-top: 0
+//  }
+//}
+
+//.page-title{
+//  font-size: 40px;
+//}
+//.graph-number{font-size: 50px}
+
+

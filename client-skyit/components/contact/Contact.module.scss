@@ -1,23 +1,25 @@
 @import "/styles/variables.scss";
 
 @font-face {
- font-family: 'Inter';
- src: url('https://fonts.googleapis.com/css?family=Inter');
+  font-family: 'Inter';
+  src: url('https://fonts.googleapis.com/css?family=Inter');
 }
 
-  .title {
-    color: #CEE8FF;
-    text-align: center;
-    padding-top: 50rem;
-    //padding-bottom: 2.5rem;
-  }
+.title {
+  color: #CEE8FF;
+  text-align: center;
+  padding-top: 50rem;
+  //padding-bottom: 2.5rem;
+}
+
 // }
 
-.Nav{
+.Nav {
   position: relative;
   z-index: 999999;
   display: block;
 }
+
 .contact-form {
   grid-area: form;
   font-size: 20px;
@@ -95,17 +97,24 @@
   max-width: 60%;
   max-height: 50%;
 }
+
 /*Text Sizes*/
-.address{
+.address {
   font-size: 170%;
   font-weight: bold;
   margin-left: 3%;
 }
-.hours{
+
+.pe-2 {
+  padding-left: 5% !important;
+}
+
+.hours {
   font-size: 170%;
   margin-left: 3%;
   font-weight: bold;
 }
+
 .body {
   font-size: 130%;
   margin-left: 3%;
@@ -137,39 +146,38 @@
   }
 }
 
-.wholeDivBackground{
+.wholeDivBackground {
   background-color: black;
   background-image: url('../../public/assets/contact-backg.png');
-  background-size: 90% auto;
+  background-size: 100% auto;
   background-position: center;
   font-family: Inter;
   position: relative;
-    // width:116%;
+  // width:116%;
   // background-repeat: no-repeat;
   // width: 100%;
   // height: 100%;
 }
 
-.backgroundImage{
-  //background: url('../../public/assets/Plane-updated.png');
-  background-image: url('../../public/assets/PlaneViews.png');
-  //border-radius: 174.5px;
-  background-repeat: no-repeat;
-  background-size: 50% auto;
-  background-position: center;
+.plane-window {
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
-.Form{
-  padding-top: 150rem;
+.Form {
+  padding-top: 0rem;
 }
 
-@media screen and (max-width: 1310px){
+@media screen and (max-width: 1310px) {
+
   /*.backgroundImage{
     margin-top: -90rem;
   }*/
-  .Form{
-    padding-top: 110rem;
+  .Form {
+    padding-top: 0rem;
   }
+
   /*.title{
     padding-top: 25rem;
     font-family: 'Inter';
@@ -184,23 +192,30 @@
 @media (max-width: 299px) {
   .backgroundImage {
     background-size: 90%;
-    margin-top: -50rem;
+    margin-top: 0rem;
   }
 
   .title {
     margin-top: -65rem;
   }
-  
-    /*Text Sizes*/
-    .address{
-      font-size: 50%;
-      }
-    .hours{
-      font-size: 50%;
-      }
-    .body {
-      font-size: 40%;
-      }
+
+  /*Text Sizes*/
+  .address {
+    font-size: 50%;
+  }
+
+  .hours {
+    font-size: 50%;
+  }
+
+  .body {
+    font-size: 40%;
+  }
+
+  .contactInfo {
+    padding-left: 20%;
+    margin-left: 5%;
+  }
 }
 
 @media (min-width: 300px) and (max-width: 389px) {
@@ -211,54 +226,59 @@
 
   .title {
     margin-top: -55rem;
-    
+
   }
- 
+
   /*Text Sizes*/
-    .address{
-      font-size: 80%;
-      margin-left: 1%;
-      }
-    .hours{
-      font-size: 80%;
-      margin-left: 1%;
-      }
-    .body {
-      font-size: 55%;
-      margin-left: 1%;
-      margin-right: 1%;
-      }
+  .address {
+    font-size: 80%;
+    margin-left: 1%;
+  }
+
+  .hours {
+    font-size: 80%;
+    margin-left: 1%;
+  }
+
+  .body {
+    font-size: 55%;
+    margin-left: 1%;
+    margin-right: 1%;
+  }
 }
 
 @media (min-width: 390px) and (max-width: 499px) {
   .backgroundImage {
     background-size: 90%;
-    margin-top: -55rem;
+    margin-top: 0rem;
   }
 
   .title {
     margin-top: -55rem;
   }
+
   /*Text Sizes*/
-  .address{
+  .address {
     font-size: 90%;
     margin-left: 1%;
-    }
-  .hours{
+  }
+
+  .hours {
     font-size: 90%;
     margin-left: 1%;
-    }
+  }
+
   .body {
     font-size: 70%;
     margin-left: 1%;
     margin-right: 1%;
-    }
+  }
 }
 
 @media (min-width: 500px) and (max-width: 599px) {
   .backgroundImage {
     background-size: 80%;
-    margin-top: -65rem;
+    margin-top: 0rem;
   }
 
   .title {
@@ -266,26 +286,29 @@
     margin-top: -35rem;
     margin-left: -2rem;
   }
-    /*Text Sizes*/
-  .address{
-      font-size: 110%;
-      margin-left: 1%;
-    }
-  .hours{
-      font-size: 110%;
-      margin-left: 1%;
-    }
+
+  /*Text Sizes*/
+  .address {
+    font-size: 110%;
+    margin-left: 1%;
+  }
+
+  .hours {
+    font-size: 110%;
+    margin-left: 1%;
+  }
+
   .body {
-      font-size: 90%;
-      margin-left: 1%;
-      margin-right: 1%;
-    }
+    font-size: 90%;
+    margin-left: 1%;
+    margin-right: 1%;
+  }
 }
 
 @media (min-width: 600px) and (max-width: 699px) {
   .backgroundImage {
     background-size: 80%;
-    margin-top: -75rem;
+    margin-top: 0rem;
   }
 
   .title {
@@ -293,16 +316,19 @@
     margin-top: -9rem;
     margin-left: -2rem;
   }
-      /*Text Sizes*/
-    .address{
-        font-size: 120%;
-      }
-    .hours{
-        font-size: 120%;
-      }
-    .body {
-        font-size: 100%;
-      }
+
+  /*Text Sizes*/
+  .address {
+    font-size: 120%;
+  }
+
+  .hours {
+    font-size: 120%;
+  }
+
+  .body {
+    font-size: 100%;
+  }
 
 }
 
@@ -328,14 +354,14 @@
 
   .title {
     margin-top: -20rem;
-    
+
   }
 }
 
 @media (min-width: 900px) and (max-width: 991px) {
   .backgroundImage {
     background-size: 75%;
-    margin-top: -70rem;
+    margin-top:0rem;
   }
 
   .title {
@@ -348,7 +374,7 @@
 @media (min-width: 992px) and (max-width: 1099px) {
   .backgroundImage {
     background-size: 60%;
-    margin-top: -78rem;
+    margin-top: 0rem;
   }
 
   .title {
@@ -369,11 +395,15 @@
     margin-top: -1rem;
     margin-left: -2rem;
   }
+
+  .contact-info {
+    margin-left: 105%;
+  }
 }
 
 @media (min-width: 1319px) {
   .backgroundImage {
-    margin-top: -90rem;
+    margin-top: 0rem;
   }
 
   .title {
@@ -382,6 +412,7 @@
     margin-left: -2rem;
   }
 }
+
 /*@media (min-width: 300px) and (max-width: 389px) {
   .backgroundImage {
     margin-top: -87rem;
@@ -412,13 +443,15 @@
   }
 }*/
 
-@media screen and (max-width: 600px){
+@media screen and (max-width: 600px) {
+
   /*.backgroundImage{
     margin-top: -85rem;
   }*/
-  .Form{
-    padding-top: 90rem;
+  .Form {
+    padding-top: 0rem;
   }
+
   /*.title{
     padding-top: 20rem;
     font-family: 'Inter';
@@ -430,9 +463,22 @@
   }*/
 }
 
-@media screen and (min-width:600px)
-{
+@media screen and (min-width:600px) {
   .hours {
     margin-right: 3%;
+  }
+}
+
+@media (min-width: 320px) {
+  .contactInfo {
+    padding-left: 20%;
+    margin-left: 5%;
+  }
+}
+
+@media (min-width: 1281px) {
+  .contactInfo {
+    padding-left: 20%;
+    margin-left: 20%;
   }
 }
