@@ -12,7 +12,7 @@ const BannerSustainabilityPlus = (
     subtitle,
     }
 ) => {
-    
+
     const router = useRouter();
 
     return(
@@ -24,9 +24,7 @@ const BannerSustainabilityPlus = (
                         <Image src={arrow} alt="Button Image" style={{backgroundColor: "transparent"}}/>
                     </button>
                 </div>
-                <div className={style["page2-text"]}>
-                    <p style={{color: "#CEE8FF", fontSize: '13px'}}>Page 2</p>
-                </div>
+                <p className={style["page2-text"]}>Page 2</p>
             </div>
             <div className={styles['text']}>
                 <h1 className={styles['title']}>{title}</h1>

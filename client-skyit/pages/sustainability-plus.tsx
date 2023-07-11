@@ -76,9 +76,9 @@ const SustainabilityPlus: NextPage = () => {
             <Image alt="image" src={asteroid} />
           </div>
         </div>
-
-        <Footer />
-
+        <div className={style["footer"]}>
+          <Footer />
+        </div>
       </div>
     </>
   );
