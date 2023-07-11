@@ -55,7 +55,7 @@ const Leadership: NextPage = () => {
   {
     imageUrl: "https://www.linkpicture.com/q/Group-11_4.png",
     altText: "Aayush Koneripalli",
-    name: "Aayush Koneripalli”",
+    name: "Aayush Koneripalli",
     description: "Business Development Intern",
   },{
     imageUrl: "https://www.linkpicture.com/q/Group-12_1.png",
@@ -66,7 +66,7 @@ const Leadership: NextPage = () => {
 {
     imageUrl: "https://www.linkpicture.com/q/Group-13_3.png",
     altText: "Abril Rodriguez",
-    name: "”Abril Rodriguez",
+    name: "Abril Rodriguez",
     description: "Human Resources",
 },
 {
