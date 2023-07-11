@@ -1525,6 +1525,9 @@
   //     width: 70%;
   //     margin-top: 60%;
   // }
+  .OrionText{
+    margin-bottom: -5rem;
+  }
 
 
 
@@ -1537,7 +1540,18 @@
 
 @media screen and (max-width: 1104px) //Orion Phone not outside page anymore
 {
-
+  .rotate-plane{
+    transform: scale(1.0);
+    overflow: visible;
+  }
+  .sate-white{
+    transform: scale(1.9);
+    overflow-y: visible;
+  }
+  .yellow-sate{
+    transform: scale(1.2) ;
+    overflow: visible;
+  }
 }
 
 @media screen and (max-width:860px) //Orion and Phone not in one line
@@ -2657,4 +2671,17 @@
   //   position: absolute;
   //   margin-top: 10%;
   // }
+}
+.subCategories{
+  margin-top: 10rem;
+}
+
+.OrionText{
+
+}
+.OrionDuoText{
+
+}
+.KometText{
+
 }

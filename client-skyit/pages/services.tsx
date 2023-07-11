@@ -17,6 +17,9 @@ import Work from "../public/assets/company.png";
 import WorkedCard from "../components/imageCard/ImageCardWorked";
 import Image from "next/image";
 import Navigation from "../components/shared/nav/Navigation_v2";
+import LeftCard from "../components/services/leftCard";
+import RightCard from "../components/services/rightCard";
+import { Left } from "react-bootstrap/lib/Media";
 
 const ServicesBanner = {
   background: BackgroundImage,
@@ -26,23 +29,19 @@ const ServicesBanner = {
   text: "SkyIT offers innovative aviation services for Greenhouse Gas Management of fleet using machine learning.",
   button: "",
 };
-const CardPlane = {
+const Orion = {
   title: "Orion",
-  text: "SkyIT connects pilots with trusted airlines through online application services.",
-  image: counsultingImage,
+  text: "SkyIT connects pilots with trusted airlines through online application services."
 };
 
-const Satellite1 = {
+const Komet = {
   title: "Komet ",
   text: "Fleet Services utilize Clean Technologies for asset management and emissions reduction while streaming your operations.",
-  image: satellite1,
-  image2: kometlogo,
 };
 
-const Satellite2 = {
+const OrionDuo = {
   title: "Orion Duo",
   text: "SkyIT applies industry standard training to our Flight Schools.",
-  image: satellite2,
 };
 
 
@@ -84,12 +83,19 @@ const Services: NextPage = () => {
               </h4 >
             </div>
           </div>
-
-          <div className={styles["services-airs"]}>
-            
-            <ServiceCard {...CardPlane} />
-            <SatelliteCard {...Satellite2} />
-            <SateCard {...Satellite1} />
+          <div className={styles['subCategories']}>
+            <div className={styles['OrionText']}>
+              <Image alt="image" src={counsultingImage} className={styles["rotate-plane"]} />
+              <RightCard {...Orion}/>
+            </div>
+            <div className={styles['OrionDuoText']}>
+              <Image alt="image" src={satellite2} className={styles["OrionDuoPlane"]} />
+              <LeftCard {...OrionDuo} />
+            </div>
+            <div className={styles['KometText']}>
+              <Image alt="image" src={satellite1} className={styles["yellow-sate"]} />
+              <RightCard {...Komet} />
+            </div>
           </div>
 
           <div className={styles["partner"]}>

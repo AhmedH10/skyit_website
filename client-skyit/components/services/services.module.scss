@@ -1,0 +1,58 @@
+@font-face {
+    font-family: Inter;
+    src: url('https://fonts.googleapis.com/css?family=Inter');
+}
+
+.rightCard{
+    margin-right: 2rem;
+}
+
+.rightTitle{
+    color: #FFF;
+    text-align: right;
+    font-family: Inter;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 98.523%;
+    
+}
+
+.rightText{    
+    color: #FFF;
+    text-align: right;
+    font-family: Inter;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 150%;
+    width: 300px;
+    margin-left: auto;
+
+}
+
+.leftCard{
+    margin-left: 2rem;
+
+}
+
+.leftTitle{
+    color: #FFF;
+    text-align: left;
+    font-family: Inter;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 98.523%;
+}
+.leftText{
+    color: #FFF;
+    text-align: left;
+    font-family: Inter;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 150%;
+    width: 300px;
+    margin-right: auto;
+}
