@@ -89,12 +89,15 @@ const Services: NextPage = () => {
               <RightCard {...Orion}/>
             </div>
             <div className={styles['OrionDuoText']}>
+            
               <Image alt="image" src={satellite2} className={styles["OrionDuoPlane"]} />
               <LeftCard {...OrionDuo} />
             </div>
             <div className={styles['KometText']}>
               <Image alt="image" src={satellite1} className={styles["yellow-sate"]} />
-              <Image alt="image" src={kometlogo} />
+              <div className={styles["komet-logo"]}>
+              <Image alt="image" src={kometlogo}/>
+              </div>
               <RightCard {...Komet} />
             </div>
           </div>

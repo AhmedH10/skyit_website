@@ -573,7 +573,10 @@
 
 //Services
 
-
+.rotate-plane{
+  transform: scale(1.0);
+  display: inline;
+}
 .services-background {
 
     font-family: Inter;
@@ -1257,13 +1260,18 @@
   .hand-banner{
     margin-top: 0%;
   }
+  
+  
 }
 
 @media screen and (max-width:600px) {
+  .OrionDuoText{
+    margin-top: 5%;
+  }
   .komet-logo{
     margin-left: 20%;
-    margin-top: 20%;
-    transform: translateY(160%) scale(0.8);
+    padding-top: 0%;
+    transform: translateY(50%) scale(0.8);
     overflow-y: visible;
 
   }
@@ -1355,19 +1363,14 @@
     margin-top: 0%;
   }
 
-  .shift-right{
-    margin-left: 10%;
-  }
-  .shift-up{
-    margin-top: -20%;
-    margin-left: 10%;
-  }
+  
   .yellow-sate{
-    transform: scale(1.2) ;
+    transform: scale(1.2) translate(20px, 0px) ;
+    overflow: visible;
   }
 
   .rotate-plane{
-    transform: scale(1.0);
+    transform: scale(1.0) translate(20px, 0px) ;
     overflow: visible;
 
   }
