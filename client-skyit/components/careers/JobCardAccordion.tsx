@@ -92,29 +92,29 @@ const JobCardAccordion: React.FC<Props> = ({info, info2, area}) => {
                                                                        iconWidth={'0'}
                                                                        innerMargin={'0'}
                                                                        textSize={m ? '9px' : '14px'}/>
-                                                <div style={{width: '8px'}}></div>
+                                                <div style={{width: m ? '8px' : '16px'}}></div>
                                                 {/*@ts-ignore('all')*/}
                                                 <ButtonCareerComponent buttonIcon={Time} buttonText={ele.Skill}
                                                                        buttonHeight={m ? '25px' : '42px'}
-                                                                       buttonWidth={m ? '50px' : '160px'}
+                                                                       buttonWidth={m ? '50px' : '80px'}
                                                                        iconHeight={'0'}
                                                                        iconWidth={'0'}
                                                                        innerMargin={'0'}
                                                                        textSize={m ? '9px' : '14px'}/>
-                                                <div style={{width: '8px'}}></div>
+                                                <div style={{width: m ? '8px' : '16px'}}></div>
                                                 {/*@ts-ignore('all')*/}
                                                 <ButtonCareerComponent buttonIcon={Time} buttonText={ele.Skill}
                                                                        buttonHeight={m ? '25px' : '42px'}
-                                                                       buttonWidth={m ? '50px' : '160px'}
+                                                                       buttonWidth={m ? '50px' : '80px'}
                                                                        iconHeight={'0'}
                                                                        iconWidth={'0'}
                                                                        innerMargin={'0'}
                                                                        textSize={m ? '9px' : '14px'}/>
-                                                <div style={{width: '8px'}}></div>
+                                                <div style={{width: m ? '8px' : '16px'}}></div>
                                                 {/*@ts-ignore('all')*/}
                                                 <ButtonCareerComponent buttonIcon={Time} buttonText={ele.Skill}
                                                                        buttonHeight={m ? '25px' : '42px'}
-                                                                       buttonWidth={m ? '50px' : '160px'}
+                                                                       buttonWidth={m ? '50px' : '80px'}
                                                                        iconHeight={'0'}
                                                                        iconWidth={'0'}
                                                                        innerMargin={'0'}
