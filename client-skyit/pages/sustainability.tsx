@@ -54,7 +54,7 @@ const Sustainability: NextPage = () => {
         <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter" />
       </Head>
 
-      <div style={{ backgroundColor: "black" }}>
+      <div style={{ backgroundColor: "black", fontFamily: "Inter"}}>
         <div className={style['nav']}>
           <Nav/>
         </div>
