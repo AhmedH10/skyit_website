@@ -56,3 +56,39 @@
     width: 300px;
     margin-right: auto;
 }
+
+@media screen and (min-width: 500px)  {
+    .rightTitle{
+        font-size: 31px;
+        font-weight: 700;
+    }
+    .rightText{
+        font-size: 22px;
+        font-weight: 350;
+    }
+    .leftTitle{
+        font-size: 31px;
+    }
+    .leftText{
+        font-size: 22px;
+        font-weight: 350;
+    }
+}
+
+@media screen and (min-width: 700px)  {
+    .rightTitle{
+        font-size: 41px;
+    }
+    .rightText{
+        font-size: 27px;
+        font-weight: 350;
+    }
+    .leftTitle{
+        font-size: 41px;
+    }
+    .leftText{
+        font-size: 27px;
+        font-weight: 350;
+    }
+}
+
