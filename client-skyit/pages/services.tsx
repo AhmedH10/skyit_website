@@ -85,20 +85,27 @@ const Services: NextPage = () => {
           </div>
           <div className={styles['subCategories']}>
             <div className={styles['OrionText']}>
+              <div className={styles['OrionPic']}>
               <Image alt="image" src={counsultingImage} className={styles["rotate-plane"]} />
+              </div>
               <RightCard {...Orion}/>
             </div>
             <div className={styles['OrionDuoText']}>
-            
+              <div className={styles['OrionDuoPic']}>
               <Image alt="image" src={satellite2} className={styles["OrionDuoPlane"]} />
+              </div>
               <LeftCard {...OrionDuo} />
             </div>
             <div className={styles['KometText']}>
+              <div className={styles["komet-sate"]}>
               <Image alt="image" src={satellite1} className={styles["yellow-sate"]} />
+              </div>
               <div className={styles["komet-logo"]}>
               <Image alt="image" src={kometlogo}/>
               </div>
+              <div className={styles["komet-desc"]}>
               <RightCard {...Komet} />
+              </div>
             </div>
           </div>
 
