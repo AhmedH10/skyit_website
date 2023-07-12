@@ -85,7 +85,9 @@
   .right-div .title {
     font-size: 18px;
   }
-
+  .right-div:last-child .title {
+    margin-left: 10%;
+  }
   .title:last-child {
     // margin-left: -10%;
   }
@@ -103,7 +105,6 @@
   .right-div .title {
     font-size: xx-large;
   }
-
   .page-title {
     font-size: xx-large;
     }
@@ -268,8 +269,12 @@
 
 @media (min-width:421px) and (max-width:519px)
 {
-  .title:first-child {
+  .right-div:first-child .title{
     margin-left: -49%;
+  }
+
+  .right-div:last-child .title {
+    margin-left: 10%;
   }
 }
 
@@ -358,6 +363,13 @@
   }
 }
 
+@media screen and (min-width:600px) and (max-width:1000px)
+{
+  .right-div:last-child .title {
+    margin-left: -30%;
+  }
+
+}
 
 @media screen and (max-width: 279px) {
   .question-div .title {
@@ -400,6 +412,10 @@
     font-size: .7rem;
     margin-left: 40px;
     margin-right: 30px;
+  }
+
+  .right-div:last-child .title {
+    margin-left: 10%;
   }
 
   .right-div {
