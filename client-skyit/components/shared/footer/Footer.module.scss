@@ -372,17 +372,17 @@
     }
   }
 
-  @media (min-width: 281px) and (max-width: 320px) {
+  @media (min-width: 281px) and (max-width: 319px) {
   
     /* smartphones, portrait iPhone, portrait 480x320 phones (Android) */
     .image {
         position: relative;
-        margin-left: 5%;
-        width: 55%;
-        padding-bottom: 25%;
-        margin-top: -15%;
-        transform: scale(1.3);
-        top: 4rem;
+    margin-left: 2%;
+    width: 55%;
+    padding-bottom: 25%;
+    margin-top: -15%;
+    transform: scale(1);
+    top: 3rem;
     }
   
     .footer-line {
