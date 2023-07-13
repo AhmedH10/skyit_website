@@ -3,7 +3,6 @@ import React from 'react';
 import Head from 'next/head';
 import dynamic from 'next/dynamic';
 import {useEffect} from "react";
-import { useLocation } from 'react-router-dom';
 import styles from "../components/imageCard/ImageCard.module.scss";
 // import Globe from '../components/map/PlainGlobe';
 import IsMobileDevice from "../components/shared/utils/mobile_util";
