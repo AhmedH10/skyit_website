@@ -19,7 +19,7 @@
     color: #CEE8FF;
     text-shadow: 0px 4px 11.27px #48A7FF;
   }
-  
+
   .text {
     text-align: left;
     justify-content: center;
@@ -28,17 +28,20 @@
     margin: 0;
     font-size: 16px;
     font-weight: 400;
-  }  
+  }
 }
 
 @media (min-width: 769px){
+
+  .title-div h2 {
+    font-size: 51px;
+  }
   .text-div p {
-    font-size: 21px;
+    font-size: 31px;
   }
 
   .title {
     font-family: 'Inter';
-    font-size: 21px;
     font-size: xx-large;
     font-weight: bold;
     line-height: 98.5%;
@@ -47,14 +50,13 @@
     color: #CEE8FF;
     text-shadow: 0px 4px 11.27px #48A7FF;
   }
-  
+
   .text {
     text-align: left;
     justify-content: center;
     align-items: center;
     font-family: 'Inter';
     margin: 0;
-    font-size: 16px;
   }
 }
 
@@ -73,12 +75,12 @@
     color: #CEE8FF;
     text-shadow: 0px 4px 11.27px #48A7FF;
   }
-  
+
   .text {
     text-align: left;
     justify-content: center;
     align-items: center;
     font-family: 'Inter';
     font-weight: 400;
-  }  
+  }
 }

@@ -12,6 +12,7 @@ import Instagram from "../../../public/assets/Instagram.png";
 import Mail from "../../../public/assets/Email.png";
 import Line from "../../../public/assets/Vector 168.png"
 import iconsLine from "../../../public/assets/Vector 319 (2).png"
+import iconLine from "../../../public/assets/iconsLine.svg";
 
 const Footer = () => {
 
@@ -29,6 +30,7 @@ const Footer = () => {
             alt="navbar"
             height={320}
             width={600}
+            sizes="100vw"
           />
         </div>
             
@@ -42,11 +44,12 @@ const Footer = () => {
 
       <p className={styles["icons-picture1"]}>
         <span className={styles["highlight"]}>
-          <button className={styles["image-button"]} onClick={() => router.push("https://www.linkedin.com/company/skyit-services")}>
+          <button className={styles["image-button"]} onClick={() => router.push("https://www.youtube.com/@gbcsgroupmedia1472/videos")}>
             <Image
-            src={Linkedin}
+            src={Youtube}
             height={60}
             width={70}
+            alt="Youtube"
             />
           </button>
         </span>
@@ -59,6 +62,7 @@ const Footer = () => {
             src={Instagram}
             height={60}
             width={70}
+            alt="Instagram"
             />
           </button>
         </span>
@@ -66,11 +70,12 @@ const Footer = () => {
 
       <p className={styles["icons-picture"]}>
         <span className={styles["highlight"]}>
-          <button className={styles["image-button"]} onClick={() => router.push("https://www.youtube.com/@gbcsgroupmedia1472/videos")}>
+          <button className={styles["image-button"]} onClick={() => router.push("https://www.linkedin.com/company/skyit-services")}>
             <Image
-            src={Youtube}
+            src={Linkedin}
             height={60}
             width={70}
+            alt="Linkedin"
             />
           </button>
         </span>
@@ -83,6 +88,7 @@ const Footer = () => {
           src={Mail}
           height={60}
           width={70}
+          alt="Email"
           />
           </button>
         </span>
@@ -90,9 +96,9 @@ const Footer = () => {
     </div>
     <div className={styles['icons-line']} style={{pointerEvents: "none"}}>
       <Image
-        src={iconsLine}
+        src={iconLine}
         alt="image"
-        height={120}
+        sizes="100vw"
         />
     </div>
     {/* <div className={styles["icons-line2"]}></div> */}

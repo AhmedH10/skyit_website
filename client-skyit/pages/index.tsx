@@ -1,15 +1,25 @@
-import type { NextPage } from 'next';
+import type {NextPage} from 'next';
 import React from 'react';
 import Head from 'next/head';
-// import dynamic from 'next/dynamic';
-import OrionCard from '../components/imageCard/ImageCardOrion';
-import KometCard from '../components/imageCard/ImageCardKomet';
-import OrionDuoCard from '../components/imageCard/ImageCardOrionDuo';
-// import PioneerCard from '../components/imageCard/ImageCardPioneer';
-// import ValuesCard from '../components/imageCard/ImageCardPromises';
+import dynamic from 'next/dynamic';
 import styles from "../components/imageCard/ImageCard.module.scss";
+// import Globe from '../components/map/PlainGlobe';
+import IsMobileDevice from "../components/shared/utils/mobile_util";
 import Globe from '../components/globe/PlainGlobe';
 
+const OrionCard = dynamic(
+    () => import('../components/imageCard/ImageCardOrion'),
+    {ssr: false}
+)
+
+const KometCard = dynamic(
+    () => import('../components/imageCard/ImageCardKomet'),
+    {ssr: false}
+)
+const OrionDuoCard = dynamic(
+    () => import('../components/imageCard/ImageCardOrionDuo'),
+    {ssr: false}
+)
 
 // const Cesium = dynamic(
 //     () => import('../components/map/Cesium'),
@@ -18,37 +28,38 @@ import Globe from '../components/globe/PlainGlobe';
 
 
 const Home: NextPage = () => {
-  let text="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu pellentesque viverra gravida"
-  return (
-    <>
-    <div>
-    <Head>
-        <title>SkyIT</title>
-        <meta
-          name="description"
-          content="webpage"
-        />
-        <link rel="stylesheet" href="cesium/Widgets/widgets.css" />
-        <link href="https://fonts.googleapis.com/css?family=Inter" rel='stylesheet'/>
-        <link rel="icon" href="/favicon.ico" />
-      </Head>
+    let text = "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu pellentesque viverra gravida"
+
+    return (
+        <>
+            <div>
+                <Head>
+                    <title>SkyIT</title>
+                    <meta
+                        name="description"
+                        content="webpage"
+                    />
+                    <link rel="stylesheet" href="cesium/Widgets/widgets.css"/>
+                    <link href="https://fonts.googleapis.com/css?family=Inter" rel='stylesheet'/>
+                    <link rel="icon" href="/favicon.ico"/>
+                </Head>
 
 
-        <div style={{backgroundColor: 'black'}}>
-          
-        <Globe />
-        <OrionCard text={text}/>
-        <div className={styles['orionduo-komet-bg']}>
-          <OrionDuoCard text={text}/>
-          <KometCard text={text}/>
-        </div>
-        </div>
+                <div style={{backgroundColor: 'black'}}>
 
-        
-      </div>
-    {/* </div> */}
-      </>
-  )
+                    <Globe/>
+                    <OrionCard text={text}/>
+                    <div className={styles['orionduo-komet-bg']}>
+                        <OrionDuoCard text={text}/>
+                        <KometCard text={text}/>
+                    </div>
+                </div>
+
+
+            </div>
+            {/* </div> */}
+        </>
+    )
 }
 
 export default Home

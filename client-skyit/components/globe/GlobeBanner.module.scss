@@ -162,7 +162,9 @@
   }
 
   .title-desc {
-    margin-top: 20%;
+    margin-top: 23%;
+    // padding-left: 15%;
+    padding-left: 9%;
   }
 
   .promise-content {
@@ -186,6 +188,7 @@
   .title-desc {
     margin-top: 4%;
     font-size: 21px;
+    padding-left: 15%;
   }
   .promise-content>*{
     margin-top: -186%;
@@ -197,20 +200,24 @@
   .homepage-title {
     margin-top: -10%;
   }
-
   .title-desc {
     margin-top: -3%;
+    padding-left: 16%;
   }
 
   .promise-content>*{
-    margin-top: -240%;
+    margin-top: -230%;
+  }
+
+  .globe-card {
+    top: 10%;
   }
  }
 
  @media (min-width:600px) and (max-width:843px)
  {
   .title-desc {
-    margin-top: 30%;
+    margin-top: 27%;
     top: 30%;
   }
 
@@ -226,7 +233,7 @@
  @media screen and (min-width:473px) and (max-width:600px)
  {
   .title-desc {
-    margin-top: 15%;
+    margin-top: 18%;
   }
  }
 @media (max-width:600px)
@@ -255,7 +262,7 @@
  @media (min-width:844px) and (max-width:992px)
  {
   .homepage-title {
-    margin-top: 8%;
+    margin-top: 10%;
   }
  }
 
@@ -317,7 +324,7 @@
  {
   .homepage-title {
     width: 80%;
-    margin-top: 10%!important;
+    // margin-top: 10%!important;
   }
  }
 
@@ -379,7 +386,14 @@
  @media screen and (min-width:844px) and (max-width:992px)
  {
   .promise-content>*{
-    margin-top: -85%;
+    margin-top: -55%;
+  }
+ }
+
+ @media screen and (min-width:993px) and (max-width:1315px)
+ {
+  .title-desc {
+    padding-left: 11%;
   }
  }
 
@@ -390,7 +404,7 @@
     width: 90%;
     margin-left: 10%;
     padding-right: 10%;
-    padding-left: 6%;
+    padding-left: 10%;
   }
  }
 
@@ -423,6 +437,11 @@
  {
   .promise-content>*{
     margin-right: 10%;
+  }
+
+  .title-desc {
+    text-align: center;
+    padding: 0%;
   }
  }
 
@@ -458,6 +477,13 @@
   }
 }
 
+@media screen and (max-width:600px) and (orientation:portrait)
+{
+  .globe-cover {
+    margin-bottom: 13%;
+  }
+}
+
  @media screen and (max-width:600px)
  {
   .homepage-title {
@@ -480,11 +506,12 @@
   // }
 
   .globe-card {
-    top: 31%;
+    top: 37%;
   }
 
   .globe-cover {
     height: 70vh;
+    // margin-bottom: 13%;
   }
 
   .promise-content>*{
@@ -522,6 +549,13 @@
     margin-top: -50%;
   }
  }
+
+ @media screen and (min-width:473px) and (max-width:485px)
+ {
+  .promise-content>*{
+    margin-top: -30%;
+  }
+ }  
 
   @media (min-width:334px) and (max-width:365px)
   {
@@ -660,7 +694,11 @@
  @media (max-height:575px) and (orientation:portrait)
  {
   .globe-card {
-    top: -9%;
+    top: 18%;
+  }
+
+  .globe-cover {
+    margin-bottom: 25%;
   }
 
   .promises-container {
@@ -672,7 +710,7 @@
  {
   .homepage-title {
     font-size: large;
-    margin-top: 1%!important;
+    // margin-top: 1%!important;
   }
 
   .title-desc {
@@ -683,141 +721,6 @@
     font-size: small;
     margin-top: -10%;
   }
- }
-
- @media screen and (orientation: landscape) and (min-height:279px) and (max-width:600px)
- {
-  .promise-content>*{
-    margin-top: -30%;
-  }
- }
-
-
-
- @media screen and (orientation:landscape) and (max-width:915px)
- {
-  .globe-cover {
-    background-position-y: 50px;
-    height: 150vh;
-  }
-
-  .homepage-title {
-    font-size: x-large;
-    width: 80%;
-  }
-
-  .title-desc {
-    font-size: 15px;
-  }
-
-  .promise-content>*{
-    font-size: large;
-  }
- }
-
- @media screen and (orientation:landscape) and (max-width:600px)
- {
-  .homepage-title {
-    line-height: 1.5rem;
-  }
- }
-
- @media screen and (orientation:landscape) and (min-width:601px) and (max-height:430px)
- {
-  .homepage-title {
-    line-height: 1.5rem;
-  }
- }
-
- @media screen and (orientation:landscape) and (max-width:915px) and (min-width:640px)
- {
-  .promise-content>*{
-    margin-top: -84%;
-  }
- }
-
- @media screen and (orientation:landscape) and (max-width:636px)
- {
-  .homepage-title {
-
-  }
-
-  .title-desc {
-
-  }
-
-  .promise-content>*{
-
-  }
- }
-
- @media screen and (orientation:landscape) and (max-width:570px) and (max-height:414px)
- {
-  .homepage-title {
-    width: 80%;
-    margin-top: -12%!important;
-  }
-
-  .title-desc {
-    margin-top: 1%;
-  }
-
-  .promise-content>*{
-    margin-top: -140%;
-  }
-
-  .globe-card {
-    top: 30%;
-  }
- }
-
- @media screen and (orientation:landscape) and (max-width:646px) and (min-width:571px)
- {
-  .title-desc {
-    margin-top:10%
-  }
-
-  .promise-content>*{
-    margin-top: -110%;
-  }
-
-  .globe-card {
-    top: 14%;
-  }
- }
- @media screen and (orientation:landscape) and (max-width:915px) and (min-width:647px)
- {
-  .globe-card {
-    top: 21%;
-  }
-
-  .title-desc {
-    // font-size: small;
-    margin-top: 8%;
-  }
-
-  .promise-content>*{
-    margin-top: -150%;
-  }
- }
-
- @media screen and (orientation:landscape) and (max-width:915px)
- {
-  .homepage-title {
-    margin-top: -4%;
-    line-height: 1.9rem;
-  }
-
-
-  .promise-content>*{
-    // font-size: 14px;
-    // margin-top: -50%;
-  }
-
-
-  // .globe-card {
-  //   top: 21%;
-  // }
  }
 
  @media (min-width:302px) and (max-width:314px)
@@ -842,9 +745,9 @@
 
 @media screen and (max-width:301px) and (min-width:290px)
 {
-  // .promise-content>*{
-  //   margin-top: 60%;
-  // }
+  .promise-content>*{
+    margin-top: 60%;
+  }
 }
 
 @media screen and (max-height:730px) and (orientation:portrait) and (max-width:425px)
@@ -865,29 +768,32 @@
   }
 }
 
-@media screen and (max-height:575px) and (orientation:portrait) and (max-width:425px)
+@media screen and (max-height:575px) and (orientation:portrait) and (max-width:425px) 
 {
   .globe-card {
-    top: 5%;
+    top: 12%;
   }
   
-
   .globe-cover {
-    background-position-y: 10px;
+    margin-bottom: 13%;
+  }
+  .globe-cover {
+    background-position-y: 40px;
   }
 
   .homepage-title {
     font-size: 15px;
-    // margin-top: 24%;
+    margin-top: 24%;
   }
 
   .title-desc {
     font-size: 11px;
-    // margin-top: 37%;
+    margin-top: 45%;
   }
 
   .promise-content>*{
     font-size: 12px;
+    margin-top: 75%;
   }
 }
 
@@ -902,17 +808,167 @@
   }
 
   .promise-content>*{
-    margin-top: 15%;
+    margin-top: 45%;
   }
 
   .globe-card {
-    top: -1%;
+    top: 10%;
   }
 }
 
-// @media screen and (orientation:portrait) and (max-height:658px)
-// {
-//   .globe-card {
-//     top: -10%
-//   }
-// }
+@media screen and (orientation:portrait) and (max-height:658px)
+{
+  .globe-card {
+    // top: -10%
+  }
+}
+
+@media screen and (orientation:portrait) and (min-width: 334px) and (max-width: 425px) and (max-height:562px)
+{
+  .homepage-title {
+
+  }
+
+  .title-desc {
+    margin-top: 40%;
+  }
+
+  .promise-content>* {
+    margin-top: 30%;
+  }
+}
+
+@media screen and (orientation:portrait) and (max-height:509px) and (max-width:425px)
+{
+  .globe-card {
+    top: -3%
+  }
+}
+
+@media screen and (orientation:portrait) and (max-height:458px) and (max-width:425px)
+{
+  .globe-cover {
+    margin-bottom: 25%;
+  }
+}
+
+@media screen and (orientation:landscape) and (max-height:575px) //and (max-width:915px)
+{
+  .globe-card {
+    top: -20%;
+    // height: 40vh;
+  }
+
+  .globe-cover {
+    height: 80vh;
+    background-position-y: 21px;
+    // margin-bottom: 15%;
+  }
+
+  .promise-content>*{
+    margin-top: -70%;
+    font-size: large;
+  }
+
+  .homepage-title {
+    font-size: x-large;
+    line-height: 1.9rem;
+    margin-top: 10%;
+  }
+
+  .title-desc {
+    font-size: 15px;
+    margin-top: 20%;
+    padding: 0%;
+    text-align: center;
+  }
+} 
+
+@media screen and (orientation:landscape) and (max-height:464px) //and (max-width:915px)
+{
+  .globe-cover {
+    // margin-bottom: 10%;
+    // height: 100vh;
+    height: 105vh;
+  }
+
+  .globe-card {
+    top: -30%;
+  }
+}
+
+@media screen and (orientation:landscape) and (max-height:360px) //and (max-width:915px)
+{
+  .globe-cover {
+    height: 110vh;
+  }
+
+  .globe-card {
+    // top: 24%
+  }
+}
+
+@media screen and (orientation:landscape) and (max-height:298px)
+{
+  .title-desc {
+
+  }
+
+  .promise-content>*{
+    
+  }
+
+  .globe-cover {
+    height: 135vh;
+    // margin-bottom: 10%;
+  }
+}
+
+@media screen and (orientation:landscape) and (max-width:646px)
+{
+  .homepage-title {
+    // margin-top: 4%;
+  }
+
+  .title-desc {
+    margin-top: 23%;
+  }
+
+  .promise-content>*{
+    margin-top: -20%;
+  }
+}
+
+@media screen and (orientation:landscape) and (max-width:570px)
+{
+  .homepage-title {
+    width: 80%;
+  }
+  
+  .title-desc {
+    margin-top: 26%;
+  }
+
+  .promise-content>*{
+    margin-top: -5%;
+  }
+}
+
+@media screen and (orientation:landscape) and (min-width:600px) and (max-height:323px) and (min-height:299px)
+{
+  .globe-cover{
+    margin-bottom: 15%;
+  }
+}
+
+@media screen and (orientation:landscape) and (min-width:892px) and (max-height:575px)
+{
+  .promise-content>*{
+    margin-top: -90%;
+    font-size: large;
+  }
+
+  .globe-card {
+    top: -30%;
+  }
+}
