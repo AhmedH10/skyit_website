@@ -63,6 +63,7 @@
   font-family: Inter;
   font-size: 18px;
   color: #00CF9D;
+  margin-left: -150%;
   text-shadow: 0px 0px 11.2935px #48A7FF;
   display: flex;
   justify-content: right;
@@ -79,6 +80,46 @@
   text-align: right;
 }
 
+@media screen and (min-width:471px)
+{
+  .right-div .title {
+    font-size: 18px;
+  }
+  .right-div:last-child .title {
+    margin-left: 10%;
+  }
+  .title:last-child {
+    // margin-left: -10%;
+  }
+}
+
+@media (min-width:992px)
+{
+  .right-div .title {
+    font-size: xxx-large;
+  }
+}
+
+@media screen and (min-width:625px)
+{
+  .right-div .title {
+    font-size: xx-large;
+  }
+  .page-title {
+    font-size: xx-large;
+    }
+
+  .page-title-desc {
+
+  }
+}
+
+@media screen and (min-width:760px) and (max-width:800px)
+{
+  .left-part {
+    background-position-y: 100px;
+  }
+}
 
 @media screen and (min-width: 770px) {
   .title {
@@ -109,37 +150,90 @@
 
 @media (min-width: 280px) and (max-width: 359px) {
   .left-part {
-    background-size: 100% auto;
+    background-size: 90% auto;
+    background-position-y: 190px;
+    // padding-bottom: 70%;
+    // margin-bottom: 20;
+  }
+}
+
+@media (min-width:625px)
+{
+  .graph-title {
+    font-size: x-large;
+  }
+}
+
+@media (min-width:342px) and (max-width:359px)
+{
+  .left-part{
+    background-size: 85% auto;
+  }
+}
+
+@media (min-width:359px)
+{
+  .right-div {
+    margin-bottom: 30%;
   }
 }
 
 @media (min-width: 360px) and (max-width: 376px) {
   .left-part {
-    background-size: 88% auto;
+    background-size: 80% auto;
+    background-position-y: 175px;
   }
 }
 
 @media (min-width: 377px) and (max-width: 400px) {
   .left-part {
-    background-size: 85% auto;
+    background-size: 82% auto;
+    background-position-y: 170px;
   }
 }
 
 @media (min-width: 401px) and (max-width: 460px) {
   .left-part {
-    background-size: 82% auto;
+    background-size: 85% auto;
+    background-position-y: 230px;
+  }
+}
+
+@media (min-width:401px) and (max-width:420px)
+{
+  .left-part {
+    background-size: 72% auto;
+    background-position-y: 230px;
   }
 }
 
 @media (min-width: 461px) and (max-width: 600px) {
   .left-part {
-    background-size: 90% auto;
+    background-size: 78% auto;
+    background-position-y: 245px;
+  }
+}
+
+@media (min-width:520px) and (max-width:600px)
+{
+  .left-part {
+    background-size: 65% auto;
+    background-position-y: 305px;
   }
 }
 
 @media (min-width: 601px) and (max-width: 800px) {
   .left-part {
-    background-size: 75% auto;
+    background-size: 63% auto;
+    background-position-y: 359px;
+  }
+}
+
+@media (min-width:720px) and (max-width:759px)
+{
+  .left-part {
+    background-position-y: 349px;
+    background-size: 61% auto;
   }
 }
 
@@ -158,6 +252,36 @@
 @media (min-width: 1000px) and (max-width: 1279px) {
   .left-part {
     background-size: 95% auto;
+  }
+}
+
+@media (max-width:420px)
+{
+  .right-div .title {
+    // font-size: 13px;
+    margin-left: -30%;
+  }
+
+  .title:last-child {
+    // margin-left: -10%;
+  }
+}
+
+@media (max-width:368px)
+{
+  .right-div .title {
+    font-size: small;
+  }
+}
+
+@media (min-width:421px) and (max-width:519px)
+{
+  .right-div:first-child .title{
+    margin-left: -49%;
+  }
+
+  .right-div:last-child .title {
+    margin-left: 10%;
   }
 }
 
@@ -206,6 +330,7 @@
   justify-content: center;
   margin-top: 8%;
   margin-bottom: 8%;
+  font-size: Inter;
 }
 
 .centered-wrapper {
@@ -245,6 +370,13 @@
   }
 }
 
+@media screen and (min-width:600px) and (max-width:1000px)
+{
+  .right-div:last-child .title {
+    margin-left: -30%;
+  }
+
+}
 
 @media screen and (max-width: 279px) {
   .question-div .title {
@@ -277,7 +409,7 @@
 
 @media screen and (min-width: 280px) and (max-width: 420px) {
   .right-div {
-    margin-bottom: 10%;
+    margin-bottom: 20%;
   }
   .page-title {
     font-size: 1rem;
@@ -289,12 +421,16 @@
     margin-right: 30px;
   }
 
+  .right-div:last-child .title {
+    margin-left: 10%;
+  }
+
   .right-div {
     width: 260px;
 
     .title {
       padding-left: 65px;
-      font-size: 12px;
+      // font-size: 12px;
     }
 
     .text {
@@ -375,6 +511,9 @@
     font-size: 40px;
 
   }
+  .right-div .title {
+    font-size: 2.8rem;
+  }
   .title {
     font-size: 43px;
     padding-left: 0;
@@ -402,7 +541,7 @@
   }
   .graph-text-lower {
     text-shadow: 0px 4px 15px #3D917D;
-    font-size: 58px;
+    font-size: 50px;
     line-height: 20px;
     padding-bottom: 50px;
   }
@@ -420,6 +559,10 @@
   .title {
     font-size: 28px;
     padding-left: 0;
+  }
+
+  .right-div .title {
+    font-size: 2rem;
   }
   .text {
     font-size: 21px;
@@ -485,11 +628,15 @@
 
   }
   .graph-text-lower {
-    font-size: 42px;
+    font-size: 40px;
     line-height: 18px;
     padding-bottom: 30px;
   }
+  .right-div .title {
+    font-size: 1.9rem;
+  }
 }
+
 
 //@media screen and (min-width: 768px) {
 //  .graph-tittle {
@@ -527,9 +674,89 @@
   .image-button {
     margin-top: 0.5rem;
   }
+
+  .left-part {
+    background-position-y: 530px;
+  }
 }
 
+@media (min-width:1027px)
+{
+  .left-part {
+    background-position-y: 290px;
+  }
+}
+
+@media (min-width:1280px)
+{
+  .left-part {
+    background-position-y: 690px;
+  }
+}
+
+@media (min-width:1645px)
+{
+  .left-part {
+    background-position-y: 585px;
+  }
+}
+
+@media (min-width:1771px)
+{
+  .left-part {
+    background-position-y: 490px;
+  }
+}
+
+@media (min-width:1000px) and (max-width:1026px)
+{
+  .left-part {
+    background-position-y: 200px;
+  }
+}
 .page1-text {
   padding: 14px 14px 0px 30px;
   color: #CEE8FF;
+}
+
+@media (min-width:360px) and (max-width:384px)
+{
+  .graph-number {
+    font-size: 30px;
+  }
+}
+
+@media (min-width:760px) and (max-width:818px)
+{
+  .graph-number {
+    font-size: 70px;
+  }
+}
+
+@media (min-width:1024px) and (max-width:1156px)
+{
+  .graph-number {
+    font-size: 90px;
+  }
+}
+
+@media (min-width:601px) and (max-width:759px)
+{
+  .graph-text-lower {
+    font-size: 29px;
+  }
+}
+
+@media (min-width:760px) and (max-width:1023px)
+{
+  .graph-text-lower {
+    font-size: 40px;
+  }
+}
+
+@media (min-width:1157px)
+{
+  .graph-text-lower {
+    font-size: 60px;
+  }
 }
