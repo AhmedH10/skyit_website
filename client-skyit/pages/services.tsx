@@ -1,6 +1,7 @@
 import type { NextPage } from "next";
 import Head from "next/head";
 import { Card } from "react-bootstrap";
+import {useRef} from "react"
 import hand from "../public/assets/hand.png";
 import styles from "../components/imageCard/ImageCard.module.scss";
 import Banner from "../components/shared/banner/ServiceBanner";
@@ -53,6 +54,9 @@ const CardThreeProps = {
 };
 
 const Services: NextPage = () => {
+
+
+
   return (
     <>
       <Head>
@@ -86,19 +90,19 @@ const Services: NextPage = () => {
             </div>
           </div>
           <div className={styles['subCategories']}>
-            <div className={styles['OrionText']}>
+            <div className={styles['OrionText']} id="orionSection">
               <div className={styles['OrionPic']}>
               <Image alt="image" src={counsultingImage} className={styles["rotate-plane"]} />
               </div>
               <RightCard {...Orion}/>
             </div>
-            <div className={styles['OrionDuoText']}>
+            <div className={styles['OrionDuoText']} id="orionDuoSection">
               <div className={styles['OrionDuoPic']}>
               <Image alt="image" src={satellite2} className={styles["OrionDuoPlane"]} />
               </div>
               <LeftCard {...OrionDuo} />
             </div>
-            <div className={styles['KometText']}>
+            <div className={styles['KometText']} id="kometSection">
               <div className={styles["komet-sate"]}>
               <Image alt="image" src={satellite1} className={styles["yellow-sate"]} />
               </div>

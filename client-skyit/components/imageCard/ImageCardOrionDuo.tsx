@@ -5,6 +5,7 @@ import Image from "next/image";
 import Button from 'react-bootstrap/Button';
 import {motion, useAnimation} from 'framer-motion';
 import {useEffect, useState} from "react";
+import { useRouter } from "next/router";
 import {useInView} from "react-intersection-observer";
 import learnMoreButton from '../../public/assets/Group 530 (1).png'
 import OrionDuo from "../../public/assets/Orion Duo.png";
@@ -34,6 +35,7 @@ const OrionDuoCard: React.FC<Props> = ({
 
     const control = useAnimation();
     const [ref, inview] = useInView();
+    const router = useRouter();
 
     const [screenWidth, setScreenWidth] = useState(375);
 
@@ -57,6 +59,10 @@ const OrionDuoCard: React.FC<Props> = ({
             window.removeEventListener('resize', handleResize);
         };
     }, [])
+
+    const redirectToServices = () => {
+        router.push({pathname: "/services"})
+    }
 
     return (
         <>
@@ -116,6 +122,7 @@ const OrionDuoCard: React.FC<Props> = ({
                                 <Image
                                     alt="image"
                                     src={learnMoreButton}
+                                    onClick={redirectToServices}
                                 />
                                 {/* <button className={styles['orion-duo-actual-button']}>Learn More</button> */}
                             </div>

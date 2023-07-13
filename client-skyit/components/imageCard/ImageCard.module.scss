@@ -11,6 +11,17 @@
   z-index: 9999999;
 }
 
+#orionSection {
+
+}
+
+#kometSection {
+
+}
+
+#orionDuoSection {
+  
+}
 
 
 // .hidden-sections {
@@ -381,6 +392,7 @@
   display: flex;
   justify-content: center;
   align-items: center;
+  cursor: pointer;
   // position: absolute;
   // /margin-top: -45%;
 }
@@ -597,6 +609,7 @@
     justify-content: center;
     position: relative;
     align-items: center;
+    cursor: pointer;
   }
 
   .orion-image {
@@ -612,6 +625,7 @@
     float: none;
     justify-content: center;
     align-items: center;
+    cursor: pointer;
   }
 
   .culture-card {
