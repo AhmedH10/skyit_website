@@ -4,7 +4,7 @@
 }
 
 .rightCard{
-    margin-right: 2rem;
+    margin-right: 20%;
 }
 
 .rightTitle{
@@ -32,7 +32,8 @@
 }
 
 .leftCard{
-    margin-left: 2rem;
+    margin-left: 20%;
+    margin-top: 5%;
 
 }
 
@@ -90,5 +91,20 @@
         font-size: 27px;
         font-weight: 350;
     }
+}
+
+@media screen and (max-width: 600px)  {
+    .leftCard{
+        margin-left: 2em;
+        margin-top: 0%;
+    
+    }
+
+    .rightCard{
+        margin-right: 2em;
+        margin-top: 0%;
+    
+    }
+
 }
 

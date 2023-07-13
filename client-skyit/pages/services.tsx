@@ -7,6 +7,8 @@ import Banner from "../components/shared/banner/ServiceBanner";
 import ServiceCard from "../components/imageCard/ImageCardService";
 import SatelliteCard from "../components/imageCard/ImageCardSatellite";
 import SateCard from "../components/imageCard/ImageCardSate";
+import OrionLogo from "../public/assets/Orion_Font.png";
+import OrionDuoLogo from "../public/assets/Orion Duo.png";
 import BackgroundImage from "../public/assets/pilot.png";
 import counsultingImage from "../public/assets/BlueBall.png";
 import satellite1 from "../public/assets/KometSate.png";
@@ -30,17 +32,17 @@ const ServicesBanner = {
   button: "",
 };
 const Orion = {
-  title: "Orion",
+  picture: OrionLogo,
   text: "SkyIT connects pilots with trusted airlines through online application services."
 };
 
 const Komet = {
-  title: "Komet ",
+  picture: kometlogo,
   text: "Fleet Services utilize Clean Technologies for asset management and emissions reduction while streaming your operations.",
 };
 
 const OrionDuo = {
-  title: "Orion Duo",
+  picture: OrionDuoLogo,
   text: "SkyIT applies industry standard training to our Flight Schools.",
 };
 
@@ -100,9 +102,9 @@ const Services: NextPage = () => {
               <div className={styles["komet-sate"]}>
               <Image alt="image" src={satellite1} className={styles["yellow-sate"]} />
               </div>
-              <div className={styles["komet-logo"]}>
+              {/* <div className={styles["komet-logo"]}>
               <Image alt="image" src={kometlogo}/>
-              </div>
+              </div> */}
               <div className={styles["komet-desc"]}>
               <RightCard {...Komet} />
               </div>

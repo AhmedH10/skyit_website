@@ -1,15 +1,23 @@
 import React from 'react';
 import styles from "./services.module.scss";
+import Image from 'next/image';
 
 interface Props {
-    title: string;
+    picture: any;
     text: string;
 }
 
-const rightCard: React.FC<Props> = ({ title, text }) => {
+const rightCard: React.FC<Props> = ({ picture, text }) => {
     return (
         <div className={styles.rightCard}>
-            <h1 className={styles.rightTitle}>{title}</h1>
+            <div className={styles.rightTitle}>
+            <Image
+                            alt="image"
+                            src={picture}
+                            width={200} // Specify the desired width in pixels
+                            height={50} // Specify the desired height in pixels
+                        />
+            </div>
             <p className={styles.rightText}>{text}</p>
         </div>
     );
