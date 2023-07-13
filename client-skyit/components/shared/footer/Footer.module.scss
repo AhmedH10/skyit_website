@@ -123,7 +123,7 @@
     display: flex;
     list-style: none;
     justify-content: left;
-  
+    padding-left: 1.5rem !important;
   }
   
   .text-bottom li {
@@ -969,7 +969,6 @@
     }
 
     .text-bottom {
-        margin-left: 1.5%;
         margin-top: -7rem;
         font-size: 0.8rem;
         margin-bottom: 2rem;
@@ -979,7 +978,7 @@
     margin-right: 4%;
     margin-top: 10%;
     margin-bottom: 0;
-    }
+    }   
 
     .footer-text {
     position: relative;
