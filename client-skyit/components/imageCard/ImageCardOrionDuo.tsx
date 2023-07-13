@@ -6,6 +6,7 @@ import Button from 'react-bootstrap/Button';
 import {motion, useAnimation} from 'framer-motion';
 import {useEffect, useState} from "react";
 import { useRouter } from "next/router";
+import {HashLink as Link} from "react-router-hash-link";
 import {useInView} from "react-intersection-observer";
 import learnMoreButton from '../../public/assets/Group 530 (1).png'
 import OrionDuo from "../../public/assets/Orion Duo.png";
