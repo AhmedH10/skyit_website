@@ -153,7 +153,7 @@ const Leadership: NextPage = () => {
     imageUrl: "https://www.linkpicture.com/q/Group-22.png",
     altText: "Bianca Rosser" ,
     name: "Bianca Rosser" ,
-    description: "Ghg Engineering",
+    description: "GHG Engineering",
 }, {
     imageUrl: "https://www.linkpicture.com/q/Group-124-1.png",
     altText: "Bonjun Koo" ,
@@ -517,7 +517,7 @@ const Leadership: NextPage = () => {
 }, {
     imageUrl: "https://i.ibb.co/tYrJFv1/Group-100.png",
     altText: "Tatyana Ruskevich" ,
-    name: "Tationna Velez" ,
+    name: "Tatyana Ruskevich" ,
     description: "Frontend React Developer",
 },  {
     imageUrl: "https://i.ibb.co/99BHwgT/Group-101.png",
