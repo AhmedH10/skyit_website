@@ -62,7 +62,7 @@ const OrionDuoCard: React.FC<Props> = ({
     }, [])
 
     const redirectToServices = () => {
-        router.push({pathname: "/services"})
+        router.push("/services"+"#orionDuoSection")
     }
 
     return (

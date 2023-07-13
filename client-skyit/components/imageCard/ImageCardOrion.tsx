@@ -72,7 +72,7 @@ const OrionCard: React.FC<Props> = ({
     }, [])
 
     const redirectToServices = () => {
-        router.push({pathname: "/services"})
+        router.push("/services"+"#orionSection")
     }
 
     return (

@@ -66,7 +66,7 @@ const KometCard: React.FC<Props> = ({
     }, [])
 
     const redirectToServices = () => {
-        router.push({pathname: "/services"})
+        router.push("/services"+"#kometSection")
     }
     
     return (
