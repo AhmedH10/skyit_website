@@ -16,6 +16,13 @@ const Navigation = () => {
     const [activePage, setActivePage] = useState('/');
     const [isLoading, setIsLoading] = useState(true);
 
+    
+  const goToHomePage = () => {
+    router.push({
+      pathname: "/"
+    }, undefined, {scroll: false})
+  }
+
     const handleToggle = () => {
         setIsCollapsed(!isCollapsed);
         if (!isCollapsed) {
@@ -98,7 +105,7 @@ const Navigation = () => {
                             className={styles['skyitLogo']}
                             src={logo}
                             alt="SkyIT"
-                            onClick={()=>{router.push("/")
+                            onClick={()=>{goToHomePage()
                         }}
                         />
                         

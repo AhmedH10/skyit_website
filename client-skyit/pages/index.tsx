@@ -2,6 +2,7 @@ import type {NextPage} from 'next';
 import React from 'react';
 import Head from 'next/head';
 import dynamic from 'next/dynamic';
+import {useEffect} from "react";
 import styles from "../components/imageCard/ImageCard.module.scss";
 // import Globe from '../components/map/PlainGlobe';
 import IsMobileDevice from "../components/shared/utils/mobile_util";
@@ -29,7 +30,23 @@ const OrionDuoCard = dynamic(
 
 const Home: NextPage = () => {
     let text = "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu pellentesque viverra gravida"
+    const ScrollToTop = () => {
+        useEffect(() => {
+        //   setTimeout(() => {
+        //     window.scroll(0, 0);
+        //   }, 50);
 
+        document.documentElement.scrollTo({
+            top: 0,
+            left: 0,
+            behavior: 'instant'
+        })
+        }, []);
+      
+        return null;
+      };
+
+      ScrollToTop();
     return (
         <>
             <div>

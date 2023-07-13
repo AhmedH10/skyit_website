@@ -16,6 +16,13 @@ import iconLine from "../../../public/assets/iconsLine.svg";
 const Footer = () => {
 
   const router = useRouter();
+  const {route} = useRouter();
+
+  const goToHomePage = () => {
+    router.push({
+      pathname: "/"
+    }, undefined, {scroll: true})
+  }
 
   return (
     <>
@@ -30,7 +37,7 @@ const Footer = () => {
             height={320}
             width={600}
             sizes="100vw"
-            onClick={()=>{router.push("/")}}
+            onClick={()=>{goToHomePage()}}
           />
         </div>
             
