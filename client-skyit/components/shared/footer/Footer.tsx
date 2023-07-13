@@ -18,6 +18,30 @@ const Footer = () => {
 
   const router = useRouter();
 
+  const handleLinkedInClick = () => {
+    window.open("https://www.linkedin.com/company/skyit-services");
+  }
+
+  const handleInstagramClick = () => {
+    window.open("https://www.instagram.com/skyit.services/?hl=en");
+  }
+
+  const handleYoutubeClick = () => {
+    window.open("https://www.youtube.com/@gbcsgroupmedia1472/videos");
+  }
+
+  const handleContactClick = () => {
+    router.push('/contact-us');
+  };
+
+  const handlePrivacyClick = () => {
+    window.open('privacy.pdf', '_blank');
+  };
+
+  const handleCareersClick = () => {
+    router.push('/careers');
+  };
+
   return (
     <>
       <div className={styles['wholeDiv']}>
@@ -42,35 +66,9 @@ const Footer = () => {
 
     <div className={styles['image-icons']}>
 
-      <p className={styles["icons-picture1"]}>
+    <p className={styles["icons-picture1"]}>
         <span className={styles["highlight"]}>
-          <button className={styles["image-button"]} onClick={() => router.push("https://www.youtube.com/@gbcsgroupmedia1472/videos")}>
-            <Image
-            src={Youtube}
-            height={60}
-            width={70}
-            alt="Youtube"
-            />
-          </button>
-        </span>
-      </p>
-
-      <p className={styles["icons-picture"]}>
-        <span className={styles["highlight"]}>
-          <button className={styles["image-button"]} onClick={() => router.push("https://www.instagram.com/skyit.services/?hl=en")}>
-            <Image
-            src={Instagram}
-            height={60}
-            width={70}
-            alt="Instagram"
-            />
-          </button>
-        </span>
-      </p>
-
-      <p className={styles["icons-picture"]}>
-        <span className={styles["highlight"]}>
-          <button className={styles["image-button"]} onClick={() => router.push("https://www.linkedin.com/company/skyit-services")}>
+          <button className={styles["image-button"]} onClick={handleLinkedInClick}>
             <Image
             src={Linkedin}
             height={60}
@@ -83,7 +81,33 @@ const Footer = () => {
 
       <p className={styles["icons-picture"]}>
         <span className={styles["highlight"]}>
-        <button className={styles["image-button"]} onClick={() => router.push("/contact-us")}>
+          <button className={styles["image-button"]} onClick={handleInstagramClick}>
+            <Image
+            src={Instagram}
+            height={60}
+            width={70}
+            alt="Instagram"
+            />
+          </button>
+        </span>
+      </p>
+
+      <p className={styles["icons-picture"]}>
+        <span className={styles["highlight"]}>
+          <button className={styles["image-button"]} onClick={handleYoutubeClick}>
+            <Image
+            src={Youtube}
+            height={60}
+            width={70}
+            alt="Youtube"
+            />
+          </button>
+        </span>
+      </p>
+
+      <p className={styles["icons-picture"]}>
+        <span className={styles["highlight"]}>
+        <button className={styles["image-button"]} onClick={handleContactClick}>
           <Image
           src={Mail}
           height={60}
@@ -136,12 +160,17 @@ const Footer = () => {
   </Nav>*/}
 
         {/*<h3 className={styles["text-bottom"]}>SkyIT 2023 - Powered by GBCS Group LTD.</h3>*/}
-        <h3 className={styles["text-bottom"]}>
+        <h3 className={styles['text-bottom']}>
           <ul>
-            <li>Privacy</li>
-            <li>Legal</li>
-            <li>Careers</li>
-            <li>Contact</li>
+            <li>
+              <button onClick={handlePrivacyClick} style={{ border: 'none', fontFamily: 'Inter', background: 'none', color: 'white', cursor: 'pointer'}}>Privacy</button>
+            </li>
+            <li>
+              <button onClick={handleCareersClick} style={{ border: 'none', fontFamily: 'Inter', background: 'none', color: 'white', cursor: 'pointer'}}>Careers</button>
+            </li>
+            <li>
+              <button onClick={handleContactClick} style={{ border: 'none', fontFamily: 'Inter',background: 'none', color: 'white', cursor: 'pointer'}}>Contact</button>
+            </li>
           </ul>
         </h3>
       </div>
