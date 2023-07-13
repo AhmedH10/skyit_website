@@ -13,7 +13,6 @@ import Mail from "../../../public/assets/Email.png";
 import Line from "../../../public/assets/Vector 168.png"
 import iconsLine from "../../../public/assets/Vector 319 (2).png"
 import iconLine from "../../../public/assets/iconsLine.svg";
-
 const Footer = () => {
 
   const router = useRouter();
@@ -31,6 +30,7 @@ const Footer = () => {
             height={320}
             width={600}
             sizes="100vw"
+            onClick={()=>{router.push("/")}}
           />
         </div>
             

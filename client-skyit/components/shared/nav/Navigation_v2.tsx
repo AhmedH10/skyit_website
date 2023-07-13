@@ -6,8 +6,12 @@ import Nav from 'react-bootstrap/Nav';
 import Navbar from 'react-bootstrap/Navbar';
 import logo from '../../../public/assets/skyit-icon.png'
 import {FaBars, FaTimes} from 'react-icons/fa';
+import { useRouter } from 'next/router';
 
 const Navigation = () => {
+    const router = useRouter();
+    const {route} = useRouter();
+
     const [isCollapsed, setIsCollapsed] = useState(false);
     const [activePage, setActivePage] = useState('/');
     const [isLoading, setIsLoading] = useState(true);
@@ -94,7 +98,10 @@ const Navigation = () => {
                             className={styles['skyitLogo']}
                             src={logo}
                             alt="SkyIT"
+                            onClick={()=>{router.push("/")
+                        }}
                         />
+                        
                     </div>
                 </div>
                 <div className={styles["defaultRightDiv"]}>
