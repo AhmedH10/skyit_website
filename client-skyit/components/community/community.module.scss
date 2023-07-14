@@ -93,22 +93,17 @@
   }
 
   @media (min-width: 342px) and (max-width: 375px){
-    .box-card{
-        background-color: transparent;
-        width: 70%;
-        margin-top: 2rem;
-    }
 
     .text-div p {
-      font-size: 15px;
+      font-size: 0.8rem;
     }
   
     .title {
       font-family: 'Inter';
-      font-size: 19px;
+      font-size: 1.2rem;
       font-weight: bold;
       line-height: 98.5%;
-      margin-bottom: 5%;
+      margin-bottom: 1rem;
       margin-top: -2rem;
       text-align: center;
       color: #CEE8FF;
@@ -121,6 +116,7 @@
       align-items: center;
       font-family: 'Inter';
       margin: 1rem;
+      margin-top:0.5rem;
       font-size: 12px;
       font-weight: 400;
     }
@@ -149,6 +145,8 @@
       align-items: center;
       font-family: 'Inter';
       margin: 1rem;
+      margin-right:0rem;
+      margin-left:0.3rem;
       font-size: 12px;
       font-weight: 400;
     }
@@ -177,8 +175,8 @@
       align-items: center;
       font-family: 'Inter';
       margin-top: 0.5rem;
-      margin-left: 2rem;
-      margin-right:2rem;
+      margin-left: 1rem;
+      margin-right:1rem;
       margin-bottom: -2rem;
       font-size: 12px;
       font-weight: 400;
@@ -239,7 +237,7 @@
         margin-top: 0.4rem;
         margin-left: 1rem;
         margin-right:1rem;
-        margin-bottom: -2rem;
+        margin-bottom: -4rem;
         font-size: 12px;
         font-weight: 400;
       }
@@ -266,10 +264,10 @@
         justify-content: center;
         align-items: center;
         font-family: 'Inter';
-        margin-top: 0.4rem;
+        margin-top: 0rem;
         margin-left: 1rem;
         margin-right:1rem;
-        margin-bottom: -2rem;
+        margin-bottom: -5rem;
         font-size: 12px;
         font-weight: 400;
       }
