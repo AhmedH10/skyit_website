@@ -12,6 +12,18 @@ const Footer = () => {
 
   const router = useRouter();
 
+  const handlePrivacyClick = () => {
+    window.open('https://drive.google.com/file/d/1jLi1gqQ9E28jdsWrUVSvIvZwC-uBo8dV/view?usp=sharing', '_blank');
+  };
+
+  const handleCareersClick = () => {
+    router.push('/careers');
+  };
+
+  const handleContactClick = () => {
+    router.push('/contact-us');
+  };
+
   return (
     <>
       <div className={styles['wholeDiv']}>
@@ -35,14 +47,14 @@ const Footer = () => {
 
     <div className={styles['image-icons']}>
 
-      <p className={styles["icons-picture1"]}>
+    <p className={styles["icons-picture1"]}>
         <span className={styles["highlight"]}>
-          <button className={styles["image-button"]} onClick={() => router.push("https://www.youtube.com/@gbcsgroupmedia1472/videos")}>
+          <button className={styles["image-button"]} onClick={() => router.push("https://www.linkedin.com/company/skyit-services")}>
             <Image
-            src={Youtube}
+            src={Linkedin}
             height={60}
             width={70}
-            alt="Youtube"
+            alt="Linkedin"
             />
           </button>
         </span>
@@ -63,12 +75,12 @@ const Footer = () => {
 
       <p className={styles["icons-picture"]}>
         <span className={styles["highlight"]}>
-          <button className={styles["image-button"]} onClick={() => router.push("https://www.linkedin.com/company/skyit-services")}>
+          <button className={styles["image-button"]} onClick={() => router.push("https://www.youtube.com/@gbcsgroupmedia1472/videos")}>
             <Image
-            src={Linkedin}
+            src={Youtube}
             height={60}
             width={70}
-            alt="Linkedin"
+            alt="Youtube"
             />
           </button>
         </span>
@@ -102,12 +114,45 @@ const Footer = () => {
           <h5 className={styles['footer-bottom']}>SkyIT is a Proud Subsidiary of GBCS Group</h5>
         </div>
 
-        <h3 className={styles["text-bottom"]}>
+        <h3 className={styles['text-bottom']} >
           <ul>
-            <li>Privacy</li>
-            <li>Legal</li>
-            <li>Careers</li>
-            <li>Contact</li>
+            <li>
+              <button onClick={handlePrivacyClick} style={{
+                  border: 'none',
+                  background: 'none',
+                  padding: '0',
+                  margin: '0',
+                  cursor: 'pointer',
+                  color: 'white'}}
+                >
+                Privacy
+              </button>
+            </li>
+            <li>
+              <button onClick={handleCareersClick} 
+              style={{
+                  border: 'none',
+                  background: 'none',
+                  padding: '0',
+                  margin: '0',
+                  cursor: 'pointer',
+                  color: 'white'}}
+                >
+                Careers
+              </button>
+            </li>
+            <li>
+              <button onClick={handleContactClick} style={{
+                  border: 'none',
+                  background: 'none',
+                  padding: '0',
+                  margin: '0',
+                  cursor: 'pointer',
+                  color: 'white'}}
+                >
+                Contact
+              </button>
+            </li>
           </ul>
         </h3>
       </div>
