@@ -92,16 +92,19 @@ const Services: NextPage = () => {
       if (router.asPath==="/services#orionSection")
       {
         scrollToOrion(orionRef.current)
+        window.history.replaceState("remove section from url", "Services", "/services")
       }
 
       if (router.asPath==="/services#orionDuoSection")
       {
         scrollToOrionDuo(orionDuoRef.current)
+        window.history.replaceState("remove section from url", "Services", "/services")
       }
 
       if (router.asPath==="/services#kometSection")
       {
         scrollToKomet(kometRef.current)
+        window.history.replaceState("remove section from url", "Services", "/services")
       }
     }, [])
   
