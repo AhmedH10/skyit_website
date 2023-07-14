@@ -1,7 +1,7 @@
 import type { NextPage } from "next";
 import Head from "next/head";
 import { Card } from "react-bootstrap";
-import {useRef} from "react"
+import {useRef, useEffect} from "react"
 import hand from "../public/assets/hand.png";
 import styles from "../components/imageCard/ImageCard.module.scss";
 import Banner from "../components/shared/banner/ServiceBanner";
@@ -22,6 +22,7 @@ import Image from "next/image";
 import Navigation from "../components/shared/nav/Navigation_v2";
 import LeftCard from "../components/services/leftCard";
 import RightCard from "../components/services/rightCard";
+import { useRouter } from "next/router";
 import { Left } from "react-bootstrap/lib/Media";
 
 const ServicesBanner = {
@@ -52,9 +53,57 @@ const CardThreeProps = {
   title: "Who We've Worked With",
   image: Work,
 };
-
+""
 const Services: NextPage = () => {
+    const orionRef = useRef(null)
+    const orionDuoRef = useRef(null)
+    const kometRef = useRef(null)
 
+    const router = useRouter();
+
+
+    const scrollToOrion = (ref: any) =>{
+      window.scrollTo({
+        top: ref.offsetTop,
+        left: 0,
+        behavior: 'instant'
+      })
+    } 
+
+    const scrollToKomet = (ref: any) => {
+      window.scrollTo({
+        top: ref.offsetTop,
+        left: 0,
+        behavior: 'instant'
+      })
+    }
+
+    const scrollToOrionDuo = (ref: any) => {
+      window.scrollTo({
+        top: ref.offsetTop,
+        left: 0,
+        behavior: 'instant'
+      })
+    }
+
+    
+    useEffect(()=>{
+
+      if (router.asPath==="/services#orionSection")
+      {
+        scrollToOrion(orionRef.current)
+      }
+
+      if (router.asPath==="/services#orionDuoSection")
+      {
+        scrollToOrionDuo(orionDuoRef.current)
+      }
+
+      if (router.asPath==="/services#kometSection")
+      {
+        scrollToKomet(kometRef.current)
+      }
+    }, [])
   
   return (
     <>
@@ -89,19 +138,19 @@ const Services: NextPage = () => {
             </div>
           </div>
           <div className={styles['subCategories']}>
-            <div className={styles['OrionText']} id="orionSection">
+            <div className={styles['OrionText']} ref={orionRef}>
               <div className={styles['OrionPic']}>
               <Image alt="image" src={counsultingImage} className={styles["rotate-plane"]} />
               </div>
               <RightCard {...Orion}/>
             </div>
-            <div className={styles['OrionDuoText']} id="orionDuoSection">
+            <div className={styles['OrionDuoText']} ref={orionDuoRef}>
               <div className={styles['OrionDuoPic']}>
               <Image alt="image" src={satellite2} className={styles["OrionDuoPlane"]} />
               </div>
               <LeftCard {...OrionDuo} />
             </div>
-            <div className={styles['KometText']} id="kometSection">
+            <div className={styles['KometText']} ref={kometRef}>
               <div className={styles["komet-sate"]}>
               <Image alt="image" src={satellite1} className={styles["yellow-sate"]} />
               </div>
