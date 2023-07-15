@@ -55,35 +55,40 @@ const CardThreeProps = {
 };
 ""
 const Services: NextPage = () => {
-    const orionRef = useRef(null)
-    const orionDuoRef = useRef(null)
-    const kometRef = useRef(null)
+    const orionRef = useRef<HTMLDivElement>(null)
+    const orionDuoRef = useRef<HTMLDivElement>(null)
+    const kometRef = useRef<HTMLDivElement>(null)
 
     const router = useRouter();
 
+    type ScrollBehavior = 'auto' | 'smooth' | 'instant'
 
     const scrollToOrion = (ref: any) =>{
-      window.scrollTo({
-        top: ref.offsetTop,
-        left: 0,
-        behavior: 'instant'
-      })
+      // window.scrollTo({
+      //   top: ref.offsetTop,
+      //   left: 0,
+      //   behavior: 'instant'
+      //   // behavior: 'instant'
+      // })
+      // ref.current.scrollIntoView()
     } 
 
     const scrollToKomet = (ref: any) => {
-      window.scrollTo({
-        top: ref.offsetTop,
-        left: 0,
-        behavior: 'instant'
-      })
+      // window.scrollTo({
+      //   top: ref.offsetTop,
+      //   left: 0,
+      //   behavior: 'instant'
+      // })
+      // ref.current.scrollIntoView()
     }
 
     const scrollToOrionDuo = (ref: any) => {
-      window.scrollTo({
-        top: ref.offsetTop,
-        left: 0,
-        behavior: 'instant'
-      })
+      // window.scrollTo({
+      //   top: ref.offsetTop,
+      //   left: 0,
+      //   behavior: 'instant'
+      // })
+      // ref.current.scrollIntoView()
     }
 
     
@@ -91,19 +96,30 @@ const Services: NextPage = () => {
 
       if (router.asPath==="/services#orionSection")
       {
-        scrollToOrion(orionRef.current)
+        // scrollToOrion(orionRef.current)
+        if (orionRef.current)
+        {
+          orionRef.current.scrollIntoView()
+        }
         window.history.replaceState("remove section from url", "Services", "/services")
       }
 
       if (router.asPath==="/services#orionDuoSection")
       {
-        scrollToOrionDuo(orionDuoRef.current)
+        if (orionDuoRef.current)
+        {
+          orionDuoRef.current.scrollIntoView()
+        }
         window.history.replaceState("remove section from url", "Services", "/services")
       }
 
       if (router.asPath==="/services#kometSection")
       {
-        scrollToKomet(kometRef.current)
+        // scrollToKomet(kometRef.current)
+        if(kometRef.current)
+        {
+          kometRef.current.scrollIntoView()
+        }
         window.history.replaceState("remove section from url", "Services", "/services")
       }
     }, [])
