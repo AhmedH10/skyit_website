@@ -18,9 +18,16 @@ const Navigation = () => {
 
     
   const goToHomePage = () => {
-    router.push({
-      pathname: "/"
-    }, undefined, {scroll: false})
+    if (router.pathname!=="/")
+    {
+      router.push({
+        pathname: "/"
+      }, undefined, {scroll: false})
+    }
+
+    else {
+      window.location.reload()
+    }
   }
 
     const handleToggle = () => {
