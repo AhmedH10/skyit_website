@@ -91,7 +91,6 @@ const Services: NextPage = () => {
 
     
     useEffect(()=>{
-
       if (router.asPath==="/services#orionSection")
       {
         // scrollToOrion(orionRef.current)
@@ -99,7 +98,7 @@ const Services: NextPage = () => {
         {
           orionRef.current.scrollIntoView()
         }
-        window.history.replaceState("remove section from url", "Services", "/services")
+        // window.history.replaceState("remove section from url", "Services",router.pathname)
       }
 
       if (router.asPath==="/services#orionDuoSection")
@@ -108,7 +107,7 @@ const Services: NextPage = () => {
         {
           orionDuoRef.current.scrollIntoView()
         }
-        window.history.replaceState("remove section from url", "Services", "/services")
+        // window.history.replaceState("remove section from url", "Services", router.pathname)
       }
 
       if (router.asPath==="/services#kometSection")
@@ -118,8 +117,16 @@ const Services: NextPage = () => {
         {
           kometRef.current.scrollIntoView()
         }
-        window.history.replaceState("remove section from url", "Services", "/services")
+        // window.history.replaceState("remove section from url", "Services", router.pathname)
       }
+      // const addLink = (event: PopStateEvent) =>{
+      //   event.preventDefault()
+      //   if(router.asPath.includes("#")){
+      //     window.history.pushState({}, "", "/services");
+      //   }
+      // }
+
+      // window.addEventListener("popstate", addLink)
     }, [])
   
   return (
