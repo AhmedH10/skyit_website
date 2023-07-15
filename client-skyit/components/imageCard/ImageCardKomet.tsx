@@ -107,7 +107,7 @@ const KometCard: React.FC<Props> = ({
                         </div>
                     </div>
                 </div>
-                <div className={styles['home-footer']}><Footer/></div>
+                {/* <div className={styles['home-footer']}><Footer/></div> */}
             </div>
             :
             <>
@@ -151,7 +151,7 @@ const KometCard: React.FC<Props> = ({
                         </Card>
                     </CardGroup>
                     {/* <Footer/> */}
-                    <div className={styles['home-footer']}><Footer/></div>
+                    {/* <div className={styles['home-footer']}><Footer/></div> */}
                 </div>
                 {/* </div> */}
             </>

@@ -3,6 +3,7 @@ import { useRouter } from "next/router";
 import Nav from 'react-bootstrap/Nav';
 import Image from "next/image";
 import Link from 'next/link';
+import {useEffect} from "react"
 import logo from "../../../public/assets/skyit-icon.png";
 import { Row, Container,Col } from "react-bootstrap";
 import { FaYoutube, FaInstagram, FaLinkedin, FaEnvelope } from "react-icons/fa";
@@ -24,13 +25,15 @@ const Footer = () => {
     {
       router.push({
         pathname: "/"
-      }, undefined, {scroll: false})
+      }, undefined, {scroll: true})
     }
 
     else {
       window.location.reload()
     }
   }
+
+
 
   return (
     <>

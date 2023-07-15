@@ -7,6 +7,7 @@ import styles from "../components/imageCard/ImageCard.module.scss";
 // import Globe from '../components/map/PlainGlobe';
 import IsMobileDevice from "../components/shared/utils/mobile_util";
 import Globe from '../components/globe/PlainGlobe';
+import Footer from '../components/shared/footer/Footer';
 
 const OrionCard = dynamic(
     () => import('../components/imageCard/ImageCardOrion'),
@@ -34,7 +35,10 @@ const Home: NextPage = () => {
     const topofHome = useRef<HTMLDivElement>(null);
 
     useEffect(() => {
-            window.scrollTo(0, 0)
+            if (topofHome.current)
+            {
+                topofHome.current.scrollIntoView()
+            }
       }, [])
 
 
@@ -55,7 +59,7 @@ const Home: NextPage = () => {
 
                 <div style={{backgroundColor: 'black'}}>
 
-                    <div ref={topofHome}>
+                    <div>
                         <Globe/>
                     </div>  
                     <OrionCard text={text}/>
@@ -63,6 +67,7 @@ const Home: NextPage = () => {
                         <OrionDuoCard text={text}/>
                         <KometCard text={text}/>
                     </div>
+                    <Footer/>
                 </div>
 
 
