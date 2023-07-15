@@ -35,10 +35,7 @@ const Home: NextPage = () => {
     const topofHome = useRef<HTMLDivElement>(null);
 
     useEffect(() => {
-            if (topofHome.current)
-            {
-                topofHome.current.scrollIntoView()
-            }
+            document.documentElement.scrollIntoView()
       }, [])
 
 
