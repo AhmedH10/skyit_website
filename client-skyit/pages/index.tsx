@@ -32,12 +32,12 @@ const Home: NextPage = () => {
     let text = "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu pellentesque viverra gravida"
 
     const topofHome = useRef<HTMLDivElement>(null);
-    const ScrollToTop = () => {
-        useEffect(() => {
-            document.documentElement.scrollIntoView()
+
+    useEffect(() => {
+            window.scrollTo(0, 0)
       }, [])
-    }
-      ScrollToTop();
+
+
     return (
         <>
             <div ref={topofHome}>
