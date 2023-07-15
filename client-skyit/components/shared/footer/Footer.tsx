@@ -20,7 +20,7 @@ const Footer = () => {
     {
       router.push({
         pathname: "/"
-      }, undefined, {scroll: true})
+      }, undefined, {scroll: false})
     }
 
     else {
