@@ -61,8 +61,6 @@ const Services: NextPage = () => {
 
     const router = useRouter();
 
-    type ScrollBehavior = 'auto' | 'smooth' | 'instant'
-
     const scrollToOrion = (ref: any) =>{
       // window.scrollTo({
       //   top: ref.offsetTop,

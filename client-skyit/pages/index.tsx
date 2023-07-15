@@ -30,31 +30,17 @@ const OrionDuoCard = dynamic(
 
 const Home: NextPage = () => {
     let text = "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu pellentesque viverra gravida"
-    
-    // type ScrollBehavior = 'auto' | 'smooth' | 'instant'
-    // const ScrollToTop = () => {
-        const topofHome = useRef<HTMLDivElement>(null);
+
+    const topofHome = useRef<HTMLDivElement>(null);
+    const ScrollToTop = () => {
         useEffect(() => {
-        //   setTimeout(() => {
-        //     window.scroll(0, 0);
-        //   }, 50);
-
-        // if(topofHome.current)
-        // {
-        //     topofHome.current.scrollIntoView()
-        // }
-
-        document.documentElement.scrollIntoView()
-
-        // document.documentElement.scrollTo({top: 0, left: 0})
-      
-        // return null;
+            document.documentElement.scrollIntoView()
       }, [])
-    // }
-    //   ScrollToTop();
+    }
+      ScrollToTop();
     return (
         <>
-            <div>
+            <div ref={topofHome}>
                 <Head>
                     <title>SkyIT</title>
                     <meta

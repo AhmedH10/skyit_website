@@ -19,9 +19,17 @@ const Footer = () => {
   const {route} = useRouter();
 
   const goToHomePage = () => {
-    router.push({
-      pathname: "/"
-    }, undefined, {scroll: true})
+
+    if (router.pathname!=="/")
+    {
+      router.push({
+        pathname: "/"
+      }, undefined, {scroll: false})
+    }
+
+    else {
+      window.location.reload()
+    }
   }
 
   return (
