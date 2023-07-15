@@ -1,16 +1,34 @@
 import styles from "../footer/Footer.module.scss";
 import { useRouter } from "next/router";
 import Image from "next/image";
+import Link from 'next/link';
+import {useEffect} from "react"
 import logo from "../../../public/assets/skyit-icon.png";
 import Youtube from "../../../public/assets/YouTube.png";
 import Linkedin from "../../../public/assets/LinkedIn.png";
 import Instagram from "../../../public/assets/Instagram.png";
 import Mail from "../../../public/assets/Email.png";
 import iconLine from "../../../public/assets/iconsLine.svg";
-
 const Footer = () => {
 
   const router = useRouter();
+  const {route} = useRouter();
+
+  const goToHomePage = () => {
+
+    if (router.pathname!=="/")
+    {
+      router.push({
+        pathname: "/"
+      }, undefined, {scroll: false})
+    }
+
+    else {
+      window.location.reload()
+    }
+  }
+
+
 
   const handlePrivacyClick = () => {
     window.open('https://drive.google.com/file/d/1jLi1gqQ9E28jdsWrUVSvIvZwC-uBo8dV/view?usp=sharing', '_blank');
@@ -37,6 +55,7 @@ const Footer = () => {
             height={320}
             width={600}
             sizes="100vw"
+            onClick={()=>{goToHomePage()}}
           />
         </div>
             
