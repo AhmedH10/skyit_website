@@ -783,8 +783,17 @@
     margin-bottom: 20%;
   }
 
+  .right-div:first-child .title {
+    // margin-left: 10%;
+  }
+
+  .right-div:last-child .title {
+    margin-left: -50%;
+  }
+
+
   .left-part {
-    background-position-x: -10px;
+    background-position-x: -46px;
   }
   .page-title {
     font-size: 1rem;
@@ -797,7 +806,7 @@
   }
 
   .right-div:last-child .title {
-    margin-left: 10%;
+    // margin-left: 10%;
   }
 
   .right-div {
