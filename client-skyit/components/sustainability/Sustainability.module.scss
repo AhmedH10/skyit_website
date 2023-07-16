@@ -775,5 +775,57 @@
 
 @media (max-width:279px)
 {
-  
+  .right-div {
+    margin-bottom: 20%;
+  }
+  .page-title {
+    font-size: 1rem;
+    margin-bottom: 30px;
+  }
+  .page-title-desc {
+    font-size: .7rem;
+    margin-left: 40px;
+    margin-right: 30px;
+  }
+
+  .right-div:last-child .title {
+    margin-left: 10%;
+  }
+
+  .right-div {
+    width: 260px;
+
+    .title {
+      padding-left: 65px;
+      // font-size: 12px;
+    }
+
+    .text {
+      font-size: 0.6rem;
+      //margin-bottom: 100%;
+      padding-left: 45%;
+    }
+  }
+
+  .graph-number {
+    font-size: 20px;
+  }
+  .graph-text {
+    padding-top: 10px;
+    font-size: 13px;
+    line-height: 20px;
+  }
+  .graph-title {
+    font-size: 12px;
+  }
+  .graph-text-lower {
+    margin-bottom: 0;
+    font-size: 11px;
+  }
+
+  .right {
+    margin-right: 0%;
+  }
+
+
 }
