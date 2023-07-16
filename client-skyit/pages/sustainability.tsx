@@ -59,7 +59,7 @@ const Sustainability: NextPage = () => {
           <Nav/>
         </div>
         <div className={style['left-part']}>
-          <Image alt="image" src={Planet}/>
+          <div className={style['planet-image']}><Image alt="image" src={Planet}/></div>
           <div className={style["arrow-container"]}>
             <p className={style["page1-text"]}>Page 1</p>
             <div className={style["arrow-div"]} style={{padding: "15px 0px 0px 0px"}}>

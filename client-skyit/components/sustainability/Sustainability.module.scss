@@ -11,6 +11,10 @@
   z-index: 999999;
 }
 
+.planet-image {
+  // position: absolute;
+}
+
 .title-div {
   display: flex;
   justify-content: center;
@@ -151,7 +155,7 @@
 @media (min-width: 280px) and (max-width: 359px) {
   .left-part {
     background-size: 90% auto;
-    background-position-y: 190px;
+    background-position-y: 90px;
     // padding-bottom: 70%;
     // margin-bottom: 20;
   }
@@ -181,21 +185,21 @@
 @media (min-width: 360px) and (max-width: 376px) {
   .left-part {
     background-size: 80% auto;
-    background-position-y: 175px;
+    background-position-y: 114px;
   }
 }
 
 @media (min-width: 377px) and (max-width: 400px) {
   .left-part {
     background-size: 82% auto;
-    background-position-y: 170px;
+    background-position-y: 110px;
   }
 }
 
 @media (min-width: 401px) and (max-width: 460px) {
   .left-part {
     background-size: 85% auto;
-    background-position-y: 230px;
+    background-position-y: 130px;
   }
 }
 
@@ -203,14 +207,14 @@
 {
   .left-part {
     background-size: 72% auto;
-    background-position-y: 230px;
+    background-position-y: 130px;
   }
 }
 
 @media (min-width: 461px) and (max-width: 600px) {
   .left-part {
     background-size: 78% auto;
-    background-position-y: 245px;
+    background-position-y: 145px;
   }
 }
 
@@ -330,6 +334,7 @@
   justify-content: center;
   margin-top: 8%;
   margin-bottom: 8%;
+  position: relative;
   font-size: Inter;
 }
 
@@ -361,6 +366,13 @@
   }
   .text {
     padding-left: 50%;
+  }
+}
+
+@media screen and (max-width:600px)
+{
+  .planet-image {
+    // margin-bottom: 10%;
   }
 }
 
@@ -759,4 +771,9 @@
   .graph-text-lower {
     font-size: 60px;
   }
+}
+
+@media (max-width:279px)
+{
+  
 }
