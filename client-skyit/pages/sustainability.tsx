@@ -84,10 +84,11 @@ const Sustainability: NextPage = () => {
               {/*<Image alt="image" src={ImageLeft} layout="fill"/>*/}
               {/* <Image alt="image" src={topVine} layout="fill" objectFit="cover"/> */}
             </div>
-            <div className="right" style={{
+            <div className={style["right"]} style={{
                 position: "relative",
                 display: "flex",
                 flexDirection: "column",
+                marginRight: "0%"
               }}>
               <RightCard {...environmentProp}/>
               <RightCard {...conductProp}/>
