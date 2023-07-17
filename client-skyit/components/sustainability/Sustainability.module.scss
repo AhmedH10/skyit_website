@@ -783,6 +783,10 @@
     margin-bottom: 20%;
   }
 
+  .arrow-container {
+    margin-top: 0%;
+  }
+
   .right-div:first-child .title {
     // margin-left: 10%;
   }
@@ -793,7 +797,8 @@
 
 
   .left-part {
-    background-position-x: -46px;
+    background-position-x: -26px;
+    background-position-y: 40px;
   }
   .page-title {
     font-size: 1rem;
@@ -847,4 +852,18 @@
   }
 
 
+}
+
+@media (min-width:280px) and (max-width:601px)
+{
+  .arrow-container {
+    margin-top: -20%;
+  }
+}
+
+@media (max-width:420px)
+{
+  .title {
+    font-size: small;
+  }
 }
