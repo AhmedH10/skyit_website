@@ -98,6 +98,7 @@ const Sustainability: NextPage = () => {
         </div>
         </div>
 
+        {/*
         <div className={style["graph-container"]}>
           <p className={style["graph-title"]}>Live Carbon Clock</p>
           <div className={style["carbon-div"]}>
@@ -109,6 +110,15 @@ const Sustainability: NextPage = () => {
             <p className={style["graph-text"]} >CO2 BUDGET LEFT</p>
             <p className={style["graph-number"]} >1,007,415,460,066</p>
           </div>
+        </div>
+        */}
+
+        <div className={style["graph-container"]}>
+          <p className={style["graph-title"]}>Live Carbon Clock</p>
+          <iframe
+            src="https://www.mcc-berlin.net/fileadmin/data/clock/carbon_clock.htm?"
+            className={style["iframe"]}
+          />
         </div>
 
         <Footer />
