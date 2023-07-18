@@ -893,3 +893,10 @@
     margin-top: 70%;
   }
 }
+
+@media (min-width:280px) and (max-width:291px)
+{
+  .page-title-desc {
+    margin-top: -5%;
+  }
+}
