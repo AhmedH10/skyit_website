@@ -11,6 +11,14 @@
   z-index: 999999;
 }
 
+.planet-image {
+  // position: absolute;
+}
+
+.right{
+
+}
+
 .title-div {
   display: flex;
   justify-content: center;
@@ -151,7 +159,7 @@
 @media (min-width: 280px) and (max-width: 359px) {
   .left-part {
     background-size: 90% auto;
-    background-position-y: 190px;
+    background-position-y: 90px;
     // padding-bottom: 70%;
     // margin-bottom: 20;
   }
@@ -181,21 +189,21 @@
 @media (min-width: 360px) and (max-width: 376px) {
   .left-part {
     background-size: 80% auto;
-    background-position-y: 175px;
+    background-position-y: 114px;
   }
 }
 
 @media (min-width: 377px) and (max-width: 400px) {
   .left-part {
     background-size: 82% auto;
-    background-position-y: 170px;
+    background-position-y: 110px;
   }
 }
 
 @media (min-width: 401px) and (max-width: 460px) {
   .left-part {
     background-size: 85% auto;
-    background-position-y: 230px;
+    background-position-y: 130px;
   }
 }
 
@@ -203,14 +211,14 @@
 {
   .left-part {
     background-size: 72% auto;
-    background-position-y: 230px;
+    background-position-y: 130px;
   }
 }
 
 @media (min-width: 461px) and (max-width: 600px) {
   .left-part {
     background-size: 78% auto;
-    background-position-y: 245px;
+    background-position-y: 145px;
   }
 }
 
@@ -218,14 +226,14 @@
 {
   .left-part {
     background-size: 65% auto;
-    background-position-y: 305px;
+    background-position-y: 175px;
   }
 }
 
 @media (min-width: 601px) and (max-width: 800px) {
   .left-part {
     background-size: 63% auto;
-    background-position-y: 359px;
+    background-position-y: 159px;
   }
 }
 
@@ -330,6 +338,7 @@
   justify-content: center;
   margin-top: 8%;
   margin-bottom: 8%;
+  position: relative;
   font-size: Inter;
 }
 
@@ -361,6 +370,13 @@
   }
   .text {
     padding-left: 50%;
+  }
+}
+
+@media screen and (max-width:600px)
+{
+  .planet-image {
+    // margin-bottom: 10%;
   }
 }
 
@@ -676,7 +692,7 @@
   }
 
   .left-part {
-    background-position-y: 530px;
+    background-position-y: 230px;
   }
 }
 
@@ -758,6 +774,97 @@
 {
   .graph-text-lower {
     font-size: 60px;
+  }
+}
+
+@media (max-width:279px)
+{
+  .right-div {
+    margin-bottom: 20%;
+  }
+
+  .arrow-container {
+    margin-top: 0%;
+  }
+
+  .right-div:first-child .title {
+    // margin-left: 10%;
+  }
+
+  .right-div:last-child .title {
+    margin-left: -50%;
+  }
+
+
+  .left-part {
+    background-position-x: -26px;
+    background-position-y: 40px;
+  }
+  .page-title {
+    font-size: 1rem;
+    margin-bottom: 30px;
+  }
+  .page-title-desc {
+    font-size: .7rem;
+    margin-left: 40px;
+    margin-right: 30px;
+  }
+
+  .right-div:last-child .title {
+    // margin-left: 10%;
+  }
+
+  .right-div {
+    width: 260px;
+
+    .title {
+      padding-left: 65px;
+      // margin-left: -50%;
+      // font-size: 12px;
+    }
+
+    .text {
+      font-size: 0.6rem;
+      //margin-bottom: 100%;
+      // padding-left: 45%;
+    }
+  }
+
+  .graph-number {
+    font-size: 20px;
+  }
+  .graph-text {
+    padding-top: 10px;
+    font-size: 13px;
+    line-height: 20px;
+  }
+  .graph-title {
+    font-size: 12px;
+  }
+  .graph-text-lower {
+    margin-bottom: 0;
+    font-size: 11px;
+  }
+
+  .right {
+    margin-right: 0%;
+    overflow-x: hidden;
+  }
+
+
+}
+
+@media (min-width:280px) and (max-width:601px)
+{
+  .arrow-container {
+    margin-top: -20%;
+  }
+}
+
+@media (max-width:420px)
+{
+  .title {
+    font-size: small;
   }
 }
 

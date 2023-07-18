@@ -5,6 +5,7 @@ import CardGroup from 'react-bootstrap/CardGroup';
 import Image from "next/image";
 import {motion, useAnimation} from 'framer-motion';
 import {useEffect} from "react";
+import { useRouter } from 'next/router';
 import {useInView} from "react-intersection-observer";
 import Button from 'react-bootstrap/Button';
 import learnMoreButton from '../../public/assets/learn_more_type1.png'
@@ -47,7 +48,8 @@ const OrionCard: React.FC<Props> = ({
     const control = useAnimation();
     const [ref, inview] = useInView();
     const [screenWidth, setScreenWidth] = useState(375);
-
+    const router = useRouter();
+                                    
     useEffect(() => {
         if (inview) {
             control.start("visible")
@@ -68,6 +70,10 @@ const OrionCard: React.FC<Props> = ({
             window.removeEventListener('resize', handleResize);
         };
     }, [])
+
+    const redirectToServices = () => {
+        router.push("/services"+"#orionSection")
+    }
 
     return (
         <>
@@ -122,6 +128,7 @@ const OrionCard: React.FC<Props> = ({
                                             src={learnMoreButton}
                                             height={screenWidth * 0.45 * (85 / 204)}
                                             width={screenWidth * 0.45}
+                                            onClick={redirectToServices}
                                         />
                                     </div>
                                 </div>
@@ -169,6 +176,7 @@ const OrionCard: React.FC<Props> = ({
                                         <Image
                                             alt="image"
                                             src={learnMoreButton}
+                                            onClick={redirectToServices}
                                         />
                                     </div>
                                 </Card.Body>
