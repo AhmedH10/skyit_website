@@ -54,17 +54,15 @@ const Sustainability: NextPage = () => {
         <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter" />
       </Head>
 
-      <div style={{ backgroundColor: "black" }}>
+      <div style={{ backgroundColor: "black", fontFamily: "Inter"}}>
         <div className={style['nav']}>
           <Nav/>
         </div>
         <div className={style['left-part']}>
-          <Image alt="image" src={Planet}/>
+          <div className={style['planet-image']}><Image alt="image" src={Planet}/></div>
           <div className={style["arrow-container"]}>
-            <div className={style["page1-text"]} style={{padding: "20px 0px 0px 30px"}}>
-              <p style={{color: "#CEE8FF", fontSize: '13px'}}>Page 1</p>
-            </div>
-            <div className={style["arrow-div"]} style={{padding: "15px 0px 0px 10px"}}>
+            <p className={style["page1-text"]}>Page 1</p>
+            <div className={style["arrow-div"]} style={{padding: "15px 0px 0px 0px"}}>
               <button className={style["image-button"]} onClick={() => router.push("/sustainability-plus")} style={{ cursor: 'pointer' }}>
                 <Image src={arrow} alt="Button Image" style={{backgroundColor: "transparent"}}/>
               </button>
@@ -86,10 +84,11 @@ const Sustainability: NextPage = () => {
               {/*<Image alt="image" src={ImageLeft} layout="fill"/>*/}
               {/* <Image alt="image" src={topVine} layout="fill" objectFit="cover"/> */}
             </div>
-            <div className="right" style={{
+            <div className={style["right"]} style={{
                 position: "relative",
                 display: "flex",
                 flexDirection: "column",
+                marginRight: "0%"
               }}>
               <RightCard {...environmentProp}/>
               <RightCard {...conductProp}/>

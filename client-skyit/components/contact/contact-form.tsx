@@ -19,7 +19,6 @@ const ContactForm = () => {
   return (
     <>
       <div className={styles["stars-background"]}>
-        <h2 className={styles["title"]}></h2>
         <div className={styles["contact-grid"]}>
           <div>
             <Container>
@@ -62,12 +61,12 @@ const ContactForm = () => {
                   }
                 }}
               >
-                <Form.Group className="mt-5">
+                <Form.Group className="mt-0">
                   <FloatingLabel
                     controlId="floatingInput"
                     label="Your Name"
                     className="mb-3 text-white"
-                    style={{ fontSize: "16px", paddingLeft: "15px"}}
+                    style={{ fontSize: "16px",paddingLeft: "15px"}}
                   >
                     <Form.Control
                       size="lg"
@@ -109,30 +108,39 @@ const ContactForm = () => {
                       }}
                     />
                   </FloatingLabel>
-
+                  <div style={{ fontSize: "16px", paddingLeft: "15px"}}>
                   <FloatingLabel
                     controlId="floatingInput"
-                    label="Message"
+                    label= "    Message"
                     className="mb-3 text-white"
                     style={{ fontSize: "16px"}}
                   >
+                    
                     <Form.Control
                       size="lg"
                       name="message"
                       as="textarea"
                       placeholder="Message"
+
+                      
                       style={{
                         background: "linear-gradient(180deg, rgba(72, 167, 255, 0.14) 0%, rgba(12, 255, 255, 0.14) 100%)",
                         borderImage: "linear-gradient(110deg, white, #00695A, #002B25, black, #002B25, #00695A) 1",
                         //borderImage: "radial-gradient(circle at center, black 74%, #00695A 50%, white) 2",
+                        
                         borderRadius: "10px",
+                        marginTop: "5%",
                         marginBottom: "12%",
                         height: "200px",
-                        borderWidth: '2px',
+                        borderWidth: '3px',
                         color: "white",
+                        clipPath: "inset(0 round 5px)",
+                        
                       }}
                     />
                   </FloatingLabel>
+                  </div>
+                  
                 </Form.Group>
 
                 <div className={`buttonContainer ${styles.buttonContainer}`}>

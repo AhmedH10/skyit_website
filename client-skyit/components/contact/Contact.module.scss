@@ -50,7 +50,9 @@
 
 }
 
-
+.customLabel {
+  white-space: pre;
+}
 .contact-info {
   grid-area: contact;
   margin: 0 auto;
@@ -100,7 +102,7 @@
 
 /*Text Sizes*/
 .address {
-  font-size: 170%;
+  font-size: 2.5rem;
   font-weight: bold;
   margin-left: 3%;
 }
@@ -110,7 +112,7 @@
 }
 
 .hours {
-  font-size: 170%;
+  font-size: 2rem;
   margin-left: 3%;
   font-weight: bold;
 }
@@ -149,7 +151,7 @@
 .wholeDivBackground {
   background-color: black;
   background-image: url('../../public/assets/contact-backg.png');
-  background-size: 90% auto;
+  background-size: 100% auto;
   background-position: center;
   font-family: Inter;
   position: relative;
@@ -159,17 +161,14 @@
   // height: 100%;
 }
 
-.backgroundImage {
-  //background: url('../../public/assets/Plane-updated.png');
-  background-image: url('../../public/assets/PlaneViews.png');
-  //border-radius: 174.5px;
-  background-repeat: no-repeat;
-  background-size: 50% auto;
-  background-position: center;
+.plane-window {
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .Form {
-  padding-top: 150rem;
+  padding-top: 0rem;
 }
 
 @media screen and (max-width: 1310px) {
@@ -178,7 +177,7 @@
     margin-top: -90rem;
   }*/
   .Form {
-    padding-top: 110rem;
+    padding-top: 0rem;
   }
 
   /*.title{
@@ -195,7 +194,7 @@
 @media (max-width: 299px) {
   .backgroundImage {
     background-size: 90%;
-    margin-top: -50rem;
+    margin-top: 0rem;
   }
 
   .title {
@@ -204,11 +203,11 @@
 
   /*Text Sizes*/
   .address {
-    font-size: 50%;
+    font-size: 0.8rem;
   }
 
   .hours {
-    font-size: 50%;
+    font-size: 0.8rem;
   }
 
   .body {
@@ -253,7 +252,7 @@
 @media (min-width: 390px) and (max-width: 499px) {
   .backgroundImage {
     background-size: 90%;
-    margin-top: -55rem;
+    margin-top: 0rem;
   }
 
   .title {
@@ -281,7 +280,7 @@
 @media (min-width: 500px) and (max-width: 599px) {
   .backgroundImage {
     background-size: 80%;
-    margin-top: -65rem;
+    margin-top: 0rem;
   }
 
   .title {
@@ -311,7 +310,7 @@
 @media (min-width: 600px) and (max-width: 699px) {
   .backgroundImage {
     background-size: 80%;
-    margin-top: -75rem;
+    margin-top: 0rem;
   }
 
   .title {
@@ -364,7 +363,7 @@
 @media (min-width: 900px) and (max-width: 991px) {
   .backgroundImage {
     background-size: 75%;
-    margin-top: -70rem;
+    margin-top:0rem;
   }
 
   .title {
@@ -377,7 +376,7 @@
 @media (min-width: 992px) and (max-width: 1099px) {
   .backgroundImage {
     background-size: 60%;
-    margin-top: -78rem;
+    margin-top: 0rem;
   }
 
   .title {
@@ -406,7 +405,7 @@
 
 @media (min-width: 1319px) {
   .backgroundImage {
-    margin-top: -90rem;
+    margin-top: 0rem;
   }
 
   .title {
@@ -452,7 +451,7 @@
     margin-top: -85rem;
   }*/
   .Form {
-    padding-top: 90rem;
+    padding-top: 0rem;
   }
 
   /*.title{

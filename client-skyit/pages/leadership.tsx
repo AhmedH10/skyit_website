@@ -55,7 +55,7 @@ const Leadership: NextPage = () => {
   {
     imageUrl: "https://www.linkpicture.com/q/Group-11_4.png",
     altText: "Aayush Koneripalli",
-    name: "Aayush Koneripalli”",
+    name: "Aayush Koneripalli",
     description: "Business Development Intern",
   },{
     imageUrl: "https://www.linkpicture.com/q/Group-12_1.png",
@@ -66,7 +66,7 @@ const Leadership: NextPage = () => {
 {
     imageUrl: "https://www.linkpicture.com/q/Group-13_3.png",
     altText: "Abril Rodriguez",
-    name: "”Abril Rodriguez",
+    name: "Abril Rodriguez",
     description: "Human Resources",
 },
 {
@@ -153,7 +153,7 @@ const Leadership: NextPage = () => {
     imageUrl: "https://www.linkpicture.com/q/Group-22.png",
     altText: "Bianca Rosser" ,
     name: "Bianca Rosser" ,
-    description: "Ghg Engineering",
+    description: "GHG Engineering",
 }, {
     imageUrl: "https://www.linkpicture.com/q/Group-124-1.png",
     altText: "Bonjun Koo" ,
@@ -190,6 +190,11 @@ const Leadership: NextPage = () => {
     name: "Chayla Pratt" ,
     description: "Human Resources",
 }, {
+    imageUrl: "https://www.linkpicture.com/q/Group-127_1.png",
+    altText: "Chentao Wei" ,
+    name: "Chentao Wei" ,
+    description: "Mobile App Developer",
+},{
     imageUrl: "https://www.linkpicture.com/q/Group-35_1.png",
     altText: "Chole Virdi" ,
     name: "Chole Virdi" ,
@@ -248,22 +253,22 @@ const Leadership: NextPage = () => {
     imageUrl: "https://www.linkpicture.com/q/Group-46_1.png",
     altText: "Gail Hobbs" ,
     name: "Gail Hobbs" ,
-    description: "Frontend React Developer",
+    description: "Software Developer",
 },{
     imageUrl: "https://www.linkpicture.com/q/Group-47.png",
     altText: "Gary Wang" ,
     name: "Gary Wang" ,
-    description: "Frontend React Developer",
+    description: "Software Developer",
 }, {
     imageUrl: "https://www.linkpicture.com/q/Group-48_1.png",
     altText: "Geralyn Chong" ,
     name: "Geralyn Chong" ,
-    description: "UI/UX Graphic Designer",
+    description: "Graphic Designer & Software Developer",
 }, {
     imageUrl: "https://www.linkpicture.com/q/Group-49.png",
     altText: "Hannah Choi" ,
     name: "Hannah Choi" ,
-    description: "UI/UX Designer",
+    description: "Graphic Designer",
 }, {
     imageUrl: "https://www.linkpicture.com/q/Group-50_4.png",
     altText: "Hannah Helm" ,
@@ -517,7 +522,7 @@ const Leadership: NextPage = () => {
 }, {
     imageUrl: "https://i.ibb.co/tYrJFv1/Group-100.png",
     altText: "Tatyana Ruskevich" ,
-    name: "Tationna Velez" ,
+    name: "Tatyana Ruskevich" ,
     description: "Frontend React Developer",
 },  {
     imageUrl: "https://i.ibb.co/99BHwgT/Group-101.png",
@@ -535,12 +540,12 @@ const Leadership: NextPage = () => {
     name: "Tianyue (Tia) Yi" ,
     description: "3D Graphic Designer",
 }, {
-    imageUrl: "https://i.ibb.co/KyZ0Ctr/Group-102.png",
+    imageUrl: "https://i.ibb.co/mX47T4z/Group-103.png",
     altText: "Tiffany Phan" ,
     name: "Tiffany Phan" ,
     description: "Human Resources",
 }, {
-    imageUrl: "https://i.ibb.co/mX47T4z/Group-103.png",
+    imageUrl: "https://www.linkpicture.com/q/Group-104.png",
     altText: "Vera Qiu" ,
     name: "Vera Qiu" ,
     description: "UI/UX Designer",
@@ -619,6 +624,11 @@ const Leadership: NextPage = () => {
     altText: "Zexun Yao" ,
     name: "Zexun Yao" ,
     description: "Fleet Analyst",
+}, {
+    imageUrl: "https://www.linkpicture.com/q/Group-128_1.png",
+    altText: "Zhexuan (Hugo) Yin" ,
+    name: "Zhexuan (Hugo) Yin" ,
+    description: "Mobile App Developer",
 }, {
     imageUrl: "https://i.ibb.co/vkZRvW0/Group-119.png",
     altText: "Zhiying Chen" ,
