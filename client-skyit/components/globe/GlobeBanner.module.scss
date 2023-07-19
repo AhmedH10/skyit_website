@@ -91,12 +91,17 @@
   font-weight: 600;
   font-size: x-large;
   line-height: 30px;
+
 }
 
 .promise-content>* {
   width: fit-content;
   flex-grow: 1;
-  margin-left: 5%;
+  margin-left: 10%;
+}
+
+.promise-content .promise-content-2 {
+  margin-right: 10%;
 }
 
 .body {
@@ -222,6 +227,7 @@
 @media screen and (min-width:473px) and (max-width:600px) {
   .title-desc {
     margin-top: 18%;
+
   }
 }
 
@@ -304,6 +310,8 @@
     width: 80%;
     // margin-top: 10%!important;
   }
+
+
 }
 
 @media screen and (max-width:280px) {
@@ -345,6 +353,18 @@
 @media (min-width:334px) and (max-width:472px) {
   .title-desc {
     margin-top: 23%;
+    padding-left: 5%;
+  }
+
+  .promise-content {
+    width: 33%;
+    left: 34.5%;
+  }
+
+  .promise-content .promise-content-2 {
+    position: relative;
+    left: -3%;
+    margin-left: 8%;
   }
 }
 
@@ -370,10 +390,20 @@
   .title-desc {
     font-size: 13px;
     width: 90%;
-    margin-left: 10%;
+    margin-left: 5%;
     padding-right: 11.5%;
     padding-left: 5%;
 
+  }
+
+  .promise-content {
+    width: 33%;
+    left: 34.5%;
+  }
+
+  .promise-content .promise-content-2 {
+    position: relative;
+    left: -3%;
   }
 }
 
@@ -519,7 +549,13 @@
 
 @media screen and (min-width:523px) and (max-width:600px) {
   .title-desc {
-    padding-left: 10%;
+    padding-left: 7.5%;
+  }
+
+  .promise-content {}
+
+  .promise-content .promise-content-2 {
+    margin-left: 4%;
   }
 }
 
