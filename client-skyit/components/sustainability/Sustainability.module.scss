@@ -233,7 +233,7 @@
 @media (min-width: 601px) and (max-width: 800px) {
   .left-part {
     background-size: 63% auto;
-    background-position-y: 159px;
+    background-position-y: 209px;
   }
 }
 
@@ -876,7 +876,14 @@
 @media (min-width:601px) and (max-width:768px)
 {
   .arrow-container {
-    margin-top: -24%;
+    margin-top: -12%;
+  }
+}
+
+@media (min-width:760px) and (max-width:768px)
+{
+  .left-part {
+    background-position-y: 255px;
   }
 }
 
