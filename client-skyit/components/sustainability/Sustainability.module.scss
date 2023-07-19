@@ -909,14 +909,14 @@
   }
 }
 
-@media (min-width:801px)
+@media (min-width:801px) and (max-width:999px)
 {
   .right .right-div:first-child {
     margin-top: 40%;
   }
 } 
 
-@media (min-width:1000px)
+@media (min-width:1000px) and (max-width:1116px)
 {
   .right .right-div:first-child {
     margin-top: 70%;
@@ -927,5 +927,19 @@
 {
   .page-title-desc {
     margin-top: -5%;
+  }
+}
+
+@media (min-width:1117px)
+{
+  .right-div:first-child {
+    margin-top: 80%;
+  }
+}
+
+@media (min-width:1600px)
+{
+  .right-div:first-child {
+    margin-top: 90%;
   }
 }
