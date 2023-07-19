@@ -54,7 +54,7 @@ const Sustainability: NextPage = () => {
         <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter" />
       </Head>
 
-      <div style={{ backgroundColor: "black", fontFamily: "Inter"}}>
+      <div style={{ backgroundColor: "black", fontFamily: "Inter", overflow: "hidden"}}>
         <div className={style['nav']}>
           <Nav/>
         </div>
@@ -75,11 +75,13 @@ const Sustainability: NextPage = () => {
               display: "grid",
               gridTemplateColumns: "1fr 1fr",
               marginTop: "12%",
+              overflowY: "hidden"
             }}>
-            <div className="left" style={{
+            <div className={styles['left']} style={{
                 position: "relative",
                 width: "100%",
-                height: "100%"
+                height: "100%",
+                overflowY: "hidden"
               }}>
               {/*<Image alt="image" src={ImageLeft} layout="fill"/>*/}
               {/* <Image alt="image" src={topVine} layout="fill" objectFit="cover"/> */}
