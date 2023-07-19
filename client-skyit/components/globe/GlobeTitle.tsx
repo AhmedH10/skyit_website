@@ -27,7 +27,7 @@ const GlobeTitle: FC<Props> = ({title, text, promise1, promise2, promise3}) => {
             <div className={styles['promises-container']}>
                 <div className={styles['promise-content']}>
                     <span>{promise1}</span>
-                    <span>{promise2}</span>
+                    <span className={styles['promise-content-2']}>{promise2}</span>
                     <span>{promise3}</span>
                 </div>
             </div>
