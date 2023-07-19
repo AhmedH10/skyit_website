@@ -833,7 +833,7 @@
     background-position-x: -6px;
     background-position-y: 80px;
     background-size: 120% auto;
-    padding-bottom: 45%;
+    padding-bottom: 40%;
   }
   .page-title {
     font-size: 1rem;
@@ -928,14 +928,14 @@
 @media (min-width:801px) and (max-width:999px)
 {
   .right .right-div:first-child {
-    margin-top: 40%;
+    margin-top: 20%;
   }
 } 
 
 @media (min-width:1000px) and (max-width:1116px)
 {
   .right .right-div:first-child {
-    margin-top: 85%;
+    margin-top: 35%;
   }
 }
 
@@ -949,20 +949,41 @@
 @media (min-width:1117px)
 {
   .right-div:first-child {
-    margin-top: 90%;
+    margin-top: 35%;
   }
 }
 
 @media (min-width:1600px)
 {
-  .right-div:first-child {
-    margin-top: 90%;
-  }
+  // .right-div:first-child {
+  //   margin-top: 90%;
+  // }
 }
 
 @media screen and (min-width:769px)
 {
   .title-div {
 
+  }
+}
+
+@media (min-width:1000px)
+{
+  .title-div {
+
+  }
+
+  .page-title-desc {
+    margin-top: -1%;
+  }
+  .arrow-container {
+    margin-top: 5%;
+  }
+}
+
+@media (min-width:750px) and (max-width:759px)
+{
+  .left-part {
+    padding-bottom: 10%;
   }
 }
