@@ -383,7 +383,7 @@
 
 }
 
-@media screen and (max-width: 600px) {
+@media screen and (min-width:280px) and (max-width: 600px) {
   .right-div {
     margin-bottom: -30%;
   }
@@ -419,6 +419,10 @@
 
   .title {
     font-size: x-small;
+  }
+
+  .right-div:first-child {
+    margin-top: 25%;
   }
   .graph-title {
     font-size: x-small;
