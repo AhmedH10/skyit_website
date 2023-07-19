@@ -8,7 +8,7 @@ import {useEffect} from "react";
 import { useRouter } from 'next/router';
 import {useInView} from "react-intersection-observer";
 import Button from 'react-bootstrap/Button';
-import learnMoreButton from '../../public/assets/learn_more_type1.png'
+import learnMoreButton from '../../public/assets/learn-more-ang.png'
 import microsoft from '../../public/assets/microsoft_notice.png';
 import orion from "../../public/assets/orion.png";
 // import orion_phone from "../../public/assets/Orion_phone.png";
@@ -126,8 +126,8 @@ const OrionCard: React.FC<Props> = ({
                                         <Image
                                             alt="image"
                                             src={learnMoreButton}
-                                            height={screenWidth * 0.45 * (85 / 204)}
-                                            width={screenWidth * 0.45}
+                                            //height={screenWidth * 0.45 * (85 / 204)}
+                                            //width={screenWidth * 0.45}
                                             onClick={redirectToServices}
                                         />
                                     </div>
