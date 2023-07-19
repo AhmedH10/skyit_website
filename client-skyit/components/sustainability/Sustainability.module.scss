@@ -19,6 +19,10 @@
 
 }
 
+.left {
+
+}
+
 .title-div {
   display: flex;
   justify-content: center;
@@ -155,6 +159,7 @@
   background-image: url(https://www.linkpicture.com/q/Group-501-1-1.png);
   background-repeat: no-repeat;
   background-position: left bottom;
+  overflow-y: hidden;
 }
 
 @media (min-width: 280px) and (max-width: 359px) {
@@ -380,7 +385,9 @@
     // margin-bottom: 10%;
   }
 
-
+  .left-part {
+    padding-bottom: 20%;
+  }
 }
 
 @media screen and (min-width:280px) and (max-width: 600px) {
@@ -546,7 +553,7 @@
     margin-bottom: 60px;
   }
   .page-title-desc {
-    font-size: 40px;
+    font-size: 30px;
 
   }
   .right-div .title {
@@ -591,7 +598,7 @@
     margin-bottom: 60px;
   }
   .page-title-desc {
-    font-size: 28px;
+    font-size: 23px;
 
   }
   .title {
@@ -637,7 +644,7 @@
     margin-bottom: 55px;
   }
   .page-title-desc {
-    font-size: 26px;
+    font-size: 20px;
 
   }
   .title {
@@ -718,7 +725,7 @@
   }
 
   .arrow-container {
-    margin-top: -30%;
+    // margin-top: -30%;
   }
 }
 
@@ -826,6 +833,7 @@
     background-position-x: -6px;
     background-position-y: 80px;
     background-size: 120% auto;
+    padding-bottom: 45%;
   }
   .page-title {
     font-size: 1rem;
@@ -896,7 +904,7 @@
   }
 }
 
-@media (min-width:601px) and (max-width:768px)
+@media (min-width:601px)
 {
   .arrow-container {
     margin-top: -12%;
@@ -907,6 +915,13 @@
 {
   .left-part {
     background-position-y: 255px;
+  }
+}
+
+@media (min-width:760px)
+{
+  .page-title-desc {
+    margin-top: -5%;
   }
 }
 
@@ -942,5 +957,12 @@
 {
   .right-div:first-child {
     margin-top: 90%;
+  }
+}
+
+@media screen and (min-width:769px)
+{
+  .title-div {
+
   }
 }
