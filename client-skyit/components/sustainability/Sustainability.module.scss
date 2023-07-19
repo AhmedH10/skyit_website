@@ -25,6 +25,7 @@
   align-items: center;
   background-color: transparent;
   font-family: Inter;
+  margin-top: -5%;
   // background: url('../../public/assets/vine\ 11\ \(1\).png');
   // background-repeat: no-repeat;
 }
@@ -384,6 +385,17 @@
   .right-div {
     margin-bottom: -30%;
   }
+
+  .title-div {
+    position: relative;
+    margin-top: -9%;
+  }
+
+
+}
+
+@media screen and (min-width:280px) and (max-width:600px) {
+  
 }
 
 @media screen and (min-width:600px) and (max-width:1000px)
