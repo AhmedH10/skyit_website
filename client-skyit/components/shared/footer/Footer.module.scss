@@ -1,14 +1,7 @@
 .wholeDiv {
     display: block;
     //text-align: center;
-    margin-bottom: -11px;
-    padding-bottom: 1rem;
-  }
-  
-  @media screen and (max-width: 800px) {
-    .wholeDiv {
-      padding-bottom: 1px;
-    }
+    padding-bottom:3rem;
   }
   
   .footer {
@@ -1533,8 +1526,308 @@
     }
 }
 
+/*****************************************************************************
+*******************************Desktop Footers********************************
+*****************************************************************************/
+
+@media (min-width:1011px) and (max-width:1024px){
+    .image {
+        position: relative;
+        margin-left: 5%;
+        width: 20%;
+        margin-top: -26rem;
+        margin-bottom: -9.6rem;
+        top: 35rem;
+    }
+
+    .footer-line {
+        transform: rotate(-10deg);
+        margin-bottom: -20rem;
+        width: 100%;
+    }
+
+    .icons {
+        position: relative;
+        left: 65%;
+        top: -10rem;
+        font-size: 180%;
+        width: 30%;
+        margin-bottom: -30rem;
+    }
+
+    .icons-header{
+        font-size: 1rem;
+        margin-bottom: 0.6rem;
+        margin-top:40rem;
+        margin-left: 2%;
+    }
+
+    .icons-line1 {
+    border: 1px solid #CEE8FF;
+    width: 25%;
+    position: relative;
+    left: -20%;
+    top: 68px;
+    transform: rotate(50deg);
+    }
+
+    .icons-line {
+        position: relative;
+        left: -9%;
+        width: 115%;
+    }
+
+    .icons-line2 {
+    border: 1px solid #CEE8FF;
+    }
+
+    .image-icons {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: -3rem;
+    }
+
+    .icons-picture1 {
+    width: 10rem;
+    margin-left: 2%;
+    }
+
+    .icons-picture {
+    width: 10rem;
+    margin-left: 7%;
+    }
+
+    .text-bottom {
+        margin-left: 5%;
+        margin-top: 27rem;
+        font-size: 100%;
+    }
+
+    .text-bottom li {
+    margin-right: 20%;
+    margin-top: 20%;
+    }
+
+    .footer-text {
+    position: relative;
+    float:right;
+    margin-top:23rem;
+    margin-right:10rem;
+    text-shadow: #48A7FF;
+    }
+
+    .footer-top {
+        font-size: 140%;
+        font-weight: bolder;
+        margin-bottom:1rem;
+    }
+
+    .footer-bottom {
+        font-size: 100%;
+    }
+}
+
+@media (min-width:1025px) and (max-width:1440px){
+    .image {
+        position: relative;
+        margin-left: 5%;
+        width: 20%;
+        margin-top: -26rem;
+        margin-bottom: -9.6rem;
+        padding-bottom: 9rem;
+        top: 36rem;
+    }
+
+    .footer-line {
+        transform: rotate(-10deg);
+        margin-bottom: -20rem;
+        width: 100%;
+    }
+
+    .icons {
+        position: relative;
+        left: 65%;
+        top: -12rem;
+        font-size: 180%;
+        width: 25%;
+        margin-bottom: -28rem;
+    }
+
+    .icons-header{
+        font-size: 1rem;
+        margin-bottom: 0.6rem;
+        margin-top:40rem;
+        margin-left: 2%;
+    }
+
+    .icons-line1 {
+    border: 1px solid #CEE8FF;
+    width: 25%;
+    position: relative;
+    left: -20%;
+    top: 68px;
+    transform: rotate(50deg);
+    }
+
+    .icons-line {
+        position: relative;
+        left: -9%;
+        width: 115%;
+    }
+
+    .icons-line2 {
+    border: 1px solid #CEE8FF;
+    }
+
+    .image-icons {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: -3rem;
+    }
+
+    .icons-picture1 {
+    width: 10rem;
+    margin-left: 2%;
+    }
+
+    .icons-picture {
+    width: 10rem;
+    margin-left: 7%;
+    }
+
+    .text-bottom {
+        margin-left: 5%;
+    margin-top: 24rem;
+    font-size: 120%;
+    }
+
+    .text-bottom li {
+    margin-right: 20%;
+    margin-top: 20%;
+    }
+
+    .footer-text {
+        position: relative;
+        float: right;
+        margin-top: 19rem;
+        margin-right: 21rem;
+    text-shadow: #48A7FF;
+    }
+
+    .footer-top {
+        font-size: 170%;
+        font-weight: bolder;
+        margin-bottom:1rem;
+    }
+
+    .footer-bottom {
+        font-size: 130%;
+    }
+}
+
+@media (min-width:1441px) and (max-width:2560px){
+    .image {
+        position: relative;
+    margin-left: 5%;
+    width: 20%;
+    margin-top: 3rem;
+    margin-bottom: -9.6rem;
+    padding-bottom: 18rem;
+    top: 36rem;
+    }
+
+    .footer-line {
+        transform: rotate(-10deg);
+        margin-bottom: -20rem;
+        width: 100%;
+    }
+
+    .icons {
+        position: relative;
+    left: 65%;
+    top: -25rem;
+    font-size: 180%;
+    width: 30%;
+    margin-bottom: -28rem;
+    }
+
+    .icons-header{
+        font-size: 2rem;
+    margin-bottom: 3rem;
+    margin-top: 37rem;
+    margin-left: 0%;
+    }
+
+    .icons-line1 {
+    border: 1px solid #CEE8FF;
+    width: 25%;
+    position: relative;
+    left: -20%;
+    top: 68px;
+    transform: rotate(50deg);
+    }
+
+    .icons-line {
+        position: relative;
+        left: -22%;
+        width: 130%;
+        transform: scale(0.8);
+    }
+
+    .icons-line2 {
+    border: 1px solid #CEE8FF;
+    }
+
+    .image-icons {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: -6rem;
+    }
+
+    .icons-picture1 {
+    width: 10rem;
+    margin-left: 2%;
+    }
+
+    .icons-picture {
+    width: 10rem;
+    margin-left: 7%;
+    }
+
+    .text-bottom {
+        margin-left: 7%;
+    margin-top: 16rem;
+    font-size: 190%;
+    margin-bottom:5rem;
+    }
+
+    .text-bottom li {
+    margin-right: 20%;
+    margin-top: 20%;
+    }
+
+    .footer-text {
+        position: relative;
+    float: right;
+    margin-top: 8rem;
+    margin-right: 23rem;
+    text-shadow: #48A7FF;
+    }
+
+    .footer-top {
+        font-size: 350%;
+        font-weight: bolder;
+        margin-bottom: 1rem;
+    }
+
+    .footer-bottom {
+        font-size: 260%;
+    }
+}
+
+
+/*
   @media (min-width:1011px) and (max-width: 1024px){
-    /* smartphones, portrait iPhone, portrait 480x320 phones (Android) */
     .image {
       position: relative;
       margin-left: 5%;
@@ -1643,7 +1936,6 @@
 }
 
   @media (min-width:1025px) and (max-width: 1049px){
-    /* smartphones, portrait iPhone, portrait 480x320 phones (Android) */
     .image {
       position: relative;
       margin-left: 5%;
@@ -1753,7 +2045,6 @@
 } 
 
 @media (min-width:1050px) and (max-width: 1070px){
-    /* smartphones, portrait iPhone, portrait 480x320 phones (Android) */
     .image {
       position: relative;
       margin-left: 5%;
@@ -1863,7 +2154,6 @@
 } 
 
 @media (min-width:1071px) and (max-width: 1100px){
-    /* smartphones, portrait iPhone, portrait 480x320 phones (Android) */
     .image {
       position: relative;
       margin-left: 5%;
@@ -1973,7 +2263,6 @@
 }
 
 @media (min-width:1101px) and (max-width: 1200px){
-    /* smartphones, portrait iPhone, portrait 480x320 phones (Android) */
     .image {
       position: relative;
       margin-left: 5%;
@@ -2083,7 +2372,6 @@
 }
 
 @media (min-width:1201px) and (max-width: 1300px){
-    /* smartphones, portrait iPhone, portrait 480x320 phones (Android) */
     .image {
       position: relative;
       margin-left: 5%;
@@ -2193,7 +2481,6 @@
 }
 
 @media (min-width:1301px) and (max-width: 1399px){
-    /* smartphones, portrait iPhone, portrait 480x320 phones (Android) */
     .image {
       position: relative;
       margin-left: 5%;
@@ -2302,7 +2589,6 @@
 }
 
 @media (min-width:1400px) and (max-width: 1440px){
-    /* smartphones, portrait iPhone, portrait 480x320 phones (Android) */
     .image {
       position: relative;
       margin-left: 5%;
@@ -2736,7 +3022,7 @@
         margin-left: 1.5%;
         font-weight: bold;
       }
-}
+}*/
   
   @media screen and (min-width: 320px) and (max-width: 341px) {
     .footer-text > * {
