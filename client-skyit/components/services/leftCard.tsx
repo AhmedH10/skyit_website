@@ -1,10 +1,11 @@
 import React from 'react';
 import styles from "./services.module.scss";
 import Image from 'next/image';
-
+import { Button, Form, FloatingLabel, Container, Row, Col } from "react-bootstrap";
+import getStarted from "../../public/assets/GetStartedToday (1).png";
+import { get } from 'http';
 
 interface Props {
-    
     text: string;
     picture: any;
 }
@@ -20,6 +21,12 @@ const leftCard: React.FC<Props> = ({ picture, text }) => {
                         />
             
             <p className={styles.leftText}>{text}</p>
+
+            <div className={styles.btnOD}>
+                <Button style={{background: 'transparent', border: 'none'}}>
+                    <Image className={styles['btnOD']} src={getStarted} alt="Button Image" />
+                </Button>
+            </div>
         </div>
     );
 };
