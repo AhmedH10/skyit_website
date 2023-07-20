@@ -557,10 +557,9 @@
       }
   
       .text-bottom {
-        font-size: 70%;
+      font-size: 70%;
       margin-left: -2%;
       margin-top: -4.5rem;
-      font-size: 60%;
       }
   
       .text-bottom li {
@@ -662,10 +661,9 @@
       }
   
       .text-bottom {
-        font-size: 75%;
-      margin-left: -1%;
-      margin-top: -23%;
-      font-size: 55%;
+        font-size: 0.75rem;
+        margin-left: -1%;
+        margin-top: -23%;
       }
   
       .text-bottom li {
@@ -1215,6 +1213,7 @@
     .footer-bottom {
       font-size: 1.5rem;
       margin-left: 0%;
+      font-weight: 600;
     }
 }
   
