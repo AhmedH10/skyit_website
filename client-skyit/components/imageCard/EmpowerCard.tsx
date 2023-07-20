@@ -23,13 +23,10 @@ const EmpowerCard: React.FC<Props> = ({ astro, logo }) => {
                     </Card>
                     */}
                     <Card className={styles['empower-logo']}>
-                        <a href="https://www.empoweredfutures.ca/"
-                        target="_blank" rel="noopener noreferrer">
                           <Image className={styles['right-pic']}
                           alt="image"
                           src={ logo }
                           />
-                        </a>
                     </Card>
                 </Card>
             </CardGroup>
