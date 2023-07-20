@@ -631,7 +631,7 @@
 
 @media (min-width:334px) and (max-width:365px) {
   .promise-content>* {
-    margin-top: 20%;
+    margin-top: 28%;
   }
 }
 
@@ -931,4 +931,27 @@
 @media (min-width:992px)
 {
 
+}
+
+@media (min-width:601px) and (max-width:868px)
+{
+  .homepage-title {
+    margin-top: 10%;
+  }
+
+}
+
+@media (min-width:601px) and (max-width:843px)
+{
+  .title-desc {
+    margin-top: 32%;
+    top: 30%;
+  }
+}
+
+@media (max-width:868px) and (min-width:844px)
+{
+  .title-desc {
+    margin-top: 28%;
+  }
 }
