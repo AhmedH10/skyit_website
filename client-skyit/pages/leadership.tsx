@@ -669,7 +669,7 @@ const Leadership: NextPage = () => {
               About SkyIT Leadership
             </h1>
             <p className={styles["text"]}>
-              We nurture inner leaders, foster ego-free culture, mentor, and develop team for sustainable future.
+            We nurture inner leaders and cultivate an ego-free leadership culture where everyone&apos;s voice is valued equally. Our collaborative, innovative, and motivational approach empowers our team to solve problems with creativity and passion, guided by a solution-oriented mindset. We believe in mentoring and developing our team members to lead toward a brighter and more sustainable future for our beautiful planet.
             </p>
           </div>
           <div className={styles["curve1"]} style={{marginTop: "-50%"}}>
