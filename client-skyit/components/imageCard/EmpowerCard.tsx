@@ -16,21 +16,24 @@ const EmpowerCard: React.FC<Props> = ({ astro, logo }) => {
                 <Card className={styles['empower-card']} style={{marginTop: '30%'}}>
                     {/*
                     <Card className={styles['astronaut']}>
-                        <Image 
+                        <Image
                         alt="image"
                         src={ astro }
                         />
                     </Card>
                     */}
                     <Card className={styles['empower-logo']}>
-                        <Image className={styles['right-pic']}
-                        alt="image"
-                        src={ logo }
-                        /> 
+                        <a href="https://www.empoweredfutures.ca/"
+                        target="_blank" rel="noopener noreferrer">
+                          <Image className={styles['right-pic']}
+                          alt="image"
+                          src={ logo }
+                          />
+                        </a>
                     </Card>
                 </Card>
             </CardGroup>
-        </> 
+        </>
     );
 };
 
