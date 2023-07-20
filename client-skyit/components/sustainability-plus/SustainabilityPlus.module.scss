@@ -1,8 +1,16 @@
+@font-face {
+  font-family: Inter;
+  src: url("https://fonts.googleapis.com/css?family=Inter");
+}
+
 .nav{
     position: relative;
     z-index: 99999;
 }
 
+.arrow-container {
+  font-family: Inter;
+}
 .backdrop{
     // background-color: black;
 }

@@ -22,7 +22,7 @@ const EmpowerCard: React.FC<Props> = ({ astro, logo }) => {
                         />
                     </Card>
                     */}
-                    <Card className={styles['empower-logo']} style={{margin: '0'}}>
+                    <Card className={styles['empower-logo']}>
                         <Image className={styles['right-pic']}
                         alt="image"
                         src={ logo }

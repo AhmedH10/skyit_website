@@ -54,7 +54,7 @@ const Sustainability: NextPage = () => {
         <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter" />
       </Head>
 
-      <div style={{ backgroundColor: "black", fontFamily: "Inter"}}>
+      <div style={{ backgroundColor: "black", fontFamily: "Inter", overflow: "hidden"}}>
         <div className={style['nav']}>
           <Nav/>
         </div>
@@ -75,11 +75,13 @@ const Sustainability: NextPage = () => {
               display: "grid",
               gridTemplateColumns: "1fr 1fr",
               marginTop: "12%",
+              overflowY: "hidden"
             }}>
-            <div className="left" style={{
+            <div className={styles['left']} style={{
                 position: "relative",
                 width: "100%",
-                height: "100%"
+                height: "100%",
+                overflowY: "hidden"
               }}>
               {/*<Image alt="image" src={ImageLeft} layout="fill"/>*/}
               {/* <Image alt="image" src={topVine} layout="fill" objectFit="cover"/> */}
@@ -112,16 +114,22 @@ const Sustainability: NextPage = () => {
             <p className={style["graph-number"]} >1,007,415,460,066</p>
           </div>
         </div>
+
+        <iframe
+            src="https://www.mcc-berlin.net/fileadmin/data/clock/carbon_clock.htm?"
+            className={style["iframe"]}
+          />
+        </div>
         */}
 
         <div className={style["graph-container"]}>
           <p className={style["graph-title"]}>Live Carbon Clock</p>
           <iframe
-            src="https://www.mcc-berlin.net/fileadmin/data/clock/carbon_clock.htm?"
-            className={style["iframe"]}
-          />
-        </div>
-
+                title='Tons of CO2 emitted into the atmosphere'
+                src='https://www.theworldcounts.com/embeds/counters/23?background_color=transparent&color=white&font_family=%22Inter%22&font_size=30'
+                className ={style['iframe']}
+            />
+          </div>
         <Footer />
       </div>
 
