@@ -14,7 +14,10 @@ const titles = [
 const Globe = () => {
     return(<>
       <div className={styles['globe-cover']} style={{height: '100vh'}}>
-        <GlobeTitle title={titles[0]} text={titles[1]} promise1={titles[2]} promise2={titles[3]} promise3={titles[4]}/>
+        <div className={styles['HomePage-Nav-Div']}>
+            <Navigation />
+        </div>
+      <GlobeTitle title={titles[0]} text={titles[1]} promise1={titles[2]} promise2={titles[3]} promise3={titles[4]}/>
       </div>
     </>)
 }

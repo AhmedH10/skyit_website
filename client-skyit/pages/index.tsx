@@ -59,8 +59,6 @@ const Home: NextPage = () => {
 
                 <div style={{backgroundColor: 'black', display: 'flex', flexDirection: 'column', marginBottom: '15%'}}>
 
-                    <Navigation />
-
                     <Globe/>
                     <OrionCard text={text1}/>
                     <div className={styles['orionduo-komet-bg']}>
