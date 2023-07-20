@@ -28,7 +28,9 @@ const OrionDuoCard = dynamic(
 
 
 const Home: NextPage = () => {
-    let text = "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu pellentesque viverra gravida"
+    let text1 = "Take charge of your aviation fleet's success with our cloud-based asset management solution.";
+    let text2 = "Integrate your below-the-wing operations with above-the-wing operations under a single platform.";
+    let text3 = "Effortlessly track your aircraft's flight time with Komet's advanced machine-learning technology.";
 
     return (
         <>
@@ -48,10 +50,10 @@ const Home: NextPage = () => {
                 <div style={{backgroundColor: 'black'}}>
 
                     <Globe/>
-                    <OrionCard text={text}/>
+                    <OrionCard text={text1}/>
                     <div className={styles['orionduo-komet-bg']}>
-                        <OrionDuoCard text={text}/>
-                        <KometCard text={text}/>
+                        <OrionDuoCard text={text2}/>
+                        <KometCard text={text3}/>
                     </div>
                 </div>
 
