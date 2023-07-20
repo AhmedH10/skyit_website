@@ -7,6 +7,7 @@ import styles from "../components/imageCard/ImageCard.module.scss";
 // import Globe from '../components/map/PlainGlobe';
 import IsMobileDevice from "../components/shared/utils/mobile_util";
 import Globe from '../components/globe/PlainGlobe';
+import Navigation from "../../client-skyit/components/shared/nav/Navigation_v2"
 import Footer from '../components/shared/footer/Footer';
 
 const OrionCard = dynamic(
@@ -43,7 +44,7 @@ const Home: NextPage = () => {
 
     return (
         <>
-            <div ref={topofHome}>
+            <div ref={topofHome} style={{backgroundColor: 'black'}}>
                 <Head>
                     <title>SkyIT</title>
                     <meta
@@ -56,7 +57,9 @@ const Home: NextPage = () => {
                 </Head>
 
 
-                <div style={{backgroundColor: 'black'}}>
+                <div style={{backgroundColor: 'black', display: 'flex', flexDirection: 'column', marginBottom: '15%'}}>
+
+                    <Navigation />
 
                     <Globe/>
                     <OrionCard text={text1}/>
@@ -64,10 +67,9 @@ const Home: NextPage = () => {
                         <OrionDuoCard text={text2}/>
                         <KometCard text={text3}/>
                     </div>
-                    <Footer/>
                 </div>
 
-
+                <Footer/>
             </div>
             {/* </div> */}
         </>

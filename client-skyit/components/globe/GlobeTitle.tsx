@@ -16,7 +16,7 @@ interface Props {
 const GlobeTitle: FC<Props> = ({title, text, promise1, promise2, promise3}) => {
     return(<>
         <Card className={styles['globe-card']}>
-            <div className={styles['homepage-title']}>
+            <div className={styles['homepage-title']} >
                 {title}
             </div>
 
@@ -24,7 +24,7 @@ const GlobeTitle: FC<Props> = ({title, text, promise1, promise2, promise3}) => {
                 {text}
             </div>
 
-            <div className={styles['promises-container']}>
+            <div className={styles['promises-container']} style={{padding: '5rem'}}>
                 <div className={styles['promise-content']}>
                     <span>{promise1}</span>
                     <span className={styles['promise-content-2']}>{promise2}</span>
