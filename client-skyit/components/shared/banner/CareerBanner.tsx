@@ -13,10 +13,11 @@ interface Props {
   // shape: any;
   title?: string;
   text?: string;
+  subText?: string;
   // button: any;
 }
 
-const Banner: FC<Props> = ({ background, /*shape,*/ title, text /*button*/ }) => {
+const Banner: FC<Props> = ({ background, /*shape,*/ title, text /*button*/, subText }) => {
   return (
     <>
       <Card className={styles["banner"]}>
@@ -37,6 +38,7 @@ const Banner: FC<Props> = ({ background, /*shape,*/ title, text /*button*/ }) =>
           </Link> */}
         </div>
       </Card>
+      <p className={styles["banner-description"]}>{subText}</p>
     </>
   );
 };
