@@ -154,7 +154,7 @@
 
 @media (min-width:600px) and (max-width:992px) {
   .homepage-title {
-    margin-top: 12%;
+    // margin-top: 4%;
   }
 
   .title-desc {
@@ -181,7 +181,7 @@
   }
 
   .title-desc {
-    margin-top: 4%;
+    margin-top: 8%;
     font-size: 21px;
     padding-left: 15%;
   }
@@ -197,8 +197,8 @@
   }
 
   .title-desc {
-    margin-top: -3%;
-    padding-left: 16%;
+    margin-top: -1%;
+    // padding-left: 16%;
   }
 
   .promise-content>* {
@@ -226,7 +226,7 @@
 
 @media screen and (min-width:473px) and (max-width:600px) {
   .title-desc {
-    margin-top: 18%;
+    margin-top: 22%;
 
   }
 }
@@ -250,11 +250,16 @@
   .globe-card {
     // top: 50%;
   }
+
+  .title-desc {
+    // top: 30%;
+    margin-top: 13%;
+  }
 }
 
 @media (min-width:844px) and (max-width:992px) {
   .homepage-title {
-    margin-top: 10%;
+    // margin-top: 10%;
   }
 }
 
@@ -271,25 +276,25 @@
 
 @media (width:1645px) {
   .homepage-title {
-    margin-top: -1%;
+    // margin-top: -1%;
   }
 }
 
 @media (width:1715px) {
   .homepage-title {
-    margin-top: -2%;
+    // margin-top: -2%;
   }
 }
 
 @media (width:1716px) {
   .homepage-title {
-    margin-top: -1%;
+    // margin-top: -1%;
   }
 }
 
 @media (width:1644px) {
   .homepage-title {
-    margin-top: 2%;
+    // margin-top: 2%;
   }
 }
 
@@ -352,7 +357,7 @@
 
 @media (min-width:334px) and (max-width:472px) {
   .title-desc {
-    margin-top: 23%;
+    margin-top: 29%;
     padding-left: 5%;
   }
 
@@ -374,7 +379,7 @@
   }
 }
 
-@media screen and (min-width:844px) and (max-width:992px) {
+@media screen and (min-width:844px) and (max-width:991px) {
   .promise-content>* {
     margin-top: -55%;
   }
@@ -493,7 +498,7 @@
   // }
 
   .globe-card {
-    top: 37%;
+    // top: 37%;
   }
 
   .globe-cover {
@@ -531,7 +536,7 @@
 
 @media screen and (min-width:473px) and (max-width:550px) {
   .promise-content>* {
-    margin-top: -50%;
+    margin-top: -40%;
   }
 }
 
@@ -567,7 +572,7 @@
 
 @media screen and (max-height:752px) and (orientation:portrait) {
   .globe-card {
-    top: 20%;
+    // top: 20%;
   }
 }
 
@@ -593,7 +598,7 @@
 
 @media (min-width:398px) and (max-width:472px) {
   .title-desc {
-    margin-top: 22%;
+    margin-top: 27%;
   }
 
   .promise-content>* {
@@ -603,7 +608,7 @@
 
 @media (min-width:417px) and (max-width:472px) {
   .promise-content>* {
-    margin-top: -7%;
+    margin-top: 10%;
   }
 }
 
@@ -614,19 +619,19 @@
   }
 
   .promise-content>* {
-    margin-top: 48%;
+    margin-top: 55%;
   }
 }
 
 @media (max-width:581px) {
   .homepage-title {
-    line-height: 1.5rem;
+    line-height: 1.68rem;
   }
 }
 
 @media (min-width:334px) and (max-width:365px) {
   .promise-content>* {
-    margin-top: 20%;
+    margin-top: 28%;
   }
 }
 
@@ -655,7 +660,7 @@
   .promise-content>* {
     font-size: 11px;
     margin-right: 15%;
-    margin-top: 69%;
+    margin-top: 119%;
   }
 
   .title-desc {
@@ -695,7 +700,7 @@
 
 @media (min-width:302px) and (max-width:314px) {
   .promise-content>* {
-    margin-top: 50%;
+    margin-top: 90%;
   }
 }
 
@@ -713,13 +718,13 @@
 
 @media screen and (max-width:301px) and (min-width:290px) {
   .promise-content>* {
-    margin-top: 60%;
+    margin-top: 110%;
   }
 }
 
 @media screen and (max-height:730px) and (orientation:portrait) and (max-width:425px) {
   .globe-card {
-    top: 28%;
+    // top: 28%;
   }
 
   .globe-cover {
@@ -729,7 +734,7 @@
 
 @media screen and (max-height:631px) and (orientation:portrait) and (max-width:425px) {
   .globe-card {
-    top: 20%;
+    // top: 20%;
   }
 }
 
@@ -758,7 +763,7 @@
 
   .promise-content>* {
     font-size: 12px;
-    margin-top: 75%;
+    margin-top: 85%;
   }
 }
 
@@ -774,7 +779,7 @@
   }
 
   .globe-card {
-    top: 10%;
+    top: -25%;
   }
 }
 
@@ -798,7 +803,7 @@
 
 @media screen and (orientation:portrait) and (max-height:509px) and (max-width:425px) {
   .globe-card {
-    top: -3%
+    top: -26%
   }
 }
 
@@ -920,5 +925,33 @@
 
   .globe-card {
     top: -30%;
+  }
+}
+
+@media (min-width:992px)
+{
+
+}
+
+@media (min-width:601px) and (max-width:868px)
+{
+  .homepage-title {
+    margin-top: 10%;
+  }
+
+}
+
+@media (min-width:601px) and (max-width:843px)
+{
+  .title-desc {
+    margin-top: 32%;
+    top: 30%;
+  }
+}
+
+@media (max-width:868px) and (min-width:844px)
+{
+  .title-desc {
+    margin-top: 28%;
   }
 }
