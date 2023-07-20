@@ -21,7 +21,7 @@ const BannerSustainabilityPlus = (
             <div className={style["arrow-container"]}>
                 <div className={style["arrow-div"]}>
                     <button className={style["image-button"]} onClick={() => router.push("/sustainability")}>
-                        <Image src={arrow} alt="Button Image" style={{backgroundColor: "transparent"}}/>
+                        <Image src={arrow} alt="Button Image" style={{backgroundColor: "transparent", fontFamily: "Inter"}}/>
                     </button>
                 </div>
                 <p className={style["page2-text"]}>Page 2</p>

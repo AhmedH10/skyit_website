@@ -1,6 +1,7 @@
 import type { NextPage } from "next";
 import Head from "next/head";
 import { Card } from "react-bootstrap";
+import {useRef, useEffect} from "react"
 import hand from "../public/assets/hand.png";
 import styles from "../components/imageCard/ImageCard.module.scss";
 import Banner from "../components/shared/banner/ServiceBanner";
@@ -21,6 +22,7 @@ import Image from "next/image";
 import Navigation from "../components/shared/nav/Navigation_v2";
 import LeftCard from "../components/services/leftCard";
 import RightCard from "../components/services/rightCard";
+import { useRouter } from "next/router";
 import { Left } from "react-bootstrap/lib/Media";
 
 const ServicesBanner = {
@@ -51,8 +53,82 @@ const CardThreeProps = {
   title: "Who We've Worked With",
   image: Work,
 };
-
+""
 const Services: NextPage = () => {
+    const orionRef = useRef<HTMLDivElement>(null)
+    const orionDuoRef = useRef<HTMLDivElement>(null)
+    const kometRef = useRef<HTMLDivElement>(null)
+
+    const router = useRouter();
+
+    const scrollToOrion = (ref: any) =>{
+      // window.scrollTo({
+      //   top: ref.offsetTop,
+      //   left: 0,
+      //   behavior: 'instant'
+      //   // behavior: 'instant'
+      // })
+      // ref.current.scrollIntoView()
+    } 
+
+    const scrollToKomet = (ref: any) => {
+      // window.scrollTo({
+      //   top: ref.offsetTop,
+      //   left: 0,
+      //   behavior: 'instant'
+      // })
+      // ref.current.scrollIntoView()
+    }
+
+    const scrollToOrionDuo = (ref: any) => {
+      // window.scrollTo({
+      //   top: ref.offsetTop,
+      //   left: 0,
+      //   behavior: 'instant'
+      // })
+      // ref.current.scrollIntoView()
+    }
+
+    
+    useEffect(()=>{
+      if (router.asPath==="/services#orionSection")
+      {
+        // scrollToOrion(orionRef.current)
+        if (orionRef.current)
+        {
+          orionRef.current.scrollIntoView()
+        }
+        // window.history.replaceState("remove section from url", "Services",router.pathname)
+      }
+
+      if (router.asPath==="/services#orionDuoSection")
+      {
+        if (orionDuoRef.current)
+        {
+          orionDuoRef.current.scrollIntoView()
+        }
+        // window.history.replaceState("remove section from url", "Services", router.pathname)
+      }
+
+      if (router.asPath==="/services#kometSection")
+      {
+        // scrollToKomet(kometRef.current)
+        if(kometRef.current)
+        {
+          kometRef.current.scrollIntoView()
+        }
+        // window.history.replaceState("remove section from url", "Services", router.pathname)
+      }
+      // const addLink = (event: PopStateEvent) =>{
+      //   event.preventDefault()
+      //   if(router.asPath.includes("#")){
+      //     window.history.pushState({}, "", "/services");
+      //   }
+      // }
+
+      // window.addEventListener("popstate", addLink)
+    }, [])
+  
   return (
     <>
       <Head>
@@ -86,19 +162,19 @@ const Services: NextPage = () => {
             </div>
           </div>
           <div className={styles['subCategories']}>
-            <div className={styles['OrionText']}>
+            <div className={styles['OrionText']} ref={orionRef}>
               <div className={styles['OrionPic']}>
               <Image alt="image" src={counsultingImage} className={styles["rotate-plane"]} />
               </div>
               <RightCard {...Orion}/>
             </div>
-            <div className={styles['OrionDuoText']}>
+            <div className={styles['OrionDuoText']} ref={orionDuoRef}>
               <div className={styles['OrionDuoPic']}>
               <Image alt="image" src={satellite2} className={styles["OrionDuoPlane"]} />
               </div>
               <LeftCard {...OrionDuo} />
             </div>
-            <div className={styles['KometText']}>
+            <div className={styles['KometText']} ref={kometRef}>
               <div className={styles["komet-sate"]}>
               <Image alt="image" src={satellite1} className={styles["yellow-sate"]} />
               </div>

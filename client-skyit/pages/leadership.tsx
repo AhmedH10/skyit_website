@@ -190,6 +190,11 @@ const Leadership: NextPage = () => {
     name: "Chayla Pratt" ,
     description: "Human Resources",
 }, {
+    imageUrl: "https://www.linkpicture.com/q/Group-127_1.png",
+    altText: "Chentao Wei" ,
+    name: "Chentao Wei" ,
+    description: "Mobile App Developer",
+},{
     imageUrl: "https://www.linkpicture.com/q/Group-35_1.png",
     altText: "Chole Virdi" ,
     name: "Chole Virdi" ,
@@ -248,22 +253,22 @@ const Leadership: NextPage = () => {
     imageUrl: "https://www.linkpicture.com/q/Group-46_1.png",
     altText: "Gail Hobbs" ,
     name: "Gail Hobbs" ,
-    description: "Frontend React Developer",
+    description: "Software Developer",
 },{
     imageUrl: "https://www.linkpicture.com/q/Group-47.png",
     altText: "Gary Wang" ,
     name: "Gary Wang" ,
-    description: "Frontend React Developer",
+    description: "Software Developer",
 }, {
     imageUrl: "https://www.linkpicture.com/q/Group-48_1.png",
     altText: "Geralyn Chong" ,
     name: "Geralyn Chong" ,
-    description: "UI/UX Graphic Designer",
+    description: "Graphic Designer & Software Developer",
 }, {
     imageUrl: "https://www.linkpicture.com/q/Group-49.png",
     altText: "Hannah Choi" ,
     name: "Hannah Choi" ,
-    description: "UI/UX Designer",
+    description: "Graphic Designer",
 }, {
     imageUrl: "https://www.linkpicture.com/q/Group-50_4.png",
     altText: "Hannah Helm" ,
@@ -535,12 +540,12 @@ const Leadership: NextPage = () => {
     name: "Tianyue (Tia) Yi" ,
     description: "3D Graphic Designer",
 }, {
-    imageUrl: "https://i.ibb.co/KyZ0Ctr/Group-102.png",
+    imageUrl: "https://i.ibb.co/mX47T4z/Group-103.png",
     altText: "Tiffany Phan" ,
     name: "Tiffany Phan" ,
     description: "Human Resources",
 }, {
-    imageUrl: "https://i.ibb.co/mX47T4z/Group-103.png",
+    imageUrl: "https://www.linkpicture.com/q/Group-104.png",
     altText: "Vera Qiu" ,
     name: "Vera Qiu" ,
     description: "UI/UX Designer",
@@ -620,6 +625,11 @@ const Leadership: NextPage = () => {
     name: "Zexun Yao" ,
     description: "Fleet Analyst",
 }, {
+    imageUrl: "https://www.linkpicture.com/q/Group-128_1.png",
+    altText: "Zhexuan (Hugo) Yin" ,
+    name: "Zhexuan (Hugo) Yin" ,
+    description: "Mobile App Developer",
+}, {
     imageUrl: "https://i.ibb.co/vkZRvW0/Group-119.png",
     altText: "Zhiying Chen" ,
     name: "Zhiying Chen" ,
@@ -669,7 +679,7 @@ const Leadership: NextPage = () => {
               About SkyIT Leadership
             </h1>
             <p className={styles["text"]}>
-              We nurture inner leaders, foster ego-free culture, mentor, and develop team for sustainable future.
+            We nurture inner leaders and cultivate an ego-free leadership culture where everyone&apos;s voice is valued equally. Our collaborative, innovative, and motivational approach empowers our team to solve problems with creativity and passion, guided by a solution-oriented mindset. We believe in mentoring and developing our team members to lead toward a brighter and more sustainable future for our beautiful planet.
             </p>
           </div>
           <div className={styles["curve1"]} style={{marginTop: "-50%"}}>
