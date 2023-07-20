@@ -956,7 +956,7 @@
   }
 }
 
-@media screen and (max-height:575px) and (orientation:landscape) and (max-width:696px)
+@media screen and (max-height:575px) and (orientation:landscape) and (max-width:646px)
 {
   .homepage-title {
 
@@ -981,5 +981,19 @@
 
   .promise-content>*{
     font-size: 14px;
+  }
+}
+
+@media screen and (max-height:575px) and (orientation:landscape) and (max-width:484px)
+{
+  .title-desc {
+    font-size: 11px;
+  }
+}
+
+@media screen and (max-height:298px) and (orientation:landscape)
+{
+  .title-desc {
+    font-size: 13px;
   }
 }
