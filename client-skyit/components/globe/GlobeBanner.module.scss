@@ -181,7 +181,7 @@
   }
 
   .title-desc {
-    margin-top: 4%;
+    margin-top: 8%;
     font-size: 21px;
     padding-left: 15%;
   }
@@ -197,8 +197,8 @@
   }
 
   .title-desc {
-    margin-top: -3%;
-    padding-left: 16%;
+    margin-top: -1%;
+    // padding-left: 16%;
   }
 
   .promise-content>* {
@@ -250,11 +250,16 @@
   .globe-card {
     // top: 50%;
   }
+
+  .title-desc {
+    // top: 30%;
+    margin-top: 13%;
+  }
 }
 
 @media (min-width:844px) and (max-width:992px) {
   .homepage-title {
-    margin-top: 10%;
+    // margin-top: 10%;
   }
 }
 
@@ -921,4 +926,9 @@
   .globe-card {
     top: -30%;
   }
+}
+
+@media (min-width:992px)
+{
+
 }
