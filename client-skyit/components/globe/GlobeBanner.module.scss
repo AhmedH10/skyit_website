@@ -28,7 +28,7 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  margin-top: 15%;
+  margin-top: 10%;
   // top: 40%;
 }
 
@@ -817,7 +817,7 @@
 
   {
   .globe-card {
-    top: -20%;
+    top: -10%;
     // height: 40vh;
   }
 
@@ -834,7 +834,7 @@
 
   .homepage-title {
     font-size: x-large;
-    line-height: 1.9rem;
+    line-height: 1.5rem;
     margin-top: 10%;
   }
 
@@ -907,7 +907,7 @@
   }
 
   .promise-content>* {
-    margin-top: -5%;
+    margin-top: -70%;
   }
 }
 
@@ -964,7 +964,7 @@
 
   .title-desc {
     font-size: small;
-    margin-top: 23%!important;
+    margin-top: 24%!important;
   }
 
   .promise-content>*{
@@ -977,5 +977,9 @@
 {
   .homepage-title {
     font-size: large;
+  }
+
+  .promise-content>*{
+    font-size: 14px;
   }
 }
