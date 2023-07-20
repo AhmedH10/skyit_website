@@ -1115,7 +1115,6 @@
   font-family: Inter;
 }
 
-<<<<<<< HEAD
 @media (min-width: 500px) {
   .btn {
     width: 18rem;
@@ -1146,9 +1145,10 @@
     background-size: contain;
     background-image: url(../../public/assets/bg-globe-gif.gif);
     position: absolute;
-   width: 100%;
-   height: 100%;top:0;
-    z-index: 100; /* Ensure this value is higher than the original element's z-index */
+   width: 94.5%;
+   height: 100%;
+   top:0;
+    /* Ensure this value is higher than the original element's z-index */
 }
 
 @media (max-width: 768px){
@@ -1207,8 +1207,6 @@
   }
 }
 
-=======
->>>>>>> 8bc8692b01ae20ba848dd1627f0643b1b3a935bb
 @media (max-width: 280px){
     .text-card p {
       font-size: 12px;
