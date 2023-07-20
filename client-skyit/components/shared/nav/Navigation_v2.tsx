@@ -6,11 +6,29 @@ import Nav from 'react-bootstrap/Nav';
 import Navbar from 'react-bootstrap/Navbar';
 import logo from '../../../public/assets/skyit-icon.png'
 import {FaBars, FaTimes} from 'react-icons/fa';
+import { useRouter } from 'next/router';
 
 const Navigation = () => {
+    const router = useRouter();
+    const {route} = useRouter();
+
     const [isCollapsed, setIsCollapsed] = useState(false);
     const [activePage, setActivePage] = useState('/');
     const [isLoading, setIsLoading] = useState(true);
+
+    
+  const goToHomePage = () => {
+    if (router.pathname!=="/")
+    {
+      router.push({
+        pathname: "/"
+      }, undefined, {scroll: false})
+    }
+
+    else {
+      window.location.reload()
+    }
+  }
 
     const handleToggle = () => {
         setIsCollapsed(!isCollapsed);
@@ -94,7 +112,10 @@ const Navigation = () => {
                             className={styles['skyitLogo']}
                             src={logo}
                             alt="SkyIT"
+                            onClick={()=>{goToHomePage()
+                        }}
                         />
+                        
                     </div>
                 </div>
                 <div className={styles["defaultRightDiv"]}>

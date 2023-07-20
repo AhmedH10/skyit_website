@@ -2,10 +2,12 @@ import type {NextPage} from 'next';
 import React from 'react';
 import Head from 'next/head';
 import dynamic from 'next/dynamic';
+import {useEffect, useRef} from "react";
 import styles from "../components/imageCard/ImageCard.module.scss";
 // import Globe from '../components/map/PlainGlobe';
 import IsMobileDevice from "../components/shared/utils/mobile_util";
 import Globe from '../components/globe/PlainGlobe';
+import Footer from '../components/shared/footer/Footer';
 
 const OrionCard = dynamic(
     () => import('../components/imageCard/ImageCardOrion'),
@@ -32,9 +34,16 @@ const Home: NextPage = () => {
     let text2 = "Integrate your below-the-wing operations with above-the-wing operations under a single platform.";
     let text3 = "Effortlessly track your aircraft's flight time with Komet's advanced machine-learning technology.";
 
+    const topofHome = useRef<HTMLDivElement>(null);
+
+    useEffect(() => {
+            document.documentElement.scrollIntoView()
+      }, [])
+
+
     return (
         <>
-            <div>
+            <div ref={topofHome}>
                 <Head>
                     <title>SkyIT</title>
                     <meta
@@ -55,6 +64,7 @@ const Home: NextPage = () => {
                         <OrionDuoCard text={text2}/>
                         <KometCard text={text3}/>
                     </div>
+                    <Footer/>
                 </div>
 
 
