@@ -6,7 +6,6 @@ import Button from 'react-bootstrap/Button';
 import {motion, useAnimation} from 'framer-motion';
 import {useEffect, useState} from "react";
 import { useRouter } from "next/router";
-import {HashLink as Link} from "react-router-hash-link";
 import {useInView} from "react-intersection-observer";
 import learnMoreButton from '../../public/assets/learn-more-ang.png'
 import OrionDuo from "../../public/assets/Orion Duo.png";
@@ -118,7 +117,7 @@ const OrionDuoCard: React.FC<Props> = ({
                                 </Card.Text>
                         }
 
-                        <Card.Body style={{paddingBottom: '0%'}}>
+                        <Card.Body style={{marginBottom: '10%'}}>
                             <div className={styles['orionduo-button']}>
                                 <Image
                                     alt="image"
