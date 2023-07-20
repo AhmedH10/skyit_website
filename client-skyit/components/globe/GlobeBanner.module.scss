@@ -734,7 +734,7 @@
 
 @media screen and (max-height:631px) and (orientation:portrait) and (max-width:425px) {
   .globe-card {
-    top: 20%;
+    // top: 20%;
   }
 }
 
@@ -779,7 +779,7 @@
   }
 
   .globe-card {
-    top: 10%;
+    top: -25%;
   }
 }
 
@@ -803,7 +803,7 @@
 
 @media screen and (orientation:portrait) and (max-height:509px) and (max-width:425px) {
   .globe-card {
-    top: -3%
+    top: -26%
   }
 }
 
