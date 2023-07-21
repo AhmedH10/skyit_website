@@ -35,7 +35,7 @@
 
 .star-background{
 
-  background-image: url('../../public/assets/service-bkg.png');
+  background-image: url('../../public/assets/service-backg.png');
   background-repeat: no-repeat;
   background-size: cover;
 
@@ -10792,6 +10792,15 @@
     margin-top: -20%;
   }
 }
+
+@media screen and (min-width:600px){
+  .OrionDuoPic{
+    
+    display: flex;
+    margin-top: 5%;
+    
+  }
+}
 @media screen and (min-width:600px){
   .hand-banner{
     margin-top: 10%;
@@ -10835,7 +10844,7 @@
 
 @media screen and (max-width:600px) {
   .OrionDuoText{
-    margin-top: 5%;
+    margin-top: 15%;
   }
 
   .komet-desc{
@@ -10872,7 +10881,7 @@
 
   .star-background{
 
-    background-image: url('../../public/assets/service-bkg.png');
+    background-image: url('../../public/assets/service-backg.png');
     overflow: hidden;
     background-size: cover;
 
@@ -10929,6 +10938,7 @@
   .sate-white{
     transform: scale(1.5) translate(-10px, -50px);
     overflow-y: visible;
+    
 
   }
 
