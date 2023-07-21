@@ -12257,3 +12257,45 @@
 .KometText{
 
 }
+
+@media (min-width:582px) and (max-width:600px)
+{
+  .text-mobile, .orionduo-text {
+    font-size: 24px;
+  }
+}
+
+@media (max-width:286px) 
+{
+  .text-mobile, .orionduo-text {
+    font-size: 16px !important;
+  }
+}
+
+@media screen and (min-width:287px) and (max-width:333px)
+{
+  .text-mobile, .orionduo-text {
+    font-size: 18px;
+  }
+}
+
+@media screen and (min-width:334px) and (max-width:581px)
+{
+  .text-mobile, .orionduo-text {
+    font-size: 22px;
+  }
+}
+
+@media (max-height:449px) and (orientation:portrait)
+{
+  .text-mobile, .orionduo-text {
+    font-size: large;
+  }
+}
+
+@media screen and (max-height:575px) and (orientation:portrait) and (max-width:425px)
+{
+  .text-mobile, .orionduo-text {
+
+  }
+}
