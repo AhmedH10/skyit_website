@@ -11,6 +11,7 @@ import {
 } from "react-bootstrap";
 import connect from "../../public/assets/ConnectWithUsToday.png";
 import kometB from "../../public/assets/TakemeToKomet.png";
+import { Right } from "react-bootstrap/lib/Media";
 
 interface Props {
   picture: any;
@@ -49,54 +50,51 @@ const rightCard: React.FC<Props> = ({ picture, text, orionT, komet }) => {
           width={200} // Specify the desired width in pixels
           height={50} // Specify the desired height in pixels
         />
-
-        
       </div>
-
 
       <p className={styles.rightText}>{text}</p>
       
-
-      <ul style={{ float: "right", display: "block" }}>
+        <p>
+      <ul style={{ display: "block", float: "right" }}>
         {Boolean(orionT) ? (
           orion.items.map((task) => <li key={task.id}>{task.each}</li>)
         ) : (
           <div></div>
         )}
       </ul>
-      {/* <Button style={{background: 'red', border: 'none'}}>
-                        <Image className={styles['btnK']} src={connect} alt="Button Image" />
-                    </Button>
+      </p>
+      <div style={{ clear: "both" }}></div>
+      
+      
 
-        <div className={styles.btnK}>
-                {Boolean(komet) ? 
-                        (<Button style={{background: 'transparent', border: 'none'}}>
-                            <Image className={styles['btnK']} src={kometB} alt="Button Image" />
-                        </Button>) : (
-                            <div></div>
-                        )
-                    }
-            </div>  */}
+      
+        {Boolean(orionT) ? (
+            <div className={styles.wrap}>
+                
+            <div className={styles.btn}>
+          <Button style={{ background: "transparent", border: "none" }}>
+            <Image src={connect} alt="Button Image" />
+          </Button>
+          </div>
+          </div>
+        ) : (
+          <span></span>
+        )}
+      
 
-      {/* <div className={styles.btn}>
-                {Boolean(orionT) ? 
-                    (<Button style={{background: 'transparent', border: 'none'}}>
-                        <Image className={styles['btn']} src={connect} alt="Button Image" />
-                    </Button>) : (
-                        <span></span>
-                    )
-                }
-            </div>
-
-            <div className={styles.btnK}>
-                {Boolean(komet) ? 
-                        (<Button style={{background: 'transparent', border: 'none'}}>
-                            <Image className={styles['btnK']} src={kometB} alt="Button Image" />
-                        </Button>) : (
-                            <div></div>
-                        )
-                    }
-            </div> */}
+      
+        {Boolean(komet) ? (
+            <div className={styles.wrap}>
+                <div className={styles.btnK}>
+          <Button style={{ background: "transparent", border: "none" }}>
+            <Image src={kometB} alt="Button Image" />
+          </Button>
+          </div>
+          </div>
+        ) : (
+          <div></div>
+        )}
+      
     </div>
   );
 };
