@@ -54,7 +54,7 @@ const rightCard: React.FC<Props> = ({ picture, text, orionT, komet }) => {
 
       <p className={styles.rightText}>{text}</p>
       
-        <p>
+        <div>
       <ul style={{ display: "block", float: "right" }}>
         {Boolean(orionT) ? (
           orion.items.map((task) => <li key={task.id}>{task.each}</li>)
@@ -62,7 +62,7 @@ const rightCard: React.FC<Props> = ({ picture, text, orionT, komet }) => {
           <div></div>
         )}
       </ul>
-      </p>
+      </div>
       <div style={{ clear: "both" }}></div>
       
       
