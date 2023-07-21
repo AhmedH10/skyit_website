@@ -1,6 +1,7 @@
 import React from "react";
 import styles from "./services.module.scss";
 import Image from "next/image";
+import Link from "next/link";
 import {
   Button,
   Form,
@@ -53,48 +54,45 @@ const rightCard: React.FC<Props> = ({ picture, text, orionT, komet }) => {
       </div>
 
       <p className={styles.rightText}>{text}</p>
-      
-        <div>
-      <ul style={{ display: "block", float: "right" }}>
-        {Boolean(orionT) ? (
-          orion.items.map((task) => <li key={task.id}>{task.each}</li>)
-        ) : (
-          <div></div>
-        )}
-      </ul>
+
+      <div>
+        <ul style={{ display: "block", float: "right" }}>
+          {Boolean(orionT) ? (
+            orion.items.map((task) => <li key={task.id}>{task.each}</li>)
+          ) : (
+            <div></div>
+          )}
+        </ul>
       </div>
       <div style={{ clear: "both" }}></div>
-      
-      
 
-      
-        {Boolean(orionT) ? (
-            <div className={styles.wrap}>
-                
-            <div className={styles.btn}>
-          <Button style={{ background: "transparent", border: "none" }}>
-            <Image src={connect} alt="Button Image" />
-          </Button>
+      {Boolean(orionT) ? (
+        <div className={styles.wrap}>
+            
+          <div className={styles.btn}>
+          <Link href="/contact-us">
+            <Button style={{ background: "transparent", border: "none" }}>
+              <Image src={connect} alt="Button Image" />
+            </Button>
+            </Link>
           </div>
-          </div>
-        ) : (
-          <span></span>
-        )}
-      
+          
+        </div>
+      ) : (
+        <span></span>
+      )}
 
-      
-        {Boolean(komet) ? (
-            <div className={styles.wrap}>
-                <div className={styles.btnK}>
-          <Button style={{ background: "transparent", border: "none" }}>
-            <Image src={kometB} alt="Button Image" />
-          </Button>
+      {Boolean(komet) ? (
+        <div className={styles.wrap}>
+          <div className={styles.btnK}>
+            <Button style={{ background: "transparent", border: "none" }}>
+              <Image src={kometB} alt="Button Image" />
+            </Button>
           </div>
-          </div>
-        ) : (
-          <div></div>
-        )}
-      
+        </div>
+      ) : (
+        <div></div>
+      )}
     </div>
   );
 };
