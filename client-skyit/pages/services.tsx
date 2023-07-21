@@ -35,17 +35,21 @@ const ServicesBanner = {
 };
 const Orion = {
   picture: OrionLogo,
-  text: "SkyIT connects pilots with trusted airlines through online application services."
+  text: "Manage your aircraft's lifecycle from cradle to grave under the same umbrella.Let us help you achieve your aviation dreams and write the next chapter in your fleet's story. Orion is best for:",
+  orionT: true,
+  komet:false,
 };
 
 const Komet = {
   picture: kometlogo,
-  text: "Fleet Services utilize Clean Technologies for asset management and emissions reduction while streaming your operations.",
+  text: "Say goodbye to manual flight data entry and hello to automatic flight data recording backed by advanced machine learning. Elevate your aircraft management with Komet and soar toward success.",
+  orionT: false,
+  komet: true,
 };
 
 const OrionDuo = {
   picture: OrionDuoLogo,
-  text: "SkyIT applies industry standard training to our Flight Schools.",
+  text: "Imagine a new era where an integration between all aspects of your flight line operations such as Ground Service Operations, Flight Networks, Aircraft IoT Data, and ATC delays in one powerful solution, Orion-Duo.",
 };
 
 
@@ -156,9 +160,16 @@ const Services: NextPage = () => {
               <h1 className={styles["service-title"]}>Services</h1>
               <h4 className={styles["offer-title"]}>Fleet Management Consulting</h4>
               <h4 className={styles["offer-text"]}>
-                SkyIT offers innovative aviation services for Greenhouse Gas
-                Management of fleet using machine learning.
+              Let our world-class consulting services take your fleet management stress away. Our team is ready to serve your needs with:
               </h4 >
+              <li>Asset procurement</li>
+              <li>Fleet management policies and procedures</li>
+                <li>Fleet maintenance management</li>
+                <li>Fleet Technology</li>
+                <li>Fleet management regulatory compliance</li>
+                <li>Fuel management and bulk fuel orders</li>
+                <li>Fleet financial planning and budgeting</li>
+                <li>And much more!</li>
             </div>
           </div>
           <div className={styles['subCategories']}>
@@ -167,6 +178,7 @@ const Services: NextPage = () => {
               <Image alt="image" src={counsultingImage} className={styles["rotate-plane"]} />
               </div>
               <RightCard {...Orion}/>
+              
             </div>
             <div className={styles['OrionDuoText']} ref={orionDuoRef}>
               <div className={styles['OrionDuoPic']}>

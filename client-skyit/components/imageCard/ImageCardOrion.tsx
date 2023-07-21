@@ -111,10 +111,10 @@ const OrionCard: React.FC<Props> = ({
                                     justifyContent: 'center',
                                     alignItems: 'center'
                                 }}>
-                                    <div style={{flex: 1, display: 'flex', flexDirection: 'column'}}>
-                                        <p style={{
+                            <div style={{flex: 1, display: 'flex', flexDirection: 'column'}}>
+                                        <p className={styles['text-mobile']} style={{
                                             width: screenWidth * 0.45,
-                                            fontSize: "xx-small",
+                                            // fontSize: "xx-small",
                                             alignSelf: 'flex-end',
                                             paddingTop: '20px'
                                         }}>

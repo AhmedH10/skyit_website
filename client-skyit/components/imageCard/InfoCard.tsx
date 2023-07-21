@@ -26,9 +26,12 @@ const EmpowerCard: React.FC<Props> = ({ text, button }) => {
                         <p>{text}</p>
                     </Card>
                     <div className={styles['buttonContainer']}>
+                      <a href="https://www.empoweredfutures.ca/"
+                      target="_blank" rel="noopener noreferrer">
                         <Button style={{background: 'transparent', border: 'none', justifyContent: 'center'}}>
                             <img className={styles['btn']} src="https://i.ibb.co/RPgxLkJ/button-2.png" alt="Button Image"/>
                         </Button>
+                      </a>
                     </div>
                 </Card>
             </CardGroup>

@@ -13,7 +13,7 @@ const titles = [
 
 const Globe = () => {
     return(<>
-      <div className={styles['globe-cover']} style={{height: '100vh'}}>
+      <div className={styles['globe-cover']}>
         <div className={styles['HomePage-Nav-Div']}>
             <Navigation />
         </div>
