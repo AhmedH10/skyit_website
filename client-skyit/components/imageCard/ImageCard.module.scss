@@ -246,7 +246,7 @@
 }
 
 .text-mobile {
-  font-size: x-small;
+  font-size: 30px;
   display: inline-block;
   width: 206px;
   // float: right;
@@ -398,7 +398,7 @@
 }
 
 .orionduo-text {
-  font-size: small;
+  font-size: 30px;
   text-align: center;
   display: flex;
   justify-content: center;
@@ -11542,7 +11542,7 @@
   }
 
 .orionduo-text {
-    font-size: smaller;
+    // font-size: smaller;
   }
 
   .orionduo-text {
@@ -11688,7 +11688,7 @@
 
 @media screen and (min-width: 575px) and (max-width:600px) {
    .orionduo-text{
-    font-size: smaller;
+    // font-size: smaller;
   }
 
   .orionduo-text {
@@ -12047,7 +12047,7 @@
   }
 
   .orionduo-text {
-    font-size: x-small;
+    // font-size: x-small;
     margin-top: -1%;
   }
 
@@ -12079,9 +12079,9 @@
 
 @media screen and (min-width:477px) and (max-width:601px)
 {
-  .orionduo-text, .text {
-    font-size: small;
-  }
+  // .orionduo-text, .text {
+  //   font-size: small;
+  // }
 
   // .text {
   //   margin-left: -10%;
@@ -12258,45 +12258,96 @@
 
 }
 
-@media (min-width:582px) and (max-width:600px)
-{
-  .text-mobile, .orionduo-text {
-    font-size: 24px;
+// @media (min-width:582px) and (max-width:600px)
+// {
+//   .text-mobile, .orionduo-text {
+//     font-size: 24px;
+//   }
+// }
+
+// @media (max-width:286px) 
+// {
+//   .text-mobile, .orionduo-text {
+//     font-size: 16px !important;
+//   }
+// }
+
+// @media screen and (min-width:287px) and (max-width:333px)
+// {
+//   .text-mobile, .orionduo-text {
+//     font-size: 18px;
+//   }
+// }
+
+// @media screen and (min-width:334px) and (max-width:581px)
+// {
+//   .text-mobile, .orionduo-text {
+//     font-size: 22px;
+//   }
+// }
+
+// @media (max-height:449px) and (orientation:portrait)
+// {
+//   .text-mobile, .orionduo-text {
+//     font-size: large;
+//   }
+// }
+
+
+// @media screen and (max-height:575px) and (orientation:portrait) and (max-width:425px)
+// {
+//   .text-mobile, .orionduo-text {
+
+//   }
+// }
+
+@media (max-width: 280px){
+
+  .orionduo-text, .text-mobile {
+    font-size: 55%;
   }
 }
 
-@media (max-width:286px) 
-{
-  .text-mobile, .orionduo-text {
-    font-size: 16px !important;
+@media (min-width: 281px) and (max-width: 319px){
+
+  .orionduo-text, .text-mobile {
+    font-size: 55%;
   }
 }
 
-@media screen and (min-width:287px) and (max-width:333px)
-{
-  .text-mobile, .orionduo-text {
-    font-size: 18px;
+@media (min-width:320px) and (max-width: 376px){
+
+  .orionduo-text, .text-mobile {
+    font-size: 70%;
   }
 }
 
-@media screen and (min-width:334px) and (max-width:581px)
-{
-  .text-mobile, .orionduo-text {
-    font-size: 22px;
+@media (min-width:377px) and (max-width: 425px){
+
+  .orionduo-text, .text-mobile {
+    font-size: 75%;
   }
 }
 
-@media (max-height:449px) and (orientation:portrait)
-{
-  .text-mobile, .orionduo-text {
-    font-size: large;
+@media (min-width:426px) and (max-width: 472px){
+
+  .orionduo-text, .text-mobile {
+    font-size: 80%;
+  }
+}
+
+@media (min-width:473px) and (max-width: 530px){
+
+  .orionduo-text, .text-mobile {
+    font-size: 1rem;
+  }
+}
+
+@media (min-width:531px) and (max-width: 631px){
+
+  .orionduo-text, .text-mobile {
+    font-size: 1.2rem;
   }
 }
 
 
-@media screen and (max-height:575px) and (orientation:portrait) and (max-width:425px)
-{
-  .text-mobile, .orionduo-text {
-
-  }
-}
