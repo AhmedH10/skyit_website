@@ -246,7 +246,7 @@
 }
 
 .text-mobile {
-  font-size: x-small;
+  font-size: 30px;
   display: inline-block;
   width: 206px;
   // float: right;
@@ -398,7 +398,7 @@
 }
 
 .orionduo-text {
-  font-size: small;
+  font-size: 30px;
   text-align: center;
   display: flex;
   justify-content: center;
@@ -9642,6 +9642,1098 @@
       }
   }
 
+  @media (min-width: 1921px) and (max-width: 2000px){
+    .community_title-div{
+        font-size: 1rem;
+        font-weight: bolder;
+    }
+
+    .buttonContainer{
+        margin-left:17rem;
+        margin-bottom: 10rem;
+    }
+
+    .btn {
+      width: 50rem;
+      top: -10rem;
+      justify-content: center;
+    }
+    .carousel-indicators [data-bs-target]{
+        margin-top:-1rem;
+        margin-bottom:5rem;
+        width: 10px;
+        border-radius: 50%;
+        height: 10px;
+    }
+    .caro-templ { /*Carouselin + the text and button below */
+        position: relative;
+        width: 100%;
+        padding-right: 0;
+        padding-left: 20%;
+        filter: drop-shadow(0em 0em 4vh #0CFFFF);
+        padding-bottom: 20%;
+        margin-top: 17rem;
+        background-color: transparent;
+    }
+    .templ{ /* Empowered futures div*/
+        position: relative;
+        max-width: 100%;
+        height: auto;
+        margin: 10% 15% 0 15%;
+        margin-top: 1rem;
+        background-color: transparent;
+    }
+    .text-card p {
+        font-size: 3.2rem;
+        background-color: transparent;
+        position: relative;
+        justify-content: center;
+        margin-left:5rem;
+        margin-top:10rem;
+      }
+
+      .info-card {
+        background-color:transparent;
+        font-family: Inter;
+        margin-top:-2rem;
+      }
+
+      .bg_globe {
+        background-image: url("../../public/assets/Group\ 547\ \(3\)-min.png");
+        background-repeat: no-repeat;
+        background-size: 118rem auto;
+        background-position: center 6rem;
+      }
+
+      .empower-logo {
+        background-color: transparent;
+        position: relative;
+        justify-content: center;
+        width: 40rem;
+        margin-left: 26rem;
+        margin-bottom: 4rem;
+        margin-top: 2rem;
+        transform: scale(1.8);
+        object-fit: cover;
+      }
+
+      .info-div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: Inter;
+        margin-top: 0rem;
+      }
+  }
+  
+  @media (min-width: 2001px) and (max-width: 2050px){
+    .community_title-div{
+        font-size: 1rem;
+        font-weight: bolder;
+    }
+
+    .buttonContainer{
+        margin-left:18rem;
+        margin-bottom: 10rem;
+    }
+
+    .btn {
+      width: 50rem;
+      top: -10rem;
+      justify-content: center;
+    }
+    .carousel-indicators [data-bs-target]{
+        margin-top:-1rem;
+        margin-bottom:5rem;
+        width: 10px;
+        border-radius: 50%;
+        height: 10px;
+    }
+    .caro-templ { /*Carouselin + the text and button below */
+        position: relative;
+        width: 100%;
+        padding-right: 0;
+        padding-left: 20%;
+        filter: drop-shadow(0em 0em 4vh #0CFFFF);
+        padding-bottom: 20%;
+        margin-top: 17rem;
+        background-color: transparent;
+    }
+    .templ{ /* Empowered futures div*/
+        position: relative;
+        max-width: 100%;
+        height: auto;
+        margin: 10% 15% 0 15%;
+        margin-top: 1rem;
+        background-color: transparent;
+    }
+    .text-card p {
+        font-size: 3.2rem;
+        background-color: transparent;
+        position: relative;
+        justify-content: center;
+        margin-left:5rem;
+        margin-top:10rem;
+      }
+
+      .info-card {
+        background-color:transparent;
+        font-family: Inter;
+        margin-top:-2rem;
+      }
+
+      .bg_globe {
+        background-image: url("../../public/assets/Group\ 547\ \(3\)-min.png");
+        background-repeat: no-repeat;
+        background-size: 118rem auto;
+        background-position: center 6rem;
+      }
+
+      .empower-logo {
+        background-color: transparent;
+        position: relative;
+        justify-content: center;
+        width: 40rem;
+        margin-left: 26rem;
+        margin-bottom: 4rem;
+        margin-top: 2rem;
+        transform: scale(1.8);
+        object-fit: cover;
+      }
+
+      .info-div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: Inter;
+        margin-top: -4rem;
+      }
+  }
+
+  @media (min-width: 2051px) and (max-width: 2100px){
+    .community_title-div{
+        font-size: 1rem;
+        font-weight: bolder;
+    }
+
+    .buttonContainer{
+        margin-left:22rem;
+        margin-bottom: 10rem;
+    }
+
+    .btn {
+      width: 50rem;
+      top: -10rem;
+      justify-content: center;
+    }
+    .carousel-indicators [data-bs-target]{
+        margin-top:-1rem;
+        margin-bottom:5rem;
+        width: 10px;
+        border-radius: 50%;
+        height: 10px;
+    }
+    .caro-templ { /*Carouselin + the text and button below */
+        position: relative;
+        width: 100%;
+        padding-right: 0;
+        padding-left: 20%;
+        filter: drop-shadow(0em 0em 4vh #0CFFFF);
+        padding-bottom: 20%;
+        margin-top: 17rem;
+        background-color: transparent;
+    }
+    .templ{ /* Empowered futures div*/
+        position: relative;
+        max-width: 100%;
+        height: auto;
+        margin: 10% 15% 0 15%;
+        margin-top: 1rem;
+        background-color: transparent;
+    }
+    .text-card p {
+        font-size: 3.2rem;
+        background-color: transparent;
+        position: relative;
+        justify-content: center;
+        margin-left:5rem;
+        margin-top:10rem;
+      }
+
+      .info-card {
+        background-color:transparent;
+        font-family: Inter;
+        margin-top:-2rem;
+      }
+
+      .bg_globe {
+        background-image: url("../../public/assets/Group\ 547\ \(3\)-min.png");
+        background-repeat: no-repeat;
+        background-size: 118rem auto;
+        background-position: center 6rem;
+      }
+
+      .empower-logo {
+        background-color: transparent;
+        position: relative;
+        justify-content: center;
+        width: 40rem;
+        margin-left: 28rem;
+        margin-bottom: 4rem;
+        margin-top: 2rem;
+        transform: scale(2);
+        object-fit: cover;
+      }
+
+      .info-div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: Inter;
+        margin-top: -8rem;
+      }
+  }
+  
+  @media (min-width: 2101px) and (max-width: 2150px){
+    .community_title-div{
+        font-size: 1rem;
+        font-weight: bolder;
+    }
+
+    .buttonContainer{
+        margin-left:22rem;
+        margin-bottom: 10rem;
+    }
+
+    .btn {
+      width: 50rem;
+      top: -10rem;
+      justify-content: center;
+    }
+    .carousel-indicators [data-bs-target]{
+        margin-top:-1rem;
+        margin-bottom:5rem;
+        width: 10px;
+        border-radius: 50%;
+        height: 10px;
+    }
+    .caro-templ { /*Carouselin + the text and button below */
+        position: relative;
+        width: 100%;
+        padding-right: 0;
+        padding-left: 20%;
+        filter: drop-shadow(0em 0em 4vh #0CFFFF);
+        padding-bottom: 20%;
+        margin-top: 16rem;
+        background-color: transparent;
+    }
+    .templ{ /* Empowered futures div*/
+        position: relative;
+        max-width: 100%;
+        height: auto;
+        margin: 10% 15% 0 15%;
+        margin-top: 1rem;
+        background-color: transparent;
+    }
+    .text-card p {
+        font-size: 3.2rem;
+        background-color: transparent;
+        position: relative;
+        justify-content: center;
+        margin-left:5rem;
+        margin-top:10rem;
+      }
+
+      .info-card {
+        background-color:transparent;
+        font-family: Inter;
+        margin-top:-2rem;
+      }
+
+      .bg_globe {
+        background-image: url("../../public/assets/Group\ 547\ \(3\)-min.png");
+        background-repeat: no-repeat;
+        background-size: 118rem auto;
+        background-position: center 6rem;
+      }
+
+      .empower-logo {
+        background-color: transparent;
+        position: relative;
+        justify-content: center;
+        width: 40rem;
+        margin-left: 28rem;
+        margin-bottom: 4rem;
+        margin-top: 2rem;
+        transform: scale(2);
+        object-fit: cover;
+      }
+
+      .info-div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: Inter;
+        margin-top: -10rem;
+      }
+  }
+
+  @media (min-width: 2151px) and (max-width: 2200px){
+    .community_title-div{
+        font-size: 1rem;
+        font-weight: bolder;
+    }
+
+    .buttonContainer{
+        margin-left:22rem;
+        margin-bottom: 10rem;
+    }
+
+    .btn {
+      width: 50rem;
+      top: -10rem;
+      justify-content: center;
+    }
+    .carousel-indicators [data-bs-target]{
+        margin-top:-1rem;
+        margin-bottom:5rem;
+        width: 10px;
+        border-radius: 50%;
+        height: 10px;
+    }
+    .caro-templ { /*Carouselin + the text and button below */
+        position: relative;
+        width: 100%;
+        padding-right: 0;
+        padding-left: 20%;
+        filter: drop-shadow(0em 0em 4vh #0CFFFF);
+        padding-bottom: 20%;
+        margin-top: 18rem;
+        background-color: transparent;
+    }
+    .templ{ /* Empowered futures div*/
+        position: relative;
+        max-width: 100%;
+        height: auto;
+        margin: 10% 15% 0 15%;
+        margin-top: 1rem;
+        background-color: transparent;
+    }
+    .text-card p {
+        font-size: 3.2rem;
+        background-color: transparent;
+        position: relative;
+        justify-content: center;
+        margin-left:5rem;
+        margin-top:10rem;
+      }
+
+      .info-card {
+        background-color:transparent;
+        font-family: Inter;
+        margin-top:-2rem;
+      }
+
+      .bg_globe {
+        background-image: url("../../public/assets/Group\ 547\ \(3\)-min.png");
+        background-repeat: no-repeat;
+        background-size: 118rem auto;
+        background-position: center 6rem;
+      }
+
+      .empower-logo {
+        background-color: transparent;
+        position: relative;
+        justify-content: center;
+        width: 40rem;
+        margin-left: 28rem;
+        margin-bottom: 4rem;
+        margin-top: 2rem;
+        transform: scale(2);
+        object-fit: cover;
+      }
+
+      .info-div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: Inter;
+        margin-top: -10rem;
+      }
+  }
+  
+  @media (min-width: 2201px) and (max-width: 2250px){
+    .community_title-div{
+        font-size: 1rem;
+        font-weight: bolder;
+    }
+
+    .buttonContainer{
+        margin-left:24rem;
+        margin-bottom: 10rem;
+    }
+
+    .btn {
+      width: 50rem;
+      top: -10rem;
+      justify-content: center;
+    }
+    .carousel-indicators [data-bs-target]{
+        margin-top:-1rem;
+        margin-bottom:5rem;
+        width: 10px;
+        border-radius: 50%;
+        height: 10px;
+    }
+    .caro-templ { /*Carouselin + the text and button below */
+        position: relative;
+        width: 100%;
+        padding-right: 0;
+        padding-left: 20%;
+        filter: drop-shadow(0em 0em 4vh #0CFFFF);
+        padding-bottom: 20%;
+        margin-top: 19rem;
+        background-color: transparent;
+    }
+    .templ{ /* Empowered futures div*/
+        position: relative;
+        max-width: 100%;
+        height: auto;
+        margin: 10% 15% 0 15%;
+        margin-top: 1rem;
+        background-color: transparent;
+    }
+    .text-card p {
+        font-size: 3.2rem;
+        background-color: transparent;
+        position: relative;
+        justify-content: center;
+        margin-left:5rem;
+        margin-top:10rem;
+      }
+
+      .info-card {
+        background-color:transparent;
+        font-family: Inter;
+        margin-top:-2rem;
+      }
+
+      .bg_globe {
+        background-image: url("../../public/assets/Group\ 547\ \(3\)-min.png");
+        background-repeat: no-repeat;
+        background-size: 118rem auto;
+        background-position: center 6rem;
+      }
+
+      .empower-logo {
+        background-color: transparent;
+        position: relative;
+        justify-content: center;
+        width: 40rem;
+        margin-left: 30rem;
+        margin-bottom: 4rem;
+        margin-top: 2rem;
+        transform: scale(2);
+        object-fit: cover;
+      }
+
+      .info-div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: Inter;
+        margin-top: -14rem;
+      }
+  }
+
+  @media (min-width: 2251px) and (max-width: 2300px){
+    .community_title-div{
+        font-size: 1rem;
+        font-weight: bolder;
+    }
+
+    .buttonContainer{
+        margin-left:26rem;
+        margin-bottom: 10rem;
+    }
+
+    .btn {
+      width: 50rem;
+      top: -10rem;
+      justify-content: center;
+    }
+    .carousel-indicators [data-bs-target]{
+        margin-top:-1rem;
+        margin-bottom:5rem;
+        width: 10px;
+        border-radius: 50%;
+        height: 10px;
+    }
+    .caro-templ { /*Carouselin + the text and button below */
+        position: relative;
+        width: 100%;
+        padding-right: 0;
+        padding-left: 25%;
+        filter: drop-shadow(0em 0em 4vh #0CFFFF);
+        padding-bottom: 20%;
+        margin-top: 19rem;
+        background-color: transparent;
+    }
+    .templ{ /* Empowered futures div*/
+        position: relative;
+        max-width: 100%;
+        height: auto;
+        margin: 10% 15% 0 15%;
+        margin-top: 1rem;
+        background-color: transparent;
+    }
+    .text-card p {
+        font-size: 3.2rem;
+        background-color: transparent;
+        position: relative;
+        justify-content: center;
+        margin-left:5rem;
+        margin-top:10rem;
+      }
+
+      .info-card {
+        background-color:transparent;
+        font-family: Inter;
+        margin-top:-2rem;
+      }
+
+      .bg_globe {
+        background-image: url("../../public/assets/Group\ 547\ \(3\)-min.png");
+        background-repeat: no-repeat;
+        background-size: 118rem auto;
+        background-position: center 6rem;
+      }
+
+      .empower-logo {
+        background-color: transparent;
+        position: relative;
+        justify-content: center;
+        width: 40rem;
+        margin-left: 32rem;
+        margin-bottom: 4rem;
+        margin-top: 2rem;
+        transform: scale(2);
+        object-fit: cover;
+      }
+
+      .info-div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: Inter;
+        margin-top: -16rem;
+      }
+  }
+
+  @media (min-width: 2301px) and (max-width: 2350px){
+    .community_title-div{
+        font-size: 1rem;
+        font-weight: bolder;
+    }
+
+    .buttonContainer{
+        margin-left:26rem;
+        margin-bottom: 10rem;
+    }
+
+    .btn {
+      width: 50rem;
+      top: -10rem;
+      justify-content: center;
+    }
+    .carousel-indicators [data-bs-target]{
+        margin-top:-1rem;
+        margin-bottom:5rem;
+        width: 10px;
+        border-radius: 50%;
+        height: 10px;
+    }
+    .caro-templ { /*Carouselin + the text and button below */
+        position: relative;
+        width: 100%;
+        padding-right: 0;
+        padding-left: 25%;
+        filter: drop-shadow(0em 0em 4vh #0CFFFF);
+        padding-bottom: 20%;
+        margin-top: 19rem;
+        background-color: transparent;
+    }
+    .templ{ /* Empowered futures div*/
+        position: relative;
+        max-width: 100%;
+        height: auto;
+        margin: 10% 15% 0 15%;
+        margin-top: 1rem;
+        background-color: transparent;
+    }
+    .text-card p {
+        font-size: 3.2rem;
+        background-color: transparent;
+        position: relative;
+        justify-content: center;
+        margin-left:5rem;
+        margin-top:10rem;
+      }
+
+      .info-card {
+        background-color:transparent;
+        font-family: Inter;
+        margin-top:-2rem;
+      }
+
+      .bg_globe {
+        background-image: url("../../public/assets/Group\ 547\ \(3\)-min.png");
+        background-repeat: no-repeat;
+        background-size: 118rem auto;
+        background-position: center 6rem;
+      }
+
+      .empower-logo {
+        background-color: transparent;
+        position: relative;
+        justify-content: center;
+        width: 40rem;
+        margin-left: 32rem;
+        margin-bottom: 4rem;
+        margin-top: 2rem;
+        transform: scale(2);
+        object-fit: cover;
+      }
+
+      .info-div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: Inter;
+        margin-top: -20rem;
+      }
+  }
+  
+  @media (min-width: 2351px) and (max-width: 2400px){
+    .community_title-div{
+        font-size: 1rem;
+        font-weight: bolder;
+    }
+
+    .buttonContainer{
+        margin-left:30rem;
+        margin-bottom: 10rem;
+    }
+
+    .btn {
+      width: 50rem;
+      top: -10rem;
+      justify-content: center;
+    }
+    .carousel-indicators [data-bs-target]{
+        margin-top:-1rem;
+        margin-bottom:5rem;
+        width: 10px;
+        border-radius: 50%;
+        height: 10px;
+    }
+    .caro-templ { /*Carouselin + the text and button below */
+        position: relative;
+        width: 100%;
+        padding-right: 0;
+        padding-left: 25%;
+        filter: drop-shadow(0em 0em 4vh #0CFFFF);
+        padding-bottom: 20%;
+        margin-top: 19rem;
+        background-color: transparent;
+    }
+    .templ{ /* Empowered futures div*/
+        position: relative;
+        max-width: 100%;
+        height: auto;
+        margin: 10% 15% 0 15%;
+        margin-top: 1rem;
+        background-color: transparent;
+    }
+    .text-card p {
+        font-size: 3.2rem;
+        background-color: transparent;
+        position: relative;
+        justify-content: center;
+        margin-left:5rem;
+        margin-top:10rem;
+      }
+
+      .info-card {
+        background-color:transparent;
+        font-family: Inter;
+        margin-top:-2rem;
+      }
+
+      .bg_globe {
+        background-image: url("../../public/assets/Group\ 547\ \(3\)-min.png");
+        background-repeat: no-repeat;
+        background-size: 118rem auto;
+        background-position: center 6rem;
+      }
+
+      .empower-logo {
+        background-color: transparent;
+        position: relative;
+        justify-content: center;
+        width: 40rem;
+        margin-left: 35rem;
+        margin-bottom: 4rem;
+        margin-top: -2rem;
+        transform: scale(2);
+        object-fit: cover;
+      }
+
+      .info-div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: Inter;
+        margin-top: -20rem;
+      }
+  }
+
+  @media (min-width: 2401px) and (max-width: 2450px){
+    .community_title-div{
+        font-size: 1rem;
+        font-weight: bolder;
+    }
+
+    .buttonContainer{
+        margin-left:30rem;
+        margin-bottom: 10rem;
+    }
+
+    .btn {
+      width: 50rem;
+      top: -10rem;
+      justify-content: center;
+    }
+    .carousel-indicators [data-bs-target]{
+        margin-top:-1rem;
+        margin-bottom:5rem;
+        width: 10px;
+        border-radius: 50%;
+        height: 10px;
+    }
+    .caro-templ { /*Carouselin + the text and button below */
+        position: relative;
+        width: 100%;
+        padding-right: 0;
+        padding-left: 25%;
+        filter: drop-shadow(0em 0em 4vh #0CFFFF);
+        padding-bottom: 20%;
+        margin-top: 16rem;
+        background-color: transparent;
+    }
+    .templ{ /* Empowered futures div*/
+        position: relative;
+        max-width: 100%;
+        height: auto;
+        margin: 10% 15% 0 15%;
+        margin-top: 1rem;
+        background-color: transparent;
+    }
+    .text-card p {
+        font-size: 3.2rem;
+        background-color: transparent;
+        position: relative;
+        justify-content: center;
+        margin-left:5rem;
+        margin-top:10rem;
+      }
+
+      .info-card {
+        background-color:transparent;
+        font-family: Inter;
+        margin-top:-2rem;
+      }
+
+      .bg_globe {
+        background-image: url("../../public/assets/Group\ 547\ \(3\)-min.png");
+        background-repeat: no-repeat;
+        background-size: 118rem auto;
+        background-position: center 6rem;
+      }
+
+      .empower-logo {
+        background-color: transparent;
+        position: relative;
+        justify-content: center;
+        width: 40rem;
+        margin-left: 35rem;
+        margin-bottom: 4rem;
+        margin-top: -2rem;
+        transform: scale(2);
+        object-fit: cover;
+      }
+
+      .info-div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: Inter;
+        margin-top: -20rem;
+      }
+  }
+
+  @media (min-width: 2451px) and (max-width: 2500px){
+    .community_title-div{
+        font-size: 1rem;
+        font-weight: bolder;
+    }
+
+    .buttonContainer{
+        margin-left:30rem;
+        margin-bottom: 10rem;
+    }
+
+    .btn {
+      width: 50rem;
+      top: -10rem;
+      justify-content: center;
+    }
+    .carousel-indicators [data-bs-target]{
+        margin-top:-1rem;
+        margin-bottom:5rem;
+        width: 10px;
+        border-radius: 50%;
+        height: 10px;
+    }
+    .caro-templ { /*Carouselin + the text and button below */
+        position: relative;
+        width: 100%;
+        padding-right: 0;
+        padding-left: 25%;
+        filter: drop-shadow(0em 0em 4vh #0CFFFF);
+        padding-bottom: 20%;
+        margin-top: 18rem;
+        background-color: transparent;
+    }
+    .templ{ /* Empowered futures div*/
+        position: relative;
+        max-width: 100%;
+        height: auto;
+        margin: 10% 15% 0 15%;
+        margin-top: 1rem;
+        background-color: transparent;
+    }
+    .text-card p {
+        font-size: 3.2rem;
+        background-color: transparent;
+        position: relative;
+        justify-content: center;
+        margin-left:5rem;
+        margin-top:10rem;
+      }
+
+      .info-card {
+        background-color:transparent;
+        font-family: Inter;
+        margin-top:-2rem;
+      }
+
+      .bg_globe {
+        background-image: url("../../public/assets/Group\ 547\ \(3\)-min.png");
+        background-repeat: no-repeat;
+        background-size: 118rem auto;
+        background-position: center 6rem;
+      }
+
+      .empower-logo {
+        background-color: transparent;
+        position: relative;
+        justify-content: center;
+        width: 40rem;
+        margin-left: 35rem;
+        margin-bottom: 4rem;
+        margin-top: -2rem;
+        transform: scale(2);
+        object-fit: cover;
+      }
+
+      .info-div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: Inter;
+        margin-top: -25rem;
+      }
+  }
+  
+  @media (min-width: 2501px) and (max-width: 2559px){
+    .community_title-div{
+        font-size: 1rem;
+        font-weight: bolder;
+    }
+
+    .buttonContainer{
+        margin-left:30rem;
+        margin-bottom: 10rem;
+    }
+
+    .btn {
+      width: 50rem;
+      top: -10rem;
+      justify-content: center;
+    }
+    .carousel-indicators [data-bs-target]{
+        margin-top:-1rem;
+        margin-bottom:5rem;
+        width: 10px;
+        border-radius: 50%;
+        height: 10px;
+    }
+    .caro-templ { /*Carouselin + the text and button below */
+        position: relative;
+        width: 100%;
+        padding-right: 0;
+        padding-left: 25%;
+        filter: drop-shadow(0em 0em 4vh #0CFFFF);
+        padding-bottom: 20%;
+        margin-top: 14rem;
+        background-color: transparent;
+    }
+    .templ{ /* Empowered futures div*/
+        position: relative;
+        max-width: 100%;
+        height: auto;
+        margin: 10% 15% 0 15%;
+        margin-top: 1rem;
+        background-color: transparent;
+    }
+    .text-card p {
+        font-size: 3.2rem;
+        background-color: transparent;
+        position: relative;
+        justify-content: center;
+        margin-left:5rem;
+        margin-top:10rem;
+      }
+
+      .info-card {
+        background-color:transparent;
+        font-family: Inter;
+        margin-top:-2rem;
+      }
+
+      .bg_globe {
+        background-image: url("../../public/assets/Group\ 547\ \(3\)-min.png");
+        background-repeat: no-repeat;
+        background-size: 118rem auto;
+        background-position: center 6rem;
+      }
+
+      .empower-logo {
+        background-color: transparent;
+        position: relative;
+        justify-content: center;
+        width: 40rem;
+        margin-left: 35rem;
+        margin-bottom: 4rem;
+        margin-top: -2rem;
+        transform: scale(2);
+        object-fit: cover;
+      }
+
+      .info-div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: Inter;
+        margin-top: -25rem;
+      }
+  }
+
+  @media (min-width: 2560px){
+    .community_title-div{
+        font-size: 1rem;
+        font-weight: bolder;
+    }
+
+    .buttonContainer{
+        margin-left:30rem;
+        margin-bottom: 10rem;
+    }
+
+    .btn {
+      width: 50rem;
+      top: -10rem;
+      justify-content: center;
+    }
+    .carousel-indicators [data-bs-target]{
+        margin-top:-1rem;
+        margin-bottom:5rem;
+        width: 10px;
+        border-radius: 50%;
+        height: 10px;
+    }
+    .caro-templ { /*Carouselin + the text and button below */
+        position: relative;
+        width: 100%;
+        padding-right: 0;
+        padding-left: 25%;
+        filter: drop-shadow(0em 0em 4vh #0CFFFF);
+        padding-bottom: 20%;
+        margin-top: 14rem;
+        background-color: transparent;
+    }
+    .templ{ /* Empowered futures div*/
+        position: relative;
+        max-width: 100%;
+        height: auto;
+        margin: 10% 15% 0 15%;
+        margin-top: 1rem;
+        background-color: transparent;
+    }
+    .text-card p {
+        font-size: 3.2rem;
+        background-color: transparent;
+        position: relative;
+        justify-content: center;
+        margin-left:5rem;
+        margin-top:10rem;
+      }
+
+      .info-card {
+        background-color:transparent;
+        font-family: Inter;
+        margin-top:-2rem;
+      }
+
+      .bg_globe {
+        background-image: url("../../public/assets/Group\ 547\ \(3\)-min.png");
+        background-repeat: no-repeat;
+        background-size: 118rem auto;
+        background-position: center 6rem;
+      }
+
+      .empower-logo {
+        background-color: transparent;
+        position: relative;
+        justify-content: center;
+        width: 40rem;
+        margin-left: 35rem;
+        margin-bottom: 4rem;
+        margin-top: -2rem;
+        transform: scale(2);
+        object-fit: cover;
+      }
+
+      .info-div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: Inter;
+        margin-top: -25rem;
+      }
+  }
+
 /*.bg_globe {
   background-image: url("../../public/assets/community-bg.png");
   background-repeat: no-repeat;
@@ -10450,7 +11542,7 @@
   }
 
 .orionduo-text {
-    font-size: smaller;
+    // font-size: smaller;
   }
 
   .orionduo-text {
@@ -10596,7 +11688,7 @@
 
 @media screen and (min-width: 575px) and (max-width:600px) {
    .orionduo-text{
-    font-size: smaller;
+    // font-size: smaller;
   }
 
   .orionduo-text {
@@ -10955,7 +12047,7 @@
   }
 
   .orionduo-text {
-    font-size: x-small;
+    // font-size: x-small;
     margin-top: -1%;
   }
 
@@ -10987,9 +12079,9 @@
 
 @media screen and (min-width:477px) and (max-width:601px)
 {
-  .orionduo-text, .text {
-    font-size: small;
-  }
+  // .orionduo-text, .text {
+  //   font-size: small;
+  // }
 
   // .text {
   //   margin-left: -10%;
@@ -11165,3 +12257,97 @@
 .KometText{
 
 }
+
+// @media (min-width:582px) and (max-width:600px)
+// {
+//   .text-mobile, .orionduo-text {
+//     font-size: 24px;
+//   }
+// }
+
+// @media (max-width:286px) 
+// {
+//   .text-mobile, .orionduo-text {
+//     font-size: 16px !important;
+//   }
+// }
+
+// @media screen and (min-width:287px) and (max-width:333px)
+// {
+//   .text-mobile, .orionduo-text {
+//     font-size: 18px;
+//   }
+// }
+
+// @media screen and (min-width:334px) and (max-width:581px)
+// {
+//   .text-mobile, .orionduo-text {
+//     font-size: 22px;
+//   }
+// }
+
+// @media (max-height:449px) and (orientation:portrait)
+// {
+//   .text-mobile, .orionduo-text {
+//     font-size: large;
+//   }
+// }
+
+
+// @media screen and (max-height:575px) and (orientation:portrait) and (max-width:425px)
+// {
+//   .text-mobile, .orionduo-text {
+
+//   }
+// }
+
+@media (max-width: 280px){
+
+  .orionduo-text, .text-mobile {
+    font-size: 55%;
+  }
+}
+
+@media (min-width: 281px) and (max-width: 319px){
+
+  .orionduo-text, .text-mobile {
+    font-size: 55%;
+  }
+}
+
+@media (min-width:320px) and (max-width: 376px){
+
+  .orionduo-text, .text-mobile {
+    font-size: 70%;
+  }
+}
+
+@media (min-width:377px) and (max-width: 425px){
+
+  .orionduo-text, .text-mobile {
+    font-size: 75%;
+  }
+}
+
+@media (min-width:426px) and (max-width: 472px){
+
+  .orionduo-text, .text-mobile {
+    font-size: 80%;
+  }
+}
+
+@media (min-width:473px) and (max-width: 530px){
+
+  .orionduo-text, .text-mobile {
+    font-size: 1rem;
+  }
+}
+
+@media (min-width:531px) and (max-width: 631px){
+
+  .orionduo-text, .text-mobile {
+    font-size: 1.2rem;
+  }
+}
+
+
