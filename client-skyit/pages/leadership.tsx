@@ -399,11 +399,6 @@ const Leadership: NextPage = () => {
     altText: "Matthew Lin" ,
     name: "Matthew Lin" ,
     description: "Business Development",
-}, {
-    imageUrl: "https://i.ibb.co/BGCZKwv/Group-76.png",
-    altText: "Matthew Lin" ,
-    name: "Matthew Lin" ,
-    description: "Business Development",
 },{
     imageUrl: "https://i.ibb.co/T2y5tnj/Group-77.png",
     altText: "Megha Sudhakaran Nair" ,
