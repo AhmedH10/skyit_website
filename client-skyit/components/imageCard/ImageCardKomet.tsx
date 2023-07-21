@@ -2,6 +2,7 @@ import styles from "../imageCard/ImageCard.module.scss";
 import Card from 'react-bootstrap/Card';
 import CardGroup from 'react-bootstrap/CardGroup';
 import Image from "next/image";
+import { useRouter } from "next/router";
 import Button from 'react-bootstrap/Button';
 import {motion, useAnimation} from 'framer-motion';
 import React, {useEffect, useState} from "react";
@@ -40,6 +41,7 @@ const KometCard: React.FC<Props> = ({
     const control = useAnimation();
     const [ref, inview] = useInView();
     const [screenWidth, setScreenWidth] = useState(375);
+    const router = useRouter();
 
     useEffect(() => {
         if (inview) {
@@ -63,6 +65,10 @@ const KometCard: React.FC<Props> = ({
         };
     }, [])
 
+    const redirectToServices = () => {
+        router.push("/services"+"#kometSection")
+    }
+    
     return (
         IsMobileDevice() ?
             <div>
@@ -85,7 +91,7 @@ const KometCard: React.FC<Props> = ({
                     </div>
                     <div style={{flex: 1, display: 'flex', flexDirection: 'column',  justifyContent: 'center', alignItems: 'center' }}>
                         <div style={{flex: 1, display: 'flex', flexDirection: 'column'}}>
-                            <p style={{width:screenWidth * 0.45, fontSize:"xx-small", alignSelf: 'flex-end', paddingTop: '20px'}}>
+                        <p className={styles['text-mobile']} style={{width:screenWidth * 0.45, alignSelf: 'flex-end', paddingTop: '20px'}}>
                                 {text}
                                 {/* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu pellentesque viverra gravida */}
                             </p>
@@ -96,11 +102,12 @@ const KometCard: React.FC<Props> = ({
                                 src={learnMoreButton}
                                 height={screenWidth * 0.45 * (85/204)}
                                 width={screenWidth * 0.45}
+                                onClick={redirectToServices}
                             />
                         </div>
                     </div>
                 </div>
-                <div className={styles['home-footer']}><Footer/></div>
+                {/* <div className={styles['home-footer']}><Footer/></div> */}
             </div>
             :
             <>
@@ -137,14 +144,14 @@ const KometCard: React.FC<Props> = ({
                                     <Image
                                         alt="image"
                                         src={learnMoreButton}
-
+                                        onClick={redirectToServices}
                                     />
                                 </div>
                             </Card.Body>
                         </Card>
                     </CardGroup>
                     {/* <Footer/> */}
-                    <div className={styles['home-footer']}><Footer/></div>
+                    {/* <div className={styles['home-footer']}><Footer/></div> */}
                 </div>
                 {/* </div> */}
             </>

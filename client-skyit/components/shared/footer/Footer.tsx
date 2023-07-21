@@ -1,19 +1,37 @@
 import styles from "../footer/Footer.module.scss";
 import { useRouter } from "next/router";
 import Image from "next/image";
+import Link from 'next/link';
+import {useEffect} from "react"
 import logo from "../../../public/assets/skyit-icon.png";
 import Youtube from "../../../public/assets/YouTube.png";
 import Linkedin from "../../../public/assets/LinkedIn.png";
 import Instagram from "../../../public/assets/Instagram.png";
 import Mail from "../../../public/assets/Email.png";
 import iconLine from "../../../public/assets/iconsLine.svg";
-
 const Footer = () => {
 
   const router = useRouter();
+  const {route} = useRouter();
+
+  const goToHomePage = () => {
+
+    if (router.pathname!=="/")
+    {
+      router.push({
+        pathname: "/"
+      }, undefined, {scroll: false})
+    }
+
+    else {
+      window.location.reload()
+    }
+  }
+
+
 
   const handlePrivacyClick = () => {
-    window.open('https://drive.google.com/file/d/1jLi1gqQ9E28jdsWrUVSvIvZwC-uBo8dV/view?usp=sharing', '_blank');
+    window.open('https://testorion.blob.core.windows.net/asset/other/059b2ee7-9739-42b2-9ed2-79ff187010ac_Bechtel_other_DT13S722125410_20230721-193351?se=2023-07-21T20%3A34%3A01Z&sp=rt&sv=2020-10-02&sr=b&sig=ChaMkmK4pUCFrmKSmUT545cuak/6Tlm8u3dHBqS7DCs%3D', '_blank');
   };
 
   const handleCareersClick = () => {
@@ -37,6 +55,7 @@ const Footer = () => {
             height={320}
             width={600}
             sizes="100vw"
+            onClick={()=>{goToHomePage()}}
           />
         </div>
             
