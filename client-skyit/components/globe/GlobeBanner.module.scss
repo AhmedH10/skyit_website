@@ -63,6 +63,14 @@
   line-height: 30px;
   filter: drop-shadow(0 0 1px #FFFFFF);
 }
+/* Media Query for Mobile Devices */
+@media (max-width: 768px) {
+  .title-desc {
+    text-align: center; /* center text on smaller screens */
+    left: 0; /* adjust block positioning for mobile */
+    width: 100%; /* adjust block width for mobile */
+  }
+}
 
 .promises-container {
   font-family: Inter;
