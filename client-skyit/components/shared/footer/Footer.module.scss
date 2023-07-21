@@ -1,7 +1,32 @@
 .wholeDiv {
     display: block;
     //text-align: center;
-    padding-bottom:3rem;
+  }
+
+@media (max-width:800px){
+    .wholeDiv{
+        padding-bottom: 0.5rem;
+    }
+}
+
+@media (min-width:801px){
+    .wholeDiv{
+        padding-bottom: 3rem;
+    }
+}
+
+@media screen and (min-width: 320px) and (max-width: 341px) {
+    .footer-text > * {
+      margin-right: 0%;
+    }
+  }
+
+  .image-button {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    filter:drop-shadow(2px 2px 5px rgba(72, 167, 255, 0.95));
   }
   
   .footer {
@@ -1205,7 +1230,7 @@
     }
 }
   
-  @media (min-width:769px) and (max-width: 819px){
+  @media (min-width:769px) and (max-width: 800px){
       /* smartphones, portrait iPhone, portrait 480x320 phones (Android) */
       .image {
         position: relative;
@@ -1312,37 +1337,40 @@
       }
   }
 
-  @media (min-width:820px) and (max-width: 920px){
-    /* smartphones, portrait iPhone, portrait 480x320 phones (Android) */
+/*****************************************************************************
+*******************************Desktop Footers********************************
+*****************************************************************************/
+
+@media (min-width:801px) and (max-width: 920px){
     .image {
-      position: relative;
-      margin-left: 5%;
-      width: 55%;
-      padding-bottom: 25%;
-      margin-top: -15%;
-      transform: scale(1.3);
-      top: 8rem;
+        position: relative;
+        margin-left: 5%;
+        width: 20%;
+        margin-top: -28rem;
+        margin-bottom: -9.6rem;
+        top: 35rem;
     }
 
     .footer-line {
-    transform: rotate(-10deg);
-    margin-bottom: 12%;
-    width: 100%;
+        transform: rotate(-10deg);
+        margin-bottom: -20rem;
+        width: 100%;
     }
 
     .icons {
-    position: relative;
-    left: 55%;
-    top: -14rem;
-    font-size: 180%;
-    width: 40%;
-    margin-top: 5%;
+        position: relative;
+        left: 65%;
+        top: -7rem;
+        font-size: 180%;
+        width: 28%;
+        margin-bottom: -30rem;
     }
 
     .icons-header{
-      font-size: 1.2rem;
-      margin-bottom: 0.6rem;
-      margin-left: 2%;
+        font-size: 0.8rem;
+        margin-bottom: 0.6rem;
+        margin-top:40rem;
+        margin-left: 2%;
     }
 
     .icons-line1 {
@@ -1356,8 +1384,7 @@
 
     .icons-line {
         position: relative;
-        left: -13%;
-        top: -3rem;
+        left: -9%;
         width: 115%;
     }
 
@@ -1368,88 +1395,119 @@
     .image-icons {
     display: flex;
     justify-content: space-around;
-    margin-bottom: -0.5rem;
+    margin-bottom: -3rem;
     }
 
     .icons-picture1 {
-    width: 66px;
-    }
-
-    .icons-picture {
-    width: 66px;
+    width: 10rem;
     margin-left: 2%;
     }
 
-    .text-top {
-    font-size: 13px;
-    line-height: 1.2rem;
+    .icons-picture {
+    width: 10rem;
+    margin-left: 7%;
     }
 
     .text-bottom {
-      margin-left: 3%;
-      margin-top: -11rem;
-      font-size: 120%;
+        margin-left: 5%;
+        margin-top: 28rem;
+        font-size: 80%;
     }
 
     .text-bottom li {
-    margin-right: 4%;
-    margin-top: 10%;
-    margin-bottom: 0;
+    margin-right: 30%;
+    margin-top: 20%;
     }
 
     .footer-text {
     position: relative;
-    left: 0%;
-    margin-left: 5%;
-    top: -7.6rem;
+    float:right;
+    margin-top:24.5rem;
+    margin-right:9rem;
     text-shadow: #48A7FF;
     }
 
     .footer-top {
-      font-size: 1.7rem;
-      margin-left: 1.5%;
-      font-weight: bolder;
-      text-shadow: 2px 2px 5px 0px rgba(72, 167, 255, 0.1);
+        font-size: 100%;
+        font-weight: bolder;
+        margin-bottom:1rem;
     }
 
     .footer-bottom {
-      font-size: 1.4rem;
-      margin-left: 1.5%;
-      font-weight: bold;
+        font-size: 100%;
+    }
+}
+
+@media (min-width:835px) and (max-width:879px){
+    .footer-top {
+        font-size: 110%;
+        font-weight: bolder;
+        margin-bottom:1rem;
+    }
+
+    .footer-bottom {
+        font-size: 100%;
+    }
+}
+
+@media (min-width:880px) and (max-width:899px){
+    .footer-top {
+        font-size: 115%;
+        font-weight: bolder;
+        margin-bottom:1rem;
+    }
+
+    .footer-bottom {
+        font-size: 105%;
+    }
+}
+
+@media (min-width:900px) and (max-width:920px){
+    .footer-top {
+        font-size: 120%;
+        font-weight: bolder;
+        margin-bottom:1rem;
+    }
+
+    .footer-bottom {
+        font-size: 110%;
+    }
+
+    .image{
+        top:35.5rem;
     }
 }
 
   @media (min-width:921px) and (max-width: 1010px){
-    /* smartphones, portrait iPhone, portrait 480x320 phones (Android) */
     .image {
-      position: relative;
-      margin-left: 5%;
-      width: 55%;
-      padding-bottom: 25%;
-      margin-top: -15%;
-      transform: scale(1.3);
-      top: 9rem;
+        position: relative;
+        margin-left: 5%;
+        width: 20%;
+        margin-top: -28rem;
+        margin-bottom: -9.6rem;
+        top: 36rem;
     }
 
     .footer-line {
-    transform: rotate(-10deg);
-    margin-bottom: 12%;
-    width: 100%;
+        transform: rotate(-10deg);
+        margin-bottom: -20rem;
+        width: 100%;
     }
 
     .icons {
-    position: relative;
-    left: 55%;
-    top: -15rem;
-    font-size: 180%;
-    width: 40%;
-    margin-top: 5%;
+        position: relative;
+        left: 65%;
+        top: -7rem;
+        font-size: 180%;
+        width: 28%;
+        margin-bottom: -30rem;
     }
 
     .icons-header{
-      font-size: 1.2rem;
-      margin-bottom: 0.6rem;
-      margin-left: 2%;
+        font-size: 0.8rem;
+        margin-bottom: 0.6rem;
+        margin-top:40rem;
+        margin-left: 2%;
     }
 
     .icons-line1 {
@@ -1463,9 +1521,8 @@
 
     .icons-line {
         position: relative;
-        left: -8%;
-        top: -3rem;
-        width: 105%;
+        left: -9%;
+        width: 115%;
     }
 
     .icons-line2 {
@@ -1475,60 +1532,112 @@
     .image-icons {
     display: flex;
     justify-content: space-around;
-    margin-bottom: -0.5rem;
+    margin-bottom: -3rem;
     }
 
     .icons-picture1 {
-    width: 6rem;
-    margin-left: 3%;
-    }
-
-    .icons-picture {
-    width: 6rem;
+    width: 10rem;
     margin-left: 2%;
     }
 
-    .text-top {
-    font-size: 13px;
-    line-height: 1.2rem;
+    .icons-picture {
+    width: 10rem;
+    margin-left: 7%;
     }
 
     .text-bottom {
-      margin-left: 3.5%;
-      margin-top: -11rem;
-      font-size: 120%;
+        margin-left: 5%;
+        margin-top: 28rem;
+        font-size: 80%;
     }
 
     .text-bottom li {
-    margin-right: 4%;
-    margin-top: 10%;
-    margin-bottom: 0;
+    margin-right: 30%;
+    margin-top: 20%;
     }
 
     .footer-text {
     position: relative;
-    left: 0%;
-    margin-left: 5%;
-    top: -7.5rem;
+    float:right;
+    margin-top:24.5rem;
+    margin-right:9rem;
     text-shadow: #48A7FF;
     }
 
     .footer-top {
-      font-size: 2rem;
-      margin-left: 1.5%;
-      font-weight: bolder;
+        font-size: 140%;
+        font-weight: bolder;
+        margin-bottom:1rem;
     }
 
     .footer-bottom {
-      font-size: 1.5rem;
-      margin-left: 1.5%;
-      font-weight: bold;
+        font-size: 110%;
     }
 }
 
-/*****************************************************************************
-*******************************Desktop Footers********************************
-*****************************************************************************/
+@media (min-width:921px) and (max-width:940px){
+    .footer-top {
+        font-size: 120%;
+        font-weight: bolder;
+        margin-bottom:1rem;
+    }
+
+    .footer-bottom {
+        font-size: 110%;
+    }
+
+    .image{
+        top:35.5rem;
+    }
+}
+
+@media (min-width:941px) and (max-width:960px){
+    .footer-top {
+        font-size: 125%;
+        font-weight: bolder;
+        margin-bottom:1rem;
+    }
+
+    .footer-bottom {
+        font-size: 115%;
+    }
+
+    .image{
+        top:36rem;
+    }
+}
+
+@media (min-width:961px) and (max-width:980px){
+    .footer-top {
+        font-size: 130%;
+        font-weight: bolder;
+        margin-bottom:1rem;
+    }
+
+    .footer-bottom {
+        font-size: 120%;
+    }
+
+    .image{
+        top:36rem;
+    }
+}
+
+@media (min-width:981px) and (max-width:1000px){
+    .footer-top {
+        font-size: 135%;
+        font-weight: bolder;
+        margin-bottom:1rem;
+    }
+
+    .footer-bottom {
+        font-size: 125%;
+    }
+
+    .image{
+        top:36rem;
+    }
+}
 
 @media (min-width:1011px) and (max-width:1024px){
     .image {
@@ -1549,7 +1658,7 @@
     .icons {
         position: relative;
         left: 65%;
-        top: -10rem;
+        top: -9rem;
         font-size: 180%;
         width: 30%;
         margin-bottom: -30rem;
@@ -1627,7 +1736,259 @@
     }
 }
 
-@media (min-width:1025px) and (max-width:1440px){
+@media (min-width:1025px) and (max-width:1100px){
+    .image {
+        position: relative;
+        margin-left: 5%;
+        width: 20%;
+        margin-top: -26rem;
+        margin-bottom: -9.6rem;
+        top: 35.5rem;
+    }
+
+    .footer-line {
+        transform: rotate(-10deg);
+        margin-bottom: -20rem;
+        width: 100%;
+    }
+
+    .icons {
+        position: relative;
+        left: 65%;
+        top: -9rem;
+        font-size: 180%;
+        width: 30%;
+        margin-bottom: -30rem;
+    }
+
+    .icons-header{
+        font-size: 1rem;
+        margin-bottom: 0.6rem;
+        margin-top:40rem;
+        margin-left: 2%;
+    }
+
+    .icons-line1 {
+    border: 1px solid #CEE8FF;
+    width: 25%;
+    position: relative;
+    left: -20%;
+    top: 68px;
+    transform: rotate(50deg);
+    }
+
+    .icons-line {
+        position: relative;
+        left: -9%;
+        width: 115%;
+    }
+
+    .icons-line2 {
+    border: 1px solid #CEE8FF;
+    }
+
+    .image-icons {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: -3rem;
+    }
+
+    .icons-picture1 {
+    width: 10rem;
+    margin-left: 2%;
+    }
+
+    .icons-picture {
+    width: 10rem;
+    margin-left: 7%;
+    }
+
+    .text-bottom {
+        margin-left: 5%;
+        margin-top: 27rem;
+        font-size: 100%;
+    }
+
+    .text-bottom li {
+    margin-right: 20%;
+    margin-top: 20%;
+    }
+
+    .footer-text {
+    position: relative;
+    float:right;
+    margin-top:23rem;
+    margin-right:10rem;
+    text-shadow: #48A7FF;
+    }
+
+    .footer-top {
+        font-size: 145%;
+        font-weight: bolder;
+        margin-bottom:1rem;
+    }
+
+    .footer-bottom {
+        font-size: 120%;
+    }
+}
+
+@media (min-width:1025px) and (max-width:1045px){
+
+    .footer-top {
+        font-size: 140%;
+        font-weight: bolder;
+        margin-bottom:1rem;
+    }
+
+    .footer-bottom {
+        font-size: 115%;
+    }
+}
+
+@media (min-width:1101px) and (max-width:1259px){
+    .image {
+        position: relative;
+        margin-left: 5%;
+        width: 20%;
+        margin-top: -26rem;
+        margin-bottom: -9.6rem;
+        padding-bottom:7rem;
+        top: 38rem;
+    }
+
+    .footer-line {
+        transform: rotate(-10deg);
+        margin-bottom: -20rem;
+        width: 100%;
+    }
+
+    .icons {
+        position: relative;
+        left: 65%;
+        top: -9rem;
+        font-size: 180%;
+        width: 30%;
+        margin-bottom: -30rem;
+    }
+
+    .icons-header{
+        font-size: 1rem;
+        margin-bottom: 0.6rem;
+        margin-top:40rem;
+        margin-left: 2%;
+    }
+
+    .icons-line1 {
+    border: 1px solid #CEE8FF;
+    width: 25%;
+    position: relative;
+    left: -20%;
+    top: 68px;
+    transform: rotate(50deg);
+    }
+
+    .icons-line {
+        position: relative;
+        left: -9%;
+        width: 115%;
+    }
+
+    .icons-line2 {
+    border: 1px solid #CEE8FF;
+    }
+
+    .image-icons {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: -3.5rem;
+    }
+
+    .icons-picture1 {
+    width: 10rem;
+    margin-left: 2%;
+    }
+
+    .icons-picture {
+    width: 10rem;
+    margin-left: 7%;
+    }
+
+    .text-bottom {
+        margin-left: 5%;
+        margin-top: 28rem;
+        font-size: 100%;
+    }
+
+    .text-bottom li {
+    margin-right: 20%;
+    margin-top: 20%;
+    }
+
+    .footer-text {
+    position: relative;
+    float:right;
+    margin-top:24rem;
+    margin-right:14rem;
+    text-shadow: #48A7FF;
+    }
+
+    .footer-top {
+        font-size: 160%;
+        font-weight: bolder;
+        margin-bottom:1rem;
+    }
+
+    .footer-bottom {
+        font-size: 130%;
+    }
+}
+
+@media (min-width:1101px) and (max-width:1180px){
+
+    .footer-top {
+        font-size: 140%;
+        font-weight: bolder;
+        margin-bottom:1rem;
+    }
+
+    .footer-bottom {
+        font-size: 115%;
+    }
+
+    .image {
+        top:37rem;
+        margin-top:-28rem;
+    }
+
+    .icons{
+        top:-8rem;
+    }
+}
+
+@media (min-width:1181px) and (max-width:1220px){
+
+    .footer-top {
+        font-size: 150%;
+        font-weight: bolder;
+        margin-bottom:1rem;
+    }
+
+    .footer-bottom {
+        font-size: 120%;
+    }
+
+    .image {
+        top:37.5rem;
+        margin-top:-28rem;
+    }
+
+    .icons{
+        top:-8rem;
+    }
+}
+
+@media (max-width:1330px) and (min-width:1260px){
     .image {
         position: relative;
         margin-left: 5%;
@@ -1646,7 +2007,7 @@
 
     .icons {
         position: relative;
-        left: 65%;
+        left: 70%;
         top: -12rem;
         font-size: 180%;
         width: 25%;
@@ -1710,29 +2071,565 @@
         position: relative;
         float: right;
         margin-top: 19rem;
-        margin-right: 21rem;
+        margin-right: 12rem;
     text-shadow: #48A7FF;
     }
 
     .footer-top {
-        font-size: 170%;
+        font-size: 180%;
         font-weight: bolder;
         margin-bottom:1rem;
     }
 
     .footer-bottom {
-        font-size: 130%;
+        font-size: 140%;
     }
 }
 
-@media (min-width:1441px) and (max-width:2560px){
+@media (min-width:1260px) and (max-width:1280px){
+    .footer-text{
+        margin-right:10rem;
+    }
+}
+
+@media (max-width:1399px) and (min-width:1331px){
+    .image {
+        position: relative;
+        margin-left: 5%;
+        width: 20%;
+        margin-top: -26rem;
+        margin-bottom: -9.6rem;
+        padding-bottom: 9rem;
+        top: 36rem;
+    }
+
+    .footer-line {
+        transform: rotate(-10deg);
+        margin-bottom: -20rem;
+        width: 100%;
+    }
+
+    .icons {
+        position: relative;
+        left: 70%;
+        top: -12rem;
+        font-size: 180%;
+        width: 25%;
+        margin-bottom: -28rem;
+    }
+
+    .icons-header{
+        font-size: 1rem;
+        margin-bottom: 0.6rem;
+        margin-top:40rem;
+        margin-left: 2%;
+    }
+
+    .icons-line1 {
+    border: 1px solid #CEE8FF;
+    width: 25%;
+    position: relative;
+    left: -20%;
+    top: 68px;
+    transform: rotate(50deg);
+    }
+
+    .icons-line {
+        position: relative;
+        left: -9%;
+        width: 115%;
+    }
+
+    .icons-line2 {
+    border: 1px solid #CEE8FF;
+    }
+
+    .image-icons {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: -3rem;
+    }
+
+    .icons-picture1 {
+    width: 10rem;
+    margin-left: 2%;
+    }
+
+    .icons-picture {
+    width: 10rem;
+    margin-left: 7%;
+    }
+
+    .text-bottom {
+        margin-left: 5%;
+    margin-top: 24rem;
+    font-size: 120%;
+    }
+
+    .text-bottom li {
+    margin-right: 20%;
+    margin-top: 20%;
+    }
+
+    .footer-text {
+        position: relative;
+        float: right;
+        margin-top: 19rem;
+        margin-right: 12rem;
+    text-shadow: #48A7FF;
+    }
+
+    .footer-top {
+        font-size: 180%;
+        font-weight: bolder;
+        margin-bottom:1rem;
+    }
+
+    .footer-bottom {
+        font-size: 140%;
+    }
+}
+
+@media (min-width: 1370px) and (max-width:1399px){
+    .footer-text{
+        margin-right: 13rem;
+    }
+}
+
+@media (max-width:1440px) and (min-width:1400px){
+    .image {
+        position: relative;
+        margin-left: 5%;
+        width: 20%;
+        margin-top: -26rem;
+        margin-bottom: -9.6rem;
+        padding-bottom: 9rem;
+        top: 36rem;
+    }
+
+    .footer-line {
+        transform: rotate(-10deg);
+        margin-bottom: -20rem;
+        width: 100%;
+    }
+
+    .icons {
+        position: relative;
+        left: 70%;
+        top: -12rem;
+        font-size: 180%;
+        width: 25%;
+        margin-bottom: -28rem;
+    }
+
+    .icons-header{
+        font-size: 1rem;
+        margin-bottom: 0.6rem;
+        margin-top:40rem;
+        margin-left: 2%;
+    }
+
+    .icons-line1 {
+    border: 1px solid #CEE8FF;
+    width: 25%;
+    position: relative;
+    left: -20%;
+    top: 68px;
+    transform: rotate(50deg);
+    }
+
+    .icons-line {
+        position: relative;
+        left: -9%;
+        width: 115%;
+    }
+
+    .icons-line2 {
+    border: 1px solid #CEE8FF;
+    }
+
+    .image-icons {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: -3rem;
+    }
+
+    .icons-picture1 {
+    width: 10rem;
+    margin-left: 2%;
+    }
+
+    .icons-picture {
+    width: 10rem;
+    margin-left: 7%;
+    }
+
+    .text-bottom {
+        margin-left: 5%;
+    margin-top: 24rem;
+    font-size: 120%;
+    }
+
+    .text-bottom li {
+    margin-right: 20%;
+    margin-top: 20%;
+    }
+
+    .footer-text {
+        position: relative;
+        float: right;
+        margin-top: 19rem;
+        margin-right: 12rem;
+    text-shadow: #48A7FF;
+    }
+
+    .footer-top {
+        font-size: 200%;
+        font-weight: bolder;
+        margin-bottom:1rem;
+    }
+
+    .footer-bottom {
+        font-size: 150%;
+    }
+}
+
+@media (min-width:1400px) and (max-width: 1430px){
+    .footer-top {
+        font-size: 190%;
+        font-weight: bolder;
+        margin-bottom:1rem;
+    }
+
+    .footer-bottom {
+        font-size: 150%;
+    }
+}
+
+@media (min-width:1441px) and (max-width:1999px){
+    .image {
+        position: relative;
+        margin-left: 5%;
+        width: 20%;
+        margin-top: -25rem;
+        margin-bottom: -9.6rem;
+        padding-bottom: 9rem;
+        top: 36rem;
+    }
+
+    .footer-line {
+        transform: rotate(-10deg);
+        margin-bottom: -20rem;
+        width: 100%;
+    }
+
+    .icons {
+        position: relative;
+        left: 70%;
+        top: -12rem;
+        font-size: 180%;
+        width: 25%;
+        margin-bottom: -28rem;
+    }
+
+    .icons-header{
+        font-size: 1rem;
+        margin-bottom: 0.6rem;
+        margin-top:40rem;
+        margin-left: 2%;
+    }
+
+    .icons-line1 {
+    border: 1px solid #CEE8FF;
+    width: 25%;
+    position: relative;
+    left: -20%;
+    top: 68px;
+    transform: rotate(50deg);
+    }
+
+    .icons-line {
+        position: relative;
+        left: -9%;
+        width: 115%;
+    }
+
+    .icons-line2 {
+    border: 1px solid #CEE8FF;
+    }
+
+    .image-icons {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: -3rem;
+    }
+
+    .icons-picture1 {
+    width: 10rem;
+    margin-left: 2%;
+    }
+
+    .icons-picture {
+    width: 10rem;
+    margin-left: 7%;
+    }
+
+    .text-bottom {
+        margin-left: 5%;
+    margin-top: 24rem;
+    font-size: 120%;
+    }
+
+    .text-bottom li {
+    margin-right: 20%;
+    margin-top: 20%;
+    }
+
+    .footer-text {
+        position: relative;
+        float: right;
+        margin-top: 19rem;
+        margin-right: 12rem;
+    text-shadow: #48A7FF;
+    }
+
+    .footer-top {
+        font-size: 200%;
+        font-weight: bolder;
+        margin-bottom:1rem;
+    }
+
+    .footer-bottom {
+        font-size: 144%;
+    }
+}
+
+@media (min-width:1500px) and (max-width: 1599px){
+    .footer-top {
+        font-size: 210%;
+        font-weight: bolder;
+        margin-bottom:1rem;
+    }
+
+    .footer-bottom {
+        font-size: 160%;
+    }
+
+    .footer-text{
+        margin-top:20rem;
+    }
+
+    .image{
+        top:36.5rem;
+    }
+
+    .image-icons{
+        margin-bottom: -4rem;
+    }
+}
+
+@media (min-width:1600px) and (max-width: 1699px){
+    .footer-top {
+        font-size: 225%;
+        font-weight: bolder;
+        margin-bottom:1rem;
+    }
+
+    .footer-bottom {
+        font-size: 160%;
+    }
+
+    .image{
+        top:36.5rem;
+    }
+
+    .icons-header{
+        font-size:1.2rem;
+    }
+
+    .image-icons{
+        margin-bottom: -4rem;
+    }
+}
+
+@media (min-width:1700px) and (max-width: 1799px){
+    .image {
+        position: relative;
+        margin-left: 5%;
+        width: 20%;
+        margin-top: -26rem;
+        margin-bottom: -9.6rem;
+        padding-bottom: 10rem;
+        top: 36rem;
+    }
+
+    .footer-line {
+        transform: rotate(-10deg);
+        margin-bottom: -20rem;
+        width: 100%;
+    }
+
+    .icons {
+        position: relative;
+        left: 70%;
+        top: -14rem;
+        font-size: 180%;
+        width: 25%;
+        margin-bottom: -28rem;
+    }
+
+    .icons-header{
+        font-size: 1.4rem;
+        margin-bottom: 0.6rem;
+        margin-top:40rem;
+        margin-left: 2%;
+    }
+
+    .icons-line1 {
+    border: 1px solid #CEE8FF;
+    width: 25%;
+    position: relative;
+    left: -20%;
+    top: 68px;
+    transform: rotate(50deg);
+    }
+
+    .icons-line {
+        position: relative;
+        left: -9%;
+        width: 115%;
+    }
+
+    .icons-line2 {
+    border: 1px solid #CEE8FF;
+    }
+
+    .image-icons {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: -4rem;
+    }
+
+    .icons-picture1 {
+    width: 10rem;
+    margin-left: 2%;
+    }
+
+    .icons-picture {
+    width: 10rem;
+    margin-left: 7%;
+    }
+
+    .text-bottom {
+        margin-left: 6%;
+    margin-top: 23rem;
+    font-size: 120%;
+    }
+
+    .text-bottom li {
+    margin-right: 20%;
+    margin-top: 20%;
+    }
+
+    .footer-text {
+        position: relative;
+        float: right;
+        margin-top: 17rem;
+        margin-right: 11rem;
+    text-shadow: #48A7FF;
+    }
+
+    .footer-top {
+        font-size: 250%;
+        font-weight: bolder;
+        margin-bottom:1rem;
+    }
+
+    .footer-bottom {
+        font-size: 160%;
+    }
+}
+
+@media (min-width: 1800px) and (max-width: 1899px){
+    .footer-top {
+        font-size: 265%;
+        font-weight: bolder;
+        margin-bottom:1rem;
+    }
+
+    .footer-bottom {
+        font-size: 180%;
+    }
+
+    .image {
+        padding-bottom: 11rem;
+    }
+
+    .icons{
+        top:-14rem;
+    }
+
+    .icons-header{
+        font-size:1.5rem;
+    }
+
+    .image-icons{
+        margin-bottom: -4rem;
+    }
+
+    .footer-text{
+        margin-top: 16rem;
+    }
+
+    .text-bottom{
+        margin-top: 22rem;
+        margin-left:6%;
+        font-size:150%;
+    }
+}
+
+@media (min-width: 1900px) and (max-width: 1999px){
+    .footer-top {
+        font-size: 288%;
+        font-weight: bolder;
+        margin-bottom:1rem;
+    }
+
+    .footer-bottom {
+        font-size: 200%;
+    }
+
+    .image {
+        padding-bottom: 11rem;
+    }
+
+    .icons{
+        top:-14rem;
+    }
+
+    .footer-text{
+        margin-top: 16.5rem;
+    }
+
+    .text-bottom{
+        margin-top: 23rem;
+        margin-left:6%;
+        font-size: 160%;
+    }
+
+    .image-icons{
+        margin-bottom: -4rem;
+    }
+}
+
+@media (min-width:2000px) and (max-width:2560px){
     .image {
         position: relative;
     margin-left: 5%;
     width: 20%;
-    margin-top: 3rem;
+    margin-top: 1rem;
     margin-bottom: -9.6rem;
-    padding-bottom: 18rem;
+    padding-bottom: 11rem;
     top: 36rem;
     }
 
@@ -1745,7 +2642,7 @@
     .icons {
         position: relative;
     left: 65%;
-    top: -25rem;
+    top: -16rem;
     font-size: 180%;
     width: 30%;
     margin-bottom: -28rem;
@@ -1753,7 +2650,315 @@
 
     .icons-header{
         font-size: 2rem;
-    margin-bottom: 3rem;
+    margin-bottom: 2rem;
+    margin-top: 37rem;
+    margin-left: 0%;
+    }
+
+    .icons-line1 {
+    border: 1px solid #CEE8FF;
+    width: 25%;
+    position: relative;
+    left: -20%;
+    top: 68px;
+    transform: rotate(50deg);
+    }
+
+    .icons-line {
+        position: relative;
+        left: -22%;
+        width: 130%;
+        transform: scale(0.8);
+    }
+
+    .icons-line2 {
+    border: 1px solid #CEE8FF;
+    }
+
+    .image-icons {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: -5rem;
+    }
+
+    .icons-picture1 {
+    width: 10rem;
+    margin-left: 2%;
+    }
+
+    .icons-picture {
+    width: 10rem;
+    margin-left: 7%;
+    }
+
+    .text-bottom {
+        margin-left: 6%;
+    margin-top: 23rem;
+    font-size: 190%;
+    margin-bottom:5rem;
+    }
+
+    .text-bottom li {
+    margin-right: 20%;
+    margin-top: 20%;
+    }
+
+    .footer-text {
+        position: relative;
+    float: right;
+    margin-top: 15.5rem;
+    margin-right: 16rem;
+    text-shadow: #48A7FF;
+    }
+
+    .footer-top {
+        font-size: 280%;
+        font-weight: bolder;
+        margin-bottom: 1rem;
+    }
+
+    .footer-bottom {
+        font-size: 260%;
+    }
+}
+  
+@media (min-width:2100px) and (max-width:2200px){
+    .image {
+        position: relative;
+    margin-left: 5%;
+    width: 20%;
+    margin-top: 1rem;
+    margin-bottom: -9.6rem;
+    padding-bottom: 12.5rem;
+    top: 36rem;
+    }
+
+    .footer-line {
+        transform: rotate(-10deg);
+        margin-bottom: -20rem;
+        width: 100%;
+    }
+
+    .icons {
+        position: relative;
+    left: 65%;
+    top: -17rem;
+    font-size: 180%;
+    width: 30%;
+    margin-bottom: -28rem;
+    }
+
+    .text-bottom {
+        margin-left: 6%;
+    margin-top: 21rem;
+    font-size: 190%;
+    margin-bottom:5rem;
+    }
+
+    .footer-text {
+        position: relative;
+    float: right;
+    margin-top: 14rem;
+    margin-right: 20rem;
+    text-shadow: #48A7FF;
+    }
+
+    .footer-top {
+        font-size: 280%;
+        font-weight: bolder;
+        margin-bottom: 1rem;
+    }
+
+    .footer-bottom {
+        font-size: 260%;
+    }
+} 
+
+@media (min-width:2201px) and (max-width:2300px){
+    .image {
+        position: relative;
+    margin-left: 5%;
+    width: 20%;
+    margin-top: 1rem;
+    margin-bottom: -9.6rem;
+    padding-bottom: 13rem;
+    top: 36rem;
+    }
+
+    .footer-line {
+        transform: rotate(-10deg);
+        margin-bottom: -20rem;
+        width: 100%;
+    }
+
+    .icons {
+        position: relative;
+    left: 65%;
+    top: -18rem;
+    font-size: 180%;
+    width: 30%;
+    margin-bottom: -28rem;
+    }
+
+    .text-bottom {
+        margin-left: 6%;
+    margin-top: 21rem;
+    font-size: 190%;
+    margin-bottom:5rem;
+    }
+
+    .footer-text {
+        position: relative;
+    float: right;
+    margin-top: 13rem;
+    margin-right: 25rem;
+    text-shadow: #48A7FF;
+    }
+
+    .footer-top {
+        font-size: 290%;
+        font-weight: bolder;
+        margin-bottom: 1rem;
+    }
+
+    .footer-bottom {
+        font-size: 270%;
+    }
+} 
+  
+@media (min-width:2301px) and (max-width:2400px){
+    .image {
+        position: relative;
+    margin-left: 5%;
+    width: 20%;
+    margin-top: 1rem;
+    margin-bottom: -9.6rem;
+    padding-bottom: 14rem;
+    top: 36rem;
+    }
+
+    .footer-line {
+        transform: rotate(-10deg);
+        margin-bottom: -20rem;
+        width: 100%;
+    }
+
+    .icons {
+        position: relative;
+    left: 65%;
+    top: -19rem;
+    font-size: 180%;
+    width: 30%;
+    margin-bottom: -28rem;
+    }
+
+    .text-bottom {
+        margin-left: 6%;
+    margin-top: 20rem;
+    font-size: 190%;
+    margin-bottom:5rem;
+    }
+
+    .footer-text {
+        position: relative;
+    float: right;
+    margin-top: 12rem;
+    margin-right: 28rem;
+    text-shadow: #48A7FF;
+    }
+
+    .footer-top {
+        font-size: 290%;
+        font-weight: bolder;
+        margin-bottom: 1rem;
+    }
+
+    .footer-bottom {
+        font-size: 270%;
+    }
+} 
+
+@media (min-width:2401px) and (max-width:2500px){
+    .image {
+        position: relative;
+    margin-left: 5%;
+    width: 20%;
+    margin-top: 1rem;
+    margin-bottom: -9.6rem;
+    padding-bottom: 15rem;
+    top: 36rem;
+    }
+
+    .footer-line {
+        transform: rotate(-10deg);
+        margin-bottom: -20rem;
+        width: 100%;
+    }
+
+    .icons {
+        position: relative;
+    left: 65%;
+    top: -20rem;
+    font-size: 180%;
+    width: 30%;
+    margin-bottom: -28rem;
+    }
+
+    .text-bottom {
+        margin-left: 6%;
+    margin-top: 18rem;
+    font-size: 200%;
+    margin-bottom:5rem;
+    }
+
+    .footer-text {
+        position: relative;
+    float: right;
+    margin-top: 10.5rem;
+    margin-right: 29rem;
+    text-shadow: #48A7FF;
+    }
+
+    .footer-top {
+        font-size: 300%;
+        font-weight: bolder;
+        margin-bottom: 1rem;
+    }
+
+    .footer-bottom {
+        font-size: 280%;
+    }
+} 
+
+@media (min-width:2501px){
+    .image {
+        position: relative;
+        margin-left: 5%;
+        width: 20%;
+        margin-top: 1rem;
+        margin-bottom: -9.6rem;
+        padding-bottom: 15rem;
+        top: 36rem;
+    }
+
+    .footer-line {
+        transform: rotate(-10deg);
+        margin-bottom: -20rem;
+        width: 100%;
+    }
+
+    .icons {
+        position: relative;
+    left: 65%;
+    top: -20rem;
+    font-size: 180%;
+    width: 30%;
+    margin-bottom: -28rem;
+    }
+
+    .icons-header{
+        font-size: 2.2rem;
+    margin-bottom: 2rem;
     margin-top: 37rem;
     margin-left: 0%;
     }
@@ -1795,9 +3000,9 @@
     }
 
     .text-bottom {
-        margin-left: 7%;
-    margin-top: 16rem;
-    font-size: 190%;
+        margin-left: 6%;
+    margin-top: 19rem;
+    font-size: 200%;
     margin-bottom:5rem;
     }
 
@@ -1808,1247 +3013,19 @@
 
     .footer-text {
         position: relative;
-    float: right;
-    margin-top: 8rem;
-    margin-right: 23rem;
-    text-shadow: #48A7FF;
+        float: right;
+        margin-top: 11rem;
+        margin-right: 29rem;
+        text-shadow: #48A7FF;
     }
 
     .footer-top {
-        font-size: 350%;
+        font-size: 320%;
         font-weight: bolder;
         margin-bottom: 1rem;
     }
 
     .footer-bottom {
-        font-size: 260%;
-    }
-}
-
-
-/*
-  @media (min-width:1011px) and (max-width: 1024px){
-    .image {
-      position: relative;
-      margin-left: 5%;
-      width: 55%;
-      padding-bottom: 25%;
-      margin-top: -15%;
-      transform: scale(1.3);
-      top: 10rem;
-    }
-
-    .footer-line {
-    transform: rotate(-10deg);
-    margin-bottom: 12%;
-    width: 100%;
-    }
-
-    .icons {
-    position: relative;
-    left: 55%;
-    top: -15rem;
-    font-size: 180%;
-    width: 40%;
-    margin-top: 5%;
-    }
-
-    .icons-header{
-      font-size: 1.2rem;
-      margin-bottom: 0.4rem;
-      margin-left: 2%;
-    }
-
-    .icons-line1 {
-    border: 1px solid #CEE8FF;
-    width: 25%;
-    position: relative;
-    left: -20%;
-    top: 68px;
-    transform: rotate(50deg);
-    }
-
-    .icons-line {
-        position: relative;
-        left: -7%;
-        top: -3rem;
-        width: 105%;
-        height: auto;
-    }
-
-    .icons-line2 {
-    border: 1px solid #CEE8FF;
-    }
-
-    .image-icons {
-    display: flex;
-    justify-content: space-around;
-    margin-bottom: -0.5rem;
-    }
-
-    .icons-picture1 {
-    width: 7rem;
-    margin-left: 5%;
-    }
-
-    .icons-picture {
-    width: 7rem;
-    margin-left: 2%;
-    }
-
-    .text-top {
-    font-size: 13px;
-    line-height: 1.2rem;
-    }
-
-    .text-bottom {
-      margin-left: 3.5%;
-      margin-top: -9rem;
-      margin-bottom: 2rem;
-      font-size: 120%;
-    }
-
-    .text-bottom li {
-    margin-right: 4%;
-    margin-top: 10%;
-    margin-bottom: 0;
-    }
-
-    .footer-text {
-    position: relative;
-    left: 0%;
-    margin-left: 5%;
-    top: -6.5rem;
-    text-shadow: #48A7FF;
-    }
-
-    .footer-top {
-      font-size: 180%;
-      margin-left: 1.5%;
-      font-weight: bolder;
-    }
-
-    .footer-bottom {
-      font-size: 170%;
-      margin-left: 1.5%;
-      font-weight: bold;
-    }
-}
-
-  @media (min-width:1025px) and (max-width: 1049px){
-    .image {
-      position: relative;
-      margin-left: 5%;
-      width: 55%;
-      padding-bottom: 25%;
-      margin-top: -15%;
-      transform: scale(1.3);
-      top: 10rem;
-    }
-
-    .footer-line {
-    transform: rotate(-10deg);
-    margin-bottom: 12%;
-    width: 100%;
-    border: 3px solid #CEE8FF;
-    }
-
-    .icons {
-    position: relative;
-    left: 55%;
-    top: -16rem;
-    font-size: 180%;
-    width: 40%;
-    margin-top: 5%;
-    }
-
-    .icons-header{
-        font-size: 1.3rem;
-        margin-bottom: 1.2rem;
-        margin-left: 2%;
-    }
-
-    .icons-line1 {
-    border: 1px solid #CEE8FF;
-    width: 25%;
-    position: relative;
-    left: -20%;
-    top: 68px;
-    transform: rotate(50deg);
-    }
-
-    .icons-line {
-        position: relative;
-        left: -13%;
-        top: -2.8rem;
-        width: 115%;
-    }
-
-    .icons-line2 {
-    border: 1px solid #CEE8FF;
-    }
-
-    .image-icons {
-    display: flex;
-    justify-content: space-around;
-    margin-bottom: -0.5rem;
-    }
-
-    .icons-picture1 {
-    width: 66px;
-    transform: scale(1.5);
-    }
-
-    .icons-picture {
-    width: 66px;
-    margin-left: 2%;
-    transform: scale(1.5);
-    }
-
-    .text-top {
-    font-size: 13px;
-    line-height: 1.2rem;
-    }
-
-    .text-bottom {
-        margin-left: 4%;
-        margin-top: -9rem;
-        font-size: 160%;
-        margin-bottom: 2rem;
-    }
-
-    .text-bottom li {
-    margin-right: 4%;
-    margin-top: 10%;
-    margin-bottom: 0;
-    }
-
-    .footer-text {
-    position: relative;
-    left: 0%;
-    margin-left: 5%;
-    top: -7rem;
-    text-shadow: #48A7FF;
-    }
-
-    .footer-top {
-        font-size: 200%;
-        margin-left: 1.5%;
-        font-weight: 900;
-    }
-
-    .footer-bottom {
-      font-size: 180%;
-      margin-left: 1.5%;
-      font-weight: bold;
+        font-size: 300%;
     }
 } 
-
-@media (min-width:1050px) and (max-width: 1070px){
-    .image {
-      position: relative;
-      margin-left: 5%;
-      width: 55%;
-      padding-bottom: 25%;
-      margin-top: -15%;
-      transform: scale(1.3);
-      top: 11rem;
-    }
-
-    .footer-line {
-    transform: rotate(-10deg);
-    margin-bottom: 12%;
-    width: 100%;
-    border: 3px solid #CEE8FF;
-    }
-
-    .icons {
-    position: relative;
-    left: 55%;
-    top: -16rem;
-    font-size: 180%;
-    width: 40%;
-    margin-top: 5%;
-    }
-
-    .icons-header{
-        font-size: 1.4rem;
-        margin-bottom: 1.2rem;
-        margin-left: 2%;
-    }
-
-    .icons-line1 {
-    border: 1px solid #CEE8FF;
-    width: 25%;
-    position: relative;
-    left: -20%;
-    top: 68px;
-    transform: rotate(50deg);
-    }
-
-    .icons-line {
-        position: relative;
-        left: -13%;
-        top: -2.5rem;
-        width: 115%;
-    }
-
-    .icons-line2 {
-    border: 1px solid #CEE8FF;
-    }
-
-    .image-icons {
-    display: flex;
-    justify-content: space-around;
-    margin-bottom: -0.5rem;
-    }
-
-    .icons-picture1 {
-    width: 66px;
-    transform: scale(1.5);
-    }
-
-    .icons-picture {
-    width: 66px;
-    margin-left: 2%;
-    transform: scale(1.5);
-    }
-
-    .text-top {
-    font-size: 13px;
-    line-height: 1.2rem;
-    }
-
-    .text-bottom {
-        margin-left: 4%;
-        margin-top: -10rem;
-        font-size: 160%;
-        margin-bottom: 3%;
-    }
-
-    .text-bottom li {
-    margin-right: 4%;
-    margin-top: 10%;
-    margin-bottom: 0;
-    }
-
-    .footer-text {
-    position: relative;
-    left: 0%;
-    margin-left: 5%;
-    top: -7.5rem;
-    text-shadow: #48A7FF;
-    }
-
-    .footer-top {
-        font-size: 200%;
-        margin-left: 1.5%;
-        font-weight: 900;
-    }
-
-    .footer-bottom {
-      font-size: 180%;
-      margin-left: 1.5%;
-      font-weight: bold;
-    }
-} 
-
-@media (min-width:1071px) and (max-width: 1100px){
-    .image {
-      position: relative;
-      margin-left: 5%;
-      width: 55%;
-      padding-bottom: 25%;
-      margin-top: -15%;
-      transform: scale(1.3);
-      top: 13rem;
-    }
-
-    .footer-line {
-    transform: rotate(-10deg);
-    margin-bottom: 12%;
-    width: 100%;
-    border: 3px solid #CEE8FF;
-    }
-
-    .icons {
-    position: relative;
-    left: 55%;
-    top: -15rem;
-    font-size: 180%;
-    width: 40%;
-    margin-top: 5%;
-    }
-
-    .icons-header{
-        font-size: 1.3rem;
-        margin-bottom: 1.2rem;
-        margin-left: 0%;
-    }
-
-    .icons-line1 {
-    border: 1px solid #CEE8FF;
-    width: 25%;
-    position: relative;
-    left: -20%;
-    top: 68px;
-    transform: rotate(50deg);
-    }
-
-    .icons-line {
-        position: relative;
-        left: -13%;
-        top: -2.8rem;
-        width: 115%;
-    }
-
-    .icons-line2 {
-    border: 1px solid #CEE8FF;
-    }
-
-    .image-icons {
-    display: flex;
-    justify-content: space-around;
-    margin-bottom: -0.5rem;
-    }
-
-    .icons-picture1 {
-    width: 66px;
-    transform: scale(1.5);
-    }
-
-    .icons-picture {
-    width: 66px;
-    margin-left: 2%;
-    transform: scale(1.5);
-    }
-
-    .text-top {
-    font-size: 13px;
-    line-height: 1.2rem;
-    }
-
-    .text-bottom {
-        margin-left: 4%;
-        margin-top: -7rem;
-        font-size: 160%;
-        margin-bottom: 3%;
-    }
-
-    .text-bottom li {
-    margin-right: 4%;
-    margin-top: 10%;
-    margin-bottom: 0;
-    }
-
-    .footer-text {
-    position: relative;
-    left: 0%;
-    margin-left: 5%;
-    top: -5rem;
-    text-shadow: #48A7FF;
-    }
-
-    .footer-top {
-        font-size: 200%;
-        margin-left: 1.5%;
-        font-weight: 900;
-    }
-
-    .footer-bottom {
-      font-size: 180%;
-      margin-left: 1.5%;
-      font-weight: bold;
-    }
-}
-
-@media (min-width:1101px) and (max-width: 1200px){
-    .image {
-      position: relative;
-      margin-left: 5%;
-      width: 55%;
-      padding-bottom: 25%;
-      margin-top: -15%;
-      transform: scale(1.35);
-      top: 12rem;
-    }
-
-    .footer-line {
-    transform: rotate(-10deg);
-    margin-bottom: 12%;
-    width: 100%;
-    border: 3px solid #CEE8FF;
-    }
-
-    .icons {
-    position: relative;
-    left: 55%;
-    top: -17rem;
-    font-size: 180%;
-    width: 40%;
-    margin-top: 5%;
-    }
-
-    .icons-header{
-        font-size: 1.4rem;
-        margin-bottom: 1.6rem;
-        margin-left: 2%;
-    }
-
-    .icons-line1 {
-    border: 1px solid #CEE8FF;
-    width: 25%;
-    position: relative;
-    left: -20%;
-    top: 68px;
-    transform: rotate(50deg);
-    }
-
-    .icons-line {
-        position: relative;
-        left: -10%;
-        top: -3rem;
-        width: 110%;
-    }
-
-    .icons-line2 {
-    border: 1px solid #CEE8FF;
-    }
-
-    .image-icons {
-    display: flex;
-    justify-content: space-around;
-    margin-bottom: -0.5rem;
-    }
-
-    .icons-picture1 {
-    width: 66px;
-    transform: scale(1.5);
-    }
-
-    .icons-picture {
-    width: 66px;
-    margin-left: 2%;
-    transform: scale(1.5);
-    }
-
-    .text-top {
-    font-size: 13px;
-    line-height: 1.2rem;
-    }
-
-    .text-bottom {
-        margin-left: 4%;
-        margin-top: -10rem;
-        font-size: 160%;
-        margin-bottom: 2rem;
-    }
-
-    .text-bottom li {
-    margin-right: 4%;
-    margin-top: 10%;
-    margin-bottom: 0;
-    }
-
-    .footer-text {
-    position: relative;
-    left: 0%;
-    margin-left: 5%;
-    top: -7rem;
-    text-shadow: #48A7FF;
-    }
-
-    .footer-top {
-        font-size: 200%;
-        margin-left: 1.5%;
-        font-weight: 900;
-    }
-
-    .footer-bottom {
-      font-size: 180%;
-      margin-left: 1.5%;
-      font-weight: bold;
-    }
-}
-
-@media (min-width:1201px) and (max-width: 1300px){
-    .image {
-      position: relative;
-      margin-left: 5%;
-      width: 55%;
-      padding-bottom: 25%;
-      margin-top: -15%;
-      transform: scale(1.3);
-      top: 12rem;
-    }
-
-    .footer-line {
-    transform: rotate(-10deg);
-    margin-bottom: 12%;
-    width: 100%;
-    border: 3px solid #CEE8FF;
-    }
-
-    .icons {
-    position: relative;
-    left: 55%;
-    top: -19rem;
-    font-size: 180%;
-    width: 40%;
-    margin-top: 5%;
-    }
-
-    .icons-header{
-        font-size: 1.5rem;
-        margin-bottom: 1.3rem;
-        margin-left: 2%;
-    }
-
-    .icons-line1 {
-    border: 1px solid #CEE8FF;
-    width: 25%;
-    position: relative;
-    left: -20%;
-    top: 68px;
-    transform: rotate(50deg);
-    }
-
-    .icons-line {
-        position: relative;
-        left: -8.5%;
-        top: -3rem;
-        width: 108%;
-    }
-
-    .icons-line2 {
-    border: 1px solid #CEE8FF;
-    }
-
-    .image-icons {
-    display: flex;
-    justify-content: space-around;
-    margin-bottom: -0.5rem;
-    }
-
-    .icons-picture1 {
-    width: 66px;
-    transform: scale(1.5);
-    }
-
-    .icons-picture {
-    width: 66px;
-    margin-left: 2%;
-    transform: scale(1.5);
-    }
-
-    .text-top {
-    font-size: 13px;
-    line-height: 1.2rem;
-    }
-
-    .text-bottom {
-        margin-left: 4%;
-        margin-top: -12rem;
-        font-size: 160%;
-        margin-bottom: 3%;
-    }
-
-    .text-bottom li {
-    margin-right: 4%;
-    margin-top: 10%;
-    margin-bottom: 0;
-    }
-
-    .footer-text {
-    position: relative;
-    left: 0%;
-    margin-left: 5%;
-    top: -8rem;
-    text-shadow: #48A7FF;
-    }
-
-    .footer-top {
-        font-size: 2.5rem;
-        margin-left: 1.5%;
-        font-weight: 900;
-    }
-
-    .footer-bottom {
-      font-size: 2rem;
-      margin-left: 1.5%;
-      font-weight: bold;
-    }
-}
-
-@media (min-width:1301px) and (max-width: 1399px){
-    .image {
-      position: relative;
-      margin-left: 5%;
-      width: 55%;
-      padding-bottom: 25%;
-      margin-top: -15%;
-      transform: scale(1.3);
-      top: 13rem;
-    }
-
-    .footer-line {
-    transform: rotate(-10deg);
-    margin-bottom: 12%;
-    width: 100%;
-    border: 3px solid #CEE8FF;
-    }
-
-    .icons {
-    position: relative;
-    left: 55%;
-    top: -18rem;
-    font-size: 180%;
-    width: 40%;
-    margin-top: 5%;
-    }
-
-    .icons-header{
-        font-size: 1.6rem;
-        margin-bottom: 1.3rem;
-        margin-left: 2%;
-    }
-
-    .icons-line1 {
-    border: 1px solid #CEE8FF;
-    width: 25%;
-    position: relative;
-    left: -20%;
-    top: 68px;
-    transform: rotate(50deg);
-    }
-
-    .icons-line {
-        position: relative;
-        left: -10%;
-        top: -3.5rem;
-        width: 110%;
-    }
-
-    .icons-line2 {
-    border: 1px solid #CEE8FF;
-    }
-
-    .image-icons {
-    display: flex;
-    justify-content: space-around;
-    margin-bottom: -0.5rem;
-    }
-
-    .icons-picture1 {
-    width: 66px;
-    transform: scale(1.5);
-    }
-
-    .icons-picture {
-    width: 66px;
-    margin-left: 2%;
-    transform: scale(1.5);
-    }
-
-    .text-top {
-    font-size: 13px;
-    line-height: 1.2rem;
-    }
-
-    .text-bottom {
-        margin-left: 4%;
-        margin-top: -12rem;
-        font-size: 160%;
-        margin-bottom: 2rem;
-    }
-
-    .text-bottom li {
-    margin-right: 4%;
-    margin-top: 10%;
-    margin-bottom: 0;
-    }
-
-    .footer-text {
-    position: relative;
-    left: 0%;
-    margin-left: 5%;
-    top: -8rem;
-    text-shadow: #48A7FF;
-    }
-
-    .footer-top {
-        font-size: 2.6rem;
-        margin-left: 1.5%;
-        font-weight: bolder;
-    }
-
-    .footer-bottom {
-      font-size: 2rem;
-      margin-left: 1.5%;
-    }
-}
-
-@media (min-width:1400px) and (max-width: 1440px){
-    .image {
-      position: relative;
-      margin-left: 5%;
-      width: 55%;
-      padding-bottom: 25%;
-      margin-top: -15%;
-      transform: scale(1.35);
-      top: 14rem;
-    }
-
-    .footer-line {
-    transform: rotate(-10deg);
-    margin-bottom: 12%;
-    width: 100%;
-    border: 3px solid #CEE8FF;
-    }
-
-    .icons {
-    position: relative;
-    left: 55%;
-    top: -21rem;
-    font-size: 180%;
-    width: 40%;
-    margin-top: 5%;
-    }
-
-    .icons-header{
-        font-size: 1.6rem;
-        margin-bottom: 1.3rem;
-        margin-left: 2%;
-    }
-
-    .icons-line1 {
-    border: 1px solid #CEE8FF;
-    width: 25%;
-    position: relative;
-    left: -20%;
-    top: 68px;
-    transform: rotate(50deg);
-    }
-
-    .icons-line {
-        position: relative;
-        left: -10%;
-        top: -3.8rem;
-        width: 110%;
-    }
-
-    .icons-line2 {
-    border: 1px solid #CEE8FF;
-    }
-
-    .image-icons {
-    display: flex;
-    justify-content: space-around;
-    margin-bottom: -0.5rem;
-    }
-
-    .icons-picture1 {
-    width: 66px;
-    transform: scale(1.5);
-    }
-
-    .icons-picture {
-    width: 66px;
-    margin-left: 2%;
-    transform: scale(1.5);
-    }
-
-    .text-top {
-    font-size: 13px;
-    line-height: 1.2rem;
-    }
-
-    .text-bottom {
-        margin-left: 4%;
-        margin-top: -12rem;
-        font-size: 160%;
-        margin-bottom: 2rem;
-    }
-
-    .text-bottom li {
-    margin-right: 4%;
-    margin-top: 10%;
-    margin-bottom: 0;
-    }
-
-    .footer-text {
-    position: relative;
-    left: 0%;
-    margin-left: 5%;
-    top: -8rem;
-    text-shadow: #48A7FF;
-    }
-
-    .footer-top {
-        font-size: 3rem;
-        margin-left: 1.5%;
-        font-weight: 900;
-    }
-
-    .footer-bottom {
-      font-size: 2.5rem;
-      margin-left: 1.5%;
-      font-weight: bold;
-    }
-}
-
-@media (min-width:1441px) and (max-width: 1520px){
-    .image {
-        position: relative;
-        margin-left: 5%;
-        width: 55%;
-        padding-bottom: 25%;
-        margin-top: -15%;
-        transform: scale(1.35);
-        top: 14rem;
-      }
-  
-      .footer-line {
-      transform: rotate(-10deg);
-      margin-bottom: 12%;
-      width: 100%;
-      border: 3px solid #CEE8FF;
-      }
-  
-      .icons {
-      position: relative;
-      left: 55%;
-      top: -21rem;
-      font-size: 180%;
-      width: 40%;
-      margin-top: 5%;
-      }
-  
-      .icons-header{
-          font-size: 1.6rem;
-          margin-bottom: 1.3rem;
-          margin-left: 2%;
-      }
-  
-      .icons-line1 {
-      border: 1px solid #CEE8FF;
-      width: 25%;
-      position: relative;
-      left: -20%;
-      top: 68px;
-      transform: rotate(50deg);
-      }
-  
-      .icons-line {
-          position: relative;
-          left: -10%;
-          top: -3.8rem;
-          width: 110%;
-      }
-  
-      .icons-line2 {
-      border: 1px solid #CEE8FF;
-      }
-  
-      .image-icons {
-      display: flex;
-      justify-content: space-around;
-      margin-bottom: -0.5rem;
-      }
-  
-      .icons-picture1 {
-      width: 66px;
-      transform: scale(1.5);
-      }
-  
-      .icons-picture {
-      width: 66px;
-      margin-left: 2%;
-      transform: scale(1.5);
-      }
-  
-      .text-top {
-      font-size: 13px;
-      line-height: 1.2rem;
-      }
-  
-      .text-bottom {
-          margin-left: 4%;
-          margin-top: -12rem;
-          font-size: 160%;
-          margin-bottom: 2rem;
-      }
-  
-      .text-bottom li {
-      margin-right: 4%;
-      margin-top: 10%;
-      margin-bottom: 0;
-      }
-  
-      .footer-text {
-      position: relative;
-      left: 0%;
-      margin-left: 5%;
-      top: -8rem;
-      text-shadow: #48A7FF;
-      }
-  
-      .footer-top {
-          font-size: 3rem;
-          margin-left: 1.5%;
-          font-weight: 900;
-      }
-  
-      .footer-bottom {
-        font-size: 2.5rem;
-        margin-left: 1.5%;
-        font-weight: bold;
-      }
-}
-
-@media (min-width:1521px) and (max-width: 1700px){
-    .image {
-        position: relative;
-        margin-left: 5%;
-        width: 55%;
-        padding-bottom: 25%;
-        margin-top: -15%;
-        transform: scale(1.35);
-        top: 14rem;
-      }
-  
-      .footer-line {
-      transform: rotate(-10deg);
-      margin-bottom: 12%;
-      width: 100%;
-      border: 3px solid #CEE8FF;
-      }
-  
-      .icons {
-      position: relative;
-      left: 55%;
-      top: -21rem;
-      font-size: 180%;
-      width: 40%;
-      margin-top: 5%;
-      }
-  
-      .icons-header{
-          font-size: 1.6rem;
-          margin-bottom: 1.3rem;
-          margin-left: 2%;
-      }
-  
-      .icons-line1 {
-      border: 1px solid #CEE8FF;
-      width: 25%;
-      position: relative;
-      left: -20%;
-      top: 68px;
-      transform: rotate(50deg);
-      }
-  
-      .icons-line {
-          position: relative;
-          left: -10%;
-          top: -3.8rem;
-          width: 110%;
-      }
-  
-      .icons-line2 {
-      border: 1px solid #CEE8FF;
-      }
-  
-      .image-icons {
-      display: flex;
-      justify-content: space-around;
-      margin-bottom: -0.5rem;
-      }
-  
-      .icons-picture1 {
-      width: 66px;
-      transform: scale(1.5);
-      }
-  
-      .icons-picture {
-      width: 66px;
-      margin-left: 2%;
-      transform: scale(1.5);
-      }
-  
-      .text-top {
-      font-size: 13px;
-      line-height: 1.2rem;
-      }
-  
-      .text-bottom {
-          margin-left: 4%;
-          margin-top: -12rem;
-          font-size: 160%;
-          margin-bottom: 2rem;
-      }
-  
-      .text-bottom li {
-      margin-right: 4%;
-      margin-top: 10%;
-      margin-bottom: 0;
-      }
-  
-      .footer-text {
-      position: relative;
-      left: 0%;
-      margin-left: 5%;
-      top: -8rem;
-      text-shadow: #48A7FF;
-      }
-  
-      .footer-top {
-          font-size: 3rem;
-          margin-left: 1.5%;
-          font-weight: 900;
-      }
-  
-      .footer-bottom {
-        font-size: 2.5rem;
-        margin-left: 1.5%;
-        font-weight: bold;
-      }
-}
-
-@media (min-width:1701px) and (max-width: 1920px){
-    .image {
-        position: relative;
-        margin-left: 5%;
-        width: 55%;
-        padding-bottom: 25%;
-        margin-top: -15%;
-        transform: scale(1.3);
-        top: 17rem;
-      }
-  
-      .footer-line {
-      transform: rotate(-10deg);
-      margin-bottom: 12%;
-      width: 100%;
-      border: 3px solid #CEE8FF;
-      }
-  
-      .icons {
-      position: relative;
-      left: 55%;
-      top: -25rem;
-      font-size: 180%;
-      width: 40%;
-      margin-top: 5%;
-      }
-  
-      .icons-header{
-          font-size: 1.6rem;
-          margin-bottom: 1.3rem;
-          margin-left: 2%;
-      }
-  
-      .icons-line1 {
-      border: 1px solid #CEE8FF;
-      width: 25%;
-      position: relative;
-      left: -20%;
-      top: 68px;
-      transform: rotate(50deg);
-      }
-  
-      .icons-line {
-          position: relative;
-          left: -10%;
-          top: -3.8rem;
-          width: 110%;
-      }
-  
-      .icons-line2 {
-      border: 1px solid #CEE8FF;
-      }
-  
-      .image-icons {
-      display: flex;
-      justify-content: space-around;
-      margin-bottom: -0.5rem;
-      }
-  
-      .icons-picture1 {
-      width: 66px;
-      transform: scale(1.5);
-      }
-  
-      .icons-picture {
-      width: 66px;
-      margin-left: 2%;
-      transform: scale(1.5);
-      }
-  
-      .text-top {
-      font-size: 13px;
-      line-height: 1.2rem;
-      }
-  
-      .text-bottom {
-          margin-left: 5%;
-          margin-top: -12rem;
-          font-size: 160%;
-          margin-bottom: 2rem;
-      }
-  
-      .text-bottom li {
-      margin-right: 4%;
-      margin-top: 10%;
-      margin-bottom: 0;
-      }
-  
-      .footer-text {
-      position: relative;
-      left: 0%;
-      margin-left: 5%;
-      top: -8rem;
-      text-shadow: #48A7FF;
-      }
-  
-      .footer-top {
-          font-size: 3rem;
-          margin-left: 1.5%;
-          font-weight: 900;
-      }
-  
-      .footer-bottom {
-        font-size: 2.5rem;
-        margin-left: 1.5%;
-        font-weight: bold;
-      }
-}*/
-  
-  @media screen and (min-width: 320px) and (max-width: 341px) {
-    .footer-text > * {
-      margin-right: 0%;
-    }
-  }
-  
-  @media (min-width: 969px) and (max-width: 1024px) {
-    .text-bottom {
-      // margin-left: 3%!important;
-    }
-  }
-  
-  @media screen and (min-width: 801px) and (max-width: 833px) {
-    .footer-top {
-      font-size: 24px;
-      padding-top: 20px;
-    }
-  }
-
-  .image-button {
-    background: none;
-    border: none;
-    padding: 0;
-    cursor: pointer;
-    filter:drop-shadow(2px 2px 5px rgba(72, 167, 255, 0.95));
-  }
-  
-  
