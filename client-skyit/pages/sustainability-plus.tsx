@@ -20,17 +20,17 @@ const infoProp = {
 
 const valueProp = {
   title: "Value",
-  text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+  text: "Leading aviation's sustainable transformation."
 }
 
 const coreProp = {
   title: "Core",
-  text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+  text: "Innovative, outside the box, data-driven."
 }
 
 const missionProp = {
   title: "Mission",
-  text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+  text: "Sustaining aviation, preserving our planet."
 }
 
 const SustainabilityPlus: NextPage = () => {
