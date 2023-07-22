@@ -1048,11 +1048,11 @@
     margin-left:-2%
   }
 
-  .iframe {
-    margin-top: -15rem !important;
-    margin-bottom: 1rem!important;
+  // .iframe {
+  //   margin-top: -15rem !important;
+  //   margin-bottom: 1rem!important;
 
-  }
+  // }
 }
 
 @media (min-width: 970px) {
@@ -1060,10 +1060,10 @@
     width: 40rem !important;
   }
 
-  .iframe {
-    margin-top: -15rem !important;
-    margin-bottom: -5rem;
-  }
+  // .iframe {
+  //   margin-top: -15rem !important;
+  //   margin-bottom: -5rem;
+  // }
 }
 
 @media (min-width: 700px) {
@@ -1081,8 +1081,16 @@
 .iframe{
   align-items: center;
   width: 100%;
-  height: 45vh;
+  height: 150px;
   background-size: 100% 100%;
   margin-top: -13rem;
-  margin-bottom: -2rem;
+  margin-bottom: 8rem;
+}
+
+@media  (max-width: 512px){
+  .iframe{
+    height: 180px;
+    
+  }
+  
 }
