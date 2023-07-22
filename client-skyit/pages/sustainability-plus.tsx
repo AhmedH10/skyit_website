@@ -67,7 +67,9 @@ const SustainabilityPlus: NextPage = () => {
             </div>
             <div className={style["right-div"]}>
               <Box {...valueProp} />
-              <Box {...coreProp} />
+              <div className={style["core-div"]}>
+                <Box {...coreProp} />
+              </div>
             </div>
           </div>
           <div className={style["mission-div"]}>

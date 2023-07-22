@@ -40,7 +40,7 @@
     }
 
     .text {
-      font-size: 21px;
+      font-size: 22px;
     }
   }
 
@@ -54,7 +54,7 @@
     }
 
     .text {
-      font-size: 26px;
+      font-size: 27px;
     }
 
     .page2-text {
@@ -188,7 +188,7 @@
       margin: auto;
     }
     .flower-div {
-      margin-left: -8rem;
+      margin-left: 0rem;
     }
 
     .right-div {
@@ -244,15 +244,9 @@
   .asteroid-div {
     display: flex;
     justify-content: flex-end;
+    margin-left: 70vw;
+    width: 40%;
   }
-
-  @media (max-width: 425px) {
-    .asteroid-div {
-      width: 40%;
-      margin-left: 16.5rem;
-    }
-  }
-
   .arrow-container {
     display: flex;
     flex-direction: row;
@@ -298,4 +292,8 @@
 
   .footer {
     margin-top: 7rem;
+  }
+
+  .core-div {
+    margin-top: 20vw;
   }
