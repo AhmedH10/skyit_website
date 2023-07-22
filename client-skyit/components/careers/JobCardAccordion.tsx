@@ -13,6 +13,7 @@ import Rect2 from "../../public/assets/Rect2.png";
 import jobstyle from './jobcard.module.scss';
 import IsMobileDevice from "../shared/utils/mobile_util";
 import ButtonCareerComponent from "../button/ButtonCareer";
+import { useRouter } from 'next/router';
 
 interface Props {
     info: any;
@@ -21,7 +22,12 @@ interface Props {
 }
 
 const JobCardAccordion: React.FC<Props> = ({info, info2, area}) => {
+    const router = useRouter();
     const [selected, setSelected] = useState<null | boolean>(null);
+
+    const apply = () => {
+        router.push("mailto:hr@gbcsgroup.com")
+    }
 
     const toggle = (i: any) => {
         if (selected === i) {
@@ -191,8 +197,11 @@ const JobCardAccordion: React.FC<Props> = ({info, info2, area}) => {
                                                 border: "none",
                                                 background: "none",
                                                 padding: 0,
-                                                height: '50'
-                                            }}>
+                                                height: '50',
+                                                cursor: 'pointer'
+                                            }}
+                                            onClick={apply}
+                                            >
                                                 <img className={styles.btn}
                                                      src="https://www.linkpicture.com/q/ApplyN_2.png"/>
                                             </Button>

@@ -21,6 +21,7 @@ const BannerContent = {
 	background: BannerBackground,
 	shape: BannerShape,
 	title: "Come Work With Us",
+    subText: "Join a team where your voice is heard, your efforts are valued, and your growth is prioritized. At SkyIT, we believe in collaboration, passion, and mentorship as the keys to success. But it's not just about personal success. With your help, we can make a positive impact on our beautiful planet by reducing the carbon footprint of aviation and aerospace assets. Let's lead the charge towards a cleaner, greener future in the aviation industry, and inspire others to do the same. Together, we can make a difference.",
 	//button: BannerButton
 };
 
@@ -38,6 +39,7 @@ const Careers: NextPage = () => {
 				<div style={{ color: "#FFFFFF" }}>
 					<Banner {...BannerContent} />
 				</div>
+                <p></p>
 				{/* <JoinFamily /> */}
 				<OpenPositions />
 				{/* <StarsCareer /> */}

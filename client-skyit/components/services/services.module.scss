@@ -1,0 +1,209 @@
+
+@font-face {
+    font-family: Inter;
+    src: url('https://fonts.googleapis.com/css?family=Inter');
+}
+
+.rightCard{
+    margin-right: 20%;
+    
+}
+
+.rightTitle{
+    color: #FFF;
+    text-align: right;
+    font-family: Inter;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 98.523%;
+    
+}
+
+.rightText{    
+    color: #FFF;
+    text-align: right;
+    font-family: Inter;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 150%;
+    width: 300px;
+    margin-left: auto;
+}
+
+.btn{
+    width: 13rem;
+    margin: 0.2rem;
+    margin-right: 0;
+    margin-top:1rem;
+    
+    
+}
+
+.wrap{
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+}
+
+.btnK{
+    width: 13rem;
+    margin-top:1rem;
+    // margin-left:50%;
+}
+//m
+.btnOD{
+    width: 13rem;
+    margin-bottom:4rem;
+    margin-right: -2rem;
+    margin-top:2rem;
+    margin-left:-1rem;
+}
+
+@media (max-width: 1440px){
+    // div .btn{
+    //     margin-top:10rem;
+    //     margin-left:52rem;
+    // }
+
+    // div .btnK{
+    //     margin-top:2rem;
+    //     margin-left:52rem;
+    // }
+
+
+    // div .btnOD{
+    //     margin-top:2rem;
+    //     margin-right:10rem;
+    // }
+}
+
+@media (max-width: 1024px){
+    // div .btn{
+    //     margin-top:10rem;
+    //     margin-left:38rem;
+    // }
+
+    // div .btnK{
+    //     margin-top:2rem;
+    //     margin-left:25rem;
+    // }
+
+    // div .btnOD{
+    //     margin-top:2rem;
+    //     margin-right:10rem;
+    // }
+}
+
+@media (max-width: 768px){
+    // div .btn{
+    //     margin-top:10rem;
+    //     margin-left:25rem;
+    // }
+
+    // div .btnK{
+    //     margin-top:-6rem;
+    //     margin-left:25rem;
+    // }
+
+    // div .btnOD{
+    //     margin-top:2rem;
+    //     margin-right:10rem;
+    // }
+}
+
+@media (max-width: 425px){
+    // div .btn{
+    //     margin-top:10rem;
+    //     margin-left:8rem;
+    // }
+
+    // div .btnK{
+    //     margin-top:2rem;
+    //     margin-left:12rem;
+    // }
+
+    // div .btnOD{
+    //     margin-top:2rem;
+    //     margin-right:10rem;
+    // }
+}
+
+.leftCard{
+    margin-left: 20%;
+    margin-top: 5%;
+
+}
+
+.leftTitle{
+    color: #FFF;
+    text-align: left;
+    font-family: Inter;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 98.523%;
+}
+.leftText{
+    color: #FFF;
+    text-align: left;
+    font-family: Inter;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 150%;
+    width: 300px;
+    margin-right: auto;
+}
+
+@media screen and (min-width: 500px)  {
+    .rightTitle{
+        font-size: 31px;
+        font-weight: 700;
+    }
+    .rightText{
+        font-size: 22px;
+        font-weight: 350;
+    }
+    .leftTitle{
+        font-size: 31px;
+    }
+    .leftText{
+        font-size: 22px;
+        font-weight: 350;
+    }
+}
+
+@media screen and (min-width: 700px)  {
+    .rightTitle{
+        font-size: 41px;
+    }
+    .rightText{
+        font-size: 27px;
+        font-weight: 350;
+    }
+    .leftTitle{
+        font-size: 41px;
+    }
+    .leftText{
+        font-size: 27px;
+        font-weight: 350;
+    }
+}
+
+@media screen and (max-width: 600px)  {
+    .leftCard{
+        margin-left: 2em;
+        margin-top: 0%;
+    
+    }
+
+    .rightCard{
+        margin-right: 2em;
+        margin-top: 0%;
+    
+    }
+
+}
+

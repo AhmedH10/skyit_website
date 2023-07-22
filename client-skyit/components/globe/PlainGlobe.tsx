@@ -4,11 +4,11 @@ import styles from "./GlobeBanner.module.scss"
 
 
 const titles = [
-  "Pioneering Aviation Technology of the Future",
-  "SkyIT provides Reliable, Innovating, and Technological services to help the aviation fleet industry overcome modern challenges.",
-  "Reliable.",
-  "Technological.",
-  "Innovating."
+  "Pioneering Aviation Management Technology of the Future",
+  "Take control of your private jets, drones, and other aviation assets with state-of-the-art innovative fleet management solutions. We put you at the heart of everything we do so you can soar toward success with confidence, knowing that your fleet is taking you there.",
+  "Sustainability.",
+  "Futuristic.",
+  "Innovative."
 ]
 
 const Globe = () => {

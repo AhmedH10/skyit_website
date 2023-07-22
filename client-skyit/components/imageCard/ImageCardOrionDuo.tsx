@@ -5,8 +5,9 @@ import Image from "next/image";
 import Button from 'react-bootstrap/Button';
 import {motion, useAnimation} from 'framer-motion';
 import {useEffect, useState} from "react";
+import { useRouter } from "next/router";
 import {useInView} from "react-intersection-observer";
-import learnMoreButton from '../../public/assets/Group 530 (1).png'
+import learnMoreButton from '../../public/assets/learn-more-ang.png'
 import OrionDuo from "../../public/assets/Orion Duo.png";
 import orionduo_tablet from "../../public/assets/duo_bg_343.png";
 import fillerText from "../../public/assets/Group 411 (1).png";
@@ -34,6 +35,7 @@ const OrionDuoCard: React.FC<Props> = ({
 
     const control = useAnimation();
     const [ref, inview] = useInView();
+    const router = useRouter();
 
     const [screenWidth, setScreenWidth] = useState(375);
 
@@ -57,6 +59,10 @@ const OrionDuoCard: React.FC<Props> = ({
             window.removeEventListener('resize', handleResize);
         };
     }, [])
+
+    const redirectToServices = () => {
+        router.push("/services"+"#orionDuoSection")
+    }
 
     return (
         <>
@@ -111,11 +117,12 @@ const OrionDuoCard: React.FC<Props> = ({
                                 </Card.Text>
                         }
 
-                        <Card.Body style={{paddingBottom: '0%'}}>
+                        <Card.Body style={{marginBottom: '10%'}}>
                             <div className={styles['orionduo-button']}>
                                 <Image
                                     alt="image"
                                     src={learnMoreButton}
+                                    onClick={redirectToServices}
                                 />
                                 {/* <button className={styles['orion-duo-actual-button']}>Learn More</button> */}
                             </div>

@@ -50,7 +50,9 @@
 
 }
 
-
+.customLabel {
+  white-space: pre;
+}
 .contact-info {
   grid-area: contact;
   margin: 0 auto;
@@ -100,7 +102,7 @@
 
 /*Text Sizes*/
 .address {
-  font-size: 170%;
+  font-size: 2.5rem;
   font-weight: bold;
   margin-left: 3%;
 }
@@ -110,7 +112,7 @@
 }
 
 .hours {
-  font-size: 170%;
+  font-size: 2rem;
   margin-left: 3%;
   font-weight: bold;
 }
@@ -201,11 +203,11 @@
 
   /*Text Sizes*/
   .address {
-    font-size: 50%;
+    font-size: 0.8rem;
   }
 
   .hours {
-    font-size: 50%;
+    font-size: 0.8rem;
   }
 
   .body {
