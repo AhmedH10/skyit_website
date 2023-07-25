@@ -22,6 +22,11 @@
     height: auto;
   }
 
+  .title-div {
+    margin-top: 6rem;
+  }
+
+
   .title {
     font-family: Inter;
     font-size: 21px;
@@ -47,6 +52,7 @@
   @media (min-width:768px) {
     .title, .text {
     padding-right: 1rem;
+    margin-bottom: 2rem;
     }
 
     .title {
