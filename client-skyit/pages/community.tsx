@@ -25,7 +25,7 @@ const Community: NextPage=()=>{
 
   const communityProp = {
     title: "Our Community",
-    text: "SkyIT offers reliable, innovative aviation fleet services overcome modern challenges.",
+    text: "Empowered Futures, GBCS Group's charity, empowers youth via 1-on-1 mentorship for resilient leaders.",
   };
 
   const cardOneProps = {

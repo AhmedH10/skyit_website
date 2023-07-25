@@ -31,7 +31,7 @@ const Footer = () => {
 
 
   const handlePrivacyClick = () => {
-    window.open('https://drive.google.com/file/d/1jLi1gqQ9E28jdsWrUVSvIvZwC-uBo8dV/view?usp=sharing', '_blank');
+    window.open('https://testorion.blob.core.windows.net/asset/other/059b2ee7-9739-42b2-9ed2-79ff187010ac_Bechtel_other_DT13S722125410_20230721-193351?se=2023-07-21T20%3A34%3A01Z&sp=rt&sv=2020-10-02&sr=b&sig=ChaMkmK4pUCFrmKSmUT545cuak/6Tlm8u3dHBqS7DCs%3D', '_blank');
   };
 
   const handleCareersClick = () => {

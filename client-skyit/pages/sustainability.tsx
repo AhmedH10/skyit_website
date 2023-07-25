@@ -101,6 +101,7 @@ const Sustainability: NextPage = () => {
         </div>
         </div>
 
+        {/*
         <div className={style["graph-container"]}>
           <p className={style["graph-title"]}>Live Carbon Clock</p>
           <div className={style["carbon-div"]}>
@@ -114,6 +115,26 @@ const Sustainability: NextPage = () => {
           </div>
         </div>
 
+        <iframe
+            src="https://www.mcc-berlin.net/fileadmin/data/clock/carbon_clock.htm?"
+            className={style["iframe"]}
+          />
+        </div>
+        */}
+
+        <div className={style["graph-container"]}>
+          <p className={style["graph-title"]}>Live Carbon Clock</p>
+            <div className={style["iframe-bg"]}>
+              <img src="https://www.linkpicture.com/q/SkyIT-Assets-3-1.png" alt="Lights Planet"/>
+            </div>
+            <div className ={style['iframe-wrap']}>
+            <iframe
+                title='Tons of CO2 emitted into the atmosphere'
+                src='https://www.theworldcounts.com/embeds/counters/23?background_color=transparent&color=white&font_family=%22Inter%22&font_size=30'
+                className ={style['iframe']}
+            />
+            </div>
+          </div>
         <Footer />
       </div>
 
