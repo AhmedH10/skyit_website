@@ -74,25 +74,52 @@
 @media (min-width: 200px) and (max-width: 499px) {
 	.banner-title {
 		font-size: 21px;
+    margin-bottom: -20rem;
+    padding-top: 4rem;
 	}
+    
+    .banner-description {
+        margin-top: 7rem;
+        font-size: 0.8rem;
+        margin-right: 2rem;
+        margin-left: 2rem;
+        margin-bottom: -8rem;
+      }
 }
 
 @media (min-width: 500px) and (max-width: 899px) {
 	.banner-title {
 		font-size: 41px;
+    margin-bottom: -30rem;
+    padding-top: 5rem;
 	}
+
+    .banner-description {
+        margin-top:10rem;
+        font-size: 1rem;
+        margin-right: 4rem;
+        margin-left: 4rem;
+        margin-bottom: -10rem;
+      }
 }
 
 @media (min-width: 900px) {
 	.banner-title {
 		font-size: 81px;
-    margin-bottom: 1rem;
+    margin-bottom: -30rem;
+    padding-top: 5rem;
 	}
+
+    .banner-description {
+        margin-top:15rem;
+        font-size: 1.8rem;
+        margin-right: 6rem;
+        margin-left: 6rem;
+        margin-bottom: -10rem;
+      }
 }
 
 .banner-description {
-  font-weight: 400;
-  font-size: 24px;
   line-height: 1.2em;
   // position: relative;
   display: flex;

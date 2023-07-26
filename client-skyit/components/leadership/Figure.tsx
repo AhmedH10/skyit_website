@@ -8,20 +8,33 @@ interface FigureProps {
   description: string;
 }
 
+const vip = ["Hiba Badran", "Shahab Seyedi", "Lydia Pelchat", "Kai Badran", "Loka Badran", "Ori Badran"];
+
 const Figure: React.FC<FigureProps> = ({ imageUrl, altText, name, description }) => {
 
-  return (
-    <figure className={styles.row}>
-      <div className={styles.imageContainer}>
-        <img className={`${styles.desktopFigureImg} ${styles.bigImgFluid}`} src={imageUrl} alt={altText} />
-        <div className={styles.desktopCaptionContainer}>
-          <figcaption className={`${styles.desktopFigureCaption} ${styles.textWarning} ${styles.text1} ${styles.fwBold}`}>{name}</figcaption>
-          <figcaption className={`${styles.desktopFigureCaption} ${styles.textWarning} ${styles.text2}`}>{description}</figcaption>
+  if (vip.includes(name)) {
+    return (
+        <figure className={styles.row}>
+        <div className={styles.imageContainer}>
+            <div><img className={`${styles.desktopFigureImg} ${styles.bigImgFluid} ${styles.img1}`} src={imageUrl} alt={altText} />
+            <div className={styles.desktopCaptionContainer}>
+            <figcaption className={`${styles.desktopFigureCaption} ${styles.textWarning} ${styles.text1} ${styles.fwBold}`}>{name}</figcaption>
+            <figcaption className={`${styles.desktopFigureCaption} ${styles.textWarning} ${styles.text2}`}>{description}</figcaption>
+            </div></div>
         </div>
-        </div>
-    </figure>
-  );
-
+        </figure>)
+    } else {
+        return (
+            <figure className={styles.row2}>
+            <div className={styles.imageContainer}>
+                <div><img className={`${styles.desktopFigureImg} ${styles.bigImgFluid} ${styles.img2}`} src={imageUrl} alt={altText} />
+                <div className={styles.desktopCaptionContainer}>
+                <figcaption className={`${styles.desktopFigureCaption} ${styles.textWarning} ${styles.text1} ${styles.fwBold}`}>{name}</figcaption>
+                <figcaption className={`${styles.desktopFigureCaption} ${styles.textWarning} ${styles.text2}`}>{description}</figcaption>
+                </div></div>
+            </div>
+            </figure>)
+    };
 };
 
 export default Figure;

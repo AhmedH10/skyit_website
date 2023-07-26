@@ -20,17 +20,17 @@ const infoProp = {
 
 const valueProp = {
   title: "Value",
-  text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+  text: "Leading aviation's sustainable transformation."
 }
 
 const coreProp = {
   title: "Core",
-  text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+  text: "Innovative, outside the box, data-driven."
 }
 
 const missionProp = {
   title: "Mission",
-  text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+  text: "Sustaining aviation, preserving our planet."
 }
 
 const SustainabilityPlus: NextPage = () => {
@@ -40,9 +40,10 @@ const SustainabilityPlus: NextPage = () => {
   return (
     <>
       <Head>
-        <title>Sustainability</title>
+        <title>Sustainability+</title>
         <meta name="description" content="Desc goes here" />
         <link rel="icon" href="/favicon.ico" />
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter"/>
       </Head>
 
       <div className={style["sustainplus-container"]} style={{overflow: "hidden"}}>
@@ -66,7 +67,9 @@ const SustainabilityPlus: NextPage = () => {
             </div>
             <div className={style["right-div"]}>
               <Box {...valueProp} />
-              <Box {...coreProp} />
+              <div className={style["core-div"]}>
+                <Box {...coreProp} />
+              </div>
             </div>
           </div>
           <div className={style["mission-div"]}>
@@ -76,23 +79,9 @@ const SustainabilityPlus: NextPage = () => {
             <Image alt="image" src={asteroid} />
           </div>
         </div>
-
-        {/*bottom section*/}
-        <div className={style["arrow-container"]}>
-          <div className={style["arrow-div"]}>
-            <button className={style["image-button"]} onClick={() => router.push("/sustainability")}>
-              <Image src={arrow} alt="Button Image" style={{backgroundColor: "transparent"}}/>
-            </button>
-          </div>
-          <div className={style["page2-text"]}>
-            <div className={style["centered-wrapper"]}>
-              <p style={{color: "#CEE8FF"}}>Page 2</p>
-            </div>
-          </div>
+        <div className={style["footer"]}>
+          <Footer />
         </div>
-
-        <Footer />
-
       </div>
     </>
   );

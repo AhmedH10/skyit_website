@@ -22,6 +22,11 @@
     height: auto;
   }
 
+  .title-div {
+    margin-top: 6rem;
+  }
+
+
   .title {
     font-family: Inter;
     font-size: 21px;
@@ -32,6 +37,39 @@
     text-align: center;
     color: #CEE8FF;
     text-shadow: 0px 4px 11.27px #48A7FF;
+  }
+
+  @media (min-width: 500px){
+    .title {
+      font-size: 31px;
+    }
+
+    .text {
+      font-size: 22px;
+    }
+  }
+
+  @media (min-width:768px) {
+    .title, .text {
+    padding-right: 1rem;
+    margin-bottom: 2rem;
+    }
+
+    .title {
+      font-size: 41px;
+    }
+
+    .text {
+      font-size: 27px;
+    }
+
+    .page2-text {
+      font-size: 30px;
+    }
+
+    .image-button {
+      margin-top: 0.5rem;
+    }
   }
 
   .info-div > .box-card:nth-child(1) {
@@ -60,7 +98,8 @@
   }
 
   .mid-container {
-    background-image: url(https://www.linkpicture.com/q/Star-Map-1.png);
+    /*background-image: url(https://www.linkpicture.com/q/Star-Map-1.png);*/
+    background-image: url("../../public/assets/Star\ Map.png");
     background-repeat: no-repeat;
     background-size: cover;
     position: relative;
@@ -155,12 +194,13 @@
       margin: auto;
     }
     .flower-div {
-      margin-left: -5rem;
+      margin-left: 0rem;
     }
 
     .right-div {
       width: 10rem;
-      margin-top: 5%;
+      margin-top: 25%;
+      padding-left: 5%;
     }
       /* Styles for value */
     .right-div > .box-card .title {
@@ -210,21 +250,14 @@
   .asteroid-div {
     display: flex;
     justify-content: flex-end;
+    margin-left: 70vw;
+    width: 40%;
   }
-
-  @media (max-width: 425px) {
-    .asteroid-div {
-      width: 40%;
-      margin-left: 16.5rem;
-    }
-  }
-
   .arrow-container {
     display: flex;
     flex-direction: row;
+    font-family: Inter;
     justify-content: center;
-    margin-top: 10%;
-    margin-bottom: 5%;
   }
 
   .centered-wrapper {
@@ -243,6 +276,12 @@
   .arrow-div {
     background-color: transparent;
     justify-content: center;
+    padding: 15px 10px 0px 0px;
+  }
+
+  .page2-text {
+    padding: 14px 60px 0px 0px;
+    color: #CEE8FF;
   }
 
   .nav{
@@ -255,4 +294,12 @@
     .mission-div {
       margin-top: 10%;
     }
+  }
+
+  .footer {
+    margin-top: 7rem;
+  }
+
+  .core-div {
+    margin-top: 20vw;
   }

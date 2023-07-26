@@ -12,7 +12,7 @@ import ImageLeft from "../public/assets/sus_left.png";
 import Image from "next/image";
 import RightCard from "../components/sustainability/RightCard";
 import carbon from "../public/assets/CO2.png";
-import arrow from "../public/assets/left-chevron-arrow.png"
+import arrow from "../public/assets/page1-button.png"
 import TitleCard from "../components/sustainability/TitleCard";
 import Planet from "../public/assets/sus_image.png";
 
@@ -54,32 +54,43 @@ const Sustainability: NextPage = () => {
         <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter" />
       </Head>
 
-      <div style={{ backgroundColor: "black" }}>
+      <div style={{ backgroundColor: "black", fontFamily: "Inter", overflow: "hidden"}}>
         <div className={style['nav']}>
           <Nav/>
         </div>
         <div className={style['left-part']}>
-          <Image alt="image" src={Planet}/>
+          <div className={style['planet-image']}><Image alt="image" src={Planet}/></div>
+          <div className={style["arrow-container"]}>
+            <p className={style["page1-text"]}>Page 1</p>
+            <div className={style["arrow-div"]} style={{padding: "15px 0px 0px 0px"}}>
+              <button className={style["image-button"]} onClick={() => router.push("/sustainability-plus")} style={{ cursor: 'pointer' }}>
+                <Image src={arrow} alt="Button Image" style={{backgroundColor: "transparent"}}/>
+              </button>
+            </div>
+          </div>
           <div className={styles['title-vine']}>
               <TitleCard {...SusBanner}/>
             <div className="mid-container" style={{
               position: "relative",
-              display: "grid", 
+              display: "grid",
               gridTemplateColumns: "1fr 1fr",
               marginTop: "12%",
+              overflowY: "hidden"
             }}>
-            <div className="left" style={{
+            <div className={styles['left']} style={{
                 position: "relative",
                 width: "100%",
-                height: "100%"
+                height: "100%",
+                overflowY: "hidden"
               }}>
               {/*<Image alt="image" src={ImageLeft} layout="fill"/>*/}
               {/* <Image alt="image" src={topVine} layout="fill" objectFit="cover"/> */}
             </div>
-            <div className="right" style={{
+            <div className={style["right"]} style={{
                 position: "relative",
                 display: "flex",
                 flexDirection: "column",
+                marginRight: "0%"
               }}>
               <RightCard {...environmentProp}/>
               <RightCard {...conductProp}/>
@@ -90,31 +101,40 @@ const Sustainability: NextPage = () => {
         </div>
         </div>
 
+        {/*
         <div className={style["graph-container"]}>
-          <p style={{textAlign: 'center', color: '#00CF9D'}}>Live Carbon Clock</p>
+          <p className={style["graph-title"]}>Live Carbon Clock</p>
           <div className={style["carbon-div"]}>
-            <p className={style["graph-text"]} style={{fontWeight: '500', fontSize: '16px'}}>CO2 EMISSIONS (TONNES/SEC)</p>
-            <p className={style["graph-text"]} style={{fontWeight: '900', fontSize: '21px'}}>1,337</p>
-            <p className={style["graph-text"]} style={{fontWeight: '500', fontSize: '16px'}}>TIME UNTIL CO2 BUDGET DEPLETED</p>
-            <p className={style["graph-text"]} style={{fontWeight: '900', fontSize: '21px'}}>23&nbsp;&nbsp;&nbsp;10&nbsp;&nbsp;&nbsp;14&nbsp;&nbsp;&nbsp;9&nbsp;&nbsp;&nbsp;31&nbsp;&nbsp;&nbsp;7&nbsp;&nbsp;&nbsp;06</p>
-            <p className={style["graph-text"]} style={{fontWeight: '500', fontSize: '16px'}}>Years  Months  Days  Hrs  Min  Sec  m/s</p>
-            <p className={style["graph-text"]} style={{fontWeight: '500', fontSize: '16px'}}>CO2 BUDGET LEFT</p>
-            <p className={style["graph-text"]} style={{fontWeight: '900', fontSize: '21px'}}>1,007,415,460,066</p>
+            <p className={style["graph-text"]}>CO2 EMISSIONS (TONNES/SEC)</p>
+            <p className={style["graph-number"]} >1,337</p>
+            <p className={style["graph-text"]}>TIME UNTIL CO2 BUDGET DEPLETED</p>
+            <p className={style["graph-number"]} >23&nbsp;&nbsp;10&nbsp;&nbsp;14&nbsp;&nbsp;9&nbsp;&nbsp;31&nbsp;&nbsp;7&nbsp;&nbsp;06</p>
+            <p className={style["graph-text-lower"]} >Years&nbsp;Months&nbsp;Days&nbsp;&nbsp;Hrs&nbsp;&nbsp;&nbsp;Min&nbsp;&nbsp;Sec&nbsp;  &nbsp;m/s</p>
+            <p className={style["graph-text"]} >CO2 BUDGET LEFT</p>
+            <p className={style["graph-number"]} >1,007,415,460,066</p>
           </div>
         </div>
 
-        <div className={style["arrow-container"]}>
-          <div className={style["page1-text"]}>
-            <div className={style["centered-wrapper"]}>
-              <p style={{color: "#CEE8FF"}}>Page 1</p>
+        <iframe
+            src="https://www.mcc-berlin.net/fileadmin/data/clock/carbon_clock.htm?"
+            className={style["iframe"]}
+          />
+        </div>
+        */}
+
+        <div className={style["graph-container"]}>
+          <p className={style["graph-title"]}>Live Carbon Clock</p>
+            <div className={style["iframe-bg"]}>
+              <img src="https://www.linkpicture.com/q/SkyIT-Assets-3-1.png" alt="Lights Planet"/>
+            </div>
+            <div className ={style['iframe-wrap']}>
+            <iframe
+                title='Tons of CO2 emitted into the atmosphere'
+                src='https://www.theworldcounts.com/embeds/counters/23?background_color=transparent&color=white&font_family=%22Inter%22&font_size=30'
+                className ={style['iframe']}
+            />
             </div>
           </div>
-          <div className={style["arrow-div"]}>
-          <button className={style["image-button"]} onClick={() => router.push("/sustainability-plus")} style={{ cursor: 'pointer' }}>
-            <Image src={arrow} alt="Button Image" style={{backgroundColor: "transparent"}}/>
-          </button>
-          </div>
-        </div>
         <Footer />
       </div>
 

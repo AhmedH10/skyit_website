@@ -13,24 +13,24 @@ const EmpowerCard: React.FC<Props> = ({ astro, logo }) => {
     return (
         <>
             <CardGroup className={styles['templ']}>
-                <Card className={styles['empower-card']} style={{margin: '0'}}>
+                <Card className={styles['empower-card']} style={{marginTop: '30%'}}>
                     {/*
                     <Card className={styles['astronaut']}>
-                        <Image 
+                        <Image
                         alt="image"
                         src={ astro }
                         />
                     </Card>
                     */}
-                    <Card className={styles['empower-logo']} style={{margin: '0'}}>
-                        <Image className={styles['right-pic']}
-                        alt="image"
-                        src={ logo }
-                        /> 
+                    <Card className={styles['empower-logo']}>
+                          <Image className={styles['right-pic']}
+                          alt="image"
+                          src={ logo }
+                          />
                     </Card>
                 </Card>
             </CardGroup>
-        </> 
+        </>
     );
 };
 

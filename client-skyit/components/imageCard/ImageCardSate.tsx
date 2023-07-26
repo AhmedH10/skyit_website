@@ -34,7 +34,7 @@ const ServiceCard: React.FC<Props> = ({ title, text, image,image2 }) => {
               </div>
             </Card>
           </Col>
-          <Col sm={12} md={6}>
+          <Col sm={12} md={6} className={styles["col-with-margin-top"]}>
             <Card className={styles["sate-text2"]}>
               <Card.Body>
                 <Card.Text

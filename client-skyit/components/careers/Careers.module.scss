@@ -333,6 +333,8 @@
 
 .jobtitle {
 	font-size: 2em;
+	display: flex;
+	margin-left: -0.3rem;
 }
 
 .content {
@@ -368,16 +370,48 @@
 // }
 
 
-.job-desc {
+.border-wrap{
 	margin: 2.5em;
 	padding: 2em;
+	border-style: solid;
+	border-width: 0px;
 	border-radius: 10px;
-	background: linear-gradient(153deg, #06120F 0%, #000 100%);
-	box-shadow: 0px 4px 24px -1px rgba(0, 0, 0, 0.20);
-	backdrop-filter: blur(20px);
+	background: linear-gradient(
+		115.04deg,
+		rgb(240, 235, 235) 0%,
+		rgba(122, 158, 250, 0) 28.37032675743103%,
+		rgba(116, 137, 189, 0.51) 62.31915354728699%,
+		rgba(46, 100, 87, 1) 100%
+	  );
+}
+.job-desc {
+
+	margin: -30px;
+	padding: 0.7em;
+	border-style: solid;
+	border-width: 0px;
+	border-radius: 10px;
+	background-color: black;
+
 }
 
+.before-toggle {
+	background-image: url(../../public/assets/careersbg.png);
+// 	border-radius: 10px;
+//   border: 1px;
+//   border-style: solid;
+// 	border-color: linear-gradient(
+//     115.04deg,
+//     rgba(0, 0, 0, 1) 0%,
+//     rgba(122, 158, 250, 0) 28.37032675743103%,
+//     rgba(116, 137, 189, 0.51) 62.31915354728699%,
+//     rgba(46, 100, 87, 1) 100%
+//   );
+}
 
+.after-toggle {
+	background-image: linear-gradient(to right, #0b2923 -150%, #000000 100%);
+}
 .inner-job-title {
 	font-weight: bold;
 	text-align: center;
@@ -478,20 +512,21 @@
 @media (min-width: 200px) and (max-width: 499px) {
 	.PositionsTitle {
 		font-size: 17px;
-		margin-top: 2rem !important;
+		margin-top: 10rem !important;
 	}
 }
 
 @media (min-width: 500px) and (max-width: 899px) {
 	.PositionsTitle {
 		font-size: 37px;
-		margin-top: 2rem !important;
+		margin-top: 15rem !important;
 	}
 }
 
 @media (min-width: 900px) {
 	.PositionsTitle {
 		font-size: 57px;
+		margin-top: 17rem;
 	}
 }
 
@@ -525,262 +560,130 @@
 	}
 }
 
-@media (min-width: 425px) and (max-width: 600px) {
-	.jobLoc {
-		margin-top: 0.9rem !important;
-		margin-left: 0.2rem !important;
-	}
+.arrow {
+	display: flex;
+	justify-content: center;
+	cursor: pointer;
+	margin: 3rem 0 0;
+}
 
+@media (max-width: 447px) {
 	.jobType {
-		margin-top: 1rem !important;
-		margin-left: 0.4rem !important;
-	}
-
-	.here {
-		margin-top: 0.83rem !important;
-		margin-left: -0.5rem !important;
+		margin-left: 0rem !important;
 	}
 
 	.time {
-		margin-top: 0.95rem !important;
-		margin-left: -6.8rem !important;
+		margin-top: 0.25rem !important;
+	}
+}
+
+@media (max-width: 422px) {
+	.jobType {
+		margin-left: 0rem !important;
 	}
 
-	.borImg {
+	.borImg1 {
+		margin-left: -1rem !important;
+	}
+
+	.time {
+		margin-top: 0.25rem !important;
+		margin-right: 0.5rem !important;
+	}
+}
+
+@media (max-width: 414px) {
+	.time {
+		margin-top: 0.25rem !important;
+		margin-right: 0rem !important;
+		margin-left: -8.3rem !important;
+	}
+
+	.borImg1 {
 		width: 10rem;
 	}
-
-	.borImg1 {
-		width: 7.5rem;
-		margin-top: -0.2rem !important;
-	}
 }
 
-@media (min-width: 380px) and (max-width: 424px) {
-	.job-desc {
-		width: 20rem !important;
-	}
-
-	.jobLoc,
-	.jobType {
-		font-size: 0.8rem;
+@media (max-width: 395px) {
+	.here {
+		margin-top: 0.69rem !important;
+		margin-left: -0.2rem !important;
 	}
 
 	.jobLoc {
-		margin-top: 1.2rem !important;
+		margin-top: 0.57rem !important;
 		margin-left: 0rem !important;
-	}
-
-	.jobType {
-		margin-top: 1.3rem !important;
-		margin-left: 0rem !important;
-	}
-
-	.here {
-		margin-top: 1.1rem !important;
-		margin-left: -0.8rem;
-	}
-
-	.time {
-		margin-top: 1.3rem !important;
-		margin-left: -6.5rem !important;
 	}
 
 	.borImg {
+		width: 13rem;
+		margin-left: -2.5rem !important;
+		margin-top: -1.4rem !important;
+	}
+
+	.time {
+		margin-top: 0.65rem !important;
+		margin-left: -7.5rem !important;
+		margin-right: 0rem !important;
+	}
+
+	.jobType {
+		margin-top: 0.6rem !important;
+	}
+
+	.borImg1 {
 		width: 9rem;
-		margin-top: -1rem;
+		margin-top: -0.88rem !important;
+		margin-left: -1.5rem !important;
 	}
 
-	.borImg1 {
-		width: 7rem;
-		margin-top: 0.3rem !important;
-	}
-}
-
-@media (min-width: 346px) and (max-width: 379px) {
-	.job-desc {
-		width: 18rem !important;
-	}
-
-	.jobLoc,
-	.jobType {
-		font-size: 0.6rem;
-	}
-
-	.jobLoc {
-		margin-top: 1.6rem !important;
-		margin-right: 0.5rem !important;
-		margin-left: 0.2rem !important;
-	}
-
-	.jobType {
-		margin-top: 1.6rem !important;
-		margin-left: 0.4rem !important;
-	}
-
-	.here {
-		margin-top: 1.5rem !important;
-		margin-left: -0.5rem !important;
-	}
-
-	.time {
-		margin-top: 1.4rem !important;
-		margin-left: -6.5rem !important;
-	}
-
-	.borImg {
-		width: 8rem;
-	}
-
-	.borImg1 {
-		width: 7rem;
-		margin-top: 0.4rem !important;
+	.arrowDown {
+		margin-left: 0.5rem;
 	}
 }
 
-@media (min-width: 313px) and (max-width: 345px) {
-	.job-desc {
-		width: 16rem !important;
-	}
-
-	.jobLoc,
-	.jobType {
-		font-size: 0.6rem;
+@media (max-width: 350px) {
+	.here {
+		margin-top: 0.75rem !important;
+		margin-left: -0.2rem !important;
 	}
 
 	.jobLoc {
-		margin-top: 1.7rem !important;
-		margin-right: 0.5rem !important;
-		margin-left: 0rem !important;
-	}
-
-	.jobType {
-		white-space: nowrap;
-		margin-top: 1.7rem !important;
-		margin-left: 0rem !important;
-	}
-
-	.here {
-		margin-top: 1.59rem !important;
-		margin-left: -1.2rem !important;
-	}
-
-	.time {
-		margin-top: 1.7rem !important;
-		margin-left: -5.7rem !important;
+		margin-top: 0.6rem !important;
 	}
 
 	.borImg {
-		width: 7.5rem;
-		margin-left: -1.7rem !important;
-	}
-
-	.borImg1 {
-		width: 6rem;
-		margin-top: 0.8rem !important;
-		margin-left: 0.3rem !important;
-	}
-}
-
-@media (min-width: 300px) and (max-width: 312px) {
-	.job-desc {
-		width: 14.5rem !important;
-	}
-
-	.jobLoc,
-	.jobType {
-		font-size: 0.6rem;
-	}
-
-	.jobLoc {
-		margin-top: 1.7rem !important;
-		margin-right: 0.5rem !important;
-		margin-left: 0rem !important;
-	}
-
-	.jobType {
-		white-space: nowrap;
-		margin-top: 1.7rem !important;
-		margin-left: 0rem !important;
-	}
-
-	.here {
-		margin-top: 1.59rem !important;
-		margin-left: -1.2rem !important;
+		width: 12.8rem;
+		margin-left: -2.5rem !important;
+		margin-top: -1.4rem !important;
 	}
 
 	.time {
-		margin-top: 1.7rem !important;
-		margin-left: -5.7rem !important;
-	}
-
-	.borImg {
-		width: 7.5rem;
-		margin-left: -1.7rem !important;
-	}
-
-	.borImg1 {
-		width: 6rem;
-		margin-top: 0.8rem !important;
-		margin-left: 0.3rem !important;
-	}
-}
-
-@media (min-width: 269px) and (max-width: 299px) {
-	.job-desc {
-		width: 14.3rem !important;
-		margin-left: 1rem;
-	}
-
-	.jobLoc,
-	.jobType {
-		font-size: 0.6rem;
-	}
-
-	.jobLoc {
-		margin-top: 1.7rem !important;
-		margin-right: 0.5rem !important;
-		margin-left: 0rem !important;
+		margin-top: 0.79rem !important;
+		margin-left: -7.49rem !important;
 	}
 
 	.jobType {
-		white-space: nowrap;
-		margin-top: 1.7rem !important;
-		margin-left: 0rem !important;
-	}
-
-	.here {
-		margin-top: 1.59rem !important;
-		margin-left: -1.2rem !important;
-	}
-
-	.time {
-		margin-top: 1.7rem !important;
-		margin-left: -5.7rem !important;
-	}
-
-	.borImg {
-		width: 7.5rem;
-		margin-left: -1.7rem !important;
+		margin-top: 0.65rem !important;
 	}
 
 	.borImg1 {
-		width: 6rem;
-		margin-top: 0.8rem !important;
-		margin-left: 0.3rem !important;
+		width: 9rem;
+		margin-top: -0.8rem !important;
+		margin-left: -1.9rem !important;
 	}
 }
 
 .borImg {
 	display: flex;
 	justify-content: flex-start;
-	margin-left: -1.5rem;
-	margin-bottom: -4rem;
+	margin-left: -3rem;
+	margin-bottom: -4.1rem;
 }
 
 .borImg1 {
 	margin-left: 0rem;
-	margin-top: -1.4rem;
+	margin-top: -1.6rem;
 	margin-bottom: -4rem;
 }
 
@@ -789,27 +692,26 @@
 	justify-content: flex-start;
 }
 
-.jobLoc,
-.jobType {
+.jobLoc, .jobType {
 	position: relative;
 	z-index: 1;
 	white-space: nowrap;
 }
 
 .jobLoc {
-	margin-left: 0.7rem;
+	margin-left: 0.6rem;
 	margin-right: 1rem;
-	margin-top: 0.3rem;
+	margin-top: 0rem;
 }
 
 .jobType {
 	margin-left: 0.7rem;
-	margin-right: 1rem;
-	margin-top: 0.3rem;
+	margin-top: 0.1rem;
 }
 
 .here {
-	margin-top: 0.4rem;
+	margin-top: 0.15rem;
+	margin-left: 0.3rem;
 }
 
 .here,
@@ -819,8 +721,8 @@
 }
 
 .time {
-	margin-top: 0.5rem;
-	margin-left: -8rem;
+	margin-top: 0.35rem;
+	margin-left: -7.8rem;
 }
 
 @media (max-width: 446px) {
@@ -831,6 +733,11 @@
 	}
 }
 
+.rect, .rect1, .rect2, .rect3 {
+	display: flex;
+	justify-content: flex-start;
+}
+
 .salary,
 .skill,
 .skill1,
@@ -839,8 +746,9 @@
 }
 
 .salary {
-	margin-left: 1.3rem;
-	margin-top: -4.5rem;
+	margin-left: 2.2rem;
+	margin-top: -4.7rem;
+	padding-bottom: 5rem;
 }
 
 .rect {
@@ -851,39 +759,276 @@
 
 .skill {
 	margin-left: 13rem;
-	margin-top: -9.7rem;
+	margin-top: -13rem;
+	padding-bottom: 5rem;
 }
 
 .rect1 {
 	position: relative;
-	top: -4.1rem;
+	top: -8.3rem;
 	left: 9.5rem;
 }
 
 .skill1 {
 	margin-left: 18.3rem;
-	margin-top: -9.7rem;
+	margin-top: -13rem;
 }
 
 .rect2 {
 	position: relative;
-	top: -4.1rem;
-	left: 14.7rem;
+	top: -8.3rem;
+	left: 14.8rem;
 }
 
 .skill2 {
-	margin-left: 23.4rem;
-	margin-top: -9.6rem;
+	margin-left: 23.8rem;
+	margin-top: -8.1rem;
 }
 
 .rect3 {
 	position: relative;
-	top: -4.1rem;
-	left: 19.8rem;
+	top: -3.4rem;
+	left: 20.3rem;
+}
+
+/*@media (min-width: 270px) and (max-width: 379px) {
+	.rect {
+		width: 100px;
+		margin-left: 1.5rem;
+	}
+
+	.salary {
+		font-size: 0.5rem;
+		position: relative;
+		top: 2.37rem;
+		left: -0.9rem;
+	}
+
+	.rect1 {
+		width: 70px;
+		margin-left: -6.3rem;
+		margin-top: -0.15rem;
+	}
+
+	.skill {
+		font-size: 0.5rem;
+		position: relative;
+		top: 3.149rem;
+		left: -8.1rem;
+	}
+
+	.rect2 {
+		width: 70px;
+		margin-left: -9.3rem;
+		margin-top: 0.55rem;
+	}
+
+	.skill1 {
+		font-size: 0.5rem;
+		position: relative;
+		top: 3.2rem;
+		left: -11.2rem;
+	}
+
+	.rect3 {
+		width: 70px;
+		margin-left: -12.3rem;
+		margin-top: 5.55rem;
+	}
+
+	.skill2 {
+		font-size: 0.5rem;
+		position: relative;
+		top: 3.05rem;
+		left: -14.2rem;
+	}
+}*/
+
+@media (min-width: 270px) and (max-width: 499px) {
+	.rect {
+		width: 145px;
+		margin-left: 0.95rem;
+	}
+
+	.salary {
+		font-size: 0.8rem;
+		position: relative;
+		top: 1.75rem;
+		left: -0.8rem;
+	}
+
+	.rect1 {
+		width: 75px;
+		margin-left: -4.3rem;
+		margin-top: -1.1rem;
+	}
+
+	.skill {
+		font-size: 0.8rem;
+		position: relative;
+		top: 3.09rem;
+		left: -6.19rem;
+	}
+
+	.rect2 {
+		width: 75px;
+		margin-left: -6.9rem;
+		margin-top: 0.2rem;
+	}
+
+	.skill1 {
+		font-size: 0.8rem;
+		position: relative;
+		top: 3.07rem;
+		left: -8.85rem;
+	}
+
+	.rect3 {
+		width: 75px;
+		margin-left: -9.5rem;
+		margin-top: 5.15rem;
+	}
+
+	.skill2 {
+		font-size: 0.8rem;
+		position: relative;
+		top: 3rem;
+		left: -11.5rem;
+	}
+}
+
+@media (min-width: 500px) and (max-width: 699px) {
+	.rect {
+		width: 190px;
+		margin-left: 0.5rem;
+	}
+
+	.salary {
+		font-size: 1rem;
+		position: relative;
+		top: 1rem;
+		left: -0.7rem;
+	}
+
+	.rect1 {
+		width: 85px;
+		margin-left: -2rem;
+		margin-top: -2.2rem;
+	}
+
+	.skill {
+		font-size: 1rem;
+		position: relative;
+		top: 2.68rem;
+		left: -3.75rem;
+	}
+
+	.rect2 {
+		width: 85px;
+		margin-left: -3.5rem;
+		margin-top: -0.6rem;
+	}
+
+	.skill1 {
+		font-size: 1rem;
+		position: relative;
+		top: 2.67rem;
+		left: -5.3rem;
+	}
+
+	.rect3 {
+		width: 85px;
+		margin-left: -5.07rem;
+		margin-top: 4.4rem;
+	}
+
+	.skill2 {
+		font-size: 1rem;
+		position: relative;
+		top: 2.59rem;
+		left: -6.9rem;
+	}
+}
+
+@media (min-width: 700px) {
+	.rect {
+		width: 300px;
+		margin-left: -0.2rem;
+	}
+
+	.salary {
+		font-size: 1.4rem;
+		position: relative;
+		top: -0.1rem;
+		left: -0.5rem;
+	}
+
+	.rect1 {
+		width: 135px;
+		margin-left: 0rem;
+		margin-top: -4.7rem;
+	}
+
+	.skill {
+		font-size: 1.4rem;
+		position: relative;
+		top: 1.19rem;
+		left: -0.5rem;
+	}
+
+	.rect2 {
+		width: 135px;
+		margin-left: 0.5rem;
+		margin-top: -3.4rem;
+	}
+
+	.skill1 {
+		font-size: 1.4rem;
+		position: relative;
+		top: 1.2rem;
+		left: -0.1rem;
+	}
+
+	.rect3 {
+		width: 135px;
+		margin-left: 0.77rem;
+		margin-top: 1.6rem;
+	}
+
+	.skill2 {
+		font-size: 1.4rem;
+		position: relative;
+		top: 1.1rem;
+		left: 0.09rem;
+	}
 }
 
 .btn {
 	margin-top: 3rem;
+}
+
+@media (min-width: 200px) and (max-width: 400px) {
+	.btn {
+		width: 200px;
+	}
+}
+
+@media (min-width: 401px) and (max-width: 600px) {
+	.btn {
+		width: 250px;
+	}
+}
+
+@media (min-width:601px) and (max-width: 800px) {
+	.btn {
+		width: 300px;
+	}
+}
+
+@media (min-width: 801px) {
+	.btn {
+		width: 450px;
+	}
 }
 
 .BottomRow {
@@ -1000,7 +1145,7 @@
 	color: $white;
 }
 
-@media (max-width:760px) {
+@media (max-width:5000px) {
 
 	.posit-left {
 		max-width: 100%;
@@ -1053,8 +1198,6 @@
 		top: -4.1rem;
 		left: 19.8rem;
 	}
-
-
 }
 
 @media (max-width:991px) {
@@ -1083,9 +1226,18 @@
 
 }
 
-
-
+@media screen and (min-width: 600px) {
+	.footer-in-front {
+		margin-top: -8%;
+	}
+}
 @media screen and (max-width: 600px) {
+	.footer-in-front {
+		background-color: black;
+		position: relative;
+		z-index: 20;
+		margin-top: -14em;
+	}
 	.PositionsTitle {
 		text-align: center;
 		margin-top: 30%;
@@ -1109,13 +1261,14 @@
 }
 
 .job-card-list {
-	list-style-type: "-";
+	list-style-type: disc;
 	list-style-position: outside;
-	margin: 2em
+	margin: 2em;
 }
 
 .job-card-list li {
-	padding-left: 5px;
+	//padding-left: 5px;
+	margin-left: -2rem;
 }
 
 .stars-career {
@@ -1127,9 +1280,4 @@
 	z-index: 0;
 }
 
-.footer-in-front {
-	background-color: black;
-	position: relative;
-	z-index: 20;
-	margin-top: -14rem;
-}
+
