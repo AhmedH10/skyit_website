@@ -55,16 +55,15 @@ const Community: NextPage=()=>{
           
       <div style={{
           background: "black"
-        }}>  
+        }}>
           <div className={styles['nav']}>
             <Banner/>
           </div>
         
         <div className={styles['bg_globe']} style={{paddingTop: '80%'}}>
-        <div className={styles['bg-globe-GIF']}/> 
           <div className={styles["info-div"]}>
             <Box {...communityProp}/>
-          dd</div>
+          </div>
           <EmpowerCard {...cardOneProps}></EmpowerCard>
           <CarouselC {...cardTwoProps}></CarouselC>
         </div>
