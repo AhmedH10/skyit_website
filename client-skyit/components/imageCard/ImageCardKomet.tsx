@@ -91,7 +91,7 @@ const KometCard: React.FC<Props> = ({
                     </div>
                     <div style={{flex: 1, display: 'flex', flexDirection: 'column',  justifyContent: 'center', alignItems: 'center' }}>
                         <div style={{flex: 1, display: 'flex', flexDirection: 'column'}}>
-                        <p className={styles['text-mobile']} style={{width:screenWidth * 0.45, alignSelf: 'flex-end', paddingTop: '20px'}}>
+                        <p className={styles['text-mobile']} style={{width:screenWidth * 0.48, alignSelf: 'flex-end', paddingTop: '20px'}}>
                                 {text}
                                 {/* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu pellentesque viverra gravida */}
                             </p>
@@ -100,7 +100,7 @@ const KometCard: React.FC<Props> = ({
                             <Image
                                 alt="image"
                                 src={learnMoreButton}
-                                height={screenWidth * 0.45 * (85/204)}
+                                height={screenWidth * 0.45 * (34/166)}
                                 width={screenWidth * 0.45}
                                 onClick={redirectToServices}
                             />
