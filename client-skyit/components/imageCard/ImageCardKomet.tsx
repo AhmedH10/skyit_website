@@ -7,7 +7,7 @@ import Button from 'react-bootstrap/Button';
 import {motion, useAnimation} from 'framer-motion';
 import React, {useEffect, useState} from "react";
 import {useInView} from "react-intersection-observer";
-import learnMoreButton from '../../public/assets/learn_more_type1.png'
+import learnMoreButton from '../../public/assets/learn-more-ang.png'
 import Footer from "../shared/footer/Footer";
 import fillerText from "../../public/assets/Group 411 (1).png";
 import KometRobot from "../../public/assets/Komet_Robot.png";
@@ -68,7 +68,7 @@ const KometCard: React.FC<Props> = ({
     const redirectToServices = () => {
         router.push("/services"+"#kometSection")
     }
-    
+
     return (
         IsMobileDevice() ?
             <div>
@@ -91,7 +91,7 @@ const KometCard: React.FC<Props> = ({
                     </div>
                     <div style={{flex: 1, display: 'flex', flexDirection: 'column',  justifyContent: 'center', alignItems: 'center' }}>
                         <div style={{flex: 1, display: 'flex', flexDirection: 'column'}}>
-                        <p className={styles['text-mobile']} style={{width:screenWidth * 0.45, alignSelf: 'flex-end', paddingTop: '20px'}}>
+                        <p className={styles['text-mobile']} style={{width:screenWidth * 0.48, alignSelf: 'flex-end', paddingTop: '20px'}}>
                                 {text}
                                 {/* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget praesent diam, eget dui sem feugiat eu egestas. Adipiscing venenatis placerat lectus maecenas odio. Risus felis donec vulputate mollis quis arcu pellentesque viverra gravida */}
                             </p>
@@ -100,7 +100,7 @@ const KometCard: React.FC<Props> = ({
                             <Image
                                 alt="image"
                                 src={learnMoreButton}
-                                height={screenWidth * 0.45 * (85/204)}
+                                height={screenWidth * 0.45 * (34/166)}
                                 width={screenWidth * 0.45}
                                 onClick={redirectToServices}
                             />
