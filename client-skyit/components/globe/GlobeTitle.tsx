@@ -1,6 +1,5 @@
 
 import styles from "./GlobeBanner.module.scss"
-import { Card } from "react-bootstrap"
 import { FC } from "react"
 
 
@@ -15,7 +14,7 @@ interface Props {
 
 const GlobeTitle: FC<Props> = ({title, text, promise1, promise2, promise3}) => {
     return(<>
-        <Card className={styles['globe-card']}>
+        <div className={styles['globe-card']}>
             <div className={styles['homepage-title']} >
                 {title}
             </div>
@@ -31,7 +30,7 @@ const GlobeTitle: FC<Props> = ({title, text, promise1, promise2, promise3}) => {
                     <span>{promise3}</span>
                 </div>
             </div>
-        </Card>
+        </div>
     </>)
 }
 
