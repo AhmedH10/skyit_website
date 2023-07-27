@@ -11426,8 +11426,8 @@
 
   .orionduo-komet-bg {
     background-image: url("/_next/static/media/Blue NewComet 1.cf3ace36.png");
-    background-position-x: 90px;
-    //background-position-y: 620px;
+    background-position-x: 5rem;
+    background-position-y: 23rem;
     padding-top: 0;
   }
 
@@ -11686,7 +11686,7 @@
   }
 
   .orionduo-komet-bg {
-    background-position-y: 730px;
+    background-position-y: 25rem;
   }
 
 
@@ -11773,8 +11773,8 @@
 @media screen and (min-width: 601px) and (max-width:886px) //orion robot and phone not on same line
 {
   .orionduo-komet-bg{
-    background-position-y: 470px;
-    background-position-x: 110px;
+    background-position-x: 5rem;
+    background-position-y: 53rem;
   }
   .orion-images {
     // width: 58%;
@@ -12233,6 +12233,11 @@
   .orionduo-text, .text {
     font-size: large;
   }
+
+  .orionduo-komet-bg {
+    background-position-y: 43rem;
+    background-position-x: 5rem;
+  }
 }
 
 @media screen and (width:575px)
@@ -12307,8 +12312,8 @@
 @media screen and (min-width:1412px)
 {
   .orionduo-komet-bg {
-    background-position-y: 200px;
-    background-position-x: 60px;
+    background-position-y: 30rem;
+    background-position-x: 10rem;
   }
 
 }
