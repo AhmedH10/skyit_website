@@ -60,7 +60,7 @@ const Sustainability: NextPage = () => {
         </div>
         <div className={style['left-part']}>
           <div className={style['planet-image']}><Image alt="image" src={Planet}/></div>
-          <div className={style["arrow-container"]}>
+          <div className={style["arrow-container"]} style={{marginTop: '0'}}>
             <p className={style["page1-text"]}>Page 1</p>
             <div className={style["arrow-div"]} style={{padding: "15px 0px 0px 0px"}}>
               <button className={style["image-button"]} onClick={() => router.push("/sustainability-plus")} style={{ cursor: 'pointer' }}>
