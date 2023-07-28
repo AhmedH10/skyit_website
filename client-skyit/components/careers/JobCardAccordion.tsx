@@ -203,7 +203,7 @@ const JobCardAccordion: React.FC<Props> = ({info, info2, area}) => {
                                             onClick={apply}
                                             >
                                                 <img className={styles.btn}
-                                                     src="https://www.linkpicture.com/q/ApplyN_2.png"/>
+                                                     src="https://www.linkpicture.com/q/ApplyN_2_2.png"/>
                                             </Button>
                                         </div>
                                         <h1 className={styles['arrow']} onClick={toggle}>{selected === i ? (

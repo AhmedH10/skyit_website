@@ -22,6 +22,11 @@
     height: auto;
   }
 
+  .title-div {
+    margin-top: 6rem;
+  }
+
+
   .title {
     font-family: Inter;
     font-size: 21px;
@@ -33,20 +38,34 @@
     color: #CEE8FF;
     text-shadow: 0px 4px 11.27px #48A7FF;
   }
-
-  @media (min-width: 500px){
+  @media (max-width: 500px)
+  {
     .title {
-      font-size: 31px;
+      font-size: 21px;
+    }
+  
+    .text {
+      font-size: small;
+    }
+
+  }
+
+  @media (min-width: 500px) and (max-width:767px){
+    .title {
+      font-size: 35px;
     }
 
     .text {
-      font-size: 21px;
+      font-size: 20px;
+      text-align: left;
+      //margin: 65%;
     }
   }
 
   @media (min-width:768px) {
     .title, .text {
     padding-right: 1rem;
+    margin-bottom: 2rem;
     }
 
     .title {
@@ -54,7 +73,7 @@
     }
 
     .text {
-      font-size: 26px;
+      font-size: 27px;
     }
 
     .page2-text {
@@ -188,12 +207,13 @@
       margin: auto;
     }
     .flower-div {
-      margin-left: -5rem;
+      margin-left: 0rem;
     }
 
     .right-div {
       width: 10rem;
-      margin-top: 5%;
+      margin-top: 25%;
+      padding-left: 5%;
     }
       /* Styles for value */
     .right-div > .box-card .title {
@@ -224,13 +244,15 @@
     }
 
     .title {
-      font-size: 21px;
+      //font-size: 21px;
+      margin-left: -15%;
     }
 
     .text {
-      font-size: small;
-      text-align: left;
+      //font-size: small;
+      //text-align: left;
       margin: 10%;
+      margin-left: -13%;
     }
   }
 
@@ -243,15 +265,9 @@
   .asteroid-div {
     display: flex;
     justify-content: flex-end;
+    margin-left: 70vw;
+    width: 40%;
   }
-
-  @media (max-width: 425px) {
-    .asteroid-div {
-      width: 40%;
-      margin-left: 16.5rem;
-    }
-  }
-
   .arrow-container {
     display: flex;
     flex-direction: row;
@@ -297,4 +313,8 @@
 
   .footer {
     margin-top: 7rem;
+  }
+
+  .core-div {
+    margin-top: 20vw;
   }

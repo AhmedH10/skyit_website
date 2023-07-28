@@ -11,7 +11,7 @@ import {
   Col,
 } from "react-bootstrap";
 import connect from "../../public/assets/ConnectWithUsToday.png";
-import kometB from "../../public/assets/TakemeToKomet.png";
+import kometB from "../../public/assets/TakemeToKomet (2).png";
 import { Right } from "react-bootstrap/lib/Media";
 
 interface Props {
