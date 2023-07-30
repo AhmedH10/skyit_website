@@ -15,6 +15,31 @@
   // position: absolute;
 }
 
+@media (min-width: 992px) {
+  .planet-image {
+    width: 60%;
+    margin-top: 12%;
+  }
+
+  .arrow-container {
+    margin-left: 50%;
+    margin-top: -30% !important;
+    margin-bottom: 25% !important;
+  }
+}
+
+@media (min-width: 1302px) {
+  .planet-image {
+    margin-top: 3%;
+  }
+
+  .arrow-container {
+    margin-left: 50%;
+    margin-top: -30% !important;
+    margin-bottom: 25% !important;
+  }
+}
+
 .right {}
 
 .left {}
