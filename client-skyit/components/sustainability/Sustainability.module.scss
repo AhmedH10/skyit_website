@@ -23,7 +23,7 @@
 
   .arrow-container {
     margin-left: 50%;
-    margin-top: -30% !important;
+    margin-top: -45% !important;
     margin-bottom: 25% !important;
   }
 }
@@ -35,12 +35,13 @@
 
   .arrow-container {
     margin-left: 50%;
-    margin-top: -30% !important;
+    margin-top: -45% !important;
     margin-bottom: 25% !important;
   }
 }
 
 .right {}
+
 
 .left {}
 
@@ -53,6 +54,13 @@
   margin-top: -7%;
   // background: url('../../public/assets/vine\ 11\ \(1\).png');
   // background-repeat: no-repeat;
+}
+
+@media (min-width: 992px) {
+  .title-div {
+    margin-left: 50%;
+    margin-top: -20%;
+  }
 }
 
 .title-vine {
@@ -274,13 +282,19 @@
 
 @media (min-width: 901px) and (max-width: 999px) {
   .left-part {
-    background-size: 75% auto;
+    background-size: 70% auto;
   }
 }
 
-@media (min-width: 1000px) and (max-width: 1279px) {
+@media (min-width: 1000px) and (max-width: 1016px) {
   .left-part {
-    background-size: 95% auto;
+    background-size: 70% auto;
+  }
+}
+
+@media (min-width: 1018px) and (max-width: 1279px) {
+  .left-part {
+    background-size: 75% auto;
   }
 }
 
@@ -313,7 +327,7 @@
 
 @media (min-width: 1280px) {
   .left-part {
-    background-size: 70% auto;
+    background-size: 60% auto;
   }
 }
 
@@ -323,7 +337,7 @@
   text-align: center;
   font-weight: bold;
   margin-bottom: 15%;
-  margin-top: 10%;
+  //margin-top: 10%;
 }
 
 .graph-text {
@@ -1093,7 +1107,7 @@
 
 @media (min-width: 900px) {
   .graph-container {
-    margin-top: -3rem;
+    margin-top: 0%;
   }
 }
 
