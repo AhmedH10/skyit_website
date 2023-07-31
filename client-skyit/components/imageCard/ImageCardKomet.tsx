@@ -100,8 +100,8 @@ const KometCard: React.FC<Props> = ({
                             <Image
                                 alt="image"
                                 src={learnMoreButton}
-                                height={screenWidth * 0.45 * (34/166)}
-                                width={screenWidth * 0.45}
+                                //height={screenWidth * 0.45 * (34/166)}
+                                //width={screenWidth * 0.45}
                                 onClick={redirectToServices}
                             />
                         </div>
