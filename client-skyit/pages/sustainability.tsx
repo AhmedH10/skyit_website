@@ -23,7 +23,7 @@ const SusBanner = {
 
 const environmentProp = {
   title: "Environmental Stewardship",
-  text: "Emissions. Waste Manangement. Biodiversity. Climate Change."
+  text: "Emissions. Waste Management. Biodiversity. Climate Change."
 }
 
 const conductProp = {
