@@ -666,7 +666,7 @@ const Leadership: NextPage = () => {
         </div>
         {/*upper-half part of leadership page*/}
         <div className={styles["top-container"]}>
-          <div className={styles["plane-div"]} style={{marginRight: '25%'}}>
+          <div className={styles["plane-div"]} >
             <Image alt="image" src={planes}></Image>
           </div>
           <div className={styles["info-div"]}>
