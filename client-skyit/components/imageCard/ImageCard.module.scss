@@ -52,6 +52,13 @@
   max-width: 500px;
   font-family: Inter;
 }
+
+@media screen and (max-width:481px) {
+  .hand-text {
+    font-size: small;
+  }
+}
+
 .robot-hand{
   background: transparent;
   transform: scale(2) translateX(15%);
