@@ -207,4 +207,22 @@
     }
 
 }
+@media screen and (max-width: 481px){
+    /* styles for mobile browsers smaller than 480px; (iPhone) */
+    .rightTitle{
+        font-size: 21px;
+    }
+    .rightText{
+        font-size: 15px;
+        font-weight: 250;
+    }
+    .leftTitle{
+        font-size: 21px;
+    }
+    .leftText{
+        font-size: 15px;
+        font-weight:250;
+    }
+
+}
 

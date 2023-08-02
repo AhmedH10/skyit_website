@@ -15,7 +15,33 @@
   // position: absolute;
 }
 
+@media (min-width: 992px) {
+  .planet-image {
+    width: 60%;
+    margin-top: 12%;
+  }
+
+  .arrow-container {
+    margin-left: 50%;
+    margin-top: -45% !important;
+    margin-bottom: 25% !important;
+  }
+}
+
+@media (min-width: 1302px) {
+  .planet-image {
+    margin-top: 3%;
+  }
+
+  .arrow-container {
+    margin-left: 50%;
+    margin-top: -45% !important;
+    margin-bottom: 25% !important;
+  }
+}
+
 .right {}
+
 
 .left {}
 
@@ -28,6 +54,13 @@
   margin-top: -7%;
   // background: url('../../public/assets/vine\ 11\ \(1\).png');
   // background-repeat: no-repeat;
+}
+
+@media (min-width: 992px) {
+  .title-div {
+    margin-left: 50%;
+    margin-top: -20%;
+  }
 }
 
 .title-vine {
@@ -158,6 +191,12 @@
   overflow-y: hidden;
 }
 
+@media (max-width: 279px) {
+  .left-part {
+    background-size: 108% auto !important;
+  }
+}
+
 @media (min-width: 280px) and (max-width: 359px) {
   .left-part {
     background-size: 90% auto;
@@ -194,7 +233,7 @@
 
 @media (min-width: 377px) and (max-width: 400px) {
   .left-part {
-    background-size: 82% auto;
+    background-size: 75% auto;
     background-position-y: 110px;
   }
 }
@@ -213,7 +252,7 @@
   }
 }
 
-@media (min-width: 461px) and (max-width: 600px) {
+@media (min-width: 461px) and (max-width: 519px) {
   .left-part {
     background-size: 78% auto;
     background-position-y: 105px;
@@ -227,35 +266,57 @@
   }
 }
 
-@media (min-width: 601px) and (max-width: 800px) {
+@media (min-width: 601px) and (max-width: 719px) {
   .left-part {
     background-size: 63% auto;
     background-position-y: 209px;
   }
 }
 
-@media (min-width:720px) and (max-width:759px) {
+@media (min-width:720px) and (max-width:800px) {
   .left-part {
     // background-position-y: 349px;
-    background-size: 61% auto;
+    background-size: 65% auto;
+  }
+
+  .right {
+    margin-bottom: 2rem;
   }
 }
 
 @media (min-width: 801px) and (max-width: 900px) {
   .left-part {
-    background-size: 80% auto;
+    background-size: 82% auto;
   }
 }
 
-@media (min-width: 901px) and (max-width: 999px) {
+@media (min-width: 901px) and (max-width: 972px) {
+  .left-part {
+    background-size: 78% auto;
+  }
+}
+
+@media (min-width: 973px) and (max-width: 999px) {
+  .left-part {
+    background-size: 65% auto;
+  }
+}
+
+@media (min-width: 1000px) and (max-width: 1016px) {
+  .left-part {
+    background-size: 65% auto;
+  }
+}
+
+@media (min-width: 1017px) and (max-width: 1169px) {
+  .left-part {
+    background-size: 70% auto;
+  }
+}
+
+@media (min-width: 1170px) {
   .left-part {
     background-size: 75% auto;
-  }
-}
-
-@media (min-width: 1000px) and (max-width: 1279px) {
-  .left-part {
-    background-size: 95% auto;
   }
 }
 
@@ -288,7 +349,26 @@
 
 @media (min-width: 1280px) {
   .left-part {
-    background-size: 70% auto;
+    background-size: 66% auto;
+  }
+}
+
+@media (min-width: 1490px) {
+  .right {
+    margin-bottom: -15rem;
+  }
+}
+
+@media (min-width: 2500px) {
+  .right {
+    padding-bottom: 25rem;
+  }
+}
+
+@media (min-width: 1858px) {
+  .left-part {
+    background-size: 50% auto;
+    background-position-y: 390px !important;
   }
 }
 
@@ -298,7 +378,7 @@
   text-align: center;
   font-weight: bold;
   margin-bottom: 15%;
-  margin-top: 10%;
+  //margin-top: 10%;
 }
 
 .graph-text {
@@ -449,7 +529,7 @@
 
   .page-title {
     font-size: 1rem;
-    margin-bottom: 30px;
+    margin-bottom: 0%;
   }
 
   .page-title-desc {
@@ -759,19 +839,19 @@
 
 @media (min-width:1280px) {
   .left-part {
-    background-position-y: 690px;
+    background-position-y: 290px;
   }
 }
 
 @media (min-width:1645px) {
   .left-part {
-    background-position-y: 585px;
+    background-position-y: 285px;
   }
 }
 
 @media (min-width:1771px) {
   .left-part {
-    background-position-y: 490px;
+    background-position-y: 290px;
   }
 }
 
@@ -950,7 +1030,7 @@
 
 @media (min-width:280px) and (max-width:291px) {
   .page-title-desc {
-    margin-top: -5%;
+    margin-top: 0%;
   }
 }
 
@@ -1068,7 +1148,11 @@
 
 @media (min-width: 900px) {
   .graph-container {
-    margin-top: -3rem;
+    margin-top: 0%;
+  }
+
+  .right {
+    padding-bottom: 20%;
   }
 }
 
