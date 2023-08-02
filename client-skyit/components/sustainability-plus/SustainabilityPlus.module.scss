@@ -57,9 +57,10 @@
   }
 }
 
-@media (min-width: 1001px){
+@media (min-width: 900px) {
   .background-image {
-    margin-top: -105rem;
+    margin-top: -180%;
+    float: right;
   }
 }
 
