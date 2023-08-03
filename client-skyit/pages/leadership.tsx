@@ -281,7 +281,17 @@ const Leadership: NextPage = () => {
         altText: "Abdul Rahim Moinul Haque",
         name: "Abdul Rahim Moinul Haque",
         description: "Software Developer",
-    },
+    },{
+        imageUrl: "https://www.linkpicture.com/q/Group-129.png",
+        altText: "Abrham Negash Gelan",
+        name: "Abrham Negash Gelan",
+        description: "Software Developer",
+    },{
+        imageUrl: "https://www.linkpicture.com/q/Untitled-1_12.png",
+        altText: "Rizwan Ahmed" ,
+        name: "Rizwan Ahmed" ,
+        description: "Software Developer",
+    }, 
     {
         imageUrl: "https://www.linkpicture.com/q/Group-14_5.png",
         altText: "Ahmed Hasan",
@@ -479,7 +489,7 @@ const Leadership: NextPage = () => {
         imageUrl: "https://i.ibb.co/k6fvVGs/Group-120.png",
         altText: "Zhuoran Yang" ,
         name: "Zhuoran Yang" ,
-        description: "Mobile App Development",
+        description: "Mobile App Developer",
     }, {
         imageUrl: "https://i.ibb.co/SxP6m92/Group-122.png",
         altText: "Ziyu Lu" ,
@@ -499,7 +509,7 @@ const Leadership: NextPage = () => {
         imageUrl: "https://www.linkpicture.com/q/Group-51.png",
         altText: "Harshil Gupta" ,
         name: "Harshil Gupta" ,
-        description: "Mobile App Development",
+        description: "Mobile App Developer",
     }, {
         imageUrl: "https://www.linkpicture.com/q/Group-127_1.png",
         altText: "Chentao Wei" ,
