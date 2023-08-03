@@ -286,7 +286,12 @@ const Leadership: NextPage = () => {
         altText: "Abrham Negash Gelan",
         name: "Abrham Negash Gelan",
         description: "Software Developer",
-    },
+    },{
+        imageUrl: "https://www.linkpicture.com/q/Untitled-1_12.png",
+        altText: "Rizwan Ahmed" ,
+        name: "Rizwan Ahmed" ,
+        description: "Software Developer",
+    }, 
     {
         imageUrl: "https://www.linkpicture.com/q/Group-14_5.png",
         altText: "Ahmed Hasan",
